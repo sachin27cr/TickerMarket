@@ -1,0 +1,73 @@
+{
+  "id": "11291808-89bcb",
+  "kind": "news",
+  "created": "2026-11-29T18:08:56.973071+05:30",
+  "images": [
+    "media/2026-11-29/news-180856-47ac_1.jpg"
+  ],
+  "caption": "Stock market news | Vedanta Resources posts $2,139 million profit, revenue $12,294 million\n\nVedanta Resources reported a profit of $2,139 million for the April-September period, a near four-fold increase from the previous half-year. Revenue rose to $12,294 million, up from $9,367 million in the earlier fiscal half.\n\nStrong cash generation and disciplined capital allocation helped cut net debt by $1.7 billion, bringing it down to $8.84 billion, improving the company's balance sheet and financial flexibility.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Vedanta #Earnings #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Vedanta Resources posts $2,139 million profit, revenue $12,294 million\n\nVedanta Resources reported a profit of $2,139 million for the April-September period, a near four-fold increase from the previous half-year. Revenue rose to $12,294 million, up from $9,367 million in the earlier fiscal half.\n\n#StockMarketIndia #Vedanta #Earnings #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Vedanta Resources\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/vedanta-resources-profit-jumps-nearly-four-fold-in-april-september-period-20043804.htm | https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Sun, 29 Nov 2026",
+      "theme": "market_up",
+      "seed": "139 april fold four jumps million nearly period",
+      "tone": "up",
+      "quotes": [],
+      "label": "PROFIT SURGE",
+      "headline": "Vedanta Resources posts *$2,139* million profit, revenue *$12,294* million",
+      "points": [
+        "Profit rose nearly fourfold to $2,139 million in Apr-Sep period.",
+        "Revenue increased to $12,294 million, up from $9,367 million previous fiscal half.",
+        "Net debt fell $1.7 billion to $8.84 billion in six months."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A wide view of an open-pit copper mine with earth moving equipment under a clear sky."
+  },
+  "telegram_message_id": 1309,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Vedanta Resources\" - no price box for it\n✅ written by groq; sources: https://www.cnbctv18.com/market/vedanta-resources-profit-jumps-nearly-four-fold-in-april-september-period-20043804.htm | https://www.thehindubusinessline.com/companies/vedanta-resources-profit-jumps-nearly-fourfold-to-2139-million-in-apr-sep-period/article71757263.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Vedanta Resources posts $2,139 million profit, revenue $12,294 million",
+  "telegram_media_ids": [
+    1308
+  ]
+}
