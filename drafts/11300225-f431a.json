@@ -1,0 +1,82 @@
+{
+  "id": "11300225-f431a",
+  "kind": "news",
+  "created": "2026-11-30T02:25:22.974072+05:30",
+  "images": [
+    "media/2026-11-30/news-022522-23b4_1.jpg"
+  ],
+  "caption": "Stock market news | JSW Dulux fined ₹5.8 lakh for board rule breach\n\nJSW Dulux faced penalties from both the BSE and NSE for not complying with SEBI's board composition rules. Each exchange imposed a ₹2,90,000 fine, totaling ₹5.8 lakh.\nThe fines highlight strict regulatory oversight and remind listed firms to maintain proper board structures, affecting investor confidence and compliance costs.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #JSWDulux #SEBI #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | JSW Dulux fined ₹5.8 lakh for board rule breach\n\nJSW Dulux faced penalties from both the BSE and NSE for not complying with SEBI's board composition rules. Each exchange imposed a ₹2,90,000 fine, totaling ₹5.8 lakh.\nThe fines highlight strict regulatory oversight and remind listed firms to maintain proper board structures, affecting investor confidence and compliance costs.\n\n#StockMarketIndia #JSWDulux #SEBI #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, TradingView"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "JSWDULUX ₹272.00 (-0.06%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGhzS1dVMFRiMlJnbm4zZ3lpLVBHNU1TM0l0eTV6TVhWYlFzMmMxc1o3aXpwcF92MWRVVWJ2VzlZNTBLeEpaellvQzlpTDM2d2tCakpZeGlydzdjR3N0SFk2aHY2dlZhV3kyRjBDU0c2aFhSSUhxWTBfOGdOWUFKOVNBV05udHpROTBFMERSVUptaVRycUw3QnFydlZINUFYYlFOeWMzYzVEd1pJeG1WcE16XzFOQVFqN3Nr?oc=5 | https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Sun, 29 Nov 2026",
+      "theme": "market_down",
+      "seed": "alleged board bse compliance composition dulux fine jsw",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "JSW Dulux Ltd",
+          "symbol": "JSWDULUX",
+          "price": 272.0,
+          "chg": -0.15,
+          "pct": -0.06,
+          "time_text": "27 Nov, 4:00 PM IST"
+        }
+      ],
+      "label": "BOARD FINE",
+      "headline": "JSW Dulux *fined* *₹5.8 lakh* for board rule breach",
+      "points": [
+        "BSE and NSE each imposed a fine of ₹2,90,000 on JSW Dulux.",
+        "Total penalty amounts to ₹5.8 lakh for violating SEBI board composition norms.",
+        "JSW Dulux belongs to the $23 billion JSW Group."
+      ],
+      "source": "NSE prices, BusinessLine, TradingView"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A close‑up of a paint can with a brush beside it, set on a factory floor."
+  },
+  "telegram_message_id": 1316,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, TradingView\n✅ fresh: newest source 4.4 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ JSWDULUX ₹272.00 (-0.06%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGhzS1dVMFRiMlJnbm4zZ3lpLVBHNU1TM0l0eTV6TVhWYlFzMmMxc1o3aXpwcF92MWRVVWJ2VzlZNTBLeEpaellvQzlpTDM2d2tCakpZeGlydzdjR3N0SFk2aHY2dlZhV3kyRjBDU0c2aFhSSUhxWTBfOGdOWUFKOVNBV05udHpROTBFMERSVUptaVRycUw3QnFydlZINUFYYlFOeWMzYzVEd1pJeG1WcE16XzFOQVFqN3Nr?oc=5 | https://www.thehindubusinessline.com/markets/bse-nse-fine-jsw-dulux-58-lakh-over-alleged-non-compliance-with-board-composition-rules/article71757296.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - JSW Dulux fined ₹5.8 lakh for board rule breach",
+  "telegram_media_ids": [
+    1315
+  ]
+}

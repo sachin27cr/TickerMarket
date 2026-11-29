@@ -1,0 +1,69 @@
+{
+  "id": "11300225-31054",
+  "kind": "news",
+  "created": "2026-11-30T02:25:09.368160+05:30",
+  "images": [
+    "media/2026-11-30/news-022509-d230_1.jpg"
+  ],
+  "caption": "Stock market news | Foreign Portfolio Investors pour ₹1.54 lakh crore into Indian equities\n\nOn 2-27 November 2026, Foreign Portfolio Investors poured a record ₹1.54 lakh crore into Indian equities, the highest monthly inflow ever recorded.\n\nThe inflow reversed September-October withdrawals and was sparked by a global sell-off in AI-linked stocks combined with robust earnings from Indian companies, boosting confidence in the market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianStocks #FPI #MarketNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Foreign Portfolio Investors pour ₹1.54 lakh crore into Indian equities\n\nOn 2-27 November 2026, Foreign Portfolio Investors poured a record ₹1.54 lakh crore into Indian equities, the highest monthly inflow ever recorded.\n\n#StockMarketIndia #IndianStocks #FPI #MarketNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, BusinessLine, Economic Times, The Hindu"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece | https://www.thehindubusinessline.com/markets/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov/article71757024.ece | https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms | https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Sun, 29 Nov 2026",
+      "theme": "market_up",
+      "seed": "equities fpis investment make nov record trillion",
+      "tone": "up",
+      "quotes": [],
+      "label": "FPI RECORD INFLOW",
+      "headline": "Foreign Portfolio Investors pour *₹1.54 lakh crore* into Indian equities",
+      "points": [
+        "FPIs invested a record *₹1.54 lakh crore* in November 2026.",
+        "Inflows followed September and October outflows of ₹35,861 crore and ₹34,843 crore.",
+        "The surge was driven by global AI-linked stock sell-off and strong domestic earnings."
+      ],
+      "source": "Business Standard, BusinessLine, Economic Times"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with screens showing stock charts and a large digital display of the Nifty index."
+  },
+  "telegram_message_id": 1314,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, BusinessLine, Economic Times, The Hindu\n✅ fresh: newest source 3.8 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindu.com/business/markets/fpis-invest-record-154-lakh-crore-in-indian-equities-in-november/article71757930.ece | https://www.thehindubusinessline.com/markets/fpis-make-record-rs-154-lakh-cr-investment-in-indian-equities-in-nov/article71757024.ece | https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms | https://economictimes.indiatimes.com/markets/stocks/news/fpis-make-record-rs-1-54-lakh-cr-investment-in-indian-equities-in-nov/articleshow/136261495.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Foreign Portfolio Investors pour ₹1.54 lakh crore into Indian equities",
+  "telegram_media_ids": [
+    1313
+  ]
+}
