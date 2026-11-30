@@ -1,64 +1,5 @@
 [
   {
-    "when": "2026-11-28T10:12:45.002665+05:30",
-    "title": "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red",
-    "bucket": null,
-    "lead": [
-      "end",
-      "fizzles",
-      "midweek",
-      "nifty",
-      "out",
-      "rally",
-      "recovery",
-      "red",
-      "sensex"
-    ],
-    "tokens": [
-      "booking",
-      "end",
-      "fizzles",
-      "midweek",
-      "nifty",
-      "out",
-      "profit",
-      "rally",
-      "recovery",
-      "red",
-      "sensex",
-      "snap"
-    ]
-  },
-  {
-    "when": "2026-11-28T10:27:17.897940+05:30",
-    "title": "Blackstone sells 1.55% stake in IGI for Rs 280 crore to meet public shareholding norms",
-    "bucket": null,
-    "lead": [
-      "280",
-      "blackstone",
-      "crore",
-      "igi",
-      "meet",
-      "norms",
-      "public",
-      "sells",
-      "shareholding",
-      "stake"
-    ],
-    "tokens": [
-      "280",
-      "blackstone",
-      "crore",
-      "igi",
-      "meet",
-      "norms",
-      "public",
-      "sells",
-      "shareholding",
-      "stake"
-    ]
-  },
-  {
     "when": "2026-11-28T19:04:42.832031+05:30",
     "title": "SEBI working to deepen capital markets, simplify regulations to support 2x economy: Chairman Pandey",
     "bucket": null,
@@ -446,6 +387,31 @@
       "six",
       "their",
       "years"
+    ]
+  },
+  {
+    "when": "2026-11-30T12:40:45.476363+05:30",
+    "title": "India’s richest state said to file $1 billion utility IPO soon",
+    "bucket": null,
+    "lead": [
+      "billion",
+      "file",
+      "ipo",
+      "richest",
+      "soon",
+      "state",
+      "utility"
+    ],
+    "tokens": [
+      "billion",
+      "file",
+      "ipo",
+      "msedcl",
+      "plans",
+      "richest",
+      "soon",
+      "state",
+      "utility"
     ]
   }
 ]

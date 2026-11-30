@@ -1,0 +1,69 @@
+{
+  "id": "11301240-e608b",
+  "kind": "news",
+  "created": "2026-11-30T12:40:43.095987+05:30",
+  "images": [
+    "media/2026-11-30/news-124043-1c2f_1.jpg"
+  ],
+  "caption": "Stock market news | MSEDCL Plans IPO to Raise Up to $1 Billion\n\nMaharashtra State Electricity Distribution Co., also known as MSEDCL, plans to file draft papers for an initial public offering. The power distributor in Maharashtra plans to raise up to $1 billion through the proposed offering.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MSEDCL #IPO #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | MSEDCL Plans IPO to Raise Up to $1 Billion\n\nMaharashtra State Electricity Distribution Co., also known as MSEDCL, plans to file draft papers for an initial public offering. The power distributor in Maharashtra plans to raise up to $1 billion through the proposed offering.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MSEDCL #IPO #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: Bloomberg, Business Standard, BusinessLine, Economic Times, TradingView"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/msedcl-plans-to-file-for-ipo-of-up-to-1-billion/article71759992.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms | https://www.business-standard.com/markets/ipo/maharashtra-power-utility-msedcl-likely-to-file-1-bn-ipo-papers-this-week-126113000316_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "ipo",
+      "seed": "billion file ipo richest soon state utility",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PLANS",
+      "headline": "*MSEDCL* Plans IPO to Raise Up to *$1 Billion*",
+      "points": [
+        "MSEDCL plans to file draft papers for its IPO.",
+        "The proposed offer may raise up to $1 billion.",
+        "The IPO is an offer for sale of a 10% stake."
+      ],
+      "source": "Bloomberg, Business Standard, BusinessLine"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "High voltage power distribution towers and electric lines spanning across an open field against a clear sky."
+  },
+  "telegram_message_id": 1354,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: Bloomberg, Business Standard, BusinessLine, Economic Times, TradingView\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/msedcl-plans-to-file-for-ipo-of-up-to-1-billion/article71759992.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms | https://www.business-standard.com/markets/ipo/maharashtra-power-utility-msedcl-likely-to-file-1-bn-ipo-papers-this-week-126113000316_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - MSEDCL Plans IPO to Raise Up to $1 Billion",
+  "telegram_media_ids": [
+    1353
+  ]
+}
