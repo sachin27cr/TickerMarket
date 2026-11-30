@@ -1,0 +1,216 @@
+{
+  "ath": 29,
+  "hi52": 43,
+  "lo52": 5,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Bosch",
+          "pct": 7.99
+        },
+        {
+          "name": "ICICI Bank",
+          "pct": 5.75
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 5.18
+        },
+        {
+          "name": "Divi's Labs",
+          "pct": 5.18
+        },
+        {
+          "name": "Tech Mahindra",
+          "pct": 4.8
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Bajaj Holdings & Investment",
+          "pct": 8.15
+        },
+        {
+          "name": "HAL",
+          "pct": 3.95
+        },
+        {
+          "name": "DLF",
+          "pct": 0.56
+        }
+      ],
+      "lo52": [],
+      "ath_count": 5,
+      "hi52_count": 8,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "MCX",
+          "pct": 5.15
+        },
+        {
+          "name": "Federal Bank",
+          "pct": 4.89
+        },
+        {
+          "name": "Phoenix Mills",
+          "pct": 4.57
+        },
+        {
+          "name": "Anthem Biosciences",
+          "pct": 4.1
+        },
+        {
+          "name": "Radico Khaitan",
+          "pct": 3.49
+        },
+        {
+          "name": "Laurus Labs",
+          "pct": 2.77
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Prestige",
+          "pct": 5.3
+        },
+        {
+          "name": "Oberoi Realty",
+          "pct": 5.12
+        },
+        {
+          "name": "360 ONE WAM",
+          "pct": 1.63
+        },
+        {
+          "name": "Mankind Pharma",
+          "pct": 1.51
+        }
+      ],
+      "lo52": [],
+      "ath_count": 6,
+      "hi52_count": 10,
+      "lo52_count": 0
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Cupid",
+          "pct": 7.817715019255453
+        },
+        {
+          "name": "Allied Blenders and Distillers",
+          "pct": 3.1384248210023813
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 2.7181476951625942
+        },
+        {
+          "name": "Angel One",
+          "pct": 2.5265957446808507
+        },
+        {
+          "name": "Craftsman Automation",
+          "pct": 1.2078300708038316
+        },
+        {
+          "name": "Anand Rathi Wealth",
+          "pct": 1.1524749191609396
+        }
+      ],
+      "hi52": [
+        {
+          "name": "IGIL",
+          "pct": 9.600837891306877
+        },
+        {
+          "name": "Urban Company",
+          "pct": 7.397667505145225
+        },
+        {
+          "name": "Gland Pharma",
+          "pct": 3.1766805472932833
+        },
+        {
+          "name": "Action Construction Equipment",
+          "pct": 1.3351436976691593
+        },
+        {
+          "name": "BEML",
+          "pct": 1.0528110481224275
+        }
+      ],
+      "lo52": [],
+      "ath_count": 10,
+      "hi52_count": 15,
+      "lo52_count": 0
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Indo Count Industries",
+          "pct": 8.451656524678837
+        },
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 7.367471432253629
+        },
+        {
+          "name": "Dynamatic Technologies",
+          "pct": 6.355840599553217
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 5.914202415660145
+        },
+        {
+          "name": "Greaves Cotton",
+          "pct": 3.6226719142210784
+        },
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 2.8768115942029016
+        }
+      ],
+      "hi52": [
+        {
+          "name": "PDS",
+          "pct": 13.823074175497085
+        },
+        {
+          "name": "Indegene",
+          "pct": -0.3355204294661497
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Indian Metals & Ferro Alloys",
+          "pct": -0.8106485188150542
+        },
+        {
+          "name": "ION Exchange",
+          "pct": -0.6039531478770048
+        },
+        {
+          "name": "Shakti Pumps",
+          "pct": -0.21620063418852697
+        },
+        {
+          "name": "CSB Bank",
+          "pct": 0.2864846646444296
+        },
+        {
+          "name": "Ashapura Minechem",
+          "pct": 2.088167053364272
+        }
+      ],
+      "ath_count": 8,
+      "hi52_count": 10,
+      "lo52_count": 5
+    }
+  }
+}
