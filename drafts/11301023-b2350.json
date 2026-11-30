@@ -1,0 +1,69 @@
+{
+  "id": "11301023-b2350",
+  "kind": "news",
+  "created": "2026-11-30T10:23:16.808042+05:30",
+  "images": [
+    "media/2026-11-30/news-102316-dd63_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty higher opening as GDP and RBI policy in focus\n\nThe GIFT Nifty indicated a higher opening for the Nifty and other Indian benchmarks as investors await the release of GDP and IIP figures on 30 November 2026.\n\nSustained foreign investor inflows are supporting the rupee and strengthening sentiment toward Indian stocks, helping the market start on a positive note.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #IndianMarkets #GDP #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty higher opening as GDP and RBI policy in focus\n\nThe GIFT Nifty indicated a higher opening for the Nifty and other Indian benchmarks as investors await the release of GDP and IIP figures on 30 November 2026.\n\nSustained foreign investor inflows are supporting the rupee and strengthening sentiment toward Indian stocks, helping the market start on a positive note.\n\n#StockMarketIndia #Nifty #IndianMarkets #GDP #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Dalal Street Investment Journal"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY0JFQ3FwU0dXUExYdXhPSGxaR21idGlHNndvQXBYNWppb2ZNNG1tUVR3bk4tZ1RMZERYVGQ3bU9QUklSQ3FiNFc1NldTLWhrbEEza1RJX1FzeWVFMnJlazBfU0xKTlBDUjNWUFZybmd4Q1lUVWRVZ2R3b3UyT2t2T1hsX0xuV3BydXV2UkphYXE1SnZzTDFvckZtU0NoZ3A4c0RhOTBmb2lKUkU1WFdrZEd2cWVkVUJYZWJtLWN3RGRfakMtUWxuT2Z5OG1UM2VsamZLSkMzejdGX2lGczFzVGNTQmd4Q20wS3l3?oc=5 | https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "market_up",
+      "seed": "data focus gdp nifty policy positive rbi set",
+      "tone": "up",
+      "quotes": [],
+      "label": "MARKET OPENING",
+      "headline": "Nifty *higher* opening as *GDP* and RBI policy in focus",
+      "points": [
+        "GIFT Nifty points to a higher opening for Indian benchmarks",
+        "GDP and IIP data are in focus for market direction",
+        "Foreign investor inflows keep rupee stable and boost Indian stock sentiment"
+      ],
+      "source": "BusinessLine, Dalal Street Investment Journal"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A sunrise over the Mumbai skyline with the stock exchange building silhouetted."
+  },
+  "telegram_message_id": 1349,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Dalal Street Investment Journal\n✅ fresh: newest source 2.2 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPY0JFQ3FwU0dXUExYdXhPSGxaR21idGlHNndvQXBYNWppb2ZNNG1tUVR3bk4tZ1RMZERYVGQ3bU9QUklSQ3FiNFc1NldTLWhrbEEza1RJX1FzeWVFMnJlazBfU0xKTlBDUjNWUFZybmd4Q1lUVWRVZ2R3b3UyT2t2T1hsX0xuV3BydXV2UkphYXE1SnZzTDFvckZtU0NoZ3A4c0RhOTBmb2lKUkU1WFdrZEd2cWVkVUJYZWJtLWN3RGRfakMtUWxuT2Z5OG1UM2VsamZLSkMzejdGX2lGczFzVGNTQmd4Q20wS3l3?oc=5 | https://www.thehindubusinessline.com/markets/nifty-set-for-positive-start-gdp-data-and-rbi-policy-in-focus/article71759596.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty higher opening as GDP and RBI policy in focus",
+  "telegram_media_ids": [
+    1348
+  ]
+}

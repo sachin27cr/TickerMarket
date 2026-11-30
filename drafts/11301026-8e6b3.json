@@ -1,0 +1,69 @@
+{
+  "id": "11301026-8e6b3",
+  "kind": "news",
+  "created": "2026-11-30T10:26:08.529614+05:30",
+  "images": [
+    "media/2026-11-30/news-102608-7d0e_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty 50 best month ahead as 25,831 futures rise\n\nGIFT Nifty futures were at 25,831 points this morning, signalling a positive start for the Nifty 50, which closed at 25,607.2 on Friday.\n\nThe upward momentum suggests the market may achieve its best month in six years, boosting investor confidence.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #IndianStocks #MarketOpen #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty 50 best month ahead as 25,831 futures rise\n\nGIFT Nifty futures were at 25,831 points this morning, signalling a positive start for the Nifty 50, which closed at 25,607.2 on Friday.\n\nThe upward momentum suggests the market may achieve its best month in six years, boosting investor confidence.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #IndianStocks #MarketOpen #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Finimize, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/indian-shares-may-open-higher-as-markets-head-for-best-month-in-six-years-11796005548734.html | https://news.google.com/rss/articles/CBMiggFBVV95cUxOblpxc284TkJHLU9mamdkXzB5M3hYY0M4amZPT0dLcmdsYWhicjNVWkJRU2lpR3Vqa0ZWYXRxNlBsWnVNQ3I1aGVlN1BXQUJpYkZ6Wl9CRDdTYUx6dFlzcUs0NllVU3NTbEhvR2p3Y09RQ0Zic29rZXhLYnJjVTFLYmdn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "market_up",
+      "seed": "best head higher month open six years",
+      "tone": "up",
+      "quotes": [],
+      "label": "MARKET BOOST",
+      "headline": "Nifty 50 *best month* ahead as *25,831* futures rise",
+      "points": [
+        "GIFT Nifty futures traded at *25,831* points at 7:46 a.m. IST.",
+        "Nifty 50 closed at *25,607.2* on Friday.",
+        "Analysts note the market could record its best month in six years."
+      ],
+      "source": "Finimize, Mint"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large screens displaying green upward charts and ticker symbols, no visible faces or logos."
+  },
+  "telegram_message_id": 1351,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Finimize, Mint\n✅ fresh: newest source 2.5 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/market/indian-shares-may-open-higher-as-markets-head-for-best-month-in-six-years-11796005548734.html | https://news.google.com/rss/articles/CBMiggFBVV95cUxOblpxc284TkJHLU9mamdkXzB5M3hYY0M4amZPT0dLcmdsYWhicjNVWkJRU2lpR3Vqa0ZWYXRxNlBsWnVNQ3I1aGVlN1BXQUJpYkZ6Wl9CRDdTYUx6dFlzcUs0NllVU3NTbEhvR2p3Y09RQ0Zic29rZXhLYnJjVTFLYmdn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty 50 best month ahead as 25,831 futures rise",
+  "telegram_media_ids": [
+    1350
+  ]
+}

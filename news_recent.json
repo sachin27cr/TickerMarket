@@ -1,119 +1,5 @@
 [
   {
-    "when": "2026-11-28T03:05:14.118018+05:30",
-    "title": "Axis Mutual Fund launches Nifty LargeMidcap 250 Index Fund; NFO open until December 11",
-    "bucket": null,
-    "lead": [
-      "250",
-      "axis",
-      "december",
-      "fund",
-      "index",
-      "largemidcap",
-      "launches",
-      "mutual",
-      "nfo",
-      "nifty",
-      "open",
-      "until"
-    ],
-    "tokens": [
-      "250",
-      "axis",
-      "december",
-      "fund",
-      "index",
-      "largemidcap",
-      "launches",
-      "mutual",
-      "nfo",
-      "nifty",
-      "open",
-      "until"
-    ]
-  },
-  {
-    "when": "2026-11-28T03:17:24.505920+05:30",
-    "title": "RBI issues new ATM and card rules: What happens to your free withdrawals, extra charges and contactless payments?",
-    "bucket": "rbi_rates",
-    "lead": [
-      "atm",
-      "card",
-      "charges",
-      "contactless",
-      "extra",
-      "free",
-      "happens",
-      "issues",
-      "payments",
-      "rbi",
-      "rules",
-      "what",
-      "withdrawals",
-      "your"
-    ],
-    "tokens": [
-      "atm",
-      "card",
-      "charges",
-      "contactless",
-      "extra",
-      "free",
-      "happens",
-      "issues",
-      "payments",
-      "rbi",
-      "rules",
-      "what",
-      "withdrawals",
-      "your"
-    ]
-  },
-  {
-    "when": "2026-11-28T05:24:37.666110+05:30",
-    "title": "Anthropic Shares Jump After Volatile First Week Since IPO",
-    "bucket": null,
-    "lead": [
-      "anthropic",
-      "first",
-      "ipo",
-      "jump",
-      "since",
-      "volatile"
-    ],
-    "tokens": [
-      "anthropic",
-      "first",
-      "ipo",
-      "jump",
-      "since",
-      "volatile"
-    ]
-  },
-  {
-    "when": "2026-11-28T05:31:04.528344+05:30",
-    "title": "Minority shareholders’ interest protection a key priority: Sebi",
-    "bucket": null,
-    "lead": [
-      "interest",
-      "key",
-      "minority",
-      "priority",
-      "protection",
-      "sebi",
-      "shareholders"
-    ],
-    "tokens": [
-      "interest",
-      "key",
-      "minority",
-      "priority",
-      "protection",
-      "sebi",
-      "shareholders"
-    ]
-  },
-  {
     "when": "2026-11-28T10:12:45.002665+05:30",
     "title": "Midweek recovery rally fizzles out, Sensex, Nifty end week in the red",
     "bucket": null,
@@ -456,6 +342,110 @@
       "rules",
       "sebi",
       "violation"
+    ]
+  },
+  {
+    "when": "2026-11-30T10:23:06.006921+05:30",
+    "title": "Integris Medtech IPO: Price band fixed at ₹450-473 per share; issue opens on December 4",
+    "bucket": null,
+    "lead": [
+      "450",
+      "473",
+      "band",
+      "december",
+      "fixed",
+      "integris",
+      "ipo",
+      "issue",
+      "medtech",
+      "opens",
+      "per",
+      "price"
+    ],
+    "tokens": [
+      "112",
+      "113",
+      "450",
+      "473",
+      "aims",
+      "band",
+      "check",
+      "crore",
+      "dec",
+      "december",
+      "integris",
+      "ipo",
+      "lot",
+      "maker",
+      "medtech",
+      "open",
+      "opens",
+      "per",
+      "price",
+      "raise",
+      "set",
+      "sets",
+      "size",
+      "stent"
+    ]
+  },
+  {
+    "when": "2026-11-30T10:23:19.721542+05:30",
+    "title": "Nifty set for positive start; GDP data and RBI policy in focus",
+    "bucket": "rbi_rates",
+    "lead": [
+      "data",
+      "focus",
+      "gdp",
+      "nifty",
+      "policy",
+      "positive",
+      "rbi",
+      "set",
+      "start"
+    ],
+    "tokens": [
+      "benchmarks",
+      "data",
+      "focus",
+      "gdp",
+      "gift",
+      "higher",
+      "iip",
+      "nifty",
+      "opening",
+      "policy",
+      "positive",
+      "pre",
+      "rbi",
+      "set",
+      "signals",
+      "start"
+    ]
+  },
+  {
+    "when": "2026-11-30T10:26:11.115223+05:30",
+    "title": "Indian shares may open higher as markets head for best month in six years",
+    "bucket": null,
+    "lead": [
+      "best",
+      "head",
+      "higher",
+      "month",
+      "open",
+      "six",
+      "years"
+    ],
+    "tokens": [
+      "best",
+      "eye",
+      "head",
+      "higher",
+      "month",
+      "open",
+      "six",
+      "their",
+      "years"
     ]
   }
 ]
