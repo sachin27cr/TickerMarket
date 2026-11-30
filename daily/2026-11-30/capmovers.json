@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "BAJAJHLDNG",
+        "last": 12657.0,
+        "chg": 954.0,
+        "pct": 8.15,
+        "prev": 11703.0,
+        "year_high": 12798.0,
+        "year_low": 8588.0,
+        "day_high": 12798.0,
+        "day_low": 11761.0,
+        "name": "Bajaj Holdings & Investment"
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "last": 53100.0,
+        "chg": 3930.0,
+        "pct": 7.99,
+        "prev": 49170.0,
+        "year_high": 53600.0,
+        "year_low": 28610.0,
+        "day_high": 53600.0,
+        "day_low": 49650.0,
+        "name": "Bosch"
+      },
+      {
+        "symbol": "ENRIN",
+        "last": 3332.1,
+        "chg": 230.1,
+        "pct": 7.42,
+        "prev": 3102.0,
+        "year_high": 3968.0,
+        "year_low": 2115.0,
+        "day_high": 3354.8,
+        "day_low": 3180.0,
+        "name": "Siemens Energy India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "HDFCAMC",
+        "last": 2592.3,
+        "chg": -113.7,
+        "pct": -4.2,
+        "prev": 2706.0,
+        "year_high": 2901.5,
+        "year_low": 2205.6,
+        "day_high": 2732.4,
+        "day_low": 2592.3,
+        "name": "HDFC AMC"
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "last": 1274.8,
+        "chg": -52.8,
+        "pct": -3.98,
+        "prev": 1327.6,
+        "year_high": 1631.5,
+        "year_low": 765.0,
+        "day_high": 1352.6,
+        "day_low": 1274.8,
+        "name": "Adani Green"
+      },
+      {
+        "symbol": "TATACONSUM",
+        "last": 1112.2,
+        "chg": -42.8,
+        "pct": -3.71,
+        "prev": 1155.0,
+        "year_high": 1282.7,
+        "year_low": 916.0,
+        "day_high": 1164.3,
+        "day_low": 1112.2,
+        "name": "Tata Consumer"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "GODFRYPHLP",
+        "last": 1930.0,
+        "chg": 133.0,
+        "pct": 7.4,
+        "prev": 1797.0,
+        "year_high": 2960.2,
+        "year_low": 1641.2,
+        "day_high": 1964.7,
+        "day_low": 1830.5,
+        "name": "Godfrey Phillips India"
+      },
+      {
+        "symbol": "APLAPOLLO",
+        "last": 1603.8,
+        "chg": 94.3,
+        "pct": 6.25,
+        "prev": 1509.5,
+        "year_high": 2312.3,
+        "year_low": 1342.2,
+        "day_high": 1603.8,
+        "day_low": 1539.5,
+        "name": "APL Apollo Tubes"
+      },
+      {
+        "symbol": "ITCHOTELS",
+        "last": 195.76,
+        "chg": 11.1,
+        "pct": 6.01,
+        "prev": 184.66,
+        "year_high": 212.31,
+        "year_low": 137.3,
+        "day_high": 202.42,
+        "day_low": 191.0,
+        "name": "ITC Hotels"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "NAM-INDIA",
+        "last": 990.15,
+        "chg": -56.85,
+        "pct": -5.43,
+        "prev": 1047.0,
+        "year_high": 1269.5,
+        "year_low": 795.8,
+        "day_high": 1060.65,
+        "day_low": 985.65,
+        "name": "Nippon AMC"
+      },
+      {
+        "symbol": "HEXT",
+        "last": 480.0,
+        "chg": -18.9,
+        "pct": -3.79,
+        "prev": 498.9,
+        "year_high": 807.75,
+        "year_low": 400.2,
+        "day_high": 500.0,
+        "day_low": 479.5,
+        "name": "Hexaware Technologies"
+      },
+      {
+        "symbol": "POLICYBZR",
+        "last": 1150.0,
+        "chg": -36.5,
+        "pct": -3.08,
+        "prev": 1186.5,
+        "year_high": 1964.2,
+        "year_low": 916.0,
+        "day_high": 1193.0,
+        "day_low": 1146.0,
+        "name": "Policybazaar"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "IGIL",
+        "last": 470.9,
+        "prev": 429.65,
+        "chg": 41.25,
+        "pct": 9.600837891306877,
+        "day_high": 472.6000061035156,
+        "day_low": 435.04998779296875,
+        "year_high": 472.6000061035156,
+        "year_low": 287.0,
+        "name": "IGIL"
+      },
+      {
+        "symbol": "CUPID",
+        "last": 419.95,
+        "prev": 389.5,
+        "chg": 30.45,
+        "pct": 7.817715019255453,
+        "day_high": 422.0,
+        "day_low": 389.8999938964844,
+        "year_high": 422.0,
+        "year_low": 64.80000305175781,
+        "name": "Cupid"
+      },
+      {
+        "symbol": "URBANCO",
+        "last": 187.86,
+        "prev": 174.92,
+        "chg": 12.94,
+        "pct": 7.397667505145225,
+        "day_high": 189.85000610351562,
+        "day_low": 174.9499969482422,
+        "year_high": 189.85000610351562,
+        "year_low": 100.69999694824219,
+        "name": "Urban Company"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "J&KBANK",
+        "last": 155.77,
+        "prev": 166.39,
+        "chg": -10.62,
+        "pct": -6.382595107879066,
+        "day_high": 170.19000244140625,
+        "day_low": 153.9199981689453,
+        "year_high": 201.75,
+        "year_low": 97.3499984741211,
+        "name": "Jammu & Kashmir Bank"
+      },
+      {
+        "symbol": "CEMPRO",
+        "last": 1321.3,
+        "prev": 1405.6,
+        "chg": -84.3,
+        "pct": -5.997438816163913,
+        "day_high": 1434.0999755859375,
+        "day_low": 1310.0999755859375,
+        "year_high": 1649.199951171875,
+        "year_low": 503.29998779296875,
+        "name": "Cemindia Projects"
+      },
+      {
+        "symbol": "KARURVYSYA",
+        "last": 351.5,
+        "prev": 371.1,
+        "chg": -19.6,
+        "pct": -5.28159525734304,
+        "day_high": 377.6499938964844,
+        "day_low": 351.5,
+        "year_high": 397.8500061035156,
+        "year_low": 236.6300048828125,
+        "name": "Karur Vysya Bank"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "KITEX",
+        "last": 153.58,
+        "prev": 127.99,
+        "chg": 25.59,
+        "pct": 19.993749511680615,
+        "day_high": 153.5800018310547,
+        "day_low": 129.11000061035156,
+        "year_high": 230.89999389648438,
+        "year_low": 110.0,
+        "name": "Kitex Garments"
+      },
+      {
+        "symbol": "PDSL",
+        "last": 478.0,
+        "prev": 419.95,
+        "chg": 58.05,
+        "pct": 13.823074175497085,
+        "day_high": 487.0,
+        "day_low": 419.6000061035156,
+        "year_high": 487.0,
+        "year_low": 246.0500030517578,
+        "name": "PDS"
+      },
+      {
+        "symbol": "ICIL",
+        "last": 641.6,
+        "prev": 591.6,
+        "chg": 50.0,
+        "pct": 8.451656524678837,
+        "day_high": 667.0,
+        "day_low": 594.5499877929688,
+        "year_high": 667.0,
+        "year_low": 216.89999389648438,
+        "name": "Indo Count Industries"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "GPPL",
+        "last": 170.75,
+        "prev": 178.5,
+        "chg": -7.75,
+        "pct": -4.341736694677871,
+        "day_high": 180.0,
+        "day_low": 169.3000030517578,
+        "year_high": 200.08999633789062,
+        "year_low": 141.5500030517578,
+        "name": "Gujarat Pipavav Port"
+      },
+      {
+        "symbol": "PRAJIND",
+        "last": 245.79,
+        "prev": 255.64,
+        "chg": -9.85,
+        "pct": -3.853074636207164,
+        "day_high": 252.35000610351562,
+        "day_low": 239.0500030517578,
+        "year_high": 427.6499938964844,
+        "year_low": 224.00999450683594,
+        "name": "Praj Industries"
+      },
+      {
+        "symbol": "WAAREERTL",
+        "last": 794.35,
+        "prev": 825.7,
+        "chg": -31.35,
+        "pct": -3.7967784909773554,
+        "day_high": 830.7000122070312,
+        "day_low": 774.0,
+        "year_high": 1202.0,
+        "year_low": 653.75,
+        "name": "Waaree Renewable Technologies"
+      }
+    ]
+  }
+}
