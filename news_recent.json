@@ -465,5 +465,96 @@
       "proceed",
       "sebi"
     ]
+  },
+  {
+    "when": "2026-12-01T01:44:58.079145+05:30",
+    "title": "India posts near-8% growth, putting RBI's December rate decision in focus",
+    "bucket": "rbi_rates",
+    "lead": [
+      "december",
+      "decision",
+      "focus",
+      "growth",
+      "near",
+      "posts",
+      "putting",
+      "rate",
+      "rbi"
+    ],
+    "tokens": [
+      "december",
+      "decision",
+      "focus",
+      "gdp",
+      "growth",
+      "near",
+      "posts",
+      "putting",
+      "rate",
+      "rbi",
+      "shifts",
+      "strong"
+    ]
+  },
+  {
+    "when": "2026-12-01T01:45:10.544256+05:30",
+    "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
+    "bucket": null,
+    "lead": [
+      "340",
+      "american",
+      "british",
+      "crore",
+      "exits",
+      "hotels",
+      "itc",
+      "offloads",
+      "stake",
+      "tobacco"
+    ],
+    "tokens": [
+      "340",
+      "american",
+      "block",
+      "british",
+      "crore",
+      "deal",
+      "exits",
+      "hotels",
+      "itc",
+      "offloads",
+      "remaining",
+      "sells",
+      "stake",
+      "through",
+      "tobacco"
+    ]
+  },
+  {
+    "when": "2026-12-01T01:46:53.574173+05:30",
+    "title": "Encube Ethicals’ ₹2,830 cr IPO to open on Dec 3",
+    "bucket": null,
+    "lead": [
+      "830",
+      "dec",
+      "encube",
+      "ethicals",
+      "ipo",
+      "open"
+    ],
+    "tokens": [
+      "113",
+      "830",
+      "crores",
+      "dec",
+      "encube",
+      "ethicals",
+      "has",
+      "integris",
+      "ipo",
+      "limited",
+      "meditech",
+      "open"
+    ]
   }
 ]

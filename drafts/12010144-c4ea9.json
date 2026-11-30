@@ -1,0 +1,69 @@
+{
+  "id": "12010144-c4ea9",
+  "kind": "news",
+  "created": "2026-12-01T01:44:55.672087+05:30",
+  "images": [
+    "media/2026-12-01/news-014455-919a_1.jpg"
+  ],
+  "caption": "Stock market news | India GDP 7.9% fuels RBI rate decision\n\nIndia posted near-8% growth as GDP rose 7.9% year-on-year in the September quarter, surpassing forecasts. Inflation remains at 6.1%, above the central bank's comfort band.\n\nThe strong growth keeps focus on the RBI's December policy meeting, where higher inflation may prompt a rate increase, influencing borrowing costs and market sentiment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndiaEconomy #GDPGrowth #RBI #TickerMarketIndia",
+  "threads_text": "Stock market news | India GDP 7.9% fuels RBI rate decision\n\nIndia posted near-8% growth as GDP rose 7.9% year-on-year in the September quarter, surpassing forecasts. Inflation remains at 6.1%, above the central bank's comfort band.\n\nThe strong growth keeps focus on the RBI's December policy meeting, where higher inflation may prompt a rate increase, influencing borrowing costs and market sentiment.\n\n#StockMarketIndia #IndiaEconomy #GDPGrowth #RBI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdjaWg2WjRNajBuM29qQ0RYZElzWmRKNzJjc1dZTWRoYWd1elZmTVVkVmxFR1VBQnlaLXZhNHdIckdUblZvdzJsUFJaenVFbHQ1THMzR2ExWFRRMS10LWxnMkRZcS02RURnT0FEVzB5RDJucWNGTEFENlY3N3BOd1NlQ3JYYUZka0lDR2Y3T0ItU1It0gGaAUFVX3lxTE1YYTdmVzE0cEVaQVR1bkRueU04SHdTY0VleGc2VVZ4alVxMVk5OTIxRW5NX1ltUkNnZUVvcDBNWXg4VU01SzdlWUZNZHNKOWw4SnZSQU5SX1JmT1dNRnJINVUwTXM2cHN5U2dJS3dfUElkbWJmcGdVOFVpQUFmcmZaamVmWWRTejlxeDVqbXpmN082SlJkTFdnX3c?oc=5 | https://www.livemint.com/economy/india-q2-gdp-growth-faster-than-expected-11796017280075.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "december decision focus growth near posts putting rate",
+      "tone": null,
+      "quotes": [],
+      "label": "RBI POLICY",
+      "headline": "*India* GDP *7.9%* fuels *RBI* rate decision",
+      "points": [
+        "GDP grew 7.9% YoY in September quarter, beating 7.6% forecast",
+        "Inflation at 6.1%, above RBI's tolerance limit",
+        "RBI's December meeting expected to consider a rate hike"
+      ],
+      "source": "Business Standard, Mint"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A panoramic view of a major Indian financial district with skyscrapers and a faint upward arrow silhouette in the sky"
+  },
+  "telegram_message_id": 1407,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Mint\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUdjaWg2WjRNajBuM29qQ0RYZElzWmRKNzJjc1dZTWRoYWd1elZmTVVkVmxFR1VBQnlaLXZhNHdIckdUblZvdzJsUFJaenVFbHQ1THMzR2ExWFRRMS10LWxnMkRZcS02RURnT0FEVzB5RDJucWNGTEFENlY3N3BOd1NlQ3JYYUZka0lDR2Y3T0ItU1It0gGaAUFVX3lxTE1YYTdmVzE0cEVaQVR1bkRueU04SHdTY0VleGc2VVZ4alVxMVk5OTIxRW5NX1ltUkNnZUVvcDBNWXg4VU01SzdlWUZNZHNKOWw4SnZSQU5SX1JmT1dNRnJINVUwTXM2cHN5U2dJS3dfUElkbWJmcGdVOFVpQUFmcmZaamVmWWRTejlxeDVqbXpmN082SlJkTFdnX3c?oc=5 | https://www.livemint.com/economy/india-q2-gdp-growth-faster-than-expected-11796017280075.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - India GDP 7.9% fuels RBI rate decision",
+  "telegram_media_ids": [
+    1406
+  ]
+}

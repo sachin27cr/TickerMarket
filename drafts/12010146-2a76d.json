@@ -1,0 +1,73 @@
+{
+  "id": "12010146-2a76d",
+  "kind": "news",
+  "created": "2026-12-01T01:46:51.517636+05:30",
+  "images": [
+    "media/2026-12-01/news-014651-f48b_1.jpg"
+  ],
+  "caption": "Stock market news | Encube Ethicals Limited ₹2,830 cr IPO opens Dec 3\n\nEncube Ethicals Limited announced its IPO with a price band of *₹625-657* per share and a total offering size of *₹2,830* crore. The issue is set to open on 3 December.\n\nThe *₹2,830* crore IPO, valued between *₹19,058* and *₹20,034* crore, represents a sizable new issue in the Indian market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStocks #EncubeEthicals #TickerMarketIndia",
+  "threads_text": "Stock market news | Encube Ethicals Limited ₹2,830 cr IPO opens Dec 3\n\nEncube Ethicals Limited announced its IPO with a price band of *₹625-657* per share and a total offering size of *₹2,830* crore. The issue is set to open on 3 December.\n\nThe *₹2,830* crore IPO, valued between *₹19,058* and *₹20,034* crore, represents a sizable new issue in the Indian market.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #IPO #IndianStocks #EncubeEthicals #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, The Financial World"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Encube Ethicals Limited\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEhWbTRKTWJFQXJNYnNURURmekMzWXVYeTUzbWQ5WUd4bU1TRUhxOTdvenFrT25CZzVycFN5Z012UkMtUDhGcWV2SVpjdWlWaG5BR3RveDRDUG12ODFYUHhzZXlHa2lNbjJWYVlXaHhDeUZYUXVlbm00YVZ0eUNORlByLUxkbG9mMkRj?oc=5 | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5 | https://www.thehindubusinessline.com/markets/encube-ethicals-2830-cr-ipo-to-open-on-dec-3/article71759697.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "ipo",
+      "seed": "830 dec encube ethicals ipo open",
+      "tone": null,
+      "quotes": [],
+      "label": "BIG IPO ALERT",
+      "headline": "Encube Ethicals Limited *₹2,830* cr IPO opens Dec 3",
+      "points": [
+        "Encube Ethicals set price band *₹625-657* per share",
+        "IPO valued at approximately *₹19,058*-*₹20,034* crore",
+        "Offering size is *₹2,830* crore, opening on 3 Dec"
+      ],
+      "source": "BusinessLine, The Financial World"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern pharmaceutical manufacturing plant with rows of sealed product boxes and industrial equipment."
+  },
+  "telegram_message_id": 1411,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, The Financial World\n✅ fresh: newest source 3.8 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Encube Ethicals Limited\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEhWbTRKTWJFQXJNYnNURURmekMzWXVYeTUzbWQ5WUd4bU1TRUhxOTdvenFrT25CZzVycFN5Z012UkMtUDhGcWV2SVpjdWlWaG5BR3RveDRDUG12ODFYUHhzZXlHa2lNbjJWYVlXaHhDeUZYUXVlbm00YVZ0eUNORlByLUxkbG9mMkRj?oc=5 | https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWW5YQk4wMVFORHV5M1hTMUdHTmlBaUFiZkVNZS1tUmpYU2ZNOE9JSE5KQ2pWUzFHV05vSW8tOVN6WE9JWVJ1eFBuTW1tMy1OQndNR0w5WWcwOHZUa1VVRUxhazNkRWgxaVhvZkIyekZnVHBwWWJwWUtwWml6NnlUWGt3ZzB6Sklh?oc=5 | https://www.thehindubusinessline.com/markets/encube-ethicals-2830-cr-ipo-to-open-on-dec-3/article71759697.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Encube Ethicals Limited ₹2,830 cr IPO opens Dec 3",
+  "telegram_media_ids": [
+    1410
+  ]
+}

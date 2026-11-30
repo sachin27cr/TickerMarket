@@ -1,0 +1,73 @@
+{
+  "id": "12010145-11e99",
+  "kind": "news",
+  "created": "2026-12-01T01:45:08.165525+05:30",
+  "images": [
+    "media/2026-12-01/news-014508-028f_1.jpg"
+  ],
+  "caption": "Stock market news | ITC Hotels 6.3% stake sold for ₹2,340 crore\n\nBritish American Tobacco's subsidiary Tobacco Manufacturers (India) Ltd sold its remaining 6.3% holding in ITC Hotels, offloading 13.07 crore shares for ₹2,340 crore through an accelerated book-building block deal.\n\nThe transaction attracted institutional buyers, with Franklin Templeton Mutual Fund purchasing roughly ₹400 crore, and pushed ITC Hotels shares up 7.04% to ₹197.55, highlighting strong demand for large-cap hospitality assets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #ITCHotels #BAT #BlockDeal #TickerMarketIndia",
+  "threads_text": "Stock market news | ITC Hotels 6.3% stake sold for ₹2,340 crore\n\nBritish American Tobacco's subsidiary Tobacco Manufacturers (India) Ltd sold its remaining 6.3% holding in ITC Hotels, offloading 13.07 crore shares for ₹2,340 crore through an accelerated book-building block deal.\n\n#StockMarketIndia #ITCHotels #BAT #BlockDeal #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Economic Times, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "ITCHOTELS: NSE ₹195.76 vs Yahoo ₹184.66 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms | https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms | https://www.livemint.com/companies/news/british-american-tobacco-sells-remaining-6-3-stake-in-itc-hotels-through-block-deal-11796040787478.html | https://www.thehindubusinessline.com/companies/bat-sells-remaining-628-stake-in-itc-hotels-via-block-trade-for-2340-crore/article71760528.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "market_up",
+      "seed": "340 american british crore exits hotels itc offloads",
+      "tone": "up",
+      "quotes": [],
+      "label": "THE SELLOFF",
+      "headline": "ITC Hotels *6.3%* stake sold for *₹2,340 crore*",
+      "points": [
+        "British American Tobacco exited its 6.3% stake in ITC Hotels.",
+        "Sale of 13.07 crore shares fetched ₹2,340 crore via accelerated book-building.",
+        "Franklin Templeton bought about ₹400 crore; shares rose 7.04% to ₹197.55."
+      ],
+      "source": "BusinessLine, Economic Times, Mint"
+    },
+    "news_sector": "realty",
+    "photo_prompt": "Exterior view of a luxury hotel building with illuminated windows and a grand entrance, under a clear sky."
+  },
+  "telegram_message_id": 1409,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Economic Times, Mint\n✅ fresh: newest source 3.4 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ ITCHOTELS: NSE ₹195.76 vs Yahoo ₹184.66 - no price box\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms | https://economictimes.indiatimes.com/markets/stocks/news/british-american-tobacco-exits-itc-hotels-offloads-6-3-stake-for-rs-2340-crore/articleshow/136302560.cms | https://www.livemint.com/companies/news/british-american-tobacco-sells-remaining-6-3-stake-in-itc-hotels-through-block-deal-11796040787478.html | https://www.thehindubusinessline.com/companies/bat-sells-remaining-628-stake-in-itc-hotels-via-block-trade-for-2340-crore/article71760528.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - ITC Hotels 6.3% stake sold for ₹2,340 crore",
+  "telegram_media_ids": [
+    1408
+  ]
+}
