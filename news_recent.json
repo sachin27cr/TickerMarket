@@ -1,85 +1,5 @@
 [
   {
-    "when": "2026-11-28T19:04:42.832031+05:30",
-    "title": "SEBI working to deepen capital markets, simplify regulations to support 2x economy: Chairman Pandey",
-    "bucket": null,
-    "lead": [
-      "capital",
-      "chairman",
-      "deepen",
-      "economy",
-      "pandey",
-      "regulations",
-      "sebi",
-      "simplify",
-      "support",
-      "working"
-    ],
-    "tokens": [
-      "capital",
-      "chairman",
-      "deepen",
-      "economy",
-      "growth",
-      "pandey",
-      "regulations",
-      "sebi",
-      "simplify",
-      "support",
-      "working"
-    ]
-  },
-  {
-    "when": "2026-11-28T19:04:49.109386+05:30",
-    "title": "FII Inflows Surge To ₹1.29 Lakh Crore In November, Why Are Indian Stock Markets Losing Momentum?",
-    "bucket": "fii_flows",
-    "lead": [
-      "crore",
-      "fii",
-      "inflows",
-      "lakh",
-      "losing",
-      "momentum",
-      "november",
-      "surge",
-      "why"
-    ],
-    "tokens": [
-      "579",
-      "crore",
-      "fii",
-      "inflows",
-      "lakh",
-      "losing",
-      "momentum",
-      "november",
-      "reach",
-      "surge",
-      "why"
-    ]
-  },
-  {
-    "when": "2026-11-28T19:04:58.691122+05:30",
-    "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-    "bucket": null,
-    "lead": [
-      "exchange",
-      "ipo",
-      "platform",
-      "pre",
-      "sebi",
-      "weighs"
-    ],
-    "tokens": [
-      "exchange",
-      "ipo",
-      "platform",
-      "pre",
-      "sebi",
-      "weighs"
-    ]
-  },
-  {
     "when": "2026-11-29T18:08:25.545465+05:30",
     "title": "Stock Market Outlook This Week, Crude Oil, FII Flows & Rupee Among 4 Key Triggers For Sensex & Nifty",
     "bucket": "rupee_forex",
@@ -436,6 +356,114 @@
       "rebounds",
       "rupee",
       "trade"
+    ]
+  },
+  {
+    "when": "2026-11-30T21:09:43.730667+05:30",
+    "title": "SP Group asks Tata Sons for ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter",
+    "bucket": null,
+    "lead": [
+      "000",
+      "allow",
+      "asks",
+      "buyback",
+      "crore",
+      "group",
+      "inside",
+      "letter",
+      "mistry",
+      "nov",
+      "sale",
+      "shapoor",
+      "sons",
+      "stake",
+      "tata"
+    ],
+    "tokens": [
+      "000",
+      "180",
+      "agenda",
+      "allow",
+      "among",
+      "asks",
+      "board",
+      "buyback",
+      "crore",
+      "group",
+      "inside",
+      "ipo",
+      "items",
+      "key",
+      "letter",
+      "meeting",
+      "mistry",
+      "nov",
+      "proposal",
+      "roadmap",
+      "sale",
+      "shapoor",
+      "sons",
+      "stake",
+      "tata"
+    ]
+  },
+  {
+    "when": "2026-11-30T21:09:50.960602+05:30",
+    "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
+    "bucket": null,
+    "lead": [
+      "casting",
+      "comeback",
+      "ipo",
+      "makes",
+      "plan",
+      "sons",
+      "tata",
+      "vote",
+      "votes"
+    ],
+    "tokens": [
+      "approves",
+      "board",
+      "casting",
+      "chandrasekaran",
+      "comeback",
+      "ipo",
+      "makes",
+      "noel",
+      "plan",
+      "sons",
+      "tata",
+      "veto",
+      "vote",
+      "votes"
+    ]
+  },
+  {
+    "when": "2026-11-30T21:09:57.547243+05:30",
+    "title": "Gemini Edibles and Fats India gets SEBI nod to proceed with IPO plans",
+    "bucket": null,
+    "lead": [
+      "edibles",
+      "fats",
+      "gemini",
+      "gets",
+      "ipo",
+      "nod",
+      "plans",
+      "proceed",
+      "sebi"
+    ],
+    "tokens": [
+      "edibles",
+      "fats",
+      "gemini",
+      "gets",
+      "ipo",
+      "nod",
+      "plans",
+      "proceed",
+      "sebi"
     ]
   }
 ]

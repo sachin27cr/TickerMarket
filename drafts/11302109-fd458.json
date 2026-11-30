@@ -1,0 +1,69 @@
+{
+  "id": "11302109-fd458",
+  "kind": "news",
+  "created": "2026-11-30T21:09:48.382237+05:30",
+  "images": [
+    "media/2026-11-30/news-210948-cf5b_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Sons IPO plan approved after veto and casting vote\n\nOn 30 November 2026 the Tata Sons board approved a plan to list the group after Noel Tata's veto was overridden by Chandrasekaran's casting vote.\n\nFive of six directors backed the IPO while the Tata Trusts, holding about 66% of shares, may still block the listing at an extraordinary general meeting.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSons #IPO #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Sons IPO plan approved after veto and casting vote\n\nOn 30 November 2026 the Tata Sons board approved a plan to list the group after Noel Tata's veto was overridden by Chandrasekaran's casting vote.\n\nFive of six directors backed the IPO while the Tata Trusts, holding about 66% of shares, may still block the listing at an extraordinary general meeting.\n\n#StockMarketIndia #TataSons #IPO #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Fortune India, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiywFBVV95cUxPdWNfRzl3cXd5bVNYc2hTRjdVYXYtZ3ItVW0zSk9aLUlLRG1mbXlzQ0U0ZThWMDRBVE9feFBuMnN5eENxbkQ0M2tPaXQ3MWl3a3cycGx3QlRZNjR0S1lzMU9vUGVWMjNYdWJEc1lwSlRha2F5WFYtcGlfNGR1Z09pRVlyTTdkNUtlUmJBdGxDS25YSFB5OUE5X3JzOUJoWkV6MHpod2hia1hSWXRlbzJHRXhfbzVNbmhkVmx3dG1SemJEYkZoeVNoblhjWdIB2AFBVV95cUxNVnA1ZVNzeVEwbUNNZGVJR2hIb0k5Mzd3c18yVVd6dnZQMENNOVdTYXp6Nk5IWXJsU21USlZVVTlRd0VPUnNXZlpMQjcya05SZEsxMjdnZ0FBbVB2X3FwN3p3T3VCRkRUY0tSLUM2a29QaE1BYkE3eERieTRCV0hZODNMbUFvQUdCYkVPRURYYWtZb0pEazBUQmpYd1J1Nm8zYXFVQ2tQSnNqdkNLM3JsTU1keXpjeVdnODB2SEU4d19wemp2djBwRUJEMEx4WWFSTmhjNmxEMkY?oc=5 | https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "ipo",
+      "seed": "casting comeback ipo makes plan sons tata vote",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO APPROVAL",
+      "headline": "Tata Sons *IPO* plan approved after *veto* and *casting* vote",
+      "points": [
+        "Noel Tata exercised a *veto* while Chandrasekaran cast the deciding vote.",
+        "Five of six Tata Sons directors supported the *IPO* plan, rejecting the Trusts' proposal.",
+        "Tata Trusts hold *66%* of Tata Sons and may block the listing."
+      ],
+      "source": "Fortune India, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office building with a glass façade and a corporate boardroom table set for a meeting."
+  },
+  "telegram_message_id": 1402,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Fortune India, Mint\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiywFBVV95cUxPdWNfRzl3cXd5bVNYc2hTRjdVYXYtZ3ItVW0zSk9aLUlLRG1mbXlzQ0U0ZThWMDRBVE9feFBuMnN5eENxbkQ0M2tPaXQ3MWl3a3cycGx3QlRZNjR0S1lzMU9vUGVWMjNYdWJEc1lwSlRha2F5WFYtcGlfNGR1Z09pRVlyTTdkNUtlUmJBdGxDS25YSFB5OUE5X3JzOUJoWkV6MHpod2hia1hSWXRlbzJHRXhfbzVNbmhkVmx3dG1SemJEYkZoeVNoblhjWdIB2AFBVV95cUxNVnA1ZVNzeVEwbUNNZGVJR2hIb0k5Mzd3c18yVVd6dnZQMENNOVdTYXp6Nk5IWXJsU21USlZVVTlRd0VPUnNXZlpMQjcya05SZEsxMjdnZ0FBbVB2X3FwN3p3T3VCRkRUY0tSLUM2a29QaE1BYkE3eERieTRCV0hZODNMbUFvQUdCYkVPRURYYWtZb0pEazBUQmpYd1J1Nm8zYXFVQ2tQSnNqdkNLM3JsTU1keXpjeVdnODB2SEU4d19wemp2djBwRUJEMEx4WWFSTmhjNmxEMkY?oc=5 | https://www.livemint.com/companies/casting-vote-makes-a-comeback-tata-sons-votes-for-ipo-plan-plan-11796046821848.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Sons IPO plan approved after veto and casting vote",
+  "telegram_media_ids": [
+    1401
+  ]
+}

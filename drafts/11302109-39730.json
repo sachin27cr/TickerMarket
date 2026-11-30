@@ -1,0 +1,69 @@
+{
+  "id": "11302109-39730",
+  "kind": "news",
+  "created": "2026-11-30T21:09:41.162961+05:30",
+  "images": [
+    "media/2026-11-30/news-210941-8347_1.jpg"
+  ],
+  "caption": "Stock market news | ₹25,000 crore Buyback proposed by Tata Sons\n\nTata Sons convened its board on 30 November 2026 and discussed a large share buyback.\nThe ₹25,000 crore proposal could affect share supply and investors, and the board may also explore a direct stake sale.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSons #Buyback #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | ₹25,000 crore Buyback proposed by Tata Sons\n\nTata Sons convened its board on 30 November 2026 and discussed a large share buyback.\nThe ₹25,000 crore proposal could affect share supply and investors, and the board may also explore a direct stake sale.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSons #Buyback #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Kotak Neo, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 8.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVVOV0RYbU9Ba2RCTXV4UXNKc25UWFp2cUIyWE9FS0Zfb3JnZWg4R01tMnFXU1pCSU4yRnFxbEM2OW1JNk5TLUpTTjF6czhKa2dVSjZidU40dXQ0S3U0bnRrZVJ4UG1TWVVMR2d6bnc0ZHdYVnp0YnlBX3UwWFh5VV80X3VCTG5aSkVhSzZWdF9rQS1iM3JQS3h1dWVVd0U2Tk14QjQxTjI4Q1dnZ1E?oc=5 | https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "market_up",
+      "seed": "000 allow asks buyback crore group inside letter",
+      "tone": null,
+      "quotes": [],
+      "label": "BUYBACK PLAN",
+      "headline": "*₹25,000* crore *Buyback* proposed by *Tata* *Sons*",
+      "points": [
+        "Board meeting held on 30 November 2026",
+        "Proposal for a ₹25,000 crore share buyback discussed",
+        "Board may also consider a direct stake sale as alternative"
+      ],
+      "source": "Kotak Neo, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A corporate boardroom table with documents, a calculator and a coffee cup, suggesting a financial meeting."
+  },
+  "telegram_message_id": 1400,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Kotak Neo, Mint\n✅ fresh: newest source 8.1 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVVOV0RYbU9Ba2RCTXV4UXNKc25UWFp2cUIyWE9FS0Zfb3JnZWg4R01tMnFXU1pCSU4yRnFxbEM2OW1JNk5TLUpTTjF6czhKa2dVSjZidU40dXQ0S3U0bnRrZVJ4UG1TWVVMR2d6bnc0ZHdYVnp0YnlBX3UwWFh5VV80X3VCTG5aSkVhSzZWdF9rQS1iM3JQS3h1dWVVd0U2Tk14QjQxTjI4Q1dnZ1E?oc=5 | https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - ₹25,000 crore Buyback proposed by Tata Sons",
+  "telegram_media_ids": [
+    1399
+  ]
+}
