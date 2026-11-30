@@ -413,5 +413,29 @@
       "state",
       "utility"
     ]
+  },
+  {
+    "when": "2026-11-30T17:49:28.770331+05:30",
+    "title": "Rupee rebounds 65 paise to close at 92.35 against US dollar",
+    "bucket": "rupee_forex",
+    "lead": [
+      "against",
+      "close",
+      "dollar",
+      "paise",
+      "rebounds",
+      "rupee"
+    ],
+    "tokens": [
+      "against",
+      "climbs19",
+      "close",
+      "dollar",
+      "early",
+      "paise",
+      "rebounds",
+      "rupee",
+      "trade"
+    ]
   }
 ]
