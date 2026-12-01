@@ -1,0 +1,69 @@
+{
+  "id": "12010728-cd19f",
+  "kind": "news",
+  "created": "2026-12-01T07:28:10.275384+05:30",
+  "images": [
+    "media/2026-12-01/news-072810-59ac_1.jpg"
+  ],
+  "caption": "Stock market news | Foreign cash and earnings revive Nifty as India stocks roar back\n\nIndian stocks bounced back as foreign cash inflows returned to the market. Strong corporate earnings also helped revive the Nifty index.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #IndianStockMarket #MarketNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Foreign cash and earnings revive Nifty as India stocks roar back\n\nIndian stocks bounced back as foreign cash inflows returned to the market. Strong corporate earnings also helped revive the Nifty index.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #IndianStockMarket #MarketNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Reuters, TradingView"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEYxWDZlUEFydUw4Z2V0QXhQeDBWdERTV3pRVEgzYVRVaHBjLVM1V2Uwc2taWkpUTk9YMXgzaGVQYk5uQS1mYW5pV1U0WnFLd1hoT0VqWmdiaWZBR1N1b0NKSU1ldTA1akxmQjJiYTJyUWo3R1VZemxselBac3hkaHJQcDdaUmlsLTN3OUVKYmQ0SF9neTJzMnRxRU1PVDd0N2JJcjItX0pZeEV0aUxtZjhvUEN1SU1XX0VuS0RXaWZ6WGhhUGFpaVlR?oc=5 | https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "back cash earnings foreign nifty revive roar",
+      "tone": "up",
+      "quotes": [],
+      "label": "MARKET RECOVERY",
+      "headline": "Foreign cash and earnings revive *Nifty* as India stocks roar back",
+      "points": [
+        "Indian stocks rebounded as foreign cash inflows returned to the market.",
+        "Strong corporate earnings helped revive the Nifty index performance.",
+        "Foreign investors and corporate earnings boosted overall market sentiment."
+      ],
+      "source": "Reuters, TradingView"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A high-rise financial district building with lit glass windows reflection against the evening sky."
+  },
+  "telegram_message_id": 1423,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Reuters, TradingView\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEYxWDZlUEFydUw4Z2V0QXhQeDBWdERTV3pRVEgzYVRVaHBjLVM1V2Uwc2taWkpUTk9YMXgzaGVQYk5uQS1mYW5pV1U0WnFLd1hoT0VqWmdiaWZBR1N1b0NKSU1ldTA1akxmQjJiYTJyUWo3R1VZemxselBac3hkaHJQcDdaUmlsLTN3OUVKYmQ0SF9neTJzMnRxRU1PVDd0N2JJcjItX0pZeEV0aUxtZjhvUEN1SU1XX0VuS0RXaWZ6WGhhUGFpaVlR?oc=5 | https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Foreign cash and earnings revive Nifty as India stocks roar back",
+  "telegram_media_ids": [
+    1422
+  ]
+}

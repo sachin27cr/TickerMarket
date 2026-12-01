@@ -556,5 +556,90 @@
       "meditech",
       "open"
     ]
+  },
+  {
+    "when": "2026-12-01T07:28:12.320388+05:30",
+    "title": "India stocks roar back as foreign cash, earnings revive Nifty",
+    "bucket": null,
+    "lead": [
+      "back",
+      "cash",
+      "earnings",
+      "foreign",
+      "nifty",
+      "revive",
+      "roar"
+    ],
+    "tokens": [
+      "back",
+      "cash",
+      "earnings",
+      "foreign",
+      "nifty",
+      "revive",
+      "roar"
+    ]
+  },
+  {
+    "when": "2026-12-01T07:33:10.699780+05:30",
+    "title": "Oil steadies after first monthly decline since June on West Asia supply recovery",
+    "bucket": null,
+    "lead": [
+      "asia",
+      "decline",
+      "first",
+      "june",
+      "monthly",
+      "oil",
+      "recovery",
+      "since",
+      "steadies",
+      "supply",
+      "west"
+    ],
+    "tokens": [
+      "asia",
+      "decline",
+      "drop",
+      "first",
+      "june",
+      "monthly",
+      "oil",
+      "recovery",
+      "rises",
+      "since",
+      "steadies",
+      "supply",
+      "west"
+    ]
+  },
+  {
+    "when": "2026-12-01T07:52:07.586835+05:30",
+    "title": "Ownly starts charging delivery fee as Swiggy, Zomato lean on loyalty perks",
+    "bucket": null,
+    "lead": [
+      "charging",
+      "delivery",
+      "fee",
+      "lean",
+      "loyalty",
+      "ownly",
+      "perks",
+      "starts",
+      "swiggy",
+      "zomato"
+    ],
+    "tokens": [
+      "charging",
+      "delivery",
+      "fee",
+      "lean",
+      "loyalty",
+      "ownly",
+      "perks",
+      "starts",
+      "swiggy",
+      "zomato"
+    ]
   }
 ]

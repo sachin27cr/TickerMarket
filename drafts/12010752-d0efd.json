@@ -1,0 +1,69 @@
+{
+  "id": "12010752-d0efd",
+  "kind": "news",
+  "created": "2026-12-01T07:52:05.001553+05:30",
+  "images": [
+    "media/2026-12-01/news-075204-2f7f_1.jpg"
+  ],
+  "caption": "Stock market news | Ownly adds ₹25 distance-based delivery fee in Bengaluru\n\nFrom 30 November, Ownly, the Rapido-owned food-delivery platform, will add a distance-based delivery charge in Bengaluru.\nThe ₹25 fee applies to orders below ₹99, encouraging larger baskets while keeping free delivery for higher-value orders.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FoodDelivery #Bengaluru #Ownly #TickerMarketIndia",
+  "threads_text": "Stock market news | Ownly adds ₹25 distance-based delivery fee in Bengaluru\n\nFrom 30 November, Ownly, the Rapido-owned food-delivery platform, will add a distance-based delivery charge in Bengaluru.\nThe ₹25 fee applies to orders below ₹99, encouraging larger baskets while keeping free delivery for higher-value orders.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FoodDelivery #Bengaluru #Ownly #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 10.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/ownly-starts-charging-delivery-fee-as-swiggy-zomato-lean-on-loyalty-perks/article71762158.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 30 Nov 2026",
+      "theme": "market_up",
+      "seed": "charging delivery fee lean loyalty ownly perks starts",
+      "tone": null,
+      "quotes": [],
+      "label": "DELIVERY FEE UPDATE",
+      "headline": "Ownly adds *₹25* *distance-based* delivery fee in *Bengaluru*",
+      "points": [
+        "Ownly will charge a delivery fee in Bengaluru from 30 November.",
+        "Fee is distance-based: ₹25 for orders under ₹99.",
+        "Orders above ₹99 continue to get free delivery."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A busy Bengaluru street with motorbikes parked beside a restaurant storefront."
+  },
+  "telegram_message_id": 1431,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 10.6 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/ownly-starts-charging-delivery-fee-as-swiggy-zomato-lean-on-loyalty-perks/article71762158.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Ownly adds ₹25 distance-based delivery fee in Bengaluru",
+  "telegram_media_ids": [
+    1430
+  ]
+}

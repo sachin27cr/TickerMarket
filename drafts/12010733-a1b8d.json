@@ -1,0 +1,69 @@
+{
+  "id": "12010733-a1b8d",
+  "kind": "news",
+  "created": "2026-12-01T07:33:08.218472+05:30",
+  "images": [
+    "media/2026-12-01/news-073308-04f5_1.jpg"
+  ],
+  "caption": "Stock market news | Brent crude steadies following its first monthly drop since June\n\nBrent crude traded near $90 a barrel following its first monthly decline since June. The fall in November 2026 came as recovering exports from West Asia and strong Russian oil flows raised concerns about a global supply surplus.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #B #r #TickerMarketIndia",
+  "threads_text": "Stock market news | Brent crude steadies following its first monthly drop since June\n\nBrent crude traded near $90 a barrel following its first monthly decline since June. The fall in November 2026 came as recovering exports from West Asia and strong Russian oil flows raised concerns about a global supply surplus.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #B #r #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-supply-glut-west-asia-exports-iraq-opec-exit-strait-of-hormuz-20044890.htm | https://www.livemint.com/market/oil-steadies-after-first-monthly-drop-since-june-as-supply-rises-11796081171613.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "oil",
+      "seed": "asia decline first june monthly oil recovery since",
+      "tone": null,
+      "quotes": [],
+      "label": "GLOBAL OIL UPDATE",
+      "headline": "*Brent crude* steadies following its first monthly drop since June",
+      "points": [
+        "Brent crude traded near $90 a barrel after falling in November 2026.",
+        "Middle East exports and Russian flows raised concerns of a supply surplus.",
+        "Strait of Hormuz vessel attacks and Iraq OPEC exit risks keep supply in focus."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A large commercial oil tanker ship navigating through calm ocean waters under a clear blue sky."
+  },
+  "telegram_message_id": 1425,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.cnbctv18.com/market/commodities/crude-oil-prices-brent-wti-supply-glut-west-asia-exports-iraq-opec-exit-strait-of-hormuz-20044890.htm | https://www.livemint.com/market/oil-steadies-after-first-monthly-drop-since-june-as-supply-rises-11796081171613.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Brent crude steadies following its first monthly drop since June",
+  "telegram_media_ids": [
+    1424
+  ]
+}
