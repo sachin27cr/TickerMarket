@@ -641,5 +641,86 @@
       "swiggy",
       "zomato"
     ]
+  },
+  {
+    "when": "2026-12-01T10:18:26.997203+05:30",
+    "title": "Stock Market Today: Gift Nifty, GDP To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 1",
+    "bucket": "crude_oil",
+    "lead": [
+      "december",
+      "drive",
+      "factors",
+      "five",
+      "gdp",
+      "gift",
+      "key",
+      "nifty",
+      "oil",
+      "prices",
+      "sensex"
+    ],
+    "tokens": [
+      "crude",
+      "december",
+      "drive",
+      "factors",
+      "five",
+      "gains",
+      "gdp",
+      "gift",
+      "higher",
+      "key",
+      "lower",
+      "nifty",
+      "oil",
+      "open",
+      "prices",
+      "rupee",
+      "sensex"
+    ]
+  },
+  {
+    "when": "2026-12-01T10:22:41.765707+05:30",
+    "title": "Foodlink F&B Holdings IPO Day 3: Issue booked 3 times on last day of bidding. Check allotment date and other key details",
+    "bucket": null,
+    "lead": [
+      "allotment",
+      "bidding",
+      "booked",
+      "check",
+      "date",
+      "details",
+      "f&b",
+      "foodlink",
+      "holdings",
+      "ipo",
+      "issue",
+      "key",
+      "last",
+      "other",
+      "times"
+    ],
+    "tokens": [
+      "allotment",
+      "bse",
+      "check",
+      "date",
+      "f&b",
+      "foodlink",
+      "here",
+      "holdings",
+      "how",
+      "intime",
+      "ipo",
+      "listing",
+      "mufg",
+      "nse",
+      "online",
+      "registrar",
+      "status",
+      "subscribed",
+      "time",
+      "times"
+    ]
   }
 ]
