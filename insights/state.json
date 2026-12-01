@@ -1,10 +1,12 @@
 {
-  "last_post": "2026-11-26",
+  "last_post": "2026-12-01",
   "last": {
     "mcap": "2026-11-24",
     "sectors": "2026-11-26",
     "wealth": "2026-11-20",
-    "hundredx": "2026-11-20"
+    "hundredx": "2026-11-20",
+    "assets": "2026-12-01"
   },
-  "profits": {}
+  "profits": {},
+  "assets_month": "2026-11"
 }
