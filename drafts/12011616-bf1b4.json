@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-01T16:16:23.978692+05:30",
   "images": [
-    "media/2026-12-01/cap_movers-161623-0802_1.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_2.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_3.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_4.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_5.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_6.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_7.jpg",
-    "media/2026-12-01/cap_movers-161623-0802_8.jpg"
+    "media/2026-12-01/cap_movers-fii-202100-7239_1.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_2.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_3.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_4.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_5.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_6.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_7.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_8.jpg",
+    "media/2026-12-01/cap_movers-fii-202100-7239_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 1 December 2026\n\nLarge Cap: top gainer Hitachi Energy India (+3.48%), top loser TVS Motor (-5.26%).\nMid Cap: top gainer Tata Investment Corporation (+8.89%), top loser Hero MotoCorp (-4.92%).\nSmall Cap: top gainer Mtar Technologies (+20.00%), top loser Aditya Birla Sun Life AMC (-4.56%).\nMicro Cap: top gainer Responsive Industries (+9.88%), top loser Mrs. Bectors Food Specialities (-4.77%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 1 December 2026\n\nLarge Cap: top gainer Hitachi Energy India (+3.48%), top loser TVS Motor (-5.26%). Mid Cap: top gainer Tata Investment Corporation (+8.89%), top loser Hero MotoCorp (-4.92%). Small Cap: top gainer Mtar Technologies (+20.00%), top loser Aditya Birla Sun Life AMC (-4.56%). Micro Cap: top gainer Responsive Industries (+9.88%), top loser Mrs.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 1 December 2026\n\nLarge Cap: top gainer Hitachi Energy India (+3.48%), top loser TVS Motor (-5.26%).\nMid Cap: top gainer Tata Investment Corporation (+8.89%), top loser Hero MotoCorp (-4.92%).\nSmall Cap: top gainer Mtar Technologies (+20.00%), top loser Aditya Birla Sun Life AMC (-4.56%).\nMicro Cap: top gainer Responsive Industries (+9.88%), top loser Mrs. Bectors Food Specialities (-4.77%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 1 December 2026, foreign institutional investors (FIIs) were net buyers of ₹604.06 crore in the cash market, while domestic institutional investors (DIIs) were net sellers of ₹119.36 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 1 December 2026\n\nLarge Cap: top gainer Hitachi Energy India (+3.48%), top loser TVS Motor (-5.26%). Mid Cap: top gainer Tata Investment Corporation (+8.89%), top loser Hero MotoCorp (-4.92%). Small Cap: top gainer Mtar Technologies (+20.00%), top loser Aditya Birla Sun Life AMC (-4.56%). Micro Cap: top gainer Responsive Industries (+9.88%), top loser Mrs.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 1 December 2026: FII +604.06, DII -119.36 crore"
+    ],
+    [
+      "warn",
+      "F&O file does not add up (opt_idx_call_long: 3349172 vs 3349171) - section left out"
+    ],
+    [
+      "ok",
+      "month FII total: total 604.06 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-01",
+    "awaiting_fii": null,
     "allowed": [
       1,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 1492,
+  "telegram_message_id": 1520,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 1 December 2026: FII +604.06, DII -119.36 crore\n⚠️ F&O file does not add up (opt_idx_call_long: 3349172 vs 3349171) - section left out\n✅ month FII total: total 604.06 = sum of rows\n✅ caption: all 15 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 1 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 1 December 2026",
   "telegram_media_ids": [
-    1484,
-    1485,
-    1486,
-    1487,
-    1488,
-    1489,
-    1490,
-    1491
+    1511,
+    1512,
+    1513,
+    1514,
+    1515,
+    1516,
+    1517,
+    1518,
+    1519
   ]
 }
