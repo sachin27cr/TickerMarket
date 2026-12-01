@@ -1,5 +1,5 @@
 {
-  "at": 1795535197.156949,
+  "at": 1796167267.553515,
   "rows": [
     [
       "20MICRONS",
@@ -1378,10 +1378,6 @@
       "BF Utilities Limited"
     ],
     [
-      "BGLOBAL",
-      "Bharatiya Global Infomedia Limited"
-    ],
-    [
       "BGRENERGY",
       "BGR Energy Systems Limited"
     ],
@@ -1600,6 +1596,10 @@
     [
       "BONLON",
       "Bonlon Industries Limited"
+    ],
+    [
+      "BONLON-RE",
+      "Bonlon Industries Limited-RE"
     ],
     [
       "BORANA",
@@ -1866,10 +1866,6 @@
       "Cera Sanitaryware Limited"
     ],
     [
-      "CEREBRAINT",
-      "Cerebra Integrated Technologies Limited"
-    ],
-    [
       "CESC",
       "CESC Limited"
     ],
@@ -1966,10 +1962,6 @@
       "Cipla Limited"
     ],
     [
-      "CLCIND",
-      "CLC Industries Limited"
-    ],
-    [
       "CLEAN",
       "Clean Science and Technology Limited"
     ],
@@ -1984,10 +1976,6 @@
     [
       "CLSEL",
       "Chaman Lal Setia Exports Limited"
-    ],
-    [
-      "CMICABLES",
-      "CMI Limited"
     ],
     [
       "CMLL",
@@ -2168,6 +2156,10 @@
     [
       "CRSL",
       "Cressanda Railway Solutions Limited"
+    ],
+    [
+      "CRYSTALCP",
+      "Crystal Crop Protection Limited"
     ],
     [
       "CSBBANK",
@@ -2668,10 +2660,6 @@
     [
       "EDELWEISS",
       "Edelweiss Financial Services Limited"
-    ],
-    [
-      "EDUCOMP",
-      "Educomp Solutions Limited"
     ],
     [
       "EFCIL",
@@ -3826,6 +3814,10 @@
       "HEG Advanced Materials Limited"
     ],
     [
+      "HEGRAPHITE",
+      "HEG Limited"
+    ],
+    [
       "HEIDELBERG",
       "HeidelbergCement India Limited"
     ],
@@ -4336,6 +4328,10 @@
     [
       "INDUSTOWER",
       "Indus Towers Limited"
+    ],
+    [
+      "INFINIUM",
+      "Infinium Pharmachem Limited"
     ],
     [
       "INFOBEAN",
@@ -5278,10 +5274,6 @@
       "Lakshmi Mills Company Limited"
     ],
     [
-      "LAL",
-      "Lorenzini Apparels Limited"
-    ],
-    [
       "LALITHAA",
       "Lalithaa Jewellery Mart Limited"
     ],
@@ -5312,10 +5304,6 @@
     [
       "LAOPALA",
       "La Opala RG Limited"
-    ],
-    [
-      "LASA",
-      "Lasa Supergenerics Limited"
     ],
     [
       "LASERPOWER",
@@ -5580,6 +5568,10 @@
     [
       "MAHABANK",
       "Bank of Maharashtra"
+    ],
+    [
+      "MAHACOAL",
+      "Mahanadi Coalfields Limited"
     ],
     [
       "MAHAPEXLTD",
@@ -6090,6 +6082,10 @@
       "Monte Carlo Fashions Limited"
     ],
     [
+      "MONTEIL",
+      "MONTEIL LIMITED"
+    ],
+    [
       "MORARJEE",
       "Morarjee Textiles Limited"
     ],
@@ -6136,6 +6132,10 @@
     [
       "MRF",
       "MRF Limited"
+    ],
+    [
+      "MROTEK",
+      "MRO-TEK Networks Limited"
     ],
     [
       "MRPL",
@@ -6236,10 +6236,6 @@
     [
       "NACLIND",
       "NACL Industries Limited"
-    ],
-    [
-      "NAGAFERT",
-      "Nagarjuna Fertilizers and Chemicals Limited"
     ],
     [
       "NAGREEKCAP",
@@ -6656,6 +6652,10 @@
     [
       "OLECTRA",
       "Olectra Greentech Limited"
+    ],
+    [
+      "OLIL",
+      "Oneclick Logistics India Limited"
     ],
     [
       "OMAXAUTO",
@@ -7498,10 +7498,6 @@
       "Raj Television Network Limited"
     ],
     [
-      "RAJVIR",
-      "Rajvir Industries Limited"
-    ],
-    [
       "RALLIS",
       "Rallis India Limited"
     ],
@@ -8222,10 +8218,6 @@
       "Saint Gobain Sekurit India Limited"
     ],
     [
-      "SELMC",
-      "SEL Manufacturing Company Limited"
-    ],
-    [
       "SEMAC",
       "Semac Construction Limited"
     ],
@@ -8638,10 +8630,6 @@
       "SKF India (Industrial) Limited"
     ],
     [
-      "SKIL",
-      "SKIL Infrastructure Limited"
-    ],
-    [
       "SKIPPER",
       "Skipper Limited"
     ],
@@ -8672,6 +8660,10 @@
     [
       "SMLMAH",
       "SML Mahindra Limited"
+    ],
+    [
+      "SMLMAH-RE",
+      "SML Mahindra Limited-RE"
     ],
     [
       "SMLT",
@@ -8780,6 +8772,10 @@
     [
       "SPECTRUM",
       "Spectrum Electrical Industries Limited"
+    ],
+    [
+      "SPECTSTM",
+      "Spectrum Talent Management Limited"
     ],
     [
       "SPELS",
@@ -9822,10 +9818,6 @@
       "Usha Martin Education & Solutions Limited"
     ],
     [
-      "UMIYA-MRO",
-      "UMIYA BUILDCON LIMITED"
-    ],
-    [
       "UNICHEMLAB",
       "Unichem Laboratories Limited"
     ],
@@ -9872,10 +9864,6 @@
     [
       "UNITEDTEA",
       "The United Nilgiri Tea Estates Company Limited"
-    ],
-    [
-      "UNIVAFOODS",
-      "Univa Foods Limited"
     ],
     [
       "UNIVASTU",

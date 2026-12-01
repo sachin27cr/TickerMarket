@@ -1,105 +1,5 @@
 [
   {
-    "when": "2026-11-30T02:25:05.837192+05:30",
-    "title": "Tata Steel board to meet on December 1 to review feedback on APL Apollo open offer",
-    "bucket": null,
-    "lead": [
-      "apl",
-      "apollo",
-      "board",
-      "december",
-      "feedback",
-      "meet",
-      "offer",
-      "open",
-      "review",
-      "steel",
-      "tata"
-    ],
-    "tokens": [
-      "apl",
-      "apollo",
-      "board",
-      "changes",
-      "deal",
-      "dec",
-      "december",
-      "discuss",
-      "extended",
-      "feedback",
-      "meet",
-      "offer",
-      "open",
-      "review",
-      "steel",
-      "tata",
-      "weigh"
-    ]
-  },
-  {
-    "when": "2026-11-30T02:25:12.084378+05:30",
-    "title": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
-    "bucket": null,
-    "lead": [
-      "equities",
-      "fpis",
-      "investment",
-      "make",
-      "nov",
-      "record",
-      "trillion"
-    ],
-    "tokens": [
-      "crore",
-      "equities",
-      "fpis",
-      "invest",
-      "investment",
-      "lakh",
-      "make",
-      "nov",
-      "november",
-      "record"
-    ]
-  },
-  {
-    "when": "2026-11-30T02:25:25.691802+05:30",
-    "title": "BSE, NSE fine JSW Dulux ₹5.8 lakh over alleged non-compliance with board composition rules",
-    "bucket": null,
-    "lead": [
-      "alleged",
-      "board",
-      "bse",
-      "compliance",
-      "composition",
-      "dulux",
-      "fine",
-      "jsw",
-      "lakh",
-      "non",
-      "nse",
-      "rules"
-    ],
-    "tokens": [
-      "alleged",
-      "board",
-      "bse",
-      "compliance",
-      "composition",
-      "dulux",
-      "fine",
-      "jsw",
-      "lakh",
-      "non",
-      "norms",
-      "nse",
-      "penalised",
-      "rules",
-      "sebi",
-      "violation"
-    ]
-  },
-  {
     "when": "2026-11-30T10:23:06.006921+05:30",
     "title": "Integris Medtech IPO: Price band fixed at ₹450-473 per share; issue opens on December 4",
     "bucket": null,
@@ -962,6 +862,101 @@
       "sebi",
       "three",
       "timeline"
+    ]
+  },
+  {
+    "when": "2026-12-02T04:31:23.022956+05:30",
+    "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
+    "bucket": null,
+    "lead": [
+      "anthropic",
+      "debut",
+      "ipo",
+      "off",
+      "opening",
+      "post",
+      "price",
+      "shakes",
+      "slump",
+      "surpass"
+    ],
+    "tokens": [
+      "anthropic",
+      "debut",
+      "ipo",
+      "off",
+      "opening",
+      "post",
+      "price",
+      "shakes",
+      "slump",
+      "surpass"
+    ]
+  },
+  {
+    "when": "2026-12-02T04:51:17.170286+05:30",
+    "title": "Tata Steel-APL Apollo deal restructuring: Key things need to know",
+    "bucket": null,
+    "lead": [
+      "apl",
+      "apollo",
+      "deal",
+      "key",
+      "know",
+      "need",
+      "restructuring",
+      "steel",
+      "tata",
+      "things"
+    ],
+    "tokens": [
+      "apl",
+      "apollo",
+      "deal",
+      "forces",
+      "key",
+      "know",
+      "need",
+      "pressure",
+      "redraw",
+      "restructuring",
+      "shareholder",
+      "steel",
+      "tata",
+      "things"
+    ]
+  },
+  {
+    "when": "2026-12-02T05:10:20.265230+05:30",
+    "title": "Who is Sachin Budhraja? Dabur appoints former Reckitt executive as CEO of international business",
+    "bucket": null,
+    "lead": [
+      "appoints",
+      "budhraja",
+      "business",
+      "ceo",
+      "dabur",
+      "executive",
+      "former",
+      "international",
+      "reckitt",
+      "sachin",
+      "who"
+    ],
+    "tokens": [
+      "appoints",
+      "budhraja",
+      "business",
+      "ceo",
+      "dabur",
+      "executive",
+      "former",
+      "international",
+      "lead",
+      "names",
+      "reckitt",
+      "sachin",
+      "who"
     ]
   }
 ]

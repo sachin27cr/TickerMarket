@@ -1,0 +1,77 @@
+{
+  "id": "12020451-e40c5",
+  "kind": "news",
+  "created": "2026-12-02T04:51:15.045293+05:30",
+  "images": [
+    "media/2026-12-02/news-045115-70b4_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Steel ₹6,000 crore Deal Redraw Cuts Outlay\n\nTata Steel terminated its proposed sale of the Tata Steel Colors stake to APL Apollo Tubes after intense market scrutiny and investor concerns, prompting a restructuring of the deal. \nThe new structure cuts the acquisition outlay by ₹6,000 crore, easing debt worries for APL Apollo and preserving Tata Steel's downstream growth ambitions.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSteel #APLApollo #CorporateAction #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Steel ₹6,000 crore Deal Redraw Cuts Outlay\n\nTata Steel terminated its proposed sale of the Tata Steel Colors stake to APL Apollo Tubes after intense market scrutiny and investor concerns, prompting a restructuring of the deal. \nThe new structure cuts the acquisition outlay by ₹6,000 crore, easing debt worries for APL Apollo and preserving Tata Steel's downstream growth ambitions.\n\n#StockMarketIndia #TataSteel #APLApollo #CorporateAction #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "TATASTEEL: NSE ₹163.02 vs Yahoo ₹165.75 - no price box"
+    ],
+    [
+      "warn",
+      "APLAPOLLO: NSE ₹1,587.40 vs Yahoo ₹1,603.80 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/news/shareholder-pressure-forces-tata-steel-to-redraw-apl-apollo-deal/article71765561.ece | https://www.cnbctv18.com/market/tata-steel-scraps-rs-28000-crore-apl-apollo-asset-transfer-cuts-stake-acquisition-plan-20045598.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "apl apollo deal key know need restructuring steel",
+      "tone": null,
+      "quotes": [],
+      "label": "DEAL REDRAW",
+      "headline": "Tata Steel *₹6,000 crore* Deal Redraw Cuts Outlay",
+      "points": [
+        "Shareholder pressure led Tata Steel to revise APL Apollo deal",
+        "Revised structure reduces acquisition cost by ₹6,000 crore",
+        "Deal termination removes debt concerns for APL Apollo while keeping downstream growth plans"
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A massive steel plant with towering furnace stacks, glowing molten metal and piles of raw steel coils under a cloudy sky."
+  },
+  "telegram_message_id": 1543,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 6.0 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ TATASTEEL: NSE ₹163.02 vs Yahoo ₹165.75 - no price box\n⚠️ APLAPOLLO: NSE ₹1,587.40 vs Yahoo ₹1,603.80 - no price box\n✅ written by groq; sources: https://www.thehindubusinessline.com/news/shareholder-pressure-forces-tata-steel-to-redraw-apl-apollo-deal/article71765561.ece | https://www.cnbctv18.com/market/tata-steel-scraps-rs-28000-crore-apl-apollo-asset-transfer-cuts-stake-acquisition-plan-20045598.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Steel ₹6,000 crore Deal Redraw Cuts Outlay",
+  "telegram_media_ids": [
+    1542
+  ]
+}
