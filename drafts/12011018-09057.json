@@ -37,7 +37,7 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "pending",
+  "status": "posted",
   "meta": {
     "card": {
       "category": "Market News",
@@ -59,11 +59,16 @@
     "photo_prompt": "A trading floor display board with descending market arrows beside stacked crude oil barrels"
   },
   "telegram_message_id": 1459,
-  "posted": {},
+  "posted": {
+    "instagram": "18251286799312522",
+    "facebook": "122114613741544503"
+  },
   "report_text": "✅ confirmed by 2 outlets: Investing.com India, NDTV Profit\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE45WkV1U2tOb2tOVUFOejBDX2pyazQ1ZXBfWUY4Wmx2VmZ5OWFGQ01XR19NX2hfWS1mZXZPeXlSajd2ckdhMFNkMGZfOU5zZ1NQem9IRzJadVFoZ0ZrY3hhTi10M3ZaaDdRVk5Xc2NwT1pYUGl1Rlk0UXFNYWdSTEh1eVppV1lzYVhRV0FQZlB3RUtEbFp3Q2ZuNkp0SWpiRjEzelRjaVJvcnJ0eHZ0VzZRMXRpQlZBdUgzU3FGVVJGTU0?oc=5 | https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE45WkV1U2tOb2tOVUFOejBDX2pyazQ1ZXBfWUY4Wmx2VmZ5OWFGQ01XR19NX2hfWS1mZXZPeXlSajd2ckdhMFNkMGZfOU5zZ1NQem9IRzJadVFoZ0ZrY3hhTi10M3ZaaDdRVk5Xc2NwT1pYUGl1Rlk0UXFNYWdSTEh1eVppV1lzYVhRV0FQZlB3RUtEbFp3Q2ZuNkp0SWpiRjEzelRjaVJvcnJ0eHZ0VzZRMXRpQlZBdUgzU3FGVVJGTU0?oc=5 | https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMXhOajNraVNDYmp6VzMwd0ZhaVRuYnZfMnY5My1BQ19NWVdYWGZLNUs4R3dsNHA4ZGdPdjJMbl9LTHBJeGpkcHNHbVA5UWZNdzMwTGZZMGNKWVE5S1JJR3JMRV9GeVJJSUU1THYtQnlCZXF3bTgzaDBXb2NGa1ZpYl9Hak94T2JIYjZGS19Ua2J0eGdrNFNZRDFvVkI0VHMzMzdFLWtGSWpWXzR0bnpHWmx1UUM3TEZ6aUNOWGllcU5sZ1Y0TS1MMEJ4OWRHSXhWTm1NRkJ1ODU0T2NLdld3OXd1UEYwZS1m0gHwAUFVX3lxTE1yTWd6bEFoNXVLbXZ5czZ0al9ZUllxOEg2NDF1VlhhazJSNUZ4Y3psUXlQaGp6S3A5NWlrNHJWbU1nX2tLUWdsZ3h0OExCZVoxWFlIN0x2Vml0N2k3SlQ1bzB1My1lYl80d0piMjJvNTNvaGYxZ2w2WUJwZEwzaU1NQjdOTzBoQnJWSWpibVBVV2hMenIyVy1YS3dSeWI1MlRxX3lFSUxjVk9zWDEwRTJSZldKQ1dkUldCVkh2TGxicDA5YUxJeElrMF9tYlVxTnVoRkFUdFpMNXRrX3haMWVEdmp5aVN5a2w1MzluNi1nRg?oc=5\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market news",
   "alt_text": "Stock market news: Ticker Market India image - Nifty 50 Open Lower on Higher Crude Oil",
   "telegram_media_ids": [
     1458
-  ]
+  ],
+  "approved_at": "2026-12-01T10:29:04.300322+05:30",
+  "posted_at": "2026-12-01T10:29:17.310030+05:30"
 }
