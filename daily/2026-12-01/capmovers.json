@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "POWERINDIA",
+        "last": 33150.0,
+        "chg": 1115.0,
+        "pct": 3.48,
+        "prev": 32035.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 33600.0,
+        "day_low": 31850.0,
+        "name": "Hitachi Energy India"
+      },
+      {
+        "symbol": "TMPV",
+        "last": 269.85,
+        "chg": 9.0,
+        "pct": 3.45,
+        "prev": 260.85,
+        "year_high": 408.0,
+        "year_low": 251.5,
+        "day_high": 273.8,
+        "day_low": 265.0,
+        "name": "Tata Motors Passenger Vehicles"
+      },
+      {
+        "symbol": "VAML",
+        "last": 391.55,
+        "chg": 9.95,
+        "pct": 2.61,
+        "prev": 381.6,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 396.0,
+        "day_low": 380.9,
+        "name": "Vedanta Aluminium Metal"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TVSMOTOR",
+        "last": 4371.0,
+        "chg": -242.9,
+        "pct": -5.26,
+        "prev": 4613.9,
+        "year_high": 4636.1,
+        "year_low": 3228.0,
+        "day_high": 4569.3,
+        "day_low": 4302.0,
+        "name": "TVS Motor"
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "last": 1215.0,
+        "chg": -59.8,
+        "pct": -4.69,
+        "prev": 1274.8,
+        "year_high": 1631.5,
+        "year_low": 765.0,
+        "day_high": 1269.8,
+        "day_low": 1200.1,
+        "name": "Adani Green"
+      },
+      {
+        "symbol": "MOTHERSON",
+        "last": 166.22,
+        "chg": -6.71,
+        "pct": -3.88,
+        "prev": 172.93,
+        "year_high": 173.27,
+        "year_low": 102.82,
+        "day_high": 172.29,
+        "day_low": 166.22,
+        "name": "Motherson"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "TATAINVEST",
+        "last": 647.2,
+        "chg": 52.85,
+        "pct": 8.89,
+        "prev": 594.35,
+        "year_high": 762.25,
+        "year_low": 538.85,
+        "day_high": 671.65,
+        "day_low": 630.6,
+        "name": "Tata Investment Corporation"
+      },
+      {
+        "symbol": "SWIGGY",
+        "last": 192.37,
+        "chg": 13.83,
+        "pct": 7.75,
+        "prev": 178.54,
+        "year_high": 421.6,
+        "year_low": 174.2,
+        "day_high": 194.5,
+        "day_low": 176.65,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "ESCORTS",
+        "last": 2777.4,
+        "chg": 175.2,
+        "pct": 6.73,
+        "prev": 2602.2,
+        "year_high": 3987.8,
+        "year_low": 2361.0,
+        "day_high": 2793.6,
+        "day_low": 2567.0,
+        "name": "Escorts Kubota"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "HEROMOTOCO",
+        "last": 5450.0,
+        "chg": -282.0,
+        "pct": -4.92,
+        "prev": 5732.0,
+        "year_high": 6388.5,
+        "year_low": 4671.5,
+        "day_high": 5625.0,
+        "day_low": 5450.0,
+        "name": "Hero MotoCorp"
+      },
+      {
+        "symbol": "RADICO",
+        "last": 4598.0,
+        "chg": -210.6,
+        "pct": -4.38,
+        "prev": 4808.6,
+        "year_high": 4808.6,
+        "year_low": 2500.0,
+        "day_high": 4770.0,
+        "day_low": 4551.2,
+        "name": "Radico Khaitan"
+      },
+      {
+        "symbol": "PRESTIGE",
+        "last": 1813.7,
+        "chg": -78.2,
+        "pct": -4.13,
+        "prev": 1891.9,
+        "year_high": 1891.9,
+        "year_low": 1090.0,
+        "day_high": 1889.7,
+        "day_low": 1795.0,
+        "name": "Prestige"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "MTARTECH",
+        "last": 7047.5,
+        "prev": 5873.0,
+        "chg": 1174.5,
+        "pct": 19.998297292695387,
+        "day_high": 7047.5,
+        "day_low": 6252.0,
+        "year_high": 8714.0,
+        "year_low": 2238.199951171875,
+        "name": "Mtar Technologies"
+      },
+      {
+        "symbol": "HEGAM",
+        "last": 331.8,
+        "prev": 277.37,
+        "chg": 54.43,
+        "pct": 19.623607455745034,
+        "day_high": 332.8500061035156,
+        "day_low": 279.3999938964844,
+        "year_high": 753.9000244140625,
+        "year_low": 191.7100067138672,
+        "name": "HEG Advanced Materials"
+      },
+      {
+        "symbol": "AFCONS",
+        "last": 245.26,
+        "prev": 215.97,
+        "chg": 29.29,
+        "pct": 13.562068805852661,
+        "day_high": 259.1600036621094,
+        "day_low": 225.5,
+        "year_high": 415.3999938964844,
+        "year_low": 203.60000610351562,
+        "name": "Afcons Infrastructure"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ABSLAMC",
+        "last": 920.65,
+        "prev": 964.65,
+        "chg": -44.0,
+        "pct": -4.561239827916861,
+        "day_high": 963.0,
+        "day_low": 912.2000122070312,
+        "year_high": 1224.9000244140625,
+        "year_low": 710.2999877929688,
+        "name": "Aditya Birla Sun Life AMC"
+      },
+      {
+        "symbol": "OLAELEC",
+        "last": 30.48,
+        "prev": 31.8,
+        "chg": -1.32,
+        "pct": -4.150943396226416,
+        "day_high": 31.719999313354492,
+        "day_low": 30.3700008392334,
+        "year_high": 49.04999923706055,
+        "year_low": 22.25,
+        "name": "Ola Electric Mobility"
+      },
+      {
+        "symbol": "ZFCVINDIA",
+        "last": 2193.4,
+        "prev": 2257.8,
+        "chg": -64.4,
+        "pct": -2.852334130569585,
+        "day_high": 2264.5,
+        "day_low": 2166.0,
+        "year_high": 3044.0,
+        "year_low": 2053.0,
+        "name": "ZFCVINDIA"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "RESPONIND",
+        "last": 146.87,
+        "prev": 133.67,
+        "chg": 13.2,
+        "pct": 9.875065459714236,
+        "day_high": 149.75,
+        "day_low": 133.0,
+        "year_high": 240.89999389648438,
+        "year_low": 117.25,
+        "name": "Responsive Industries"
+      },
+      {
+        "symbol": "GUJALKALI",
+        "last": 611.7,
+        "prev": 568.05,
+        "chg": 43.65,
+        "pct": 7.684182730393468,
+        "day_high": 640.0,
+        "day_low": 575.0499877929688,
+        "year_high": 815.0,
+        "year_low": 409.1499938964844,
+        "name": "Gujarat Alkalies and Chemicals"
+      },
+      {
+        "symbol": "SUVEN",
+        "last": 303.05,
+        "prev": 282.2,
+        "chg": 20.85,
+        "pct": 7.388377037562021,
+        "day_high": 304.29998779296875,
+        "day_low": 282.5,
+        "year_high": 403.3500061035156,
+        "year_low": 124.11000061035156,
+        "name": "Suven Life Sciences"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BECTORFOOD",
+        "last": 217.88,
+        "prev": 228.79,
+        "chg": -10.91,
+        "pct": -4.7685650596616975,
+        "day_high": 229.89999389648438,
+        "day_low": 214.89999389648438,
+        "year_high": 279.8999938964844,
+        "year_low": 165.0,
+        "name": "Mrs. Bectors Food Specialities"
+      },
+      {
+        "symbol": "PDSL",
+        "last": 459.4,
+        "prev": 478.0,
+        "chg": -18.6,
+        "pct": -3.8912133891213436,
+        "day_high": 472.6000061035156,
+        "day_low": 451.0,
+        "year_high": 487.0,
+        "year_low": 246.0500030517578,
+        "name": "PDS"
+      },
+      {
+        "symbol": "SHILCTECH",
+        "last": 3111.6,
+        "prev": 3233.2,
+        "chg": -121.6,
+        "pct": -3.760979834219965,
+        "day_high": 3294.0,
+        "day_low": 3090.0,
+        "year_high": 5399.0,
+        "year_low": 2852.5,
+        "name": "Shilchar Technologies"
+      }
+    ]
+  }
+}
