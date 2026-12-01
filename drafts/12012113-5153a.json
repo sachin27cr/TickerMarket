@@ -1,0 +1,69 @@
+{
+  "id": "12012113-5153a",
+  "kind": "news",
+  "created": "2026-12-01T21:13:42.732828+05:30",
+  "images": [
+    "media/2026-12-01/news-211342-a661_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI extends technology governance and cybersecurity to subsidiaries from April 2027\n\nThe Securities and Exchange Board of India announced that its technology governance and cybersecurity framework will now cover subsidiaries of market infrastructure institutions, including stock exchanges, clearing corporations and depositories. The move aims to strengthen technology risk management across the securities market, ensuring better oversight and protection against cyber threats from April 1, 2027.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #Cybersecurity #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI extends technology governance and cybersecurity to subsidiaries from April 2027\n\nThe Securities and Exchange Board of India announced that its technology governance and cybersecurity framework will now cover subsidiaries of market infrastructure institutions, including stock exchanges, clearing corporations and depositories.\n\n#StockMarketIndia #SEBI #Regulation #Cybersecurity #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: ANI News, BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZFB0emd6VGN3Q1RWTGdwRnFoVzJuM1lLa1I2WGVLTW12MG5OUDR5Q2pkeEROVDZsQzAwMGVjVkEzb0ZQMDBPQmxjYW04SV9NdkpFWG5GbXZ5S0hRcU1heWRQbFppS0t4UVBZUEFpZGhCQkVnb1BGb0lTYW1ONHJua2M0alNIekl6aFBzV2Q4enZrTkNhTGtVWHNwSU42ZWFWamt3R3lQbDFDTV9uZjBKQmswZnVnUW5jbGcwWFIzbjNVMDBWR0JYWDQwRFdhS3k4am13SXBJYnh1YTl4UXZqV2N5OFc1REJ6QkJtcjVZajVlbjczYWI2SWg1MA?oc=5 | https://www.thehindubusinessline.com/markets/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/article71766003.ece | https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "2027 april cybersecurity extends framework governance mii sebi",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION UPDATE",
+      "headline": "SEBI extends *technology governance* and *cybersecurity* to subsidiaries from *April 2027*",
+      "points": [
+        "SEBI will apply its IT and cybersecurity rules to MII subsidiaries.",
+        "The framework becomes effective on April 1, 2027.",
+        "Certain exemptions may be granted; clearing corporations keep existing rules."
+      ],
+      "source": "ANI News, BusinessLine, Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A server room with rows of blinking computers and network cables, representing market infrastructure technology."
+  },
+  "telegram_message_id": 1527,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: ANI News, BusinessLine, Economic Times\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZFB0emd6VGN3Q1RWTGdwRnFoVzJuM1lLa1I2WGVLTW12MG5OUDR5Q2pkeEROVDZsQzAwMGVjVkEzb0ZQMDBPQmxjYW04SV9NdkpFWG5GbXZ5S0hRcU1heWRQbFppS0t4UVBZUEFpZGhCQkVnb1BGb0lTYW1ONHJua2M0alNIekl6aFBzV2Q4enZrTkNhTGtVWHNwSU42ZWFWamt3R3lQbDFDTV9uZjBKQmswZnVnUW5jbGcwWFIzbjNVMDBWR0JYWDQwRFdhS3k4am13SXBJYnh1YTl4UXZqV2N5OFc1REJ6QkJtcjVZajVlbjczYWI2SWg1MA?oc=5 | https://www.thehindubusinessline.com/markets/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/article71766003.ece | https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI extends technology governance and cybersecurity to subsidiaries from April 2027",
+  "telegram_media_ids": [
+    1526
+  ]
+}

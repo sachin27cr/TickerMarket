@@ -1,0 +1,69 @@
+{
+  "id": "12012113-d4a57",
+  "kind": "news",
+  "created": "2026-12-01T21:13:57.788521+05:30",
+  "images": [
+    "media/2026-12-01/news-211357-6b08_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI proposes three-day listing timeline for REITs and InvITs\n\nOn 1 December 2026 SEBI said it is reviewing a three-day listing timeline for real estate investment trusts (REITs) and infrastructure investment trusts (InvITs). The regulator also intends to simplify rights issues.\n\nA shorter listing window could speed capital raising and expand asset monetisation, while engaging government bodies and public sector units to boost market depth.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #REITs #InvITs #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI proposes three-day listing timeline for REITs and InvITs\n\nOn 1 December 2026 SEBI said it is reviewing a three-day listing timeline for real estate investment trusts (REITs) and infrastructure investment trusts (InvITs). The regulator also intends to simplify rights issues.\n\n#StockMarketIndia #SEBI #REITs #InvITs #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/sebi-eyes-three-day-listing-timeline-for-reits-invits/article71765139.ece | https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkg2WGhIdHZJWml1cnFPRHg3V3k4Sjc4aGxQVmRJY3Rzb1N6Y2lWQ1dQYWU3MmQ1RFF4RE1Qb01DYXZzUngxZ2QySmJZa2tKeEFXODAzRnhIMWxLQkNzN190VDJpenFmZ3p6WklDcm9rOHYteDBFQXdjLUl4N28tQWt4R0xyazJMVnRFQy1saE1mRDZuXzFySXNqMHhSUTRMcjVCNlpUYXZNd2UxOHV5TlVYV0ZQT1VTRGfSAcABQVVfeXFMTzBmclRvb2pNNWFPNjhqUDFGZGc0MUV2MHR0Qzh1eHlsc2Rocl9JNHBPdXdlQTBCY0R1THZVbTBSNzE3YmNwaXBCZTZCLXBEWmZTXzlBV2h3cTQyYVNZVVc5LVJ3Q2xmRGtPaGo3MWJySXBhdzVLU0xsUG04VmU3VzRsZ1JXZG12Vk80YjlYbWhyd3RmRUxmRkY4S2g5MU14cmZlYnRNc0E5QS0yQTUtckUzNUpweHE4eUI2bXp3Wk9F?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "eyes invits listing reits sebi three timeline",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY MOVE",
+      "headline": "SEBI proposes *three-day* listing timeline for *REITs* and *InvITs*",
+      "points": [
+        "SEBI is considering a three-day listing window for REITs and InvITs.",
+        "The change aims to speed up capital raising for these investment vehicles.",
+        "SEBI will also simplify rights issues and engage government bodies and PSUs."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "realty",
+    "photo_prompt": "A modern office building with a construction crane beside a highway overpass under a clear sky."
+  },
+  "telegram_message_id": 1529,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/sebi-eyes-three-day-listing-timeline-for-reits-invits/article71765139.ece | https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkg2WGhIdHZJWml1cnFPRHg3V3k4Sjc4aGxQVmRJY3Rzb1N6Y2lWQ1dQYWU3MmQ1RFF4RE1Qb01DYXZzUngxZ2QySmJZa2tKeEFXODAzRnhIMWxLQkNzN190VDJpenFmZ3p6WklDcm9rOHYteDBFQXdjLUl4N28tQWt4R0xyazJMVnRFQy1saE1mRDZuXzFySXNqMHhSUTRMcjVCNlpUYXZNd2UxOHV5TlVYV0ZQT1VTRGfSAcABQVVfeXFMTzBmclRvb2pNNWFPNjhqUDFGZGc0MUV2MHR0Qzh1eHlsc2Rocl9JNHBPdXdlQTBCY0R1THZVbTBSNzE3YmNwaXBCZTZCLXBEWmZTXzlBV2h3cTQyYVNZVVc5LVJ3Q2xmRGtPaGo3MWJySXBhdzVLU0xsUG04VmU3VzRsZ1JXZG12Vk80YjlYbWhyd3RmRUxmRkY4S2g5MU14cmZlYnRNc0E5QS0yQTUtckUzNUpweHE4eUI2bXp3Wk9F?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI proposes three-day listing timeline for REITs and InvITs",
+  "telegram_media_ids": [
+    1528
+  ]
+}

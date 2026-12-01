@@ -1,111 +1,5 @@
 [
   {
-    "when": "2026-11-29T18:08:25.545465+05:30",
-    "title": "Stock Market Outlook This Week, Crude Oil, FII Flows & Rupee Among 4 Key Triggers For Sensex & Nifty",
-    "bucket": "rupee_forex",
-    "lead": [
-      "among",
-      "crude",
-      "fii",
-      "flows",
-      "key",
-      "nifty",
-      "oil",
-      "outlook",
-      "rupee",
-      "sensex",
-      "triggers"
-    ],
-    "tokens": [
-      "among",
-      "crude",
-      "decision",
-      "factors",
-      "fii",
-      "flows",
-      "key",
-      "largecap",
-      "oil",
-      "prices",
-      "rally",
-      "rate",
-      "rbi",
-      "rupee",
-      "watch"
-    ]
-  },
-  {
-    "when": "2026-11-29T18:08:35.427110+05:30",
-    "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
-    "bucket": "crude_oil",
-    "lead": [
-      "asia",
-      "crude",
-      "diversify",
-      "imports",
-      "oil",
-      "recover",
-      "refiners",
-      "russian",
-      "slide",
-      "sourcing",
-      "supplies",
-      "west"
-    ],
-    "tokens": [
-      "asia",
-      "crude",
-      "diversify",
-      "fall",
-      "imports",
-      "oil",
-      "recover",
-      "refiners",
-      "russian",
-      "slide",
-      "sourcing",
-      "supplies",
-      "trims",
-      "west"
-    ]
-  },
-  {
-    "when": "2026-11-29T18:08:59.235645+05:30",
-    "title": "Vedanta Resources profit jumps nearly four fold to $2,139 million in April-September period",
-    "bucket": null,
-    "lead": [
-      "139",
-      "april",
-      "fold",
-      "four",
-      "jumps",
-      "million",
-      "nearly",
-      "period",
-      "profit",
-      "resources",
-      "september",
-      "vedanta"
-    ],
-    "tokens": [
-      "139",
-      "apr",
-      "april",
-      "fold",
-      "four",
-      "fourfold",
-      "jumps",
-      "million",
-      "nearly",
-      "period",
-      "profit",
-      "resources",
-      "sep",
-      "september",
-      "vedanta"
-    ]
-  },
-  {
     "when": "2026-11-30T02:25:05.837192+05:30",
     "title": "Tata Steel board to meet on December 1 to review feedback on APL Apollo open offer",
     "bucket": null,
@@ -972,6 +866,102 @@
       "short",
       "street",
       "vehicles"
+    ]
+  },
+  {
+    "when": "2026-12-01T21:13:38.673853+05:30",
+    "title": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale; cuts acquisition outlay to ₹26,400 crore",
+    "bucket": null,
+    "lead": [
+      "000",
+      "400",
+      "acquisition",
+      "apl",
+      "apollo",
+      "asset",
+      "crore",
+      "cuts",
+      "outlay",
+      "sale",
+      "scraps",
+      "steel",
+      "tata"
+    ],
+    "tokens": [
+      "000",
+      "400",
+      "acquisition",
+      "apl",
+      "apollo",
+      "asset",
+      "crore",
+      "cuts",
+      "deal",
+      "down",
+      "feedback",
+      "outlay",
+      "purchase",
+      "pushback",
+      "sale",
+      "scales",
+      "scraps",
+      "stakeholder",
+      "steel",
+      "tata"
+    ]
+  },
+  {
+    "when": "2026-12-01T21:13:45.026297+05:30",
+    "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "april",
+      "cybersecurity",
+      "extends",
+      "framework",
+      "governance",
+      "mii",
+      "sebi",
+      "subsidiaries",
+      "technology"
+    ],
+    "tokens": [
+      "2027",
+      "april",
+      "cybersecurity",
+      "extends",
+      "framework",
+      "governance",
+      "infrastructure",
+      "institutions",
+      "mii",
+      "sebi",
+      "subsidiaries",
+      "technology"
+    ]
+  },
+  {
+    "when": "2026-12-01T21:14:00.250286+05:30",
+    "title": "SEBI eyes three-day listing timeline for REITs, InvITs",
+    "bucket": null,
+    "lead": [
+      "eyes",
+      "invits",
+      "listing",
+      "reits",
+      "sebi",
+      "three",
+      "timeline"
+    ],
+    "tokens": [
+      "eyes",
+      "invits",
+      "listing",
+      "reits",
+      "sebi",
+      "three",
+      "timeline"
     ]
   }
 ]
