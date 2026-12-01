@@ -1,0 +1,94 @@
+{
+  "id": "12011252-f167c",
+  "kind": "news",
+  "created": "2026-12-01T12:52:36.281906+05:30",
+  "images": [
+    "media/2026-12-01/news-125236-a3be_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Group Stocks Rise as Tata Sons Plans IPO\n\nTata Group stocks rose after reports emerged that holding firm Tata Sons is moving ahead with its listing plan. The news boosted investor interest in various group companies during early morning trade on 01 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataGroup #TataSons #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Group Stocks Rise as Tata Sons Plans IPO\n\nTata Group stocks rose after reports emerged that holding firm Tata Sons is moving ahead with its listing plan. The news boosted investor interest in various group companies during early morning trade on 01 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataGroup #TataSons #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Rediff Money"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TATAINVEST ₹644.10 (+8.37%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "TATACHEM ₹711.10 (+6.07%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkgxWEpHWklzdTk2cW84V3E1UUlfa3FDd25RQ1pXdUxvcGNEZlgyRnZLYjRjQjhLZHJFZnpoWmdrekppTXNJblRjZjBQeDEwTnpnTnFTVVFIVnNZZmNXMzYzQnNUazhKbTdJYmFHVFE0U0p6S0tiM3BVYTBHTmRBLXBFTHA1Ull4R2xwc3ZpYXd6WXpDUHVpeHo1c9IBoAFBVV95cUxPbmtLNG5zLTdxQ19zVXNKRkVHNkJPRWx4clA0TVgxd1VtUEhWOFZOMzRTWFpQTDMxUnM5TmVqNkxueER4a1FlVFk3T3VRMlU4bXV2cDB5aVNWU3JmRkhIRmxqU1hmMS1OTHBwNlRkWURuOFNObWR2S3hRWWFFUTJLNkItc2ZHeW1TSjNNY0hFSFVrLUlGRzdsQTVTSFNOV05X?oc=5 | https://www.thehindubusinessline.com/markets/stock-markets/tata-group-stocks-rise-on-reports-of-tata-sons-moving-ahead-with-listing-plan/article71763765.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "ahead group listing moving plan reports rise sons",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tata Investment Corporation Ltd",
+          "symbol": "TATAINVEST",
+          "price": 644.1,
+          "chg": 49.75,
+          "pct": 8.37,
+          "time_text": "1 Dec, 12:51 PM IST"
+        },
+        {
+          "name": "Tata Chemicals Ltd",
+          "symbol": "TATACHEM",
+          "price": 711.1,
+          "chg": 40.7,
+          "pct": 6.07,
+          "time_text": "1 Dec, 12:51 PM IST"
+        }
+      ],
+      "label": "IPO PLAN IMPACT",
+      "headline": "Tata Group Stocks Rise as *Tata Sons* Plans IPO",
+      "points": [
+        "Tata Sons listing plans boost Tata Group stocks.",
+        "Tata Investment Corp surged 11.8% by 09:24 a.m. IST.",
+        "Tata Chemicals gained 6.7% by 09:24 a.m. IST."
+      ],
+      "source": "NSE prices, BusinessLine, Rediff Money"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A tall modern corporate office skyscraper with a glass facade against a clear blue sky."
+  },
+  "telegram_message_id": 1473,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Rediff Money\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ TATAINVEST ₹644.10 (+8.37%): NSE = Yahoo\n✅ TATACHEM ₹711.10 (+6.07%): NSE = Yahoo\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkgxWEpHWklzdTk2cW84V3E1UUlfa3FDd25RQ1pXdUxvcGNEZlgyRnZLYjRjQjhLZHJFZnpoWmdrekppTXNJblRjZjBQeDEwTnpnTnFTVVFIVnNZZmNXMzYzQnNUazhKbTdJYmFHVFE0U0p6S0tiM3BVYTBHTmRBLXBFTHA1Ull4R2xwc3ZpYXd6WXpDUHVpeHo1c9IBoAFBVV95cUxPbmtLNG5zLTdxQ19zVXNKRkVHNkJPRWx4clA0TVgxd1VtUEhWOFZOMzRTWFpQTDMxUnM5TmVqNkxueER4a1FlVFk3T3VRMlU4bXV2cDB5aVNWU3JmRkhIRmxqU1hmMS1OTHBwNlRkWURuOFNObWR2S3hRWWFFUTJLNkItc2ZHeW1TSjNNY0hFSFVrLUlGRzdsQTVTSFNOV05X?oc=5 | https://www.thehindubusinessline.com/markets/stock-markets/tata-group-stocks-rise-on-reports-of-tata-sons-moving-ahead-with-listing-plan/article71763765.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Group Stocks Rise as Tata Sons Plans IPO",
+  "telegram_media_ids": [
+    1472
+  ]
+}

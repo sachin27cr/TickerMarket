@@ -826,5 +826,61 @@
       "surge",
       "tata"
     ]
+  },
+  {
+    "when": "2026-12-01T12:52:38.940770+05:30",
+    "title": "Tata Group stocks rise on reports of Tata Sons moving ahead with listing plan",
+    "bucket": null,
+    "lead": [
+      "ahead",
+      "group",
+      "listing",
+      "moving",
+      "plan",
+      "reports",
+      "rise",
+      "sons",
+      "tata"
+    ],
+    "tokens": [
+      "ahead",
+      "boosts",
+      "group",
+      "ipo",
+      "listing",
+      "moving",
+      "plan",
+      "reports",
+      "rise",
+      "sons",
+      "tata"
+    ]
+  },
+  {
+    "when": "2026-12-01T13:10:52.491981+05:30",
+    "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+    "bucket": null,
+    "lead": [
+      "concern",
+      "counter",
+      "disruptions",
+      "edges",
+      "glut",
+      "higher",
+      "mideast",
+      "oil",
+      "supply"
+    ],
+    "tokens": [
+      "concern",
+      "counter",
+      "disruptions",
+      "edges",
+      "glut",
+      "higher",
+      "mideast",
+      "oil",
+      "supply"
+    ]
   }
 ]

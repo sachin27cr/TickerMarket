@@ -1,0 +1,69 @@
+{
+  "id": "12011310-62159",
+  "kind": "news",
+  "created": "2026-12-01T13:10:50.121420+05:30",
+  "images": [
+    "media/2026-12-01/news-131050-d4d6_1.jpg"
+  ],
+  "caption": "Stock market news | Brent Crude Rises to $90.66 Amid Mideast Supply Disruptions\n\nOil prices experienced a modest uptick as ongoing assaults in the Strait of Hormuz influenced market dynamics. Brent crude futures spiked by 22 cents to $90.66 a barrel, while West Texas Intermediate crude also saw a small rise.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CrudeOil #GlobalMarkets #EnergySector #TickerMarketIndia",
+  "threads_text": "Stock market news | Brent Crude Rises to $90.66 Amid Mideast Supply Disruptions\n\nOil prices experienced a modest uptick as ongoing assaults in the Strait of Hormuz influenced market dynamics. Brent crude futures spiked by 22 cents to $90.66 a barrel, while West Texas Intermediate crude also saw a small rise.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CrudeOil #GlobalMarkets #EnergySector #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: ET EnergyWorld, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTExzMzV5d3JadDJ2REJUMFZSTEZjRk92b09ZWURCUUM3a3RnejhQUEhOdU14NmVBam52MjhKa1JQWFZ4ejJCYlk4YkpEYzBZZnpRbUZfTU9xZHlrT0wwbTRUN1VMSEZwVk1xcGNKb09BMkRjbnJ2NUh1Q0Y4My00VDFZTUNlQjhqYlJzRUpjdTVDdmdFcUpvcjdaN241Z1pzSDVUM1N3RlFVbE1XQ1ZTbmd1NHJNVWVKTXNrNnY3U2psdy0ta3V3UkdORk5QanJaTGF2d0s5N1Zod9IB2gFBVV95cUxPTExzMzV5d3JadDJ2REJUMFZSTEZjRk92b09ZWURCUUM3a3RnejhQUEhOdU14NmVBam52MjhKa1JQWFZ4ejJCYlk4YkpEYzBZZnpRbUZfTU9xZHlrT0wwbTRUN1VMSEZwVk1xcGNKb09BMkRjbnJ2NUh1Q0Y4My00VDFZTUNlQjhqYlJzRUpjdTVDdmdFcUpvcjdaN241Z1pzSDVUM1N3RlFVbE1XQ1ZTbmd1NHJNVWVKTXNrNnY3U2psdy0ta3V3UkdORk5QanJaTGF2d0s5N1Zodw?oc=5 | https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "oil",
+      "seed": "concern counter disruptions edges glut higher mideast oil",
+      "tone": "up",
+      "quotes": [],
+      "label": "OIL PRICES RISE",
+      "headline": "*Brent Crude* Rises to $90.66 Amid Mideast Supply Disruptions",
+      "points": [
+        "Brent crude futures spiked by 22 cents to $90.66 a barrel.",
+        "West Texas Intermediate crude saw a smaller rise of 12 cents.",
+        "Assaults by Yemen Houthis on Saudi energy sites impact key operational areas."
+      ],
+      "source": "ET EnergyWorld, Economic Times"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "An industrial oil refinery with large storage tanks and metal pipelines against an open sky."
+  },
+  "telegram_message_id": 1475,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: ET EnergyWorld, Economic Times\n✅ fresh: newest source 2.5 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTExzMzV5d3JadDJ2REJUMFZSTEZjRk92b09ZWURCUUM3a3RnejhQUEhOdU14NmVBam52MjhKa1JQWFZ4ejJCYlk4YkpEYzBZZnpRbUZfTU9xZHlrT0wwbTRUN1VMSEZwVk1xcGNKb09BMkRjbnJ2NUh1Q0Y4My00VDFZTUNlQjhqYlJzRUpjdTVDdmdFcUpvcjdaN241Z1pzSDVUM1N3RlFVbE1XQ1ZTbmd1NHJNVWVKTXNrNnY3U2psdy0ta3V3UkdORk5QanJaTGF2d0s5N1Zod9IB2gFBVV95cUxPTExzMzV5d3JadDJ2REJUMFZSTEZjRk92b09ZWURCUUM3a3RnejhQUEhOdU14NmVBam52MjhKa1JQWFZ4ejJCYlk4YkpEYzBZZnpRbUZfTU9xZHlrT0wwbTRUN1VMSEZwVk1xcGNKb09BMkRjbnJ2NUh1Q0Y4My00VDFZTUNlQjhqYlJzRUpjdTVDdmdFcUpvcjdaN241Z1pzSDVUM1N3RlFVbE1XQ1ZTbmd1NHJNVWVKTXNrNnY3U2psdy0ta3V3UkdORk5QanJaTGF2d0s5N1Zodw?oc=5 | https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Brent Crude Rises to $90.66 Amid Mideast Supply Disruptions",
+  "telegram_media_ids": [
+    1474
+  ]
+}
