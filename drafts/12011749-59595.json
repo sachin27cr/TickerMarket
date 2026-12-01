@@ -1,0 +1,82 @@
+{
+  "id": "12011749-59595",
+  "kind": "news",
+  "created": "2026-12-01T17:49:52.562500+05:30",
+  "images": [
+    "media/2026-12-01/news-174952-9152_1.jpg"
+  ],
+  "caption": "Stock market news | Emcure Pharmaceuticals to offload 2.87% stake\n\nEmcure Pharmaceuticals announced that its promoters and promoter group will offload up to 54.36 lakh equity shares, equal to 2.87% of the company's paid-up share capital. The sale, set for 2-18 December 2026, is intended to bring the public shareholding level in line with SEBI's mandatory norms.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #EmcurePharma #ShareSale #SEBI #TickerMarketIndia",
+  "threads_text": "Stock market news | Emcure Pharmaceuticals to offload 2.87% stake\n\nEmcure Pharmaceuticals announced that its promoters and promoter group will offload up to 54.36 lakh equity shares, equal to 2.87% of the company's paid-up share capital. The sale, set for 2-18 December 2026, is intended to bring the public shareholding level in line with SEBI's mandatory norms.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #EmcurePharma #ShareSale #SEBI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Moneycontrol.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "EMCURE ₹2,351.00 (+1.20%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeVBzMGJ0RVhNWUhrN2h3WmZSSTdHMVd6ZzdnM2dIdG1OOGxFMjR3QS1vSl9JdkstNDJ3cFkwSTJiMzdOZDRjYmFiVC1DakMxYzdOYW5SYjMzV2RYbWhDNndiZ0x2VzgtVVlqb1VBbXQzQWxhcGE2XzNMcVdHeVdiMThZcUtKa1VkcVQ5Nzc1ODZHazlqNXlMallYeXBFNm9JSENodWFtbURyUUZocFVLTTkyX3R1NGpzRzRCQmQ5WnB4UnlvdUpYMkN5UjkzSktXbWc0OUJ2UkdXVmxRTE5TSHJxQUx1SUhjLUlUVVdQUHhYV1Z6c01EV3pR0gH_AUFVX3lxTE9PRENkVnJ1V0NjdnJFYnducVJtRVJBNkdzV0tJUG5wM3RwSVl1WENHQll3WTdzVFVvd1NKZFlDQUc4NzhCd1AyeXRlLUtObXdpRmtGUEZGUkZyUldmaEd2MVdBUHdrb041d0tBNnA2YjVlWEdiQlZxYXdjTnpCQllDQjQxTEJEUHNBYnpVbVJPdjMtVlhXRVR4eTI4OEpNSWFVYTVQeEVvZXRMM2tpcTIyUzdpSkFTWnY0ZGxHSFRHNVVHNEt2ZTRKYUlnNzZweFRxRDNxazdrMHVUdHlidTdvSGtlQWswZHRmNjc4Sk1oZE52cXVRMkJnTEVjZFNVNA?oc=5 | https://www.cnbctv18.com/market/stocks/emcure-pharmaceuticals-promoters-to-sell-up-to-2-87-pc-stake-to-meet-minimum-public-shareholding-norms-20045584.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_up",
+      "seed": "emcure meet minimum norms pharmaceuticals promoters public sell",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Emcure Pharmaceuticals Ltd",
+          "symbol": "EMCURE",
+          "price": 2351.0,
+          "chg": 27.9,
+          "pct": 1.2,
+          "time_text": "1 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "PROMOTER SELLOFF",
+      "headline": "Emcure Pharmaceuticals to *offload* *2.87%* stake",
+      "points": [
+        "Promoters will sell up to 54.36 lakh shares, 2.87% of capital.",
+        "Sale scheduled between 2 December and 18 December 2026.",
+        "Transaction aims to meet SEBI's minimum public shareholding requirements."
+      ],
+      "source": "NSE prices, CNBC-TV18, Moneycontrol.com"
+    },
+    "news_sector": "pharma",
+    "photo_prompt": "A close‑up of pharmaceutical tablets stacked on shelves in a warehouse."
+  },
+  "telegram_message_id": 1507,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Moneycontrol.com\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ EMCURE ₹2,351.00 (+1.20%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeVBzMGJ0RVhNWUhrN2h3WmZSSTdHMVd6ZzdnM2dIdG1OOGxFMjR3QS1vSl9JdkstNDJ3cFkwSTJiMzdOZDRjYmFiVC1DakMxYzdOYW5SYjMzV2RYbWhDNndiZ0x2VzgtVVlqb1VBbXQzQWxhcGE2XzNMcVdHeVdiMThZcUtKa1VkcVQ5Nzc1ODZHazlqNXlMallYeXBFNm9JSENodWFtbURyUUZocFVLTTkyX3R1NGpzRzRCQmQ5WnB4UnlvdUpYMkN5UjkzSktXbWc0OUJ2UkdXVmxRTE5TSHJxQUx1SUhjLUlUVVdQUHhYV1Z6c01EV3pR0gH_AUFVX3lxTE9PRENkVnJ1V0NjdnJFYnducVJtRVJBNkdzV0tJUG5wM3RwSVl1WENHQll3WTdzVFVvd1NKZFlDQUc4NzhCd1AyeXRlLUtObXdpRmtGUEZGUkZyUldmaEd2MVdBUHdrb041d0tBNnA2YjVlWEdiQlZxYXdjTnpCQllDQjQxTEJEUHNBYnpVbVJPdjMtVlhXRVR4eTI4OEpNSWFVYTVQeEVvZXRMM2tpcTIyUzdpSkFTWnY0ZGxHSFRHNVVHNEt2ZTRKYUlnNzZweFRxRDNxazdrMHVUdHlidTdvSGtlQWswZHRmNjc4Sk1oZE52cXVRMkJnTEVjZFNVNA?oc=5 | https://www.cnbctv18.com/market/stocks/emcure-pharmaceuticals-promoters-to-sell-up-to-2-87-pc-stake-to-meet-minimum-public-shareholding-norms-20045584.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Emcure Pharmaceuticals to offload 2.87% stake",
+  "telegram_media_ids": [
+    1506
+  ]
+}

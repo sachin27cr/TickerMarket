@@ -1,0 +1,73 @@
+{
+  "id": "12011748-abb6d",
+  "kind": "news",
+  "created": "2026-12-01T17:48:54.050105+05:30",
+  "images": [
+    "media/2026-12-01/news-174854-90f9_1.jpg"
+  ],
+  "caption": "Stock market news | Matangi Rubber IPO 9.61 Times Subscribed on Day 1\n\nMatangi Rubber IPO saw strong demand on its first day, with the issue subscribed 9.61 times overall. Institutional investors led the interest, with qualified institutional buyers subscribing 10.50 times.\n\nRetail investors also showed enthusiasm, bidding for shares 3.85 times the amount offered. High subscription levels suggest robust market appetite for new listings.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #MatangiRubber #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Matangi Rubber IPO 9.61 Times Subscribed on Day 1\n\nMatangi Rubber IPO saw strong demand on its first day, with the issue subscribed 9.61 times overall. Institutional investors led the interest, with qualified institutional buyers subscribing 10.50 times.\n\nRetail investors also showed enthusiasm, bidding for shares 3.85 times the amount offered.\n\n#StockMarketIndia #IPO #MatangiRubber #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, ET HospitalityWorld, HDFC Sky"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Matangi Rubber\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMid0FVX3lxTE9GeWtRX05qMlVyX29UTFk0SURmRTN6YTJZMkhNU1VUTDBndDZZOG1qNUtUZndEbFdHSFlsQWc4V192V1hkYU5SV3BnR1hmdmpnZ2dGNmtSaXdTTEoxU1BYcDVYQUZrNFlFM181ZkpOazkwVWdpNDdr?oc=5 | https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEJ5RGNiNXN0eEJEbWZmemp3RjZRRFVZV1dNUGpiSE5ocEFmSkNrT3FqMHJHV3lkQ09ZMmltd2paY2lKQWRHSkprckxXc0kydGc4VnkzQVpSYXoyaTFxTGR3RFRyUDNmNFpuYjFvdVQ3aHgwcFRKR285MS0zU0lBRUlxUUI?oc=5 | https://news.google.com/rss/articles/CBMieEFVX3lxTFB1UnZadHpxSEw5aUpFRmNFSnlyLXBKdnRVN1B6dkZlSlhZUnk4THJZU1VuM3B4TkNGakgxUVZsTU9Ga3JpR1RjQ21tTzV0M1UxUmxPNk1fNXBxVGNHbk13djJqNUxXSkNZNjFPQjBlZ0Vtd0t0NF9WYw?oc=5 | https://www.thehindubusinessline.com/markets/matangi-rubber-ipo-sees-6x-subscription-so-far-on-day-1/article71764296.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "ipo",
+      "seed": "far ipo matangi rubber sees subscription",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO SUBSCRIPTION",
+      "headline": "Matangi Rubber IPO *9.61* Times Subscribed on Day *1*",
+      "points": [
+        "Issue subscribed 9.61 times on Day 1",
+        "QIBs subscribed 10.50 times",
+        "Retail bids were 3.85 times the shares on offer"
+      ],
+      "source": "BusinessLine, ET HospitalityWorld, HDFC Sky"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A bustling stock exchange trading floor with screens displaying IPO data and charts, without visible faces or logos."
+  },
+  "telegram_message_id": 1505,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, ET HospitalityWorld, HDFC Sky\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Matangi Rubber\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMid0FVX3lxTE9GeWtRX05qMlVyX29UTFk0SURmRTN6YTJZMkhNU1VUTDBndDZZOG1qNUtUZndEbFdHSFlsQWc4V192V1hkYU5SV3BnR1hmdmpnZ2dGNmtSaXdTTEoxU1BYcDVYQUZrNFlFM181ZkpOazkwVWdpNDdr?oc=5 | https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEJ5RGNiNXN0eEJEbWZmemp3RjZRRFVZV1dNUGpiSE5ocEFmSkNrT3FqMHJHV3lkQ09ZMmltd2paY2lKQWRHSkprckxXc0kydGc4VnkzQVpSYXoyaTFxTGR3RFRyUDNmNFpuYjFvdVQ3aHgwcFRKR285MS0zU0lBRUlxUUI?oc=5 | https://news.google.com/rss/articles/CBMieEFVX3lxTFB1UnZadHpxSEw5aUpFRmNFSnlyLXBKdnRVN1B6dkZlSlhZUnk4THJZU1VuM3B4TkNGakgxUVZsTU9Ga3JpR1RjQ21tTzV0M1UxUmxPNk1fNXBxVGNHbk13djJqNUxXSkNZNjFPQjBlZ0Vtd0t0NF9WYw?oc=5 | https://www.thehindubusinessline.com/markets/matangi-rubber-ipo-sees-6x-subscription-so-far-on-day-1/article71764296.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Matangi Rubber IPO 9.61 Times Subscribed on Day 1",
+  "telegram_media_ids": [
+    1504
+  ]
+}

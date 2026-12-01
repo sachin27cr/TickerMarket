@@ -1,0 +1,82 @@
+{
+  "id": "12011752-9a2dd",
+  "kind": "news",
+  "created": "2026-12-01T17:52:12.329197+05:30",
+  "images": [
+    "media/2026-12-01/news-175212-43bb_1.jpg"
+  ],
+  "caption": "Stock market news | Ashok Leyland sells 18,726 units in November, misses estimates\n\nAshok Leyland reported November vehicle sales of 18,726 units, a 2% year-on-year increase.\n\nThe result missed the street estimate of 20,600 units, suggesting demand was weaker than analysts expected.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AshokLeyland #AutoNews #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Ashok Leyland sells 18,726 units in November, misses estimates\n\nAshok Leyland reported November vehicle sales of 18,726 units, a 2% year-on-year increase.\n\nThe result missed the street estimate of 20,600 units, suggesting demand was weaker than analysts expected.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AshokLeyland #AutoNews #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ASHOKLEY ₹148.10 (-2.71%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/auto/ashok-leyland-share-price-november-sales-at-18726-units-below-estimates-20045600.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 1 Dec 2026",
+      "theme": "market_down",
+      "seed": "726 ashok estimates falls leyland november sells short",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Ashok Leyland Ltd",
+          "symbol": "ASHOKLEY",
+          "price": 148.1,
+          "chg": -4.12,
+          "pct": -2.71,
+          "time_text": "1 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "SALES MISS",
+      "headline": "Ashok Leyland sells *18,726* units in *November,* misses estimates",
+      "points": [
+        "November sales rose 2% year-on-year to 18,726 units",
+        "Street estimate was 20,600 units",
+        "Sales fell short of the CNBC-TV18 poll estimate"
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A line of commercial trucks parked at a dealership lot under a clear sky"
+  },
+  "telegram_message_id": 1509,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ ASHOKLEY ₹148.10 (-2.71%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/auto/ashok-leyland-share-price-november-sales-at-18726-units-below-estimates-20045600.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Ashok Leyland sells 18,726 units in November, misses estimates",
+  "telegram_media_ids": [
+    1508
+  ]
+}
