@@ -105,12 +105,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-01/reel_evening-202434-a899.mp4"
   },
   "telegram_message_id": 1522,
-  "posted": {},
+  "posted": {
+    "instagram": "18429231001156123",
+    "facebook": "1158598163764510"
+  },
   "video": "media/2026-12-01/reel_evening-202434-a899.mp4",
   "script": [
     "1. Stock market today. The Nifty lost 257 points today, and Nifty Auto dragged the most. Here is how the day played out.",
@@ -125,5 +128,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     1521
-  ]
+  ],
+  "posted_at": "2026-12-01T20:26:56.855396+05:30"
 }
