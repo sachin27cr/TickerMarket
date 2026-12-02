@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "RBI faces close call between 25-bps and 50-bps rate hike as inflation stays elevated",
+  "report": "✅ confirmed by 2 outlets: Reuters, bfsi.economictimes.indiatimes.com\n✅ fresh: newest source 2.3 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states 'Some analysts specifically urge a 50 bps hike', but the sources only mention 'some call' or 'inflation pressures see some call' without explicitly identifying the callers as 'analysts'.; The final paragraph ('Higher rates would raise borrowing costs...') contains general economic commentary not present in the provided sources.\n✅ no advice, prediction or rumour language"
+}

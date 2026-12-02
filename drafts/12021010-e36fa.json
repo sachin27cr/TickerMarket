@@ -1,0 +1,73 @@
+{
+  "id": "12021010-e36fa",
+  "kind": "news",
+  "created": "2026-12-02T10:10:40.774125+05:30",
+  "images": [
+    "media/2026-12-02/news-101040-04d6_1.jpg"
+  ],
+  "caption": "Stock market news | Swara Baby Products IPO 111 per share, aims ₹500 crore raise\n\nSwara Baby Products Limited allocated 2,15,87,837 equity shares to 13 anchor investors at ₹111 per share, raising about ₹239.62 crore ahead of its IPO.\n\nThe company seeks ₹500 crore from the public offering to settle debts. Strong revenue growth is offset by falling margins and seasonal sales, which investors will watch.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SwaraIPO #IndianStocks #IPO2026 #TickerMarketIndia",
+  "threads_text": "Stock market news | Swara Baby Products IPO 111 per share, aims ₹500 crore raise\n\nSwara Baby Products Limited allocated 2,15,87,837 equity shares to 13 anchor investors at ₹111 per share, raising about ₹239.62 crore ahead of its IPO.\n\nThe company seeks ₹500 crore from the public offering to settle debts. Strong revenue growth is offset by falling margins and seasonal sales, which investors will watch.\n\n#StockMarketIndia #SwaraIPO #IndianStocks #IPO2026 #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Swara Baby Products Limited\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/swara-needs-more-than-just-revenue-growth/articleshow/136355549.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "ipo",
+      "seed": "baby clarity investors ipo listing post products should",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Swara Baby Products IPO *111* per share, aims *₹500* crore raise",
+      "points": [
+        "2,15,87,837 shares given to 13 anchors at ₹111 each, totalling ₹239.62 crore.",
+        "IPO targets ₹500 crore to fund debt repayment and other needs.",
+        "Revenue has risen sharply, but operating margins are falling and sales are seasonal."
+      ],
+      "source": "BusinessLine, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A warehouse aisle filled with packaged baby hygiene products on shelves."
+  },
+  "telegram_message_id": 1563,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Economic Times\n✅ fresh: newest source 1.8 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Swara Baby Products Limited\" - no price box for it\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/swara-needs-more-than-just-revenue-growth/articleshow/136355549.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swara Baby Products IPO 111 per share, aims ₹500 crore raise",
+  "telegram_media_ids": [
+    1562
+  ]
+}

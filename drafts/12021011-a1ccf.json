@@ -1,0 +1,73 @@
+{
+  "id": "12021011-a1ccf",
+  "kind": "news",
+  "created": "2026-12-02T10:11:20.148628+05:30",
+  "images": [
+    "media/2026-12-02/news-101120-4ff9_1.jpg"
+  ],
+  "caption": "Stock market news | Monomark Engineering IPO opens with ₹60 - 65 price band\n\nMonomark Engineering's IPO of ₹175.5 crore started on 2 December 2026 with a price band of ₹60-65 per share. The issue is listed under the ipo sector.\nThe company says the funds will support working capital and other corporate needs. SBI Securities gave a neutral rating, noting growth prospects but also sector concentration and margin volatility risks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #MonomarkEngineering #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Monomark Engineering IPO opens with ₹60 - 65 price band\n\nMonomark Engineering's IPO of ₹175.5 crore started on 2 December 2026 with a price band of ₹60-65 per share. The issue is listed under the ipo sector. The company says the funds will support working capital and other corporate needs.\n\n#StockMarketIndia #IPO #MonomarkEngineering #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Monomark Engineering\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms | https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWg5Slp4eWpvVmV3cHdBMDlaTVkzbmNHVGhqMVdRbzRqZUdJVlVteVZuaF9HV0dKNHdZcS1aZENDd1F1M3lVdmNjeUpGN0xEV1R0TTVhSllCemlOYjlZYXFfeHBYT1BmRHNCSlN1aFdORW1rMnVuR3FYOEk0ei14MGlaaEtTVXgtcUVvcnlEaTlIQ3hkRjdtb25rSjV6Nk9IVmtMVWVSZW9IODZkVUdmMXZLdWpLTWE2RUNlek42RmdUZzNkUzYxRV84dHp5NWxIYXlUSThzQUNjS2NwRHg4?oc=5 | https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc25PR3VZUXI1cVRYc2hZMDNCbWNKUDNmWVc4SHJNNjdLTlNvZkM0THVRNU43MVVtZnFRZ3lZd29vWXItQldRU1d0TzNUN1Y4VUZCTURKMUdIYTRGS2x5c0Uya0ZDSVk4c1BNcEJ0Rl9hRXB5RGlkSkhxZkhyTFFYdlp2aEhXY19keE9ZZDhyaTNLR2hwbXBzWjZXN0FKcTNtazRaUEQyOWpiOU5hVm1KTDBfbGtfNHNPQXN5S3VldWhsSzJmcldrVWotUmljdE1GajF5bWhPeTFlZDBCV1E?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/swara-baby-products-ipo-opens-today-check-price-band-objectives-key-dates-and-whether-you-should-apply/articleshow/136355797.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "ipo",
+      "seed": "band check details engineering ipo key monomark opens",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Monomark Engineering IPO opens with *₹60 - 65* price band",
+      "points": [
+        "IPO size ₹175.5 crore opens on 2 December 2026",
+        "Price band set between ₹60 and ₹65 per share",
+        "Proceeds for working capital and corporate purposes; neutral rating"
+      ],
+      "source": "Economic Times, Upstox"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern engineering plant with heavy machinery and stacks of steel rods under a clear sky."
+  },
+  "telegram_message_id": 1565,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, Upstox\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Monomark Engineering\" - no price box for it\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms | https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWg5Slp4eWpvVmV3cHdBMDlaTVkzbmNHVGhqMVdRbzRqZUdJVlVteVZuaF9HV0dKNHdZcS1aZENDd1F1M3lVdmNjeUpGN0xEV1R0TTVhSllCemlOYjlZYXFfeHBYT1BmRHNCSlN1aFdORW1rMnVuR3FYOEk0ei14MGlaaEtTVXgtcUVvcnlEaTlIQ3hkRjdtb25rSjV6Nk9IVmtMVWVSZW9IODZkVUdmMXZLdWpLTWE2RUNlek42RmdUZzNkUzYxRV84dHp5NWxIYXlUSThzQUNjS2NwRHg4?oc=5 | https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc25PR3VZUXI1cVRYc2hZMDNCbWNKUDNmWVc4SHJNNjdLTlNvZkM0THVRNU43MVVtZnFRZ3lZd29vWXItQldRU1d0TzNUN1Y4VUZCTURKMUdIYTRGS2x5c0Uya0ZDSVk4c1BNcEJ0Rl9hRXB5RGlkSkhxZkhyTFFYdlp2aEhXY19keE9ZZDhyaTNLR2hwbXBzWjZXN0FKcTNtazRaUEQyOWpiOU5hVm1KTDBfbGtfNHNPQXN5S3VldWhsSzJmcldrVWotUmljdE1GajF5bWhPeTFlZDBCV1E?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/swara-baby-products-ipo-opens-today-check-price-band-objectives-key-dates-and-whether-you-should-apply/articleshow/136355797.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Monomark Engineering IPO opens with ₹60 - 65 price band",
+  "telegram_media_ids": [
+    1564
+  ]
+}
