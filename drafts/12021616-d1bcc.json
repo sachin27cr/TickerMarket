@@ -1,0 +1,81 @@
+{
+  "id": "12021616-d1bcc",
+  "kind": "cap_movers",
+  "created": "2026-12-02T16:16:40.154494+05:30",
+  "images": [
+    "media/2026-12-02/cap_movers-161640-ee0d_1.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_2.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_3.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_4.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_5.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_6.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_7.jpg",
+    "media/2026-12-02/cap_movers-161640-ee0d_8.jpg"
+  ],
+  "caption": "Top gainers and losers by market cap: 2 December 2026\n\nLarge Cap: top gainer Trent (+3.76%), top loser TCS (-3.92%).\nMid Cap: top gainer IPCA Laboratories (+5.07%), top loser Godfrey Phillips India (-4.70%).\nSmall Cap: top gainer HEG Advanced Materials (+13.59%), top loser Emcure Pharmaceuticals (-5.31%).\nMicro Cap: top gainer Electronics Mart India (+6.04%), top loser SG Mart (-6.42%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "threads_text": "Top gainers and losers by market cap: 2 December 2026\n\nLarge Cap: top gainer Trent (+3.76%), top loser TCS (-3.92%).\nMid Cap: top gainer IPCA Laboratories (+5.07%), top loser Godfrey Phillips India (-4.70%).\nSmall Cap: top gainer HEG Advanced Materials (+13.59%), top loser Emcure Pharmaceuticals (-5.31%).\nMicro Cap: top gainer Electronics Mart India (+6.04%), top loser SG Mart (-6.42%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "warn",
+      "Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "ok",
+      "caption: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "awaiting_fii": "2026-12-02",
+    "allowed": [
+      2,
+      2026,
+      5,
+      3.76,
+      3.92,
+      5.07,
+      4.7,
+      13.592525617842064,
+      5.309696892403183,
+      6.044697765111746,
+      6.420961704578175
+    ],
+    "headline": "Top gainers and losers by market cap: 2 December 2026",
+    "paras": [
+      "Large Cap: top gainer Trent (+3.76%), top loser TCS (-3.92%).\nMid Cap: top gainer IPCA Laboratories (+5.07%), top loser Godfrey Phillips India (-4.70%).\nSmall Cap: top gainer HEG Advanced Materials (+13.59%), top loser Emcure Pharmaceuticals (-5.31%).\nMicro Cap: top gainer Electronics Mart India (+6.04%), top loser SG Mart (-6.42%).",
+      "Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group."
+    ],
+    "n_content": 6
+  },
+  "telegram_message_id": 1594,
+  "posted": {},
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Top gainers and losers today",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 2 December 2026",
+  "telegram_media_ids": [
+    1586,
+    1587,
+    1588,
+    1589,
+    1590,
+    1591,
+    1592,
+    1593
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "TRENT",
+        "last": 3450.0,
+        "chg": 125.0,
+        "pct": 3.76,
+        "prev": 3325.0,
+        "year_high": 3465.0,
+        "year_low": 2183.67,
+        "day_high": 3465.0,
+        "day_low": 3286.1,
+        "name": "Trent"
+      },
+      {
+        "symbol": "DIVISLAB",
+        "last": 12450.0,
+        "chg": 316.0,
+        "pct": 2.6,
+        "prev": 12134.0,
+        "year_high": 12450.0,
+        "year_low": 5647.5,
+        "day_high": 12450.0,
+        "day_low": 12076.0,
+        "name": "Divi's Labs"
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "last": 1904.0,
+        "chg": 36.4,
+        "pct": 1.95,
+        "prev": 1867.6,
+        "year_high": 1979.0,
+        "year_low": 1292.0,
+        "day_high": 1919.8,
+        "day_low": 1868.9,
+        "name": "Adani Ports"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TCS",
+        "last": 2522.3,
+        "chg": -102.8,
+        "pct": -3.92,
+        "prev": 2625.1,
+        "year_high": 3350.0,
+        "year_low": 1976.8,
+        "day_high": 2595.8,
+        "day_low": 2512.3,
+        "name": "TCS"
+      },
+      {
+        "symbol": "BPCL",
+        "last": 290.95,
+        "chg": -11.65,
+        "pct": -3.85,
+        "prev": 302.6,
+        "year_high": 391.65,
+        "year_low": 266.6,
+        "day_high": 302.15,
+        "day_low": 290.05,
+        "name": "BPCL"
+      },
+      {
+        "symbol": "INDIGO",
+        "last": 5470.0,
+        "chg": -174.0,
+        "pct": -3.08,
+        "prev": 5644.0,
+        "year_high": 5916.5,
+        "year_low": 3895.2,
+        "day_high": 5578.5,
+        "day_low": 5437.5,
+        "name": "IndiGo"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "IPCALAB",
+        "last": 1822.0,
+        "chg": 87.9,
+        "pct": 5.07,
+        "prev": 1734.1,
+        "year_high": 2038.0,
+        "year_low": 1361.7,
+        "day_high": 1829.9,
+        "day_low": 1730.6,
+        "name": "IPCA Laboratories"
+      },
+      {
+        "symbol": "APARINDS",
+        "last": 15010.0,
+        "chg": 440.0,
+        "pct": 3.02,
+        "prev": 14570.0,
+        "year_high": 19265.0,
+        "year_low": 6801.0,
+        "day_high": 15300.0,
+        "day_low": 14480.0,
+        "name": "Apar Industries"
+      },
+      {
+        "symbol": "ASHOKLEY",
+        "last": 151.78,
+        "chg": 3.68,
+        "pct": 2.48,
+        "prev": 148.1,
+        "year_high": 215.42,
+        "year_low": 138.03,
+        "day_high": 152.9,
+        "day_low": 147.57,
+        "name": "Ashok Leyland"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "GODFRYPHLP",
+        "last": 1785.0,
+        "chg": -88.0,
+        "pct": -4.7,
+        "prev": 1873.0,
+        "year_high": 2938.0,
+        "year_low": 1641.2,
+        "day_high": 1881.3,
+        "day_low": 1775.0,
+        "name": "Godfrey Phillips India"
+      },
+      {
+        "symbol": "VMM",
+        "last": 93.0,
+        "chg": -4.15,
+        "pct": -4.27,
+        "prev": 97.15,
+        "year_high": 139.5,
+        "year_low": 84.16,
+        "day_high": 97.79,
+        "day_low": 93.0,
+        "name": "Vishal Mega Mart"
+      },
+      {
+        "symbol": "PAYTM",
+        "last": 1747.0,
+        "chg": -69.0,
+        "pct": -3.8,
+        "prev": 1816.0,
+        "year_high": 1960.0,
+        "year_low": 930.6,
+        "day_high": 1787.0,
+        "day_low": 1725.3,
+        "name": "Paytm"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "HEGAM",
+        "last": 376.9,
+        "prev": 331.8,
+        "chg": 45.1,
+        "pct": 13.592525617842064,
+        "day_high": 384.79998779296875,
+        "day_low": 318.0,
+        "year_high": 753.9000244140625,
+        "year_low": 191.7100067138672,
+        "name": "HEG Advanced Materials"
+      },
+      {
+        "symbol": "TECHNOE",
+        "last": 978.7,
+        "prev": 903.1,
+        "chg": 75.6,
+        "pct": 8.371165983833464,
+        "day_high": 1014.7000122070312,
+        "day_low": 895.0999755859375,
+        "year_high": 1383.9000244140625,
+        "year_low": 802.0,
+        "name": "TECHNOE"
+      },
+      {
+        "symbol": "FORCEMOT",
+        "last": 22725.0,
+        "prev": 21600.0,
+        "chg": 1125.0,
+        "pct": 5.208333333333334,
+        "day_high": 22890.0,
+        "day_low": 21465.0,
+        "year_high": 26450.0,
+        "year_low": 16184.0,
+        "name": "Force Motors"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "EMCURE",
+        "last": 2227.4,
+        "prev": 2352.3,
+        "chg": -124.9,
+        "pct": -5.309696892403183,
+        "day_high": 2288.0,
+        "day_low": 2217.10009765625,
+        "year_high": 2403.800048828125,
+        "year_low": 1356.0,
+        "name": "Emcure Pharmaceuticals"
+      },
+      {
+        "symbol": "ACMESOLAR",
+        "last": 412.5,
+        "prev": 433.4,
+        "chg": -20.9,
+        "pct": -4.822335025380705,
+        "day_high": 434.0,
+        "day_low": 410.04998779296875,
+        "year_high": 476.8999938964844,
+        "year_low": 195.89999389648438,
+        "name": "Acme Solar Holdings"
+      },
+      {
+        "symbol": "AFCONS",
+        "last": 235.26,
+        "prev": 245.26,
+        "chg": -10.0,
+        "pct": -4.0773057163826145,
+        "day_high": 238.66000366210938,
+        "day_low": 230.10000610351562,
+        "year_high": 415.3999938964844,
+        "year_low": 203.60000610351562,
+        "name": "Afcons Infrastructure"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "EMIL",
+        "last": 141.4,
+        "prev": 133.34,
+        "chg": 8.06,
+        "pct": 6.044697765111746,
+        "day_high": 142.7899932861328,
+        "day_low": 131.6999969482422,
+        "year_high": 212.63999938964844,
+        "year_low": 84.9000015258789,
+        "name": "Electronics Mart India"
+      },
+      {
+        "symbol": "AEQUS",
+        "last": 236.66,
+        "prev": 225.02,
+        "chg": 11.64,
+        "pct": 5.172873522353562,
+        "day_high": 238.75,
+        "day_low": 223.97999572753906,
+        "year_high": 294.70001220703125,
+        "year_low": 113.30000305175781,
+        "name": "Aequs"
+      },
+      {
+        "symbol": "KRN",
+        "last": 1008.9,
+        "prev": 960.9,
+        "chg": 48.0,
+        "pct": 4.995316890415236,
+        "day_high": 1008.9000244140625,
+        "day_low": 953.0999755859375,
+        "year_high": 1687.0,
+        "year_low": 589.7999877929688,
+        "name": "KRN"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SGMART",
+        "last": 812.5,
+        "prev": 868.25,
+        "chg": -55.75,
+        "pct": -6.420961704578175,
+        "day_high": 900.0,
+        "day_low": 787.0,
+        "year_high": 1254.4000244140625,
+        "year_low": 313.1000061035156,
+        "name": "SG Mart"
+      },
+      {
+        "symbol": "RESPONIND",
+        "last": 138.5,
+        "prev": 146.87,
+        "chg": -8.37,
+        "pct": -5.698917409954384,
+        "day_high": 144.7899932861328,
+        "day_low": 138.0,
+        "year_high": 240.89999389648438,
+        "year_low": 117.25,
+        "name": "Responsive Industries"
+      },
+      {
+        "symbol": "UTLSOLAR",
+        "last": 296.1,
+        "prev": 311.65,
+        "chg": -15.55,
+        "pct": -4.98957163484677,
+        "day_high": 320.0,
+        "day_low": 296.1000061035156,
+        "year_high": 494.25,
+        "year_low": 172.0,
+        "name": "Fujiyama Power Systems"
+      }
+    ]
+  }
+}
