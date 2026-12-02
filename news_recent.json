@@ -1,30 +1,5 @@
 [
   {
-    "when": "2026-11-30T12:40:45.476363+05:30",
-    "title": "India’s richest state said to file $1 billion utility IPO soon",
-    "bucket": null,
-    "lead": [
-      "billion",
-      "file",
-      "ipo",
-      "richest",
-      "soon",
-      "state",
-      "utility"
-    ],
-    "tokens": [
-      "billion",
-      "file",
-      "ipo",
-      "msedcl",
-      "plans",
-      "richest",
-      "soon",
-      "state",
-      "utility"
-    ]
-  },
-  {
     "when": "2026-11-30T17:49:28.770331+05:30",
     "title": "Rupee rebounds 65 paise to close at 92.35 against US dollar",
     "bucket": "rupee_forex",
@@ -959,6 +934,112 @@
       "signals",
       "start",
       "watch"
+    ]
+  },
+  {
+    "when": "2026-12-02T16:17:22.017728+05:30",
+    "title": "Mint Explainer | RBI’s dilemma: 25-bps or 50-bps rate hike?",
+    "bucket": "rbi_rates",
+    "lead": [
+      "bps",
+      "dilemma",
+      "explainer",
+      "hike",
+      "mint",
+      "rate",
+      "rbi"
+    ],
+    "tokens": [
+      "begins",
+      "bps",
+      "calls",
+      "dilemma",
+      "divided",
+      "explainer",
+      "hike",
+      "mint",
+      "mpc",
+      "rate",
+      "rbi",
+      "review",
+      "three"
+    ]
+  },
+  {
+    "when": "2026-12-02T16:21:20.312174+05:30",
+    "title": "Wipro Share Price Falls Nearly 2% as Nifty IT Index Slumps 2.5%: Key Reasons Behind the Decline",
+    "bucket": null,
+    "lead": [
+      "behind",
+      "decline",
+      "falls",
+      "index",
+      "key",
+      "nearly",
+      "nifty",
+      "price",
+      "reasons",
+      "slumps",
+      "wipro"
+    ],
+    "tokens": [
+      "500",
+      "bank",
+      "behind",
+      "below",
+      "cfo",
+      "change",
+      "check",
+      "decline",
+      "fall",
+      "falls",
+      "focus",
+      "hdfc",
+      "index",
+      "key",
+      "levels",
+      "low",
+      "near",
+      "nearly",
+      "nifty",
+      "pnb",
+      "policy",
+      "price",
+      "rbi",
+      "reasons",
+      "slumps",
+      "trade",
+      "wipro"
+    ]
+  },
+  {
+    "when": "2026-12-02T16:22:49.127482+05:30",
+    "title": "IPO review: FirstCry-backed Swara Baby gets thumbs up from brokerages",
+    "bucket": null,
+    "lead": [
+      "baby",
+      "backed",
+      "brokerages",
+      "firstcry",
+      "gets",
+      "ipo",
+      "review",
+      "swara",
+      "thumbs"
+    ],
+    "tokens": [
+      "baby",
+      "backed",
+      "brokerages",
+      "diaper",
+      "firstcry",
+      "gets",
+      "ipo",
+      "maker",
+      "review",
+      "swara",
+      "thumbs",
+      "valuation"
     ]
   }
 ]
