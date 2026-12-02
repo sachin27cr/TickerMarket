@@ -1,0 +1,73 @@
+{
+  "id": "12021924-d6923",
+  "kind": "news",
+  "created": "2026-12-02T19:24:37.135710+05:30",
+  "images": [
+    "media/2026-12-02/news-192437-2e32_1.jpg"
+  ],
+  "caption": "Stock market news | Milestone Gears IPO ₹975 crore launches December 8\n\nMilestone Gears announced its initial public offering will open on December 8, with a total size of ₹975 crore.\nThe company plans to allocate part of the funds to repay debt and to expand its operations, signalling growth ambitions.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #MilestoneGears #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Milestone Gears IPO ₹975 crore launches December 8\n\nMilestone Gears announced its initial public offering will open on December 8, with a total size of ₹975 crore.\nThe company plans to allocate part of the funds to repay debt and to expand its operations, signalling growth ambitions.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #MilestoneGears #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Milestone Gears\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-announces-ipo-opening-on-december-8-check-all-details/articleshow/136372692.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "ipo",
+      "seed": "all announces check december details gears ipo milestone",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Milestone Gears IPO *₹975 crore* launches *December 8*",
+      "points": [
+        "Milestone Gears will open its IPO on December 8.",
+        "Issue size ₹975 crore: ₹800 crore fresh issue, ₹175 crore OFS.",
+        "Proceeds will fund debt repayment and expansion plans."
+      ],
+      "source": "Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern gear manufacturing plant with rows of metal gears on a conveyor belt."
+  },
+  "telegram_message_id": 1619,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Economic Times\n✅ fresh: newest source 1.8 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Milestone Gears\" - no price box for it\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-announces-ipo-opening-on-december-8-check-all-details/articleshow/136372692.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Milestone Gears IPO ₹975 crore launches December 8",
+  "telegram_media_ids": [
+    1618
+  ]
+}

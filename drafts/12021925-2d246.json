@@ -1,0 +1,82 @@
+{
+  "id": "12021925-2d246",
+  "kind": "news",
+  "created": "2026-12-02T19:25:16.088278+05:30",
+  "images": [
+    "media/2026-12-02/news-192516-c80c_1.jpg"
+  ],
+  "caption": "Stock market news | Supriya Lifescience announces ₹85 crore buyback at ₹835 per share\n\nSupriya Lifescience's board approved an ₹85 crore open-market share buyback on 2 December 2026, setting a maximum price of ₹835 per share.\n\nThe plan targets up to 10.18 lakh shares, about 1.26% of paid-up equity, and will deploy at least ₹63.75 crore for the transaction.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SupriyaLifescience #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Supriya Lifescience announces ₹85 crore buyback at ₹835 per share\n\nSupriya Lifescience's board approved an ₹85 crore open-market share buyback on 2 December 2026, setting a maximum price of ₹835 per share.\n\nThe plan targets up to 10.18 lakh shares, about 1.26% of paid-up equity, and will deploy at least ₹63.75 crore for the transaction.\n\n#StockMarketIndia #SupriyaLifescience #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SUPRIYA ₹678.00 (+2.21%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/stocks/supriya-lifescience-share-price-board-approves-rs-85-crore-share-buyback-sets-rs-835-per-share-price-20046592.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_up",
+      "seed": "835 approves board buyback crore lifescience per price",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Supriya Lifescience Ltd",
+          "symbol": "SUPRIYA",
+          "price": 678.0,
+          "chg": 14.65,
+          "pct": 2.21,
+          "time_text": "2 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BUYBACK MOVE",
+      "headline": "Supriya Lifescience announces *₹85 crore* buyback at *₹835 per share*",
+      "points": [
+        "Board approved a ₹85 crore open-market share buyback.",
+        "Buyback price capped at ₹835 per share.",
+        "Up to 10.18 lakh shares (1.26% equity) with at least ₹63.75 crore spend."
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "pharma",
+    "photo_prompt": "A close‑up of a pharmaceutical manufacturing line with barrels and equipment, background blurred stock market ticker screens."
+  },
+  "telegram_message_id": 1621,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 2.7 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ SUPRIYA ₹678.00 (+2.21%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/stocks/supriya-lifescience-share-price-board-approves-rs-85-crore-share-buyback-sets-rs-835-per-share-price-20046592.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Supriya Lifescience announces ₹85 crore buyback at ₹835 per share",
+  "telegram_media_ids": [
+    1620
+  ]
+}

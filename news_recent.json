@@ -1,29 +1,5 @@
 [
   {
-    "when": "2026-11-30T17:49:28.770331+05:30",
-    "title": "Rupee rebounds 65 paise to close at 92.35 against US dollar",
-    "bucket": "rupee_forex",
-    "lead": [
-      "against",
-      "close",
-      "dollar",
-      "paise",
-      "rebounds",
-      "rupee"
-    ],
-    "tokens": [
-      "against",
-      "climbs19",
-      "close",
-      "dollar",
-      "early",
-      "paise",
-      "rebounds",
-      "rupee",
-      "trade"
-    ]
-  },
-  {
     "when": "2026-11-30T21:09:43.730667+05:30",
     "title": "SP Group asks Tata Sons for ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter",
     "bucket": null,
@@ -1109,6 +1085,62 @@
       "return",
       "rupee",
       "usd"
+    ]
+  },
+  {
+    "when": "2026-12-02T19:24:39.883931+05:30",
+    "title": "Milestone Gears announces IPO opening on December 8. Check all details",
+    "bucket": null,
+    "lead": [
+      "all",
+      "announces",
+      "check",
+      "december",
+      "details",
+      "gears",
+      "ipo",
+      "milestone",
+      "opening"
+    ],
+    "tokens": [
+      "all",
+      "announces",
+      "check",
+      "december",
+      "details",
+      "gears",
+      "ipo",
+      "milestone",
+      "opening"
+    ]
+  },
+  {
+    "when": "2026-12-02T19:25:18.804519+05:30",
+    "title": "Supriya Lifescience board approves ₹85 crore share buyback, sets ₹835 per share price",
+    "bucket": null,
+    "lead": [
+      "835",
+      "approves",
+      "board",
+      "buyback",
+      "crore",
+      "lifescience",
+      "per",
+      "price",
+      "sets",
+      "supriya"
+    ],
+    "tokens": [
+      "835",
+      "approves",
+      "board",
+      "buyback",
+      "crore",
+      "lifescience",
+      "per",
+      "price",
+      "sets",
+      "supriya"
     ]
   }
 ]
