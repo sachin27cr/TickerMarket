@@ -105,12 +105,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-02/reel_evening-202451-f2ce.mp4"
   },
   "telegram_message_id": 1634,
-  "posted": {},
+  "posted": {
+    "instagram": "18094678766219506",
+    "facebook": "1161288489925849"
+  },
   "video": "media/2026-12-02/reel_evening-202451-f2ce.mp4",
   "script": [
     "1. Stock market today. The Nifty lost 223 points today, and Nifty IT dragged the most. Here is how the day played out.",
@@ -125,5 +128,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     1633
-  ]
+  ],
+  "posted_at": "2026-12-02T20:26:43.472548+05:30"
 }
