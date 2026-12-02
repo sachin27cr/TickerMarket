@@ -1,0 +1,69 @@
+{
+  "id": "12021817-ef1a0",
+  "kind": "news",
+  "created": "2026-12-02T18:17:34.417477+05:30",
+  "images": [
+    "media/2026-12-02/news-181734-6a1a_1.jpg"
+  ],
+  "caption": "Stock market news | Rupee near 93/USD as outflows hit, oil refiners return\n\nThe rupee slipped to about 92.93 per dollar, a drop of roughly 0.5%, after earlier hitting 91.56, an eight-month high.\n\nThe fall was driven by foreign portfolio outflows and renewed dollar demand from state-run oil refiners, signalling pressure on the currency.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Rupee near 93/USD as outflows hit, oil refiners return\n\nThe rupee slipped to about 92.93 per dollar, a drop of roughly 0.5%, after earlier hitting 91.56, an eight-month high.\n\nThe fall was driven by foreign portfolio outflows and renewed dollar demand from state-run oil refiners, signalling pressure on the currency.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/forex/rupee-retreats-to-near-93usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/article71768105.ece | https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_down",
+      "seed": "demand dollar near oil outflows partial refiners retreats",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY MOVE",
+      "headline": "Rupee *near 93/USD* as outflows hit, oil refiners return",
+      "points": [
+        "Rupee fell about 0.5% to 92.93 per US dollar.",
+        "It reversed after reaching an eight-month high of 91.56 the day before.",
+        "State-run oil refiners re-entered market, boosting dollar demand."
+      ],
+      "source": "BusinessLine, Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A pile of Indian rupee notes beside a foreign currency bill on a wooden desk"
+  },
+  "telegram_message_id": 1616,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Economic Times\n✅ fresh: newest source 5.6 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/forex/rupee-retreats-to-near-93usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/article71768105.ece | https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rupee near 93/USD as outflows hit, oil refiners return",
+  "telegram_media_ids": [
+    1615
+  ]
+}

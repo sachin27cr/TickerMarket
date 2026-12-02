@@ -1041,5 +1041,74 @@
       "thumbs",
       "valuation"
     ]
+  },
+  {
+    "when": "2026-12-02T17:52:15.435420+05:30",
+    "title": "Why is the Indian stock market crashing today? Five reasons behind Sensex's 1,000-point plunge",
+    "bucket": null,
+    "lead": [
+      "000",
+      "behind",
+      "crashing",
+      "five",
+      "plunge",
+      "point",
+      "reasons",
+      "sensex",
+      "why"
+    ],
+    "tokens": [
+      "000",
+      "behind",
+      "bleeds",
+      "braces",
+      "crashing",
+      "drops",
+      "falling",
+      "five",
+      "friday",
+      "hike",
+      "plunge",
+      "plunges",
+      "point",
+      "points",
+      "rate",
+      "rbi",
+      "reasons",
+      "sensex",
+      "tech",
+      "why"
+    ]
+  },
+  {
+    "when": "2026-12-02T18:17:36.951143+05:30",
+    "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+    "bucket": "rupee_forex",
+    "lead": [
+      "demand",
+      "dollar",
+      "near",
+      "oil",
+      "outflows",
+      "partial",
+      "refiners",
+      "retreats",
+      "return",
+      "rupee",
+      "usd"
+    ],
+    "tokens": [
+      "demand",
+      "dollar",
+      "near",
+      "oil",
+      "outflows",
+      "partial",
+      "refiners",
+      "retreats",
+      "return",
+      "rupee",
+      "usd"
+    ]
   }
 ]
