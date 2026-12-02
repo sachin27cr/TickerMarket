@@ -1,0 +1,157 @@
+{
+  "ath": 16,
+  "hi52": 26,
+  "lo52": 3,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Divi's Labs",
+          "pct": 2.6
+        },
+        {
+          "name": "Bosch",
+          "pct": 0.02
+        }
+      ],
+      "hi52": [
+        {
+          "name": "HAL",
+          "pct": 0.92
+        }
+      ],
+      "lo52": [],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": -0.09
+        },
+        {
+          "name": "Marico",
+          "pct": -1.88
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Mankind Pharma",
+          "pct": -0.94
+        },
+        {
+          "name": "Aurobindo Pharma",
+          "pct": -1.19
+        }
+      ],
+      "lo52": [],
+      "ath_count": 2,
+      "hi52_count": 4,
+      "lo52_count": 0
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aether Industries",
+          "pct": 4.621092258170103
+        },
+        {
+          "name": "Navin Fluorine International",
+          "pct": 2.8372136864926003
+        },
+        {
+          "name": "Rubicon Research",
+          "pct": 1.190537281264435
+        },
+        {
+          "name": "PTC Industries",
+          "pct": 1.0114503816793894
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 0.745036446377512
+        },
+        {
+          "name": "Cupid",
+          "pct": -0.0926891437840422
+        }
+      ],
+      "hi52": [
+        {
+          "name": "IGIL",
+          "pct": 4.841278267331991
+        },
+        {
+          "name": "Urban Company",
+          "pct": 1.3583086866031273
+        },
+        {
+          "name": "Jyoti CNC Automation",
+          "pct": -0.5738500926988611
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": -0.7043123687136948
+        },
+        {
+          "name": "Gland Pharma",
+          "pct": -1.816470856621429
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Ramco Cements",
+          "pct": -1.8822100789313905
+        },
+        {
+          "name": "Kaynes Technology India",
+          "pct": -0.5512679162072767
+        }
+      ],
+      "ath_count": 8,
+      "hi52_count": 13,
+      "lo52_count": 2
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Neogen Chemicals",
+          "pct": 4.825943825733687
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 0.7620549205097825
+        },
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 0.6382381820732317
+        },
+        {
+          "name": "Indo Count Industries",
+          "pct": 0.0751597143930853
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Time Technoplast",
+          "pct": 1.4680810759613536
+        },
+        {
+          "name": "Metropolis Healthcare",
+          "pct": 1.4517858615854276
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": 0.6620523623232042
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 6,
+      "lo52_count": 1
+    }
+  }
+}
