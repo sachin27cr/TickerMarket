@@ -1,0 +1,82 @@
+{
+  "id": "12022135-b5373",
+  "kind": "news",
+  "created": "2026-12-02T21:35:42.843206+05:30",
+  "images": [
+    "media/2026-12-02/news-213542-eda8_1.jpg"
+  ],
+  "caption": "Stock market news | Resilient Asset Management to sell 1.98% Paytm stake\n\nResilient Asset Management plans to offload a 1.98% stake in Paytm via a block deal. The sale proceeds will go to Antfin. Vijay Shekhar Sharma's direct holding in Paytm will remain unchanged.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Paytm #IndianStockMarket #CorporateAction #TickerMarketIndia",
+  "threads_text": "Stock market news | Resilient Asset Management to sell 1.98% Paytm stake\n\nResilient Asset Management plans to offload a 1.98% stake in Paytm via a block deal. The sale proceeds will go to Antfin. Vijay Shekhar Sharma's direct holding in Paytm will remain unchanged.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Paytm #IndianStockMarket #CorporateAction #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PAYTM ₹1,747.00 (-3.80%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html | https://www.thehindubusinessline.com/markets/stock-markets/paytm-founder-vijay-shekhar-sharmas-resilient-plans-to-sell-up-to-198-stake/article71766196.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_down",
+      "seed": "antfin block continues deal exposure offload pare paytm",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "One 97 Communications Ltd",
+          "symbol": "PAYTM",
+          "price": 1747.0,
+          "chg": -69.0,
+          "pct": -3.8,
+          "time_text": "2 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "STAKE SALE",
+      "headline": "Resilient Asset Management to sell 1.98% *Paytm* stake",
+      "points": [
+        "Resilient Asset Management plans to sell a 1.98% stake in Paytm.",
+        "The sale takes place through a block deal.",
+        "Proceeds from the stake sale will go to Antfin."
+      ],
+      "source": "NSE prices, BusinessLine, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A smartphone lying on a wooden office desk displaying a digital payment app interface with a glowing green transaction icon."
+  },
+  "telegram_message_id": 1641,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Mint\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ PAYTM ₹1,747.00 (-3.80%): NSE = Yahoo\n✅ written by gemini; sources: https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html | https://www.thehindubusinessline.com/markets/stock-markets/paytm-founder-vijay-shekhar-sharmas-resilient-plans-to-sell-up-to-198-stake/article71766196.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Resilient Asset Management to sell 1.98% Paytm stake",
+  "telegram_media_ids": [
+    1640
+  ]
+}

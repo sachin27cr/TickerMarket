@@ -1,0 +1,69 @@
+{
+  "id": "12022128-2bd1e",
+  "kind": "news",
+  "created": "2026-12-02T21:28:41.766633+05:30",
+  "images": [
+    "media/2026-12-02/news-212841-2cc5_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI clarifies dual directorship rules for AMCs\n\nOn 2 December 2026 SEBI released an informal guidance letter responding to a query from SBI Funds Management Limited. The letter clarifies that independent directors on asset management company boards may also serve as independent directors on the boards of their fund sponsors' group companies.\nThe clarification provides regulatory certainty and ensures that dual directorships meet existing independence criteria, helping maintain governance standards across AMCs and their sponsor groups.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #AssetManagement #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI clarifies dual directorship rules for AMCs\n\nOn 2 December 2026 SEBI released an informal guidance letter responding to a query from SBI Funds Management Limited. The letter clarifies that independent directors on asset management company boards may also serve as independent directors on the boards of their fund sponsors' group companies.\n\n#StockMarketIndia #SEBI #Regulation #AssetManagement #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/article71769785.ece | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMFVJV3QtSWZnN1Y0TkZwNFN2VHBqWVlxa0o0cktmT2NhUVlfeFRrQ3hwRC1Gd3BBTFZkNUlIdjduR2NqaUl0aUN6cU5vRm5SRUZacXI3TXlEWkVIWlNleDNDMG1aNFRJZmJ6eGxiaVRVdWxwUnJMekxuS21weVZ5NUxsekR6LW1kRXM3QWNVSnZaXy1iWlhKczFScUgzR1RpZldDSG1WWGc5SEJXdXpDUnFReHlBQXYzSXBOQ0ZJSkJNRGFqSlE3MkRGdEpYcGNpb2pLanBWTW52MkFxRzF4VllB0gHoAUFVX3lxTE1MM3JoN29uWUp4VjBJNENCUml1TWxSUDRpaFBlLVlDcXBJNHhPMUxhcUExSGZRVG9FRS0tc1B3cHlyQVM0ODYzMGJqYlk4blBmQ3dfSTdxdXI4bXFDRko0MzEtMXdadjFUeGpFWHR1MC1EX1hLMGVQcW1DcGdLeHU3V1pnTjhXTUd2MTZqUHhSNnZMc2p2U3lYQkdGTV9iYkEyaXd2U0J6MnAyRWxDWVBQQy05cDBvbENyWWVld1k1RTYzcDh0OHY5QWNaNjVIQ3J4Smd2NFYzdVhtcHRrMkEwZlZ1X2ZYUGw?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_up",
+      "seed": "amc boards clarifies company directorships dual group norms",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION UPDATE",
+      "headline": "SEBI *clarifies* *dual* directorship rules for AMCs",
+      "points": [
+        "SEBI issued an informal guidance letter clarifying dual directorship norms.",
+        "Independent directors of AMCs may also sit on sponsor group company boards.",
+        "The dual role must comply with existing regulatory provisions and independence criteria."
+      ],
+      "source": "BusinessLine, Economic Times"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A sleek boardroom table with legal documents, a gavel and a coffee cup, illuminated by soft office lighting."
+  },
+  "telegram_message_id": 1639,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Economic Times\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/article71769785.ece | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMFVJV3QtSWZnN1Y0TkZwNFN2VHBqWVlxa0o0cktmT2NhUVlfeFRrQ3hwRC1Gd3BBTFZkNUlIdjduR2NqaUl0aUN6cU5vRm5SRUZacXI3TXlEWkVIWlNleDNDMG1aNFRJZmJ6eGxiaVRVdWxwUnJMekxuS21weVZ5NUxsekR6LW1kRXM3QWNVSnZaXy1iWlhKczFScUgzR1RpZldDSG1WWGc5SEJXdXpDUnFReHlBQXYzSXBOQ0ZJSkJNRGFqSlE3MkRGdEpYcGNpb2pLanBWTW52MkFxRzF4VllB0gHoAUFVX3lxTE1MM3JoN29uWUp4VjBJNENCUml1TWxSUDRpaFBlLVlDcXBJNHhPMUxhcUExSGZRVG9FRS0tc1B3cHlyQVM0ODYzMGJqYlk4blBmQ3dfSTdxdXI4bXFDRko0MzEtMXdadjFUeGpFWHR1MC1EX1hLMGVQcW1DcGdLeHU3V1pnTjhXTUd2MTZqUHhSNnZMc2p2U3lYQkdGTV9iYkEyaXd2U0J6MnAyRWxDWVBQQy05cDBvbENyWWVld1k1RTYzcDh0OHY5QWNaNjVIQ3J4Smd2NFYzdVhtcHRrMkEwZlZ1X2ZYUGw?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI clarifies dual directorship rules for AMCs",
+  "telegram_media_ids": [
+    1638
+  ]
+}
