@@ -1,109 +1,5 @@
 [
   {
-    "when": "2026-11-30T10:23:06.006921+05:30",
-    "title": "Integris Medtech IPO: Price band fixed at ₹450-473 per share; issue opens on December 4",
-    "bucket": null,
-    "lead": [
-      "450",
-      "473",
-      "band",
-      "december",
-      "fixed",
-      "integris",
-      "ipo",
-      "issue",
-      "medtech",
-      "opens",
-      "per",
-      "price"
-    ],
-    "tokens": [
-      "112",
-      "113",
-      "450",
-      "473",
-      "aims",
-      "band",
-      "check",
-      "crore",
-      "dec",
-      "december",
-      "integris",
-      "ipo",
-      "lot",
-      "maker",
-      "medtech",
-      "open",
-      "opens",
-      "per",
-      "price",
-      "raise",
-      "set",
-      "sets",
-      "size",
-      "stent"
-    ]
-  },
-  {
-    "when": "2026-11-30T10:23:19.721542+05:30",
-    "title": "Nifty set for positive start; GDP data and RBI policy in focus",
-    "bucket": "rbi_rates",
-    "lead": [
-      "data",
-      "focus",
-      "gdp",
-      "nifty",
-      "policy",
-      "positive",
-      "rbi",
-      "set",
-      "start"
-    ],
-    "tokens": [
-      "benchmarks",
-      "data",
-      "focus",
-      "gdp",
-      "gift",
-      "higher",
-      "iip",
-      "nifty",
-      "opening",
-      "policy",
-      "positive",
-      "pre",
-      "rbi",
-      "set",
-      "signals",
-      "start"
-    ]
-  },
-  {
-    "when": "2026-11-30T10:26:11.115223+05:30",
-    "title": "Indian shares may open higher as markets head for best month in six years",
-    "bucket": null,
-    "lead": [
-      "best",
-      "head",
-      "higher",
-      "month",
-      "open",
-      "six",
-      "years"
-    ],
-    "tokens": [
-      "best",
-      "eye",
-      "head",
-      "higher",
-      "month",
-      "open",
-      "six",
-      "their",
-      "years"
-    ]
-  },
-  {
     "when": "2026-11-30T12:40:45.476363+05:30",
     "title": "India’s richest state said to file $1 billion utility IPO soon",
     "bucket": null,
@@ -995,6 +891,74 @@
       "subscription",
       "swara",
       "you"
+    ]
+  },
+  {
+    "when": "2026-12-02T12:47:41.054868+05:30",
+    "title": "Stock markets tumble in early trade; Sensex dives 725 points",
+    "bucket": null,
+    "lead": [
+      "725",
+      "dives",
+      "early",
+      "points",
+      "sensex",
+      "trade",
+      "tumble"
+    ],
+    "tokens": [
+      "700",
+      "725",
+      "896",
+      "below",
+      "dives",
+      "early",
+      "falls",
+      "nifty",
+      "points",
+      "sensex",
+      "slips",
+      "trade",
+      "tumble",
+      "tumbles"
+    ]
+  },
+  {
+    "when": "2026-12-02T13:02:52.348521+05:30",
+    "title": "Sensex Today, 2 December 2026: Investors Watch RBI Policy, Crude Oil and Global Market Cues",
+    "bucket": "crude_oil",
+    "lead": [
+      "2026",
+      "crude",
+      "cues",
+      "december",
+      "global",
+      "investors",
+      "oil",
+      "policy",
+      "rbi",
+      "sensex",
+      "watch"
+    ],
+    "tokens": [
+      "2026",
+      "crude",
+      "cues",
+      "december",
+      "flat",
+      "focus",
+      "gift",
+      "global",
+      "investors",
+      "nifty",
+      "oil",
+      "policy",
+      "pre",
+      "rbi",
+      "sensex",
+      "signals",
+      "start",
+      "watch"
     ]
   }
 ]

@@ -1,0 +1,81 @@
+{
+  "id": "12021247-b21c6",
+  "kind": "news",
+  "created": "2026-12-02T12:47:38.001953+05:30",
+  "images": [
+    "media/2026-12-02/news-124737-c42f_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex drops 725 points as Nifty slips below 25,700\n\nOn 2 December 2026 the Indian equity market opened weak. The Sensex fell 725 points and the Nifty slipped below 25,700 in early trade.\n\nThe drop was driven by global risks and saw major stocks such as Titan, TCS, Tech Mahindra, Asian Paints, InterGlobe Aviation and Hindustan Unilever fall the most.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex drops 725 points as Nifty slips below 25,700\n\nOn 2 December 2026 the Indian equity market opened weak. The Sensex fell 725 points and the Nifty slipped below 25,700 in early trade.\n\nThe drop was driven by global risks and saw major stocks such as Titan, TCS, Tech Mahindra, Asian Paints, InterGlobe Aviation and Hindustan Unilever fall the most.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Sensex #Nifty #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 6 outlets: Business Today on MSN, Deccan Chronicle, HDFC Sky, Rediff MoneyWiz, The Hindu, The New Indian Express"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "TITAN: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "warn",
+      "TCS: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "warn",
+      "TECHM: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmctcU1QU0YwOHVNNHpzNXVaZUl4V2NRdDlUY1BtUmpSR3V2ajM2aDIyeTc5SGxaYkpUWmZGY01majF3a1dhNXg1LWxGMXdJZVJ3dWRLYmhFVjY1eXhnM2h1aks2U0ZESjZJcXAyUWc5UkFUQmI1M3NXR3dpek9fMnBzZ1VjMWJRWm54OE1iMHlYdzJydmZuQTRtanQteG54Y0VGY0ptVWtaTDM5dzdBN0F5ZWtHN1J6dTlwZnM1aTZaUjBXVGfSAcYBQVVfeXFMTUJnLXFNUFNGMDh1TTR6czV1WmVJeFdjUXQ5VGNQbVJqUkd1dmozNmgyMnk3OUhsWmJKVFpmRmNNZmoxd2tXYTV4NS1sRjF3SWVSd3VkS2JoRVY2NXl4ZzNodWpLNlNGREo2SXFwMlFnOVJBVEJiNTNzV0d3aXpPXzJwc2dVYzFiUVpueDhNYjB5WHcycnZmbkE0bWp0LXhueGNFRmNKbVVrWkwzOXc3QTdBeWVrRzdSenU5cGZzNWk2WlIwV1Rn?oc=5 | https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkV3QlE4WXZ6TDR1UktpVFNoQzJZZmVSUld1cmtIcG4zYWlFa0tYbWpUQk1TQmVWU0FONjdHdmhKWUtOeFFQVmw0N1FWcldZb0prVVlRSXNLbjk2bGp3Q2p0UlpFZDNIZHFNcG0ydmE1Q0J5N2U4SXlORGFyaEo2M09JNVRxenpySWpFeFZQS2lodE1FSzN4b2I2eXhmd1dneU1JSnJJenhCMV96RHR1dE0tZUpSbml2b1FDbXBuSU5Ic1hBYnI4eVFnbkkybnhYemRvNUFnQmg5ZUVvZEMxTFlMUDFZRG9zZlViRG5YRGFURGVS?oc=5 | https://www.thehindu.com/business/markets/sensex-nifty-stock-markets-on-december-2-2026/article71767863.ece | https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVl4ajFtZ2xZekg1aHZVcXU3Y0w2ZFRwRHdpT21JNnEwTWdYRC1aTEIyNl9XTzZIdUYtWjFfVDhrdzM4UVNSLUxBNFI2TkdQOXRwS1NzYndOSE44M0g5MDhQVTZDUy1PZWMwWVZmNjdyZUU2YmVGTnJ6MVY1SUpsXzh6dERrb3g1bHQwSjRDV3RUTmxRaW9CcGlRWlBUUVpwN01ZT3BGNzFmM0FxYTcwadIBtgFBVV95cUxQVDdnNU9wZGhNVEFWbHBnQ3hBdWR4LVF6TjFYTXFkMThKRzlUNEtIb055ZjNJTXZ2azlRd29teXRWZWNRQ2tOYWpXRWoySnVTSVYzZ3Y1ZURqbHdOcGFaaU9UbG1xY2t0UEdYMjB1THpQWmFzNVBITmJpTE9PNnlKVmhIS0pIY3FHQXdmUW11UERSLW9jTnl1Y1FYcm5ScEdYTWVkRnVlNC1OdGVMdHJEM2ZNNEtVZw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_down",
+      "seed": "725 dives early points sensex trade tumble",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET SLUMP",
+      "headline": "*Sensex* drops *725 points* as Nifty slips below *25,700*",
+      "points": [
+        "Sensex dropped 725 points in early trade on 2 December 2026.",
+        "Nifty slipped below the 25,700 level.",
+        "Titan, TCS, Tech Mahindra, Asian Paints, InterGlobe Aviation and HUL lagged."
+      ],
+      "source": "Business Today on MSN, Deccan Chronicle, HDFC Sky"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling stock exchange trading floor with screens showing falling graphs and red arrows."
+  },
+  "telegram_message_id": 1571,
+  "posted": {},
+  "report_text": "✅ confirmed by 6 outlets: Business Today on MSN, Deccan Chronicle, HDFC Sky, Rediff MoneyWiz, The Hindu, The New Indian Express\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ TITAN: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n⚠️ TCS: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n⚠️ TECHM: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmctcU1QU0YwOHVNNHpzNXVaZUl4V2NRdDlUY1BtUmpSR3V2ajM2aDIyeTc5SGxaYkpUWmZGY01majF3a1dhNXg1LWxGMXdJZVJ3dWRLYmhFVjY1eXhnM2h1aks2U0ZESjZJcXAyUWc5UkFUQmI1M3NXR3dpek9fMnBzZ1VjMWJRWm54OE1iMHlYdzJydmZuQTRtanQteG54Y0VGY0ptVWtaTDM5dzdBN0F5ZWtHN1J6dTlwZnM1aTZaUjBXVGfSAcYBQVVfeXFMTUJnLXFNUFNGMDh1TTR6czV1WmVJeFdjUXQ5VGNQbVJqUkd1dmozNmgyMnk3OUhsWmJKVFpmRmNNZmoxd2tXYTV4NS1sRjF3SWVSd3VkS2JoRVY2NXl4ZzNodWpLNlNGREo2SXFwMlFnOVJBVEJiNTNzV0d3aXpPXzJwc2dVYzFiUVpueDhNYjB5WHcycnZmbkE0bWp0LXhueGNFRmNKbVVrWkwzOXc3QTdBeWVrRzdSenU5cGZzNWk2WlIwV1Rn?oc=5 | https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMkV3QlE4WXZ6TDR1UktpVFNoQzJZZmVSUld1cmtIcG4zYWlFa0tYbWpUQk1TQmVWU0FONjdHdmhKWUtOeFFQVmw0N1FWcldZb0prVVlRSXNLbjk2bGp3Q2p0UlpFZDNIZHFNcG0ydmE1Q0J5N2U4SXlORGFyaEo2M09JNVRxenpySWpFeFZQS2lodE1FSzN4b2I2eXhmd1dneU1JSnJJenhCMV96RHR1dE0tZUpSbml2b1FDbXBuSU5Ic1hBYnI4eVFnbkkybnhYemRvNUFnQmg5ZUVvZEMxTFlMUDFZRG9zZlViRG5YRGFURGVS?oc=5 | https://www.thehindu.com/business/markets/sensex-nifty-stock-markets-on-december-2-2026/article71767863.ece | https://news.google.com/rss/articles/CBMisAFBVV95cUxOWVl4ajFtZ2xZekg1aHZVcXU3Y0w2ZFRwRHdpT21JNnEwTWdYRC1aTEIyNl9XTzZIdUYtWjFfVDhrdzM4UVNSLUxBNFI2TkdQOXRwS1NzYndOSE44M0g5MDhQVTZDUy1PZWMwWVZmNjdyZUU2YmVGTnJ6MVY1SUpsXzh6dERrb3g1bHQwSjRDV3RUTmxRaW9CcGlRWlBUUVpwN01ZT3BGNzFmM0FxYTcwadIBtgFBVV95cUxQVDdnNU9wZGhNVEFWbHBnQ3hBdWR4LVF6TjFYTXFkMThKRzlUNEtIb055ZjNJTXZ2azlRd29teXRWZWNRQ2tOYWpXRWoySnVTSVYzZ3Y1ZURqbHdOcGFaaU9UbG1xY2t0UEdYMjB1THpQWmFzNVBITmJpTE9PNnlKVmhIS0pIY3FHQXdmUW11UERSLW9jTnl1Y1FYcm5ScEdYTWVkRnVlNC1OdGVMdHJEM2ZNNEtVZw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex drops 725 points as Nifty slips below 25,700",
+  "telegram_media_ids": [
+    1570
+  ]
+}

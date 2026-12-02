@@ -1,0 +1,69 @@
+{
+  "id": "12021302-6ef41",
+  "kind": "news",
+  "created": "2026-12-02T13:02:49.406392+05:30",
+  "images": [
+    "media/2026-12-02/news-130249-6cde_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex eyes RBI Policy as Crude Oil steadies\n\nOn 2 December 2026 investors focused on RBI policy, crude oil prices and global market cues as the Sensex prepared for the trading session.\n\nThese factors affect interest rates, input costs and foreign flows, influencing the direction of India's equity market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #RBI #CrudeOil #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex eyes RBI Policy as Crude Oil steadies\n\nOn 2 December 2026 investors focused on RBI policy, crude oil prices and global market cues as the Sensex prepared for the trading session.\n\nThese factors affect interest rates, input costs and foreign flows, influencing the direction of India's equity market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #RBI #CrudeOil #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Kotak Neo, theopenpress.in"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQ0N2Ym9vNEhuT00yMWp2UlR4ejNRTnp6WGRjOGZyVC1KR3plRUZubm9naVhURjZQRHVCM0thUUY3alhoN3kxN0wxdTlzRmNzaTJMZFZUMTRVNy02RFNwa0V0T1Z4eW5rd01HRw?oc=5 | https://news.google.com/rss/articles/CBMimgFBVV95cUxOejN1UEdUNkxTSDBaaVFRVE9zckh0VktFb0xVRWFTOC01aWdlbEc4M1pfSFR6dnBQQ0xQOGtwQUYydWdOR2I4LTNEQmNEd3JJRHc2T3RMVXNnTXF3MW0tb0RKUTh6VElOMFJoYXo3c1B1aTdJRTJDdzRaeUJxb3FPNVVpN3VJVEl4TjVwZGJubG5GYzNGZ3I3V0Vn?oc=5 | https://news.google.com/rss/articles/CBMimgFBVV95cUxOejN1UEdUNkxTSDBaaVFRVE9zckh0VktFb0xVRWFTOC01aWdlbEc4M1pfSFR6dnBQQ0xQOGtwQUYydWdOR2I4LTNEQmNEd3JJRHc2T3RMVXNnTXF3MW0tb0RKUTh6VElOMFJoYXo3c1B1aTdJRTJDdzRaeUJxb3FPNVVpN3VJVEl4TjVwZGJubG5GYzNGZ3I3V0Vn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 2 Dec 2026",
+      "theme": "market_up",
+      "seed": "2026 crude cues december global investors oil policy",
+      "tone": null,
+      "quotes": [],
+      "label": "RBI POLICY",
+      "headline": "Sensex eyes *RBI Policy* as *Crude Oil* steadies",
+      "points": [
+        "RBI policy decisions are under market focus.",
+        "Crude oil price movements are influencing sentiment.",
+        "Global market cues are shaping Sensex outlook."
+      ],
+      "source": "Kotak Neo, theopenpress.in"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with screens showing market indices and oil price charts"
+  },
+  "telegram_message_id": 1573,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Kotak Neo, theopenpress.in\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQ0N2Ym9vNEhuT00yMWp2UlR4ejNRTnp6WGRjOGZyVC1KR3plRUZubm9naVhURjZQRHVCM0thUUY3alhoN3kxN0wxdTlzRmNzaTJMZFZUMTRVNy02RFNwa0V0T1Z4eW5rd01HRw?oc=5 | https://news.google.com/rss/articles/CBMimgFBVV95cUxOejN1UEdUNkxTSDBaaVFRVE9zckh0VktFb0xVRWFTOC01aWdlbEc4M1pfSFR6dnBQQ0xQOGtwQUYydWdOR2I4LTNEQmNEd3JJRHc2T3RMVXNnTXF3MW0tb0RKUTh6VElOMFJoYXo3c1B1aTdJRTJDdzRaeUJxb3FPNVVpN3VJVEl4TjVwZGJubG5GYzNGZ3I3V0Vn?oc=5 | https://news.google.com/rss/articles/CBMimgFBVV95cUxOejN1UEdUNkxTSDBaaVFRVE9zckh0VktFb0xVRWFTOC01aWdlbEc4M1pfSFR6dnBQQ0xQOGtwQUYydWdOR2I4LTNEQmNEd3JJRHc2T3RMVXNnTXF3MW0tb0RKUTh6VElOMFJoYXo3c1B1aTdJRTJDdzRaeUJxb3FPNVVpN3VJVEl4TjVwZGJubG5GYzNGZ3I3V0Vn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex eyes RBI Policy as Crude Oil steadies",
+  "telegram_media_ids": [
+    1572
+  ]
+}
