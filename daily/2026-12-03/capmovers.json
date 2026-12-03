@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "MAXHEALTH",
+        "last": 1110.0,
+        "chg": 62.0,
+        "pct": 5.92,
+        "prev": 1048.0,
+        "year_high": 1167.9,
+        "year_low": 797.0,
+        "day_high": 1110.0,
+        "day_low": 1047.0,
+        "name": "Max Healthcare"
+      },
+      {
+        "symbol": "APOLLOHOSP",
+        "last": 9384.0,
+        "chg": 276.0,
+        "pct": 3.03,
+        "prev": 9108.0,
+        "year_high": 9410.0,
+        "year_low": 6696.5,
+        "day_high": 9384.0,
+        "day_low": 9097.0,
+        "name": "Apollo Hospitals"
+      },
+      {
+        "symbol": "ENRIN",
+        "last": 3418.0,
+        "chg": 98.0,
+        "pct": 2.95,
+        "prev": 3320.0,
+        "year_high": 3968.0,
+        "year_low": 2115.0,
+        "day_high": 3479.0,
+        "day_low": 3336.8,
+        "name": "Siemens Energy India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PNB",
+        "last": 145.7,
+        "chg": -4.13,
+        "pct": -2.76,
+        "prev": 149.83,
+        "year_high": 156.49,
+        "year_low": 98.5,
+        "day_high": 149.78,
+        "day_low": 145.09,
+        "name": "PNB"
+      },
+      {
+        "symbol": "VAML",
+        "last": 390.45,
+        "chg": -10.65,
+        "pct": -2.66,
+        "prev": 401.1,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 412.0,
+        "day_low": 386.3,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "GRASIM",
+        "last": 3037.8,
+        "chg": -74.2,
+        "pct": -2.38,
+        "prev": 3112.0,
+        "year_high": 3411.1,
+        "year_low": 2502.5,
+        "day_high": 3129.2,
+        "day_low": 3037.8,
+        "name": "Grasim"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "FORTIS",
+        "last": 872.75,
+        "chg": 66.75,
+        "pct": 8.28,
+        "prev": 806.0,
+        "year_high": 1010.1,
+        "year_low": 704.95,
+        "day_high": 880.5,
+        "day_low": 810.0,
+        "name": "Fortis"
+      },
+      {
+        "symbol": "APARINDS",
+        "last": 15701.0,
+        "chg": 691.0,
+        "pct": 4.6,
+        "prev": 15010.0,
+        "year_high": 19265.0,
+        "year_low": 6801.0,
+        "day_high": 15729.0,
+        "day_low": 15000.0,
+        "name": "Apar Industries"
+      },
+      {
+        "symbol": "THERMAX",
+        "last": 2800.0,
+        "chg": 118.8,
+        "pct": 4.43,
+        "prev": 2681.2,
+        "year_high": 5277.8,
+        "year_low": 2648.0,
+        "day_high": 2971.4,
+        "day_low": 2715.0,
+        "name": "Thermax"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 181.76,
+        "chg": -11.26,
+        "pct": -5.83,
+        "prev": 193.02,
+        "year_high": 421.6,
+        "year_low": 174.2,
+        "day_high": 195.38,
+        "day_low": 180.21,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "TATAINVEST",
+        "last": 614.0,
+        "chg": -22.35,
+        "pct": -3.51,
+        "prev": 636.35,
+        "year_high": 762.25,
+        "year_low": 538.85,
+        "day_high": 636.15,
+        "day_low": 611.25,
+        "name": "Tata Investment Corporation"
+      },
+      {
+        "symbol": "ESCORTS",
+        "last": 2610.0,
+        "chg": -89.5,
+        "pct": -3.32,
+        "prev": 2699.5,
+        "year_high": 3987.8,
+        "year_low": 2361.0,
+        "day_high": 2723.9,
+        "day_low": 2604.0,
+        "name": "Escorts Kubota"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "KAYNES",
+        "last": 2940.0,
+        "prev": 2706.0,
+        "chg": 234.0,
+        "pct": 8.647450110864744,
+        "day_high": 2967.0,
+        "day_low": 2725.0,
+        "year_high": 5433.5,
+        "year_low": 2672.39990234375,
+        "name": "Kaynes Technology India"
+      },
+      {
+        "symbol": "CYIENT",
+        "last": 1320.4,
+        "prev": 1225.8,
+        "chg": 94.6,
+        "pct": 7.717409038994953,
+        "day_high": 1353.199951171875,
+        "day_low": 1256.0,
+        "year_high": 1353.199951171875,
+        "year_low": 750.2999877929688,
+        "name": "Cyient"
+      },
+      {
+        "symbol": "COHANCE",
+        "last": 520.45,
+        "prev": 486.15,
+        "chg": 34.3,
+        "pct": 7.055435565154802,
+        "day_high": 534.3499755859375,
+        "day_low": 489.5,
+        "year_high": 557.7999877929688,
+        "year_low": 266.70001220703125,
+        "name": "Cohance Lifesciences"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CROMPTON",
+        "last": 193.57,
+        "prev": 211.8,
+        "chg": -18.23,
+        "pct": -8.60717658168084,
+        "day_high": 206.66000366210938,
+        "day_low": 192.80999755859375,
+        "year_high": 310.5,
+        "year_low": 191.5500030517578,
+        "name": "Crompton"
+      },
+      {
+        "symbol": "KARURVYSYA",
+        "last": 332.0,
+        "prev": 352.7,
+        "chg": -20.7,
+        "pct": -5.86901049050184,
+        "day_high": 355.0,
+        "day_low": 328.8999938964844,
+        "year_high": 397.8500061035156,
+        "year_low": 236.6300048828125,
+        "name": "Karur Vysya Bank"
+      },
+      {
+        "symbol": "CUB",
+        "last": 225.4,
+        "prev": 236.7,
+        "chg": -11.3,
+        "pct": -4.77397549640895,
+        "day_high": 238.7100067138672,
+        "day_low": 221.22999572753906,
+        "year_high": 253.99000549316406,
+        "year_low": 169.83749389648438,
+        "name": "City Union Bank"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "KITEX",
+        "last": 183.9,
+        "prev": 160.2,
+        "chg": 23.7,
+        "pct": 14.794007490636716,
+        "day_high": 192.24000549316406,
+        "day_low": 157.10000610351562,
+        "year_high": 230.89999389648438,
+        "year_low": 110.0,
+        "name": "Kitex Garments"
+      },
+      {
+        "symbol": "HAPPSTMNDS",
+        "last": 308.6,
+        "prev": 280.55,
+        "chg": 28.05,
+        "pct": 9.998217786490825,
+        "day_high": 319.70001220703125,
+        "day_low": 292.1000061035156,
+        "year_high": 519.9000244140625,
+        "year_low": 271.54998779296875,
+        "name": "Happiest Minds Technologies"
+      },
+      {
+        "symbol": "SHAKTIPUMP",
+        "last": 382.75,
+        "prev": 352.0,
+        "chg": 30.75,
+        "pct": 8.735795454545455,
+        "day_high": 402.3999938964844,
+        "day_low": 373.0,
+        "year_high": 796.2000122070312,
+        "year_low": 336.8500061035156,
+        "name": "Shakti Pumps"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "DCBBANK",
+        "last": 205.05,
+        "prev": 224.34,
+        "chg": -19.29,
+        "pct": -8.598555763573144,
+        "day_high": 225.42999267578125,
+        "day_low": 202.99000549316406,
+        "year_high": 242.99000549316406,
+        "year_low": 157.9499969482422,
+        "name": "DCB Bank"
+      },
+      {
+        "symbol": "SOUTHBANK",
+        "last": 54.46,
+        "prev": 58.27,
+        "chg": -3.81,
+        "pct": -6.538527544190839,
+        "day_high": 58.630001068115234,
+        "day_low": 54.18000030517578,
+        "year_high": 62.56999969482422,
+        "year_low": 33.380001068115234,
+        "name": "South Indian Bank"
+      },
+      {
+        "symbol": "SGMART",
+        "last": 761.6,
+        "prev": 812.5,
+        "chg": -50.9,
+        "pct": -6.264615384615382,
+        "day_high": 817.8499755859375,
+        "day_low": 755.0,
+        "year_high": 1254.4000244140625,
+        "year_low": 313.1000061035156,
+        "name": "SG Mart"
+      }
+    ]
+  }
+}
