@@ -1,0 +1,72 @@
+{
+  "id": "12032323-ad909",
+  "kind": "news",
+  "created": "2026-12-03T23:23:05.573850+05:30",
+  "images": [
+    "media/2026-12-03/news-232305-b41c_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Sons sets up team for IPO amid dispute\n\nTata Sons has set up a team for an initial public offering. This development comes while a listing dispute with Tata Trusts continues.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #T #a #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Sons sets up team for IPO amid dispute\n\nTata Sons has set up a team for an initial public offering. This development comes while a listing dispute with Tata Trusts continues.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #T #a #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: The Times of India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Tata Sons\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMigAJBVV95cUxNTEJnYmdVSHRXRk1QZGI3QVhjN04td2poUUN1QWpSSHpzaDdMVDhqT2lJVkQ4VlplajYtaGZWeEZIWWZCVzRSN1YxQXlVeE9hSGhCUnVROW56V2xWeWRyMkdVRTJoREpiM2M0MmdLX0cxS2dIREtkNGpjTmNWTmI2c3p4RzJ6YTJlanZTMU05b1B6YVlEaGZ1VVEyUTBVc1Axa1pjWTVQZTVjcS15T1ctM1VuZzltMW1lcXhXOWlZSU5BMTRNZGxMZ09LODdieGlybUt3WWVlN3JuZ09lOEdjSzJSTXVSM01JbVluTTJUNU9LSXJRWm1kdFZvY05XdVIy0gGGAkFVX3lxTE9fSkxvbzhpQ2tuWWI2MXRmR19zN0I2SV9jWjBMY1JPUFhETWc3YWJ3VmM2M3FwbU9ZTVlwQm1fUU5fUjQxUE1aM1FjQjVrWjVndTk4ZGNJQXRjT0Q2aDJVbDctdUVnOV9hZWkwYkgtdUZ2VjRpTGpVelBGZThuNUM3NkFMbldDSVM3d3R3Wm9QQ3ZHOF9MdEJua2tSWDY1Zm1DSlAyWlpsaFRGcXN6amYtMm90OUFzX2FzMDBwUmlHRmtYcjZFRlJveHZlTFVvRDFaM0dtaWVuaWp5dEFHdk9PeExYb0trWHhEcHZLa1FoTE9ZenJZeVdyVjhqZDNrdUZQUVd5VWc?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "ipo",
+      "seed": "continues dispute ipo listing report sets sons tata",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO UPDATE",
+      "headline": "*Tata Sons* sets up team for IPO amid dispute",
+      "points": [
+        "Tata Sons has set up a team for its IPO.",
+        "A listing dispute with Tata Trusts continues."
+      ],
+      "source": "The Times of India"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern corporate office building with glass windows reflecting the sky during daytime."
+  },
+  "telegram_message_id": 1737,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: The Times of India\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Tata Sons\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMigAJBVV95cUxNTEJnYmdVSHRXRk1QZGI3QVhjN04td2poUUN1QWpSSHpzaDdMVDhqT2lJVkQ4VlplajYtaGZWeEZIWWZCVzRSN1YxQXlVeE9hSGhCUnVROW56V2xWeWRyMkdVRTJoREpiM2M0MmdLX0cxS2dIREtkNGpjTmNWTmI2c3p4RzJ6YTJlanZTMU05b1B6YVlEaGZ1VVEyUTBVc1Axa1pjWTVQZTVjcS15T1ctM1VuZzltMW1lcXhXOWlZSU5BMTRNZGxMZ09LODdieGlybUt3WWVlN3JuZ09lOEdjSzJSTXVSM01JbVluTTJUNU9LSXJRWm1kdFZvY05XdVIy0gGGAkFVX3lxTE9fSkxvbzhpQ2tuWWI2MXRmR19zN0I2SV9jWjBMY1JPUFhETWc3YWJ3VmM2M3FwbU9ZTVlwQm1fUU5fUjQxUE1aM1FjQjVrWjVndTk4ZGNJQXRjT0Q2aDJVbDctdUVnOV9hZWkwYkgtdUZ2VjRpTGpVelBGZThuNUM3NkFMbldDSVM3d3R3Wm9QQ3ZHOF9MdEJua2tSWDY1Zm1DSlAyWlpsaFRGcXN6amYtMm90OUFzX2FzMDBwUmlHRmtYcjZFRlJveHZlTFVvRDFaM0dtaWVuaWp5dEFHdk9PeExYb0trWHhEcHZLa1FoTE9ZenJZeVdyVjhqZDNrdUZQUVd5VWc?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Sons sets up team for IPO amid dispute",
+  "telegram_media_ids": [
+    1736
+  ]
+}

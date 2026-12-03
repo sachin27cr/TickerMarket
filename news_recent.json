@@ -1,101 +1,5 @@
 [
   {
-    "when": "2026-12-01T21:13:38.673853+05:30",
-    "title": "Tata Steel scraps ₹28,000-crore APL Apollo asset sale; cuts acquisition outlay to ₹26,400 crore",
-    "bucket": null,
-    "lead": [
-      "000",
-      "400",
-      "acquisition",
-      "apl",
-      "apollo",
-      "asset",
-      "crore",
-      "cuts",
-      "outlay",
-      "sale",
-      "scraps",
-      "steel",
-      "tata"
-    ],
-    "tokens": [
-      "000",
-      "400",
-      "acquisition",
-      "apl",
-      "apollo",
-      "asset",
-      "crore",
-      "cuts",
-      "deal",
-      "down",
-      "feedback",
-      "outlay",
-      "purchase",
-      "pushback",
-      "sale",
-      "scales",
-      "scraps",
-      "stakeholder",
-      "steel",
-      "tata"
-    ]
-  },
-  {
-    "when": "2026-12-01T21:13:45.026297+05:30",
-    "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
-    "bucket": null,
-    "lead": [
-      "2027",
-      "april",
-      "cybersecurity",
-      "extends",
-      "framework",
-      "governance",
-      "mii",
-      "sebi",
-      "subsidiaries",
-      "technology"
-    ],
-    "tokens": [
-      "2027",
-      "april",
-      "cybersecurity",
-      "extends",
-      "framework",
-      "governance",
-      "infrastructure",
-      "institutions",
-      "mii",
-      "sebi",
-      "subsidiaries",
-      "technology"
-    ]
-  },
-  {
-    "when": "2026-12-01T21:14:00.250286+05:30",
-    "title": "SEBI eyes three-day listing timeline for REITs, InvITs",
-    "bucket": null,
-    "lead": [
-      "eyes",
-      "invits",
-      "listing",
-      "reits",
-      "sebi",
-      "three",
-      "timeline"
-    ],
-    "tokens": [
-      "eyes",
-      "invits",
-      "listing",
-      "reits",
-      "sebi",
-      "three",
-      "timeline"
-    ]
-  },
-  {
     "when": "2026-12-02T04:31:23.022956+05:30",
     "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
     "bucket": null,
@@ -1115,6 +1019,115 @@
       "tariffs",
       "vodafone",
       "without"
+    ]
+  },
+  {
+    "when": "2026-12-03T23:23:08.955172+05:30",
+    "title": "Tata Sons sets up team for IPO while listing dispute with Tata Trusts continues: Report",
+    "bucket": null,
+    "lead": [
+      "continues",
+      "dispute",
+      "ipo",
+      "listing",
+      "report",
+      "sets",
+      "sons",
+      "tata",
+      "team",
+      "trusts",
+      "while"
+    ],
+    "tokens": [
+      "continues",
+      "dispute",
+      "ipo",
+      "listing",
+      "report",
+      "sets",
+      "sons",
+      "tata",
+      "team",
+      "trusts",
+      "while"
+    ]
+  },
+  {
+    "when": "2026-12-03T23:29:24.911465+05:30",
+    "title": "VIP Industries approves ₹400 crore rights issue as stock languishes 70% below peak; what's next for investors?",
+    "bucket": null,
+    "lead": [
+      "400",
+      "approves",
+      "below",
+      "crore",
+      "industries",
+      "investors",
+      "issue",
+      "languishes",
+      "next",
+      "peak",
+      "rights",
+      "vip",
+      "what"
+    ],
+    "tokens": [
+      "400",
+      "approves",
+      "below",
+      "board",
+      "crore",
+      "fundraise",
+      "industries",
+      "investors",
+      "issue",
+      "languishes",
+      "next",
+      "peak",
+      "rights",
+      "through",
+      "vip",
+      "what"
+    ]
+  },
+  {
+    "when": "2026-12-03T23:35:31.851201+05:30",
+    "title": "Middle East Oil Exports Decline 2% in November, Freight Rates Remain Seven Times Pre-Conflict Levels: Jefferies",
+    "bucket": null,
+    "lead": [
+      "conflict",
+      "decline",
+      "east",
+      "exports",
+      "freight",
+      "jefferies",
+      "levels",
+      "middle",
+      "november",
+      "oil",
+      "pre",
+      "rates",
+      "remain",
+      "seven",
+      "times"
+    ],
+    "tokens": [
+      "conflict",
+      "decline",
+      "east",
+      "exports",
+      "fall",
+      "freight",
+      "jefferies",
+      "levels",
+      "middle",
+      "november",
+      "oil",
+      "pre",
+      "rates",
+      "remain",
+      "seven",
+      "times"
     ]
   }
 ]
