@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-03/reel_morning-053907-3bcc.mp4"
   },
   "telegram_message_id": 1650,
-  "posted": {},
+  "posted": {
+    "instagram": "18485493703117275",
+    "facebook": "1189580423724990"
+  },
   "video": "media/2026-12-03/reel_morning-053907-3bcc.mp4",
   "script": [
     "1. Stock market today. Crude slid 2.05 percent. FIIs bought 1,288 crore rupees. Your 60-second brief before the bell.",
@@ -74,5 +77,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     1649
-  ]
+  ],
+  "posted_at": "2026-12-03T05:51:46.540811+05:30"
 }
