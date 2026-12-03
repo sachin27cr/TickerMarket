@@ -1,0 +1,81 @@
+{
+  "id": "12031302-15707",
+  "kind": "news",
+  "created": "2026-12-03T13:02:53.401114+05:30",
+  "images": [
+    "media/2026-12-03/news-130253-3ead_1.jpg"
+  ],
+  "caption": "Stock market news | Happiest Minds shares jump 13% after CCI approval\n\nOn 3 December 2026 the Competition Commission of India approved ITC Infotech's purchase of a 22.1% stake in Happiest Minds. Following the nod, the stock rose up to 13% in trading.\n\nThe deal will merge the two IT services firms, with the combined business projected to generate ₹7,033 crore revenue in FY26, and Happiest Minds will cease to exist as a separate entity after the merger.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #HappiestMinds #ITCInfotech #CCIApproval #TickerMarketIndia",
+  "threads_text": "Stock market news | Happiest Minds shares jump 13% after CCI approval\n\nOn 3 December 2026 the Competition Commission of India approved ITC Infotech's purchase of a 22.1% stake in Happiest Minds. Following the nod, the stock rose up to 13% in trading.\n\n#StockMarketIndia #HappiestMinds #ITCInfotech #CCIApproval #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Happiest Minds\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"ITC Infotech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html | https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html | https://www.cnbctv18.com/market/itc-infotech-gets-cci-approval-to-acquire-happiest-minds-technologies-20046658.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "tech",
+      "seed": "ahead cci deal happiest infotech itc jumps lies",
+      "tone": "up",
+      "quotes": [],
+      "label": "MERGER APPROVAL",
+      "headline": "Happiest Minds shares *jump* *13%* after *CCI* approval",
+      "points": [
+        "CCI approved ITC Infotech's acquisition of a 22.1% stake in Happiest Minds.",
+        "Happiest Minds shares rose between 7% and 13% after the approval.",
+        "The merger will cause Happiest Minds to cease as a separate entity."
+      ],
+      "source": "Business Standard, CNBC-TV18, Mint"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A sleek office interior with rows of servers, glowing monitors and a conference table, symbolising an IT services merger."
+  },
+  "telegram_message_id": 1687,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, CNBC-TV18, Mint\n✅ fresh: newest source 1.7 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Happiest Minds\" - no price box for it\n⚠️ no NSE listing matched \"ITC Infotech\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/happiest-minds-share-price-jumps-7-on-cci-nod-for-itc-infotech-deal-stock-up-11-in-a-week-what-lies-ahead-11796274768096.html | https://www.business-standard.com/markets/news/happiest-minds-shares-jump-13-as-cci-clears-itc-infotech-merger-deal-126120300227_1.html | https://www.cnbctv18.com/market/itc-infotech-gets-cci-approval-to-acquire-happiest-minds-technologies-20046658.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Happiest Minds shares jump 13% after CCI approval",
+  "telegram_media_ids": [
+    1686
+  ]
+}

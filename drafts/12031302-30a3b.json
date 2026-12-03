@@ -1,0 +1,73 @@
+{
+  "id": "12031302-30a3b",
+  "kind": "news",
+  "created": "2026-12-03T13:02:46.129824+05:30",
+  "images": [
+    "media/2026-12-03/news-130246-8afe_1.jpg"
+  ],
+  "caption": "Stock market news | Foodlink F&B Holdings debut at ₹192 with 0.5% premium\n\nOn 3 December 2026 Foodlink F&B Holdings listed on NSE at ₹192 and on BSE at ₹192.15, marking a modest premium over the IPO price. The debut was flat, with shares rising less than 1%.\nThe modest premium signals a tepid market response, highlighting cautious investor sentiment toward new listings in the luxury food services sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FoodlinkIPO #IndianStocks #IPOWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | Foodlink F&B Holdings debut at ₹192 with 0.5% premium\n\nOn 3 December 2026 Foodlink F&B Holdings listed on NSE at ₹192 and on BSE at ₹192.15, marking a modest premium over the IPO price. The debut was flat, with shares rising less than 1%.\nThe modest premium signals a tepid market response, highlighting cautious investor sentiment toward new listings in the luxury food services sector.\n\n#StockMarketIndia #FoodlinkIPO #IndianStocks #IPOWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, CNBC-TV18, Outlook Money"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Foodlink F&B Holdings\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWl1ZWg2Qi1jRWdzNkJodHJlb2UwWndFMUFRbGcxZ2dpdWRCN29SV2VGa2FUbVZXYUt4Z1lhUWtJSk11dWlkWUpIbUYxaG4tUjFzUmEtSVNValBReXJWSnluSzhGY2t1ZW9heDVlT0xoblluTUJOdkx6TnF6Y3IxbjFkaVotaDIzd2xPa0tR0gGbAUFVX3lxTE94Y3VCZ0h0bm1kRjdWeHRIdzQzYU8wTVkweTcwNEtQNzdYc1Q5LUFGQ2tJZTJWekJiSmhCTHFUSUVlVklRYXIwS19JWmdtM0loVXdHTE0wRmRCS05IaUhOVXRBYm52YUR1ckUyWWJMMkJCVHpvbTMxN2d0NG9XVHlZTFFCRTVSTlhfa1F0QmtvT2VpS2Nmem90cGRr?oc=5 | https://www.business-standard.com/markets/news/foodlink-f-b-holdings-share-price-makes-tepid-debut-up-less-than-1-from-ipo-price-126120300219_1.html | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXRQWEx2M1pnSWRDVWx0ZW10UEZpQngtOG41M2NzZVdkLUM4RGNSSlRLZHA1ZGZNLXJWZS1rSGJteXBSU3Z0NldHeDF4Mk9UcGg5UlFnak8wcFQzTHpPVENJdUJuTzlfRmViR2RqSXppeFdjSEJPNHVFMTU4TnpIVFdqcEN5MTZhWGFVbjhBRHNNVFhlYmczM1oySGFKZVZSZ0VEWklsQ2xpd3NjeVM5amZMdi0wZjFYRUFvajRiaW85dm54X2ZaNjBCeFlyVVdLWExnS3pIV1pfdGtsUzgyUHF30gHnAUFVX3lxTE1HTUtGX0gxT09hSm5JMTB4T2FXdE5PV2VVQU9ucDRFRW9sNElUNTVuNnUydUdFSWhkaFlZNWtRYzBEV1NlUi14UGEtVXZWX0ZKYjZldjhMb1F6QlhPN1BxanNMNGtoVjIzSzJmTzFKSTJTazU0S1k0UkxpN2FJWER6MEhxMnVJOENoRWxjTjVKU1hPamNHQkpzTFROQkFiRVdiMkxyWTVyM3pZQ0xkX3h4bGFaRHV2a0x0T1NTQ2lDRFJQZndnYS03TkFwX3pzR0Q5OTRuTk9DUDh4YlpBal91LXJLWXV0MA?oc=5 | https://www.cnbctv18.com/market/foodlink-fb-holdings-ipo-listing-today-share-price-makes-flat-dalal-street-debut-nse-bse-20047088.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "ipo",
+      "seed": "dalal debut f&b flat foodlink holdings make street",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO DEBUT",
+      "headline": "Foodlink F&B Holdings *debut* at *₹192* with *0.5%* premium",
+      "points": [
+        "Shares listed on NSE at ₹192, a 0.5% premium to IPO price.",
+        "BSE price opened at ₹192.15, up 0.6% from IPO price.",
+        "Company operates banquet facilities, casual dining, and catering in India and Dubai."
+      ],
+      "source": "Business Standard, CNBC-TV18, Outlook Money"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern banquet hall with elegant tables set for a corporate event, showcasing fine dining setup."
+  },
+  "telegram_message_id": 1685,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, CNBC-TV18, Outlook Money\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Foodlink F&B Holdings\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWl1ZWg2Qi1jRWdzNkJodHJlb2UwWndFMUFRbGcxZ2dpdWRCN29SV2VGa2FUbVZXYUt4Z1lhUWtJSk11dWlkWUpIbUYxaG4tUjFzUmEtSVNValBReXJWSnluSzhGY2t1ZW9heDVlT0xoblluTUJOdkx6TnF6Y3IxbjFkaVotaDIzd2xPa0tR0gGbAUFVX3lxTE94Y3VCZ0h0bm1kRjdWeHRIdzQzYU8wTVkweTcwNEtQNzdYc1Q5LUFGQ2tJZTJWekJiSmhCTHFUSUVlVklRYXIwS19JWmdtM0loVXdHTE0wRmRCS05IaUhOVXRBYm52YUR1ckUyWWJMMkJCVHpvbTMxN2d0NG9XVHlZTFFCRTVSTlhfa1F0QmtvT2VpS2Nmem90cGRr?oc=5 | https://www.business-standard.com/markets/news/foodlink-f-b-holdings-share-price-makes-tepid-debut-up-less-than-1-from-ipo-price-126120300219_1.html | https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXRQWEx2M1pnSWRDVWx0ZW10UEZpQngtOG41M2NzZVdkLUM4RGNSSlRLZHA1ZGZNLXJWZS1rSGJteXBSU3Z0NldHeDF4Mk9UcGg5UlFnak8wcFQzTHpPVENJdUJuTzlfRmViR2RqSXppeFdjSEJPNHVFMTU4TnpIVFdqcEN5MTZhWGFVbjhBRHNNVFhlYmczM1oySGFKZVZSZ0VEWklsQ2xpd3NjeVM5amZMdi0wZjFYRUFvajRiaW85dm54X2ZaNjBCeFlyVVdLWExnS3pIV1pfdGtsUzgyUHF30gHnAUFVX3lxTE1HTUtGX0gxT09hSm5JMTB4T2FXdE5PV2VVQU9ucDRFRW9sNElUNTVuNnUydUdFSWhkaFlZNWtRYzBEV1NlUi14UGEtVXZWX0ZKYjZldjhMb1F6QlhPN1BxanNMNGtoVjIzSzJmTzFKSTJTazU0S1k0UkxpN2FJWER6MEhxMnVJOENoRWxjTjVKU1hPamNHQkpzTFROQkFiRVdiMkxyWTVyM3pZQ0xkX3h4bGFaRHV2a0x0T1NTQ2lDRFJQZndnYS03TkFwX3pzR0Q5OTRuTk9DUDh4YlpBal91LXJLWXV0MA?oc=5 | https://www.cnbctv18.com/market/foodlink-fb-holdings-ipo-listing-today-share-price-makes-flat-dalal-street-debut-nse-bse-20047088.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Foodlink F&B Holdings debut at ₹192 with 0.5% premium",
+  "telegram_media_ids": [
+    1684
+  ]
+}
