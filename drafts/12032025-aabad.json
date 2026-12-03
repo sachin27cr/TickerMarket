@@ -1,0 +1,135 @@
+{
+  "id": "12032025-aabad",
+  "kind": "reel_evening",
+  "created": "2026-12-03T20:25:09.555382+05:30",
+  "images": [
+    "media/2026-12-03/reel_evening-202509-e99a_cover.jpg"
+  ],
+  "caption": "Stock market today | Closing Bell: Nifty falls 22 points; Sensex at 83,367\n\nOn 3 December 2026, the Nifty 50 closed at 25,648.50 (-0.08%) and the Sensex at 83,367.37 (-0.31%).\n\nBest sector: Nifty Pharma (+0.94%). Weakest: Nifty PSU Bank (-1.76%).\n\nTop Nifty 50 gainer: Max Healthcare (+5.92%). Top loser: Grasim (-2.38%).\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Sensex #MarketClose #TickerMarketIndia",
+  "threads_text": "Stock market today | Closing Bell: Nifty falls 22 points; Sensex at 83,367\n\nOn 3 December 2026, the Nifty 50 closed at 25,648.50 (-0.08%) and the Sensex at 83,367.37 (-0.31%).\n\nBest sector: Nifty Pharma (+0.94%). Weakest: Nifty PSU Bank (-1.76%).\n\nTop Nifty 50 gainer: Max Healthcare (+5.92%). Top loser: Grasim (-2.38%).\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only.\n\n#StockMarketIndia #Nifty50 #Sensex #MarketClose #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "NIFTY 50 25,648.50: Yahoo only, single source - check before approving"
+    ],
+    [
+      "ok",
+      "SENSEX 83,367.37: BSE = Yahoo (gap 0.000%)"
+    ],
+    [
+      "warn",
+      "NIFTY BANK 63,275.70: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "NIFTY MIDCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "NIFTY SMALLCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "INDIA VIX: no source available - left out"
+    ],
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "IT 32,296.95: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "BANK 63,275.70: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "AUTO 28,128.90: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "PHARMA 29,890.80: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "FMCG 48,801.15: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "METAL 11,823.80: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "REALTY 953.85: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "ENERGY 37,256.95: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "PSU BANK 9,413.80: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "MEDIA: no source available - left out"
+    ],
+    [
+      "warn",
+      "FIN SERVICE: no source available - left out"
+    ],
+    [
+      "warn",
+      "OIL & GAS: no source available - left out"
+    ],
+    [
+      "warn",
+      "Nifty 50 movers: prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "FII/DII data not published by 8 PM - scene left out"
+    ],
+    [
+      "ok",
+      "voice-over: en-US-BrianMultilingualNeural"
+    ],
+    [
+      "ok",
+      "reel: 5 scenes, 36 s, 2.8 MB"
+    ],
+    [
+      "ok",
+      "caption: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-03/reel_evening-202509-e99a.mp4"
+  },
+  "telegram_message_id": 1726,
+  "posted": {},
+  "video": "media/2026-12-03/reel_evening-202509-e99a.mp4",
+  "script": [
+    "1. Stock market today. The Nifty lost 22 points today, and Nifty PSU Bank dragged the most. Here is how the day played out.",
+    "2. The Nifty settled at 25,648.",
+    "3. Nifty Pharma led, up 0.94 percent. Nifty PSU Bank was the biggest drag.",
+    "4. Max Healthcare topped the Nifty, up 5.92 percent. Grasim was the biggest loser.",
+    "5. For the full details, visit our page, and follow Ticker Market India for the closing bell every evening."
+  ],
+  "report_text": "⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ NIFTY 50 25,648.50: Yahoo only, single source - check before approving\n✅ SENSEX 83,367.37: BSE = Yahoo (gap 0.000%)\n⚠️ NIFTY BANK 63,275.70: Yahoo only, single source - check before approving\n⚠️ NIFTY MIDCAP 100: no source available - left out\n⚠️ NIFTY SMALLCAP 100: no source available - left out\n⚠️ INDIA VIX: no source available - left out\n⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ IT 32,296.95: Yahoo only, single source - check before approving\n⚠️ BANK 63,275.70: Yahoo only, single source - check before approving\n⚠️ AUTO 28,128.90: Yahoo only, single source - check before approving\n⚠️ PHARMA 29,890.80: Yahoo only, single source - check before approving\n⚠️ FMCG 48,801.15: Yahoo only, single source - check before approving\n⚠️ METAL 11,823.80: Yahoo only, single source - check before approving\n⚠️ REALTY 953.85: Yahoo only, single source - check before approving\n⚠️ ENERGY 37,256.95: Yahoo only, single source - check before approving\n⚠️ PSU BANK 9,413.80: Yahoo only, single source - check before approving\n⚠️ MEDIA: no source available - left out\n⚠️ FIN SERVICE: no source available - left out\n⚠️ OIL & GAS: no source available - left out\n⚠️ Nifty 50 movers: prices from Yahoo (NSE stock API unavailable)\n⚠️ FII/DII data not published by 8 PM - scene left out\n✅ voice-over: en-US-BrianMultilingualNeural\n✅ reel: 5 scenes, 36 s, 2.8 MB\n✅ caption: all 12 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "telegram_media_ids": [
+    1725
+  ]
+}
