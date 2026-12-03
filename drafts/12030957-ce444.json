@@ -1,0 +1,73 @@
+{
+  "id": "12030957-ce444",
+  "kind": "news",
+  "created": "2026-12-03T09:57:40.843449+05:30",
+  "images": [
+    "media/2026-12-03/news-095740-1ecb_1.jpg"
+  ],
+  "caption": "Stock market news | Milestone Gears ₹211-222 IPO price band set\n\nMilestone Gears announced a price band of ₹211-222 per share for its ₹975 crore IPO, which opens on 8 December. The offering includes a fresh issue of ₹800 crore and an OFS of ₹175 crore.\nThe company intends to use the proceeds to repay existing debt and to expand its manufacturing capacity, signalling growth plans for its gear production business.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MilestoneGears #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Milestone Gears ₹211-222 IPO price band set\n\nMilestone Gears announced a price band of ₹211-222 per share for its ₹975 crore IPO, which opens on 8 December. The offering includes a fresh issue of ₹800 crore and an OFS of ₹175 crore.\nThe company intends to use the proceeds to repay existing debt and to expand its manufacturing capacity, signalling growth plans for its gear production business.\n\n#StockMarketIndia #MilestoneGears #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Milestone Gears\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-rs-975-crore-ipo-price-band-announced-know-listing-date-other-key-details/articleshow/136400151.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "ipo",
+      "seed": "975 announced band crore date details gears ipo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PRICE BAND",
+      "headline": "Milestone Gears *₹211-222* IPO price band set",
+      "points": [
+        "Price band fixed at ₹211-222 per share.",
+        "IPO size ₹975 crore: ₹800 crore fresh issue, ₹175 crore OFS.",
+        "Issue opens on 8 December; funds to repay debt and expand capacity."
+      ],
+      "source": "Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern gear manufacturing plant with rows of metal gears on a production line."
+  },
+  "telegram_message_id": 1678,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Economic Times\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Milestone Gears\" - no price box for it\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-rs-975-crore-ipo-price-band-announced-know-listing-date-other-key-details/articleshow/136400151.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Milestone Gears ₹211-222 IPO price band set",
+  "telegram_media_ids": [
+    1677
+  ]
+}

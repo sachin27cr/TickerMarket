@@ -1,289 +1,5 @@
 [
   {
-    "when": "2026-11-30T21:09:43.730667+05:30",
-    "title": "SP Group asks Tata Sons for ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter",
-    "bucket": null,
-    "lead": [
-      "000",
-      "allow",
-      "asks",
-      "buyback",
-      "crore",
-      "group",
-      "inside",
-      "letter",
-      "mistry",
-      "nov",
-      "sale",
-      "shapoor",
-      "sons",
-      "stake",
-      "tata"
-    ],
-    "tokens": [
-      "000",
-      "180",
-      "agenda",
-      "allow",
-      "among",
-      "asks",
-      "board",
-      "buyback",
-      "crore",
-      "group",
-      "inside",
-      "ipo",
-      "items",
-      "key",
-      "letter",
-      "meeting",
-      "mistry",
-      "nov",
-      "proposal",
-      "roadmap",
-      "sale",
-      "shapoor",
-      "sons",
-      "stake",
-      "tata"
-    ]
-  },
-  {
-    "when": "2026-11-30T21:09:50.960602+05:30",
-    "title": "Casting vote makes a comeback, Tata Sons votes for IPO plan",
-    "bucket": null,
-    "lead": [
-      "casting",
-      "comeback",
-      "ipo",
-      "makes",
-      "plan",
-      "sons",
-      "tata",
-      "vote",
-      "votes"
-    ],
-    "tokens": [
-      "approves",
-      "board",
-      "casting",
-      "chandrasekaran",
-      "comeback",
-      "ipo",
-      "makes",
-      "noel",
-      "plan",
-      "sons",
-      "tata",
-      "veto",
-      "vote",
-      "votes"
-    ]
-  },
-  {
-    "when": "2026-11-30T21:09:57.547243+05:30",
-    "title": "Gemini Edibles and Fats India gets SEBI nod to proceed with IPO plans",
-    "bucket": null,
-    "lead": [
-      "edibles",
-      "fats",
-      "gemini",
-      "gets",
-      "ipo",
-      "nod",
-      "plans",
-      "proceed",
-      "sebi"
-    ],
-    "tokens": [
-      "edibles",
-      "fats",
-      "gemini",
-      "gets",
-      "ipo",
-      "nod",
-      "plans",
-      "proceed",
-      "sebi"
-    ]
-  },
-  {
-    "when": "2026-12-01T01:44:58.079145+05:30",
-    "title": "India posts near-8% growth, putting RBI's December rate decision in focus",
-    "bucket": "rbi_rates",
-    "lead": [
-      "december",
-      "decision",
-      "focus",
-      "growth",
-      "near",
-      "posts",
-      "putting",
-      "rate",
-      "rbi"
-    ],
-    "tokens": [
-      "december",
-      "decision",
-      "focus",
-      "gdp",
-      "growth",
-      "near",
-      "posts",
-      "putting",
-      "rate",
-      "rbi",
-      "shifts",
-      "strong"
-    ]
-  },
-  {
-    "when": "2026-12-01T01:45:10.544256+05:30",
-    "title": "British American Tobacco exits ITC Hotels, offloads 6.3% stake for Rs 2,340 crore",
-    "bucket": null,
-    "lead": [
-      "340",
-      "american",
-      "british",
-      "crore",
-      "exits",
-      "hotels",
-      "itc",
-      "offloads",
-      "stake",
-      "tobacco"
-    ],
-    "tokens": [
-      "340",
-      "american",
-      "block",
-      "british",
-      "crore",
-      "deal",
-      "exits",
-      "hotels",
-      "itc",
-      "offloads",
-      "remaining",
-      "sells",
-      "stake",
-      "through",
-      "tobacco"
-    ]
-  },
-  {
-    "when": "2026-12-01T01:46:53.574173+05:30",
-    "title": "Encube Ethicals’ ₹2,830 cr IPO to open on Dec 3",
-    "bucket": null,
-    "lead": [
-      "830",
-      "dec",
-      "encube",
-      "ethicals",
-      "ipo",
-      "open"
-    ],
-    "tokens": [
-      "113",
-      "830",
-      "crores",
-      "dec",
-      "encube",
-      "ethicals",
-      "has",
-      "integris",
-      "ipo",
-      "limited",
-      "meditech",
-      "open"
-    ]
-  },
-  {
-    "when": "2026-12-01T07:28:12.320388+05:30",
-    "title": "India stocks roar back as foreign cash, earnings revive Nifty",
-    "bucket": null,
-    "lead": [
-      "back",
-      "cash",
-      "earnings",
-      "foreign",
-      "nifty",
-      "revive",
-      "roar"
-    ],
-    "tokens": [
-      "back",
-      "cash",
-      "earnings",
-      "foreign",
-      "nifty",
-      "revive",
-      "roar"
-    ]
-  },
-  {
-    "when": "2026-12-01T07:33:10.699780+05:30",
-    "title": "Oil steadies after first monthly decline since June on West Asia supply recovery",
-    "bucket": null,
-    "lead": [
-      "asia",
-      "decline",
-      "first",
-      "june",
-      "monthly",
-      "oil",
-      "recovery",
-      "since",
-      "steadies",
-      "supply",
-      "west"
-    ],
-    "tokens": [
-      "asia",
-      "decline",
-      "drop",
-      "first",
-      "june",
-      "monthly",
-      "oil",
-      "recovery",
-      "rises",
-      "since",
-      "steadies",
-      "supply",
-      "west"
-    ]
-  },
-  {
-    "when": "2026-12-01T07:52:07.586835+05:30",
-    "title": "Ownly starts charging delivery fee as Swiggy, Zomato lean on loyalty perks",
-    "bucket": null,
-    "lead": [
-      "charging",
-      "delivery",
-      "fee",
-      "lean",
-      "loyalty",
-      "ownly",
-      "perks",
-      "starts",
-      "swiggy",
-      "zomato"
-    ],
-    "tokens": [
-      "charging",
-      "delivery",
-      "fee",
-      "lean",
-      "loyalty",
-      "ownly",
-      "perks",
-      "starts",
-      "swiggy",
-      "zomato"
-    ]
-  },
-  {
     "when": "2026-12-01T10:18:26.997203+05:30",
     "title": "Stock Market Today: Gift Nifty, GDP To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 1",
     "bucket": "crude_oil",
@@ -1248,6 +964,97 @@
       "shekhar",
       "stake",
       "vijay"
+    ]
+  },
+  {
+    "when": "2026-12-03T09:57:42.978387+05:30",
+    "title": "Milestone Gears’ Rs 975 crore IPO price band announced. Know listing date, other key details",
+    "bucket": null,
+    "lead": [
+      "975",
+      "announced",
+      "band",
+      "crore",
+      "date",
+      "details",
+      "gears",
+      "ipo",
+      "key",
+      "know",
+      "listing",
+      "milestone",
+      "other",
+      "price"
+    ],
+    "tokens": [
+      "975",
+      "announced",
+      "band",
+      "crore",
+      "date",
+      "details",
+      "gears",
+      "ipo",
+      "key",
+      "know",
+      "listing",
+      "milestone",
+      "other",
+      "price"
+    ]
+  },
+  {
+    "when": "2026-12-03T09:58:42.272589+05:30",
+    "title": "Gold eases after rally as focus shifts to US payrolls report",
+    "bucket": "gold_metals",
+    "lead": [
+      "eases",
+      "focus",
+      "gold",
+      "payrolls",
+      "rally",
+      "report",
+      "shifts"
+    ],
+    "tokens": [
+      "eases",
+      "focus",
+      "gold",
+      "holds",
+      "payrolls",
+      "rally",
+      "report",
+      "shifts",
+      "steady"
+    ]
+  },
+  {
+    "when": "2026-12-03T09:59:26.500574+05:30",
+    "title": "Eternal shares in focus as Deepinder Goyal opens AI platform Ether to external enterprises",
+    "bucket": null,
+    "lead": [
+      "deepinder",
+      "enterprises",
+      "eternal",
+      "ether",
+      "external",
+      "focus",
+      "goyal",
+      "opens",
+      "platform"
+    ],
+    "tokens": [
+      "businesses",
+      "deepinder",
+      "enterprise",
+      "enterprises",
+      "eternal",
+      "ether",
+      "external",
+      "focus",
+      "goyal",
+      "opens",
+      "platform"
     ]
   }
 ]

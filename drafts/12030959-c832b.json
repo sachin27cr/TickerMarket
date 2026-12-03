@@ -1,0 +1,82 @@
+{
+  "id": "12030959-c832b",
+  "kind": "news",
+  "created": "2026-12-03T09:59:24.418104+05:30",
+  "images": [
+    "media/2026-12-03/news-095924-34f1_1.jpg"
+  ],
+  "caption": "Stock market news | Eternal launches AI platform Ether for external enterprises\n\nEternal announced that its AI platform Ether is now available to external enterprises. The move follows internal use where employees created more than 5,000 applications, workflows and AI agents.\nEnterprises can build and run AI apps, workflows and agents on Ether without hiring engineers, expanding AI adoption. A finance-team app already saves Eternal $200,000 each year, showing cost benefits.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AI #EnterpriseTech #IndianStartups #TickerMarketIndia",
+  "threads_text": "Stock market news | Eternal launches AI platform Ether for external enterprises\n\nEternal announced that its AI platform Ether is now available to external enterprises. The move follows internal use where employees created more than 5,000 applications, workflows and AI agents. Enterprises can build and run AI apps, workflows and agents on Ether without hiring engineers, expanding AI adoption.\n\n#StockMarketIndia #AI #EnterpriseTech #IndianStartups #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ETERNAL ₹375.75 (+0.58%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/eternal-share-price-deepinder-goyal-opens-ai-platform-ether-to-external-enterprises-20046986.htm | https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "tech",
+      "seed": "deepinder enterprises eternal ether external focus goyal opens",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "ETERNAL LIMITED",
+          "symbol": "ETERNAL",
+          "price": 375.75,
+          "chg": 2.15,
+          "pct": 0.58,
+          "time_text": "3 Dec, 9:59 AM IST"
+        }
+      ],
+      "label": "AI PLATFORM LAUNCH",
+      "headline": "Eternal launches *AI* *platform* *Ether* for external enterprises",
+      "points": [
+        "Eternal built over 5,000 internal AI applications on Ether.",
+        "Finance team's AI app saves Eternal $200,000 annually.",
+        "Ether allows enterprises to build AI apps without needing engineers."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern office server room with glowing screens displaying AI code and data pipelines."
+  },
+  "telegram_message_id": 1682,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ ETERNAL ₹375.75 (+0.58%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/eternal-share-price-deepinder-goyal-opens-ai-platform-ether-to-external-enterprises-20046986.htm | https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Eternal launches AI platform Ether for external enterprises",
+  "telegram_media_ids": [
+    1681
+  ]
+}
