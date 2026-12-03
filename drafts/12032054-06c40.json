@@ -1,0 +1,81 @@
+{
+  "id": "12032054-06c40",
+  "kind": "news",
+  "created": "2026-12-03T20:54:22.813068+05:30",
+  "images": [
+    "media/2026-12-03/news-205422-fa16_1.jpg"
+  ],
+  "caption": "Stock market news | Jio, Airtel & Vodafone Idea boost earnings with premium bundles\n\nJio, Airtel and Vodafone Idea are shifting legacy subscribers onto high-speed networks and rolling out premium postpaid bundles, avoiding broad tariff increases.\nAnalysts expect the move to lift telecom earnings significantly as capital expenditures moderate, strengthening the sector's profit outlook.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Telecom #IndiaStocks #Jio #TickerMarketIndia",
+  "threads_text": "Stock market news | Jio, Airtel & Vodafone Idea boost earnings with premium bundles\n\nJio, Airtel and Vodafone Idea are shifting legacy subscribers onto high-speed networks and rolling out premium postpaid bundles, avoiding broad tariff increases.\nAnalysts expect the move to lift telecom earnings significantly as capital expenditures moderate, strengthening the sector's profit outlook.\n\n#StockMarketIndia #Telecom #IndiaStocks #Jio #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Jio\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Airtel\" - no price box for it"
+    ],
+    [
+      "warn",
+      "IDEA: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/technology/telecom/how-jio-airtel-and-vodafone-idea-can-make-more-money-without-hiking-tariffs-20047405.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "market_up",
+      "seed": "airtel hiking how idea jio make money more",
+      "tone": "up",
+      "quotes": [],
+      "label": "EARNINGS BOOST",
+      "headline": "Jio, Airtel & Vodafone Idea *boost* *earnings* with *premium* bundles",
+      "points": [
+        "Operators are moving legacy users to high-speed networks.",
+        "They are expanding premium postpaid bundles.",
+        "The shift should lift earnings as capex moderates."
+      ],
+      "source": "CNBC-TV18"
+    },
+    "news_sector": "telecom",
+    "photo_prompt": "A modern telecom tower with fiber cables against a clear sky."
+  },
+  "telegram_message_id": 1732,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 3.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Jio\" - no price box for it\n⚠️ no NSE listing matched \"Airtel\" - no price box for it\n⚠️ IDEA: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by groq; sources: https://www.cnbctv18.com/technology/telecom/how-jio-airtel-and-vodafone-idea-can-make-more-money-without-hiking-tariffs-20047405.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Jio, Airtel & Vodafone Idea boost earnings with premium bundles",
+  "telegram_media_ids": [
+    1731
+  ]
+}

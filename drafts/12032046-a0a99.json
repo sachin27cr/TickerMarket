@@ -1,0 +1,73 @@
+{
+  "id": "12032046-a0a99",
+  "kind": "news",
+  "created": "2026-12-03T20:46:36.131912+05:30",
+  "images": [
+    "media/2026-12-03/news-204636-b988_1.jpg"
+  ],
+  "caption": "Stock market news | BEML Bags ₹767.54 Crore Defence Order For Indigenous Mine Burier\n\nBEML has secured a ₹767.54 crore order from the Ministry of Defence to manufacture the Self-Propelled Mine Burier in India. Designed by DRDO, BEML will act as the designated production agency for this specialised defence equipment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BEML #DefenceStocks #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | BEML Bags ₹767.54 Crore Defence Order For Indigenous Mine Burier\n\nBEML has secured a ₹767.54 crore order from the Ministry of Defence to manufacture the Self-Propelled Mine Burier in India. Designed by DRDO, BEML will act as the designated production agency for this specialised defence equipment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BEML #DefenceStocks #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "BEML: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html | https://www.cnbctv18.com/market/stocks/beml-share-price-bags-rs-768-crore-defence-order-for-indigenous-mine-burier-production-20047440.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "market_up",
+      "seed": "767 bags beml burier crore indigenous lows march",
+      "tone": "up",
+      "quotes": [],
+      "label": "DEFENCE ORDER WIN",
+      "headline": "BEML Bags *₹767.54 Crore* Defence Order For Indigenous Mine Burier",
+      "points": [
+        "BEML secured a ₹767.54 crore contract from the Ministry of Defence.",
+        "The order is for manufacturing India's first indigenous Self-Propelled Mine Burier.",
+        "DRDO designed the equipment, and BEML is the designated production agency."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "Heavy defence machinery and industrial equipment operating on an open field ground during testing."
+  },
+  "telegram_message_id": 1728,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ BEML: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html | https://www.cnbctv18.com/market/stocks/beml-share-price-bags-rs-768-crore-defence-order-for-indigenous-mine-burier-production-20047440.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - BEML Bags ₹767.54 Crore Defence Order For Indigenous Mine Burier",
+  "telegram_media_ids": [
+    1727
+  ]
+}
