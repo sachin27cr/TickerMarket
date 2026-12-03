@@ -1018,5 +1018,98 @@
       "wilful",
       "willful"
     ]
+  },
+  {
+    "when": "2026-12-03T17:47:04.799160+05:30",
+    "title": "SEBI closes V-Marc India IPO manipulation case after applicants pay settlement amount",
+    "bucket": null,
+    "lead": [
+      "amount",
+      "applicants",
+      "case",
+      "closes",
+      "ipo",
+      "manipulation",
+      "marc",
+      "pay",
+      "sebi",
+      "settlement"
+    ],
+    "tokens": [
+      "against",
+      "amount",
+      "applicants",
+      "case",
+      "closes",
+      "crore",
+      "ipo",
+      "manipulation",
+      "marc",
+      "pay",
+      "proceedings",
+      "sebi",
+      "settlement",
+      "settles"
+    ]
+  },
+  {
+    "when": "2026-12-03T17:54:00.065991+05:30",
+    "title": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
+    "bucket": null,
+    "lead": [
+      "290",
+      "ipo",
+      "million",
+      "part",
+      "razorpay",
+      "seeks"
+    ],
+    "tokens": [
+      "290",
+      "draft",
+      "files",
+      "ipo",
+      "million",
+      "papers",
+      "part",
+      "razorpay",
+      "seeks",
+      "updated"
+    ]
+  },
+  {
+    "when": "2026-12-03T18:03:28.257106+05:30",
+    "title": "A new ₹2,100 crore fund is wooing PEs looking for an exit",
+    "bucket": null,
+    "lead": [
+      "100",
+      "crore",
+      "exit",
+      "fund",
+      "looking",
+      "pes",
+      "wooing"
+    ],
+    "tokens": [
+      "100",
+      "alt",
+      "asset",
+      "closes",
+      "crore",
+      "equity",
+      "exit",
+      "fund",
+      "group",
+      "looking",
+      "maiden",
+      "managers",
+      "neo",
+      "pes",
+      "private",
+      "raises",
+      "secondaries",
+      "via",
+      "wooing"
+    ]
   }
 ]

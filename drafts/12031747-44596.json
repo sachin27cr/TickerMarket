@@ -1,0 +1,73 @@
+{
+  "id": "12031747-44596",
+  "kind": "news",
+  "created": "2026-12-03T17:47:01.990052+05:30",
+  "images": [
+    "media/2026-12-03/news-174701-9852_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI Settles V-Marc India IPO Case for ₹9.63 Crore\n\nSEBI has closed proceedings against 11 applicants in the V-Marc India IPO case. The settlement was reached after the market regulator received payments totaling ₹9.63 crore from the applicants.\n\nThe matter involved alleged fund transfers intended to manipulate the IPO subscriptions and the share price of V-Marc India. Following the receipt of the settlement amounts, SEBI concluded the case.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #IPO #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI Settles V-Marc India IPO Case for ₹9.63 Crore\n\nSEBI has closed proceedings against 11 applicants in the V-Marc India IPO case. The settlement was reached after the market regulator received payments totaling ₹9.63 crore from the applicants.\n\nThe matter involved alleged fund transfers intended to manipulate the IPO subscriptions and the share price of V-Marc India.\n\n#StockMarketIndia #SEBI #IPO #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC TV18, CNBC-TV18, Moneylife"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"V-Marc India\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamNYcHA3MURLdE9LTjFBWkQwTEdEbHdObmVmT1RKSktIT1NhYUoxWG4tQVY5enJhZ1k3OWQ4TDNEcmVOWnYzV0RDSjVfQmZiVVVVVXFUb0xXUGwzRkNIOE5SWFI4dXRCVkRuZ0U0eGZmYVo4RXJJTnlOR0NJV2RQQzRnOUdfZU42S1dsUWZYYTIxMUg2TmpJSVNOUFl2ZDkweGs2VnZRTUltNmRaS2tjLU9Lcm9SOHF6MVFFTUtJUUdNX2c?oc=5 | https://www.cnbctv18.com/market/sebi-settles-proceedings-v-marc-india-ipo-irregularities-case-20047546.htm | https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdS13Wm9EczllaU04MGtlazVta0lOSkljRUNleWdqbmNnemxCc25PRkRiTkF0ZWZDUVhUNjBYYVVMMFEyYnlhWVRYcFJaaVBtR0R6RHJWMmgxOUNudThyS0RtYTZzbktBbGlqTUJSNkN2MmRITzdlZXAxczlqZWYyUFE1R3hHNGFEOUVhMldjNnRIaUpWRUNTSXR4cUdtdGtOaWRfU1Q4UEp5QQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "ipo",
+      "seed": "amount applicants case closes ipo manipulation marc pay",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO CASE SETTLEMENT",
+      "headline": "SEBI Settles V-Marc India IPO Case for *₹9.63 Crore*",
+      "points": [
+        "SEBI settled proceedings against 11 applicants for ₹9.63 crore.",
+        "The case involved alleged fund transfers to manipulate IPO subscriptions.",
+        "Allegations also included manipulation of V-Marc India's share price."
+      ],
+      "source": "CNBC TV18, CNBC-TV18, Moneylife"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A wooden gavel resting on a sound block beside legal documents on an office desk."
+  },
+  "telegram_message_id": 1717,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC TV18, CNBC-TV18, Moneylife\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"V-Marc India\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamNYcHA3MURLdE9LTjFBWkQwTEdEbHdObmVmT1RKSktIT1NhYUoxWG4tQVY5enJhZ1k3OWQ4TDNEcmVOWnYzV0RDSjVfQmZiVVVVVXFUb0xXUGwzRkNIOE5SWFI4dXRCVkRuZ0U0eGZmYVo4RXJJTnlOR0NJV2RQQzRnOUdfZU42S1dsUWZYYTIxMUg2TmpJSVNOUFl2ZDkweGs2VnZRTUltNmRaS2tjLU9Lcm9SOHF6MVFFTUtJUUdNX2c?oc=5 | https://www.cnbctv18.com/market/sebi-settles-proceedings-v-marc-india-ipo-irregularities-case-20047546.htm | https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdS13Wm9EczllaU04MGtlazVta0lOSkljRUNleWdqbmNnemxCc25PRkRiTkF0ZWZDUVhUNjBYYVVMMFEyYnlhWVRYcFJaaVBtR0R6RHJWMmgxOUNudThyS0RtYTZzbktBbGlqTUJSNkN2MmRITzdlZXAxczlqZWYyUFE1R3hHNGFEOUVhMldjNnRIaUpWRUNTSXR4cUdtdGtOaWRfU1Q4UEp5QQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI Settles V-Marc India IPO Case for ₹9.63 Crore",
+  "telegram_media_ids": [
+    1716
+  ]
+}
