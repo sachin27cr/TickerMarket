@@ -1,61 +1,5 @@
 [
   {
-    "when": "2026-12-01T12:52:38.940770+05:30",
-    "title": "Tata Group stocks rise on reports of Tata Sons moving ahead with listing plan",
-    "bucket": null,
-    "lead": [
-      "ahead",
-      "group",
-      "listing",
-      "moving",
-      "plan",
-      "reports",
-      "rise",
-      "sons",
-      "tata"
-    ],
-    "tokens": [
-      "ahead",
-      "boosts",
-      "group",
-      "ipo",
-      "listing",
-      "moving",
-      "plan",
-      "reports",
-      "rise",
-      "sons",
-      "tata"
-    ]
-  },
-  {
-    "when": "2026-12-01T13:10:52.491981+05:30",
-    "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
-    "bucket": null,
-    "lead": [
-      "concern",
-      "counter",
-      "disruptions",
-      "edges",
-      "glut",
-      "higher",
-      "mideast",
-      "oil",
-      "supply"
-    ],
-    "tokens": [
-      "concern",
-      "counter",
-      "disruptions",
-      "edges",
-      "glut",
-      "higher",
-      "mideast",
-      "oil",
-      "supply"
-    ]
-  },
-  {
     "when": "2026-12-01T17:48:56.338150+05:30",
     "title": "Matangi Rubber IPO sees 6x subscription so far on Day 1",
     "bucket": null,
@@ -971,6 +915,108 @@
       "unregulated",
       "warns",
       "won"
+    ]
+  },
+  {
+    "when": "2026-12-03T14:29:10.363604+05:30",
+    "title": "Market Midday, 3 December 2026: Sensex and Nifty 50 Trade in Red Amid Domestic Concerns",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "concerns",
+      "december",
+      "domestic",
+      "midday",
+      "nifty",
+      "red",
+      "sensex",
+      "trade"
+    ],
+    "tokens": [
+      "2026",
+      "bottom",
+      "concerns",
+      "december",
+      "domestic",
+      "futures",
+      "higher",
+      "hovering",
+      "midday",
+      "near",
+      "nifty",
+      "opening",
+      "prediction",
+      "range",
+      "red",
+      "sensex",
+      "trade"
+    ]
+  },
+  {
+    "when": "2026-12-03T14:30:08.414868+05:30",
+    "title": "Systematix Groups India Equity Opportunities Fund, a Pre-IPO and Secondaries Fund, announces ₹265 Crore First Close",
+    "bucket": null,
+    "lead": [
+      "265",
+      "announces",
+      "close",
+      "crore",
+      "equity",
+      "first",
+      "fund",
+      "groups",
+      "ipo",
+      "opportunities",
+      "pre",
+      "secondaries",
+      "systematix"
+    ],
+    "tokens": [
+      "265",
+      "announces",
+      "close",
+      "crore",
+      "equity",
+      "first",
+      "fund",
+      "groups",
+      "hits",
+      "ipo",
+      "opportunities",
+      "pre",
+      "secondaries",
+      "systematix"
+    ]
+  },
+  {
+    "when": "2026-12-03T14:30:24.852788+05:30",
+    "title": "RBI Proposes Raising Wilful Defaulter Threshold to ₹50 Lakh to Streamline Banking Oversight",
+    "bucket": "rbi_rates",
+    "lead": [
+      "banking",
+      "defaulter",
+      "lakh",
+      "oversight",
+      "proposes",
+      "raising",
+      "rbi",
+      "streamline",
+      "threshold",
+      "wilful"
+    ],
+    "tokens": [
+      "banking",
+      "defaulter",
+      "defaulters",
+      "lakh",
+      "oversight",
+      "proposes",
+      "raising",
+      "rbi",
+      "streamline",
+      "threshold",
+      "wilful",
+      "willful"
     ]
   }
 ]

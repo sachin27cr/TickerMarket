@@ -1,0 +1,69 @@
+{
+  "id": "12031429-0d225",
+  "kind": "news",
+  "created": "2026-12-03T14:29:07.616693+05:30",
+  "images": [
+    "media/2026-12-03/news-142907-304e_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty 50 Red as Sensex Falls Midday\n\nOn 3 December 2026, the Sensex and Nifty 50 moved into red territory by midday, reflecting domestic concerns that weighed on investor sentiment.\n\nThe decline follows an earlier rise after the market opened, while Nifty futures stayed near the bottom of their range, indicating caution among traders.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Sensex #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty 50 Red as Sensex Falls Midday\n\nOn 3 December 2026, the Sensex and Nifty 50 moved into red territory by midday, reflecting domestic concerns that weighed on investor sentiment.\n\nThe decline follows an earlier rise after the market opened, while Nifty futures stayed near the bottom of their range, indicating caution among traders.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Nifty50 #Sensex #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUFkaDN0OVpqb19vaE5Ed0t1RkNCdEtPWGtsYVhoYmRvT2VkTlVHOEpnbkZtVzlrWnkzcFp2VEEzU2o5YXJ2dlEzQjlLRUwtZnlXZlI3ck13UVhOcnBqWHNONU1HRFkxQzZTakRBWHBqbWRId3N4VUtWV2pUc3RwNUxRVGpEUDBYc0RPS3B3NXRocVR4MG5lMVFDQW5HNnVPNkIwc2h4TGhPXzQ?oc=5 | https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSVdRbG51VVlNbDJLTzVBaUtMSDRkSjZpdV9WYm1BUjJiaC12aWFEUHlfT0dmUnNIaGJaNmJKNFVJazBxaURPak9PakdyZzhsTklNdXV6Z003MXBHNDBIbnpTZXE4OEJxS3NpU0NSNFRKdFpWMTA5V0tWdTJJYkFfVzVQUGY2Uk9iUVc2dVVxVHRRaDAyeXBOQjQtVjdUSVl3RXl6ckFiREdzQzZaR25XNEVWd2FJSHlLUS1yWU0yN0hSc2EwczZIelNwOE1ndVlJRHRXWXRkdUh0UTBWb0czR2sxV3M0R1BXMk1tY2pJbXdpbS0yY1k4atIB_wFBVV95cUxNMjJhZ2h0bWRMazBjZ2ktcGpNd3VfMWtzUHh6bjVGU0s2bFRwcUhBRS0zMm56S3BhYWJMX0prWmVyODBUdE81YmQ0dFZId3NmYWdOVWJFT2QxMTVRMlJOT3RYcGxyNTJDTjhTZVRjeHAxSlpIWUVHU1VBNVBqZWFrRzlGRnNDRW1INkpSYmJvRzZNZThXX3VIZjA0ZGlWNjBzUi1COW1OVjZBaF84cjMtTDF3alBPNWNUal91RmxDeWl3dGFGUUNGOGM2V040d044RFBzSUVnQjJLeURUNzk4a2ptLU52MUlVd05VbGNvXzQ2NktvVXBCRTZ3ZlBSc2M?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 3 Dec 2026",
+      "theme": "market_down",
+      "seed": "2026 concerns december domestic midday nifty red sensex",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET SLUMP",
+      "headline": "Nifty 50 *Red* as Sensex *Falls* Midday",
+      "points": [
+        "Sensex and Nifty 50 traded in red during midday session.",
+        "Nifty futures hovered near the range bottom on December 3.",
+        "Earlier, both indices opened higher after market opening."
+      ],
+      "source": "BusinessLine, Kotak Neo"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large screens displaying descending index charts and red arrows, empty desks, and muted lighting."
+  },
+  "telegram_message_id": 1692,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Kotak Neo\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUFkaDN0OVpqb19vaE5Ed0t1RkNCdEtPWGtsYVhoYmRvT2VkTlVHOEpnbkZtVzlrWnkzcFp2VEEzU2o5YXJ2dlEzQjlLRUwtZnlXZlI3ck13UVhOcnBqWHNONU1HRFkxQzZTakRBWHBqbWRId3N4VUtWV2pUc3RwNUxRVGpEUDBYc0RPS3B3NXRocVR4MG5lMVFDQW5HNnVPNkIwc2h4TGhPXzQ?oc=5 | https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSVdRbG51VVlNbDJLTzVBaUtMSDRkSjZpdV9WYm1BUjJiaC12aWFEUHlfT0dmUnNIaGJaNmJKNFVJazBxaURPak9PakdyZzhsTklNdXV6Z003MXBHNDBIbnpTZXE4OEJxS3NpU0NSNFRKdFpWMTA5V0tWdTJJYkFfVzVQUGY2Uk9iUVc2dVVxVHRRaDAyeXBOQjQtVjdUSVl3RXl6ckFiREdzQzZaR25XNEVWd2FJSHlLUS1yWU0yN0hSc2EwczZIelNwOE1ndVlJRHRXWXRkdUh0UTBWb0czR2sxV3M0R1BXMk1tY2pJbXdpbS0yY1k4atIB_wFBVV95cUxNMjJhZ2h0bWRMazBjZ2ktcGpNd3VfMWtzUHh6bjVGU0s2bFRwcUhBRS0zMm56S3BhYWJMX0prWmVyODBUdE81YmQ0dFZId3NmYWdOVWJFT2QxMTVRMlJOT3RYcGxyNTJDTjhTZVRjeHAxSlpIWUVHU1VBNVBqZWFrRzlGRnNDRW1INkpSYmJvRzZNZThXX3VIZjA0ZGlWNjBzUi1COW1OVjZBaF84cjMtTDF3alBPNWNUal91RmxDeWl3dGFGUUNGOGM2V040d044RFBzSUVnQjJLeURUNzk4a2ptLU52MUlVd05VbGNvXzQ2NktvVXBCRTZ3ZlBSc2M?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxON1UxQWFTbW9CQmNvQzNSXzE5dEtVNExWQWpxUGx5X0xTemtQbllLdU5EYllvOFhCMzkzZEFOSWYxMkdtYlhlLXdWYi1xemhoS013ZnZtTDBpb2hGd0JKQVhIeHRob2Rpa1FKall4c0NVWXlNRHBNLUc4UFd2SS1sQXFPcVZQaGVSOXNBQ0hZckNsa2VfbFE?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty 50 Red as Sensex Falls Midday",
+  "telegram_media_ids": [
+    1691
+  ]
+}
