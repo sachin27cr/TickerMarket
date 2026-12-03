@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 1663,
-  "posted": {},
+  "posted": {
+    "instagram": "18457756330131668",
+    "facebook": "1374383985767580_122115358245544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: INTEGRIS\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Integris Medtech IPO opens 4 Dec",
@@ -36,5 +39,6 @@
     1660,
     1661,
     1662
-  ]
+  ],
+  "posted_at": "2026-12-03T08:46:27.372340+05:30"
 }

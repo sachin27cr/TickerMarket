@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 1668,
-  "posted": {},
+  "posted": {
+    "instagram": "17986440462136599",
+    "facebook": "1374383985767580_122115358791544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: TMCINDIA\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - TMC Transformers (India) IPO opens 4 Dec",
@@ -36,5 +39,6 @@
     1665,
     1666,
     1667
-  ]
+  ],
+  "posted_at": "2026-12-03T08:47:11.167154+05:30"
 }
