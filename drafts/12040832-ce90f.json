@@ -1,0 +1,80 @@
+{
+  "id": "12040832-ce90f",
+  "kind": "reel_morning",
+  "created": "2026-12-04T08:32:24.355218+05:30",
+  "images": [
+    "media/2026-12-04/reel_morning-083224-95a1_cover.jpg"
+  ],
+  "caption": "Stock market today | Morning Brief: 4 December 2026\n\nGlobal markets: Dow Jones 51,156.87 (-0.20%); S&P 500 7,405.98 (+0.06%); Nasdaq 24,773.02 (+0.34%); Nikkei 225 61,257.45 (-0.57%); Hang Seng 22,446.79 (-0.40%).\n\nCommodities and currency: Brent Crude $89.78 (-5.82%); Gold $3,733.80 (+1.48%); USD / INR 92.87 (-0.12%).\n\nLast close (the last session): Nifty 50 25,648.50 (-0.08%), Sensex 83,367.37 (-0.31%).\n\nEvents to watch today (IST): 10:00 AM India: RBI policy decision (repo rate); 7:00 PM US: Average Hourly Earnings m/m; 7:00 PM US: Non-Farm Employment Change; 7:00 PM US: Unemployment Rate.\n\nWatch for the full brief before the bell.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Sensex #MorningBrief #TickerMarketIndia",
+  "threads_text": "Stock market today | Morning Brief: 4 December 2026\n\nGlobal markets: Dow Jones 51,156.87 (-0.20%); S&P 500 7,405.98 (+0.06%); Nasdaq 24,773.02 (+0.34%); Nikkei 225 61,257.45 (-0.57%); Hang Seng 22,446.79 (-0.40%).\n\nCommodities and currency: Brent Crude $89.78 (-5.82%); Gold $3,733.80 (+1.48%); USD / INR 92.87 (-0.12%).\n\nLast close (the last session): Nifty 50 25,648.50 (-0.08%), Sensex 83,367.37 (-0.31%).\n\n#StockMarketIndia #Nifty50 #Sensex #MorningBrief #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "NIFTY 50 25,648.50: Yahoo only, single source - check before approving"
+    ],
+    [
+      "ok",
+      "SENSEX 83,367.37: BSE = Yahoo (gap 0.000%)"
+    ],
+    [
+      "warn",
+      "NIFTY BANK 63,275.70: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "NIFTY MIDCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "NIFTY SMALLCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "INDIA VIX: no source available - left out"
+    ],
+    [
+      "warn",
+      "FII/DII unavailable (NSE /api/fiidiiTradeReact: HTTP 403) - scene left out"
+    ],
+    [
+      "ok",
+      "voice-over: en-US-BrianMultilingualNeural"
+    ],
+    [
+      "ok",
+      "reel: 6 scenes, 44 s, 3.6 MB"
+    ],
+    [
+      "ok",
+      "caption: all 30 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-04/reel_morning-083224-95a1.mp4"
+  },
+  "telegram_message_id": 1751,
+  "posted": {},
+  "video": "media/2026-12-04/reel_morning-083224-95a1.mp4",
+  "script": [
+    "1. Stock market today. Crude slid 5.82 percent. India RBI policy decision (repo rate) at 10 AM. Your 60-second brief before the bell.",
+    "2. A mixed close on Wall Street: the Nasdaq up 0.34 percent. ",
+    "3. Crude is the big mover, down 5.82 percent.",
+    "4. Back home, the Nifty ended the last session down 0.08 percent at 25,648.",
+    "5. On the radar: India RBI policy decision (repo rate) at 10 AM. Plus 3 more on screen.",
+    "6. Follow for your brief every morning."
+  ],
+  "report_text": "⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ NIFTY 50 25,648.50: Yahoo only, single source - check before approving\n✅ SENSEX 83,367.37: BSE = Yahoo (gap 0.000%)\n⚠️ NIFTY BANK 63,275.70: Yahoo only, single source - check before approving\n⚠️ NIFTY MIDCAP 100: no source available - left out\n⚠️ NIFTY SMALLCAP 100: no source available - left out\n⚠️ INDIA VIX: no source available - left out\n⚠️ FII/DII unavailable (NSE /api/fiidiiTradeReact: HTTP 403) - scene left out\n✅ voice-over: en-US-BrianMultilingualNeural\n✅ reel: 6 scenes, 44 s, 3.6 MB\n✅ caption: all 30 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "telegram_media_ids": [
+    1750
+  ]
+}
