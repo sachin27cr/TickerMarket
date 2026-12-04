@@ -1,0 +1,73 @@
+{
+  "id": "12041749-7348e",
+  "kind": "news",
+  "created": "2026-12-04T17:49:19.445015+05:30",
+  "images": [
+    "media/2026-12-04/news-174919-0d9e_1.jpg"
+  ],
+  "caption": "Stock market news | Encube Ethicals IPO 2.35x Subscription on Day 2\n\nEncube Ethicals' ₹2,830 crore IPO saw a *2.35x* subscription on the second day, with the issue booked *141%* overall.\n\nNon-institutional investors led the demand, and brokerages assigned subscribe ratings, reflecting confidence in the company's growth prospects and market positioning.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #EncubeEthicals #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Encube Ethicals IPO 2.35x Subscription on Day 2\n\nEncube Ethicals' ₹2,830 crore IPO saw a *2.35x* subscription on the second day, with the issue booked *141%* overall.\n\nNon-institutional investors led the demand, and brokerages assigned subscribe ratings, reflecting confidence in the company's growth prospects and market positioning.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #IPO #EncubeEthicals #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, HDFC Sky"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Encube Ethicals\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiekFVX3lxTE1yRkxXdzBDNTMyMVpQN242X0xZc2MwV2NGMDliNHVnTlJxeFRsTm04dW56a08zVWx5TUVvSngzMENOUURlN0Z6OWNmcXM4c2dWcmxPSEIydXhhX3pPUGljUWhNS2hxSmluQzJQTlN0WF94V2IwdVQzSm93?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/soframycin-maker-encube-ethicals-ipo-day-2-rs-2830-crore-issue-booked-1-41-times-niis-lead-demand/articleshow/136451255.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 4 Dec 2026",
+      "theme": "ipo",
+      "seed": "830 booked crore demand encube ethicals ipo issue",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO SUBSCRIPTION",
+      "headline": "Encube Ethicals IPO *2.35x* Subscription on Day *2*",
+      "points": [
+        "Day-2 subscription reached *2.35x* the issue size.",
+        "The ₹2,830 crore IPO was booked *141%* on day two.",
+        "Non-institutional investors led demand; brokerages gave subscribe ratings."
+      ],
+      "source": "Economic Times, HDFC Sky"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A bustling stock exchange trading floor with screens displaying IPO data and market charts."
+  },
+  "telegram_message_id": 1791,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, HDFC Sky\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Encube Ethicals\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiekFVX3lxTE1yRkxXdzBDNTMyMVpQN242X0xZc2MwV2NGMDliNHVnTlJxeFRsTm04dW56a08zVWx5TUVvSngzMENOUURlN0Z6OWNmcXM4c2dWcmxPSEIydXhhX3pPUGljUWhNS2hxSmluQzJQTlN0WF94V2IwdVQzSm93?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/soframycin-maker-encube-ethicals-ipo-day-2-rs-2830-crore-issue-booked-1-41-times-niis-lead-demand/articleshow/136451255.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Encube Ethicals IPO 2.35x Subscription on Day 2",
+  "telegram_media_ids": [
+    1790
+  ]
+}

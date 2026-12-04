@@ -1,0 +1,69 @@
+{
+  "id": "12041749-33127",
+  "kind": "news",
+  "created": "2026-12-04T17:49:12.392177+05:30",
+  "images": [
+    "media/2026-12-04/news-174912-f0ce_1.jpg"
+  ],
+  "caption": "Stock market news | Flipkart Buyback of 14% Shares as IPO Delayed\n\nWalmart announced a buyback for Flipkart employee shares because the IPO has been delayed, allowing employees to convert part of their holdings into cash.\nThe move gives staff liquidity, but the limited *14%* offer may disappoint top leadership expecting a larger exit event.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Flipkart #Walmart #ESOP #TickerMarketIndia",
+  "threads_text": "Stock market news | Flipkart Buyback of 14% Shares as IPO Delayed\n\nWalmart announced a buyback for Flipkart employee shares because the IPO has been delayed, allowing employees to convert part of their holdings into cash.\nThe move gives staff liquidity, but the limited *14%* offer may disappoint top leadership expecting a larger exit event.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #Flipkart #Walmart #ESOP #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html | https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html | https://www.thehindubusinessline.com/markets/stock-markets/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-is-delayed/article71776068.ece | https://www.thehindubusinessline.com/markets/stock-markets/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-is-delayed/article71776068.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 4 Dec 2026",
+      "theme": "ipo",
+      "seed": "buyback delayed employees esops flipkart ipo offers walmart",
+      "tone": null,
+      "quotes": [],
+      "label": "EMPLOYEE BUYBACK",
+      "headline": "Flipkart *Buyback* of *14%* Shares as IPO Delayed",
+      "points": [
+        "Walmart will buy back up to 14% of eligible Flipkart employee shares.",
+        "The amount bought back depends on the grant date of each employee's shares.",
+        "The buyback offers liquidity after the Flipkart IPO was delayed."
+      ],
+      "source": "BusinessLine, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office desk with a laptop, paperwork and a coffee mug, symbolising employee stock plans."
+  },
+  "telegram_message_id": 1789,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Mint\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/companies/news/walmart-offers-to-buy-back-up-to-14-of-flipkart-employees-shares-as-ipo-gets-delayed-11796377577164.html | https://www.livemint.com/companies/news/walmart-offers-esops-buyback-to-flipkart-employees-as-ipo-delayed-11796379625000.html | https://www.thehindubusinessline.com/markets/stock-markets/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-is-delayed/article71776068.ece | https://www.thehindubusinessline.com/markets/stock-markets/walmart-offers-to-buy-flipkart-employees-stock-as-ipo-is-delayed/article71776068.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Flipkart Buyback of 14% Shares as IPO Delayed",
+  "telegram_media_ids": [
+    1788
+  ]
+}

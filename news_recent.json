@@ -1,179 +1,5 @@
 [
   {
-    "when": "2026-12-02T12:47:41.054868+05:30",
-    "title": "Stock markets tumble in early trade; Sensex dives 725 points",
-    "bucket": null,
-    "lead": [
-      "725",
-      "dives",
-      "early",
-      "points",
-      "sensex",
-      "trade",
-      "tumble"
-    ],
-    "tokens": [
-      "700",
-      "725",
-      "896",
-      "below",
-      "dives",
-      "early",
-      "falls",
-      "nifty",
-      "points",
-      "sensex",
-      "slips",
-      "trade",
-      "tumble",
-      "tumbles"
-    ]
-  },
-  {
-    "when": "2026-12-02T13:02:52.348521+05:30",
-    "title": "Sensex Today, 2 December 2026: Investors Watch RBI Policy, Crude Oil and Global Market Cues",
-    "bucket": "crude_oil",
-    "lead": [
-      "2026",
-      "crude",
-      "cues",
-      "december",
-      "global",
-      "investors",
-      "oil",
-      "policy",
-      "rbi",
-      "sensex",
-      "watch"
-    ],
-    "tokens": [
-      "2026",
-      "crude",
-      "cues",
-      "december",
-      "flat",
-      "focus",
-      "gift",
-      "global",
-      "investors",
-      "nifty",
-      "oil",
-      "policy",
-      "pre",
-      "rbi",
-      "sensex",
-      "signals",
-      "start",
-      "watch"
-    ]
-  },
-  {
-    "when": "2026-12-02T16:17:22.017728+05:30",
-    "title": "Mint Explainer | RBI’s dilemma: 25-bps or 50-bps rate hike?",
-    "bucket": "rbi_rates",
-    "lead": [
-      "bps",
-      "dilemma",
-      "explainer",
-      "hike",
-      "mint",
-      "rate",
-      "rbi"
-    ],
-    "tokens": [
-      "begins",
-      "bps",
-      "calls",
-      "dilemma",
-      "divided",
-      "explainer",
-      "hike",
-      "mint",
-      "mpc",
-      "rate",
-      "rbi",
-      "review",
-      "three"
-    ]
-  },
-  {
-    "when": "2026-12-02T16:21:20.312174+05:30",
-    "title": "Wipro Share Price Falls Nearly 2% as Nifty IT Index Slumps 2.5%: Key Reasons Behind the Decline",
-    "bucket": null,
-    "lead": [
-      "behind",
-      "decline",
-      "falls",
-      "index",
-      "key",
-      "nearly",
-      "nifty",
-      "price",
-      "reasons",
-      "slumps",
-      "wipro"
-    ],
-    "tokens": [
-      "500",
-      "bank",
-      "behind",
-      "below",
-      "cfo",
-      "change",
-      "check",
-      "decline",
-      "fall",
-      "falls",
-      "focus",
-      "hdfc",
-      "index",
-      "key",
-      "levels",
-      "low",
-      "near",
-      "nearly",
-      "nifty",
-      "pnb",
-      "policy",
-      "price",
-      "rbi",
-      "reasons",
-      "slumps",
-      "trade",
-      "wipro"
-    ]
-  },
-  {
-    "when": "2026-12-02T16:22:49.127482+05:30",
-    "title": "IPO review: FirstCry-backed Swara Baby gets thumbs up from brokerages",
-    "bucket": null,
-    "lead": [
-      "baby",
-      "backed",
-      "brokerages",
-      "firstcry",
-      "gets",
-      "ipo",
-      "review",
-      "swara",
-      "thumbs"
-    ],
-    "tokens": [
-      "baby",
-      "backed",
-      "brokerages",
-      "diaper",
-      "firstcry",
-      "gets",
-      "ipo",
-      "maker",
-      "review",
-      "swara",
-      "thumbs",
-      "valuation"
-    ]
-  },
-  {
     "when": "2026-12-02T17:52:15.435420+05:30",
     "title": "Why is the Indian stock market crashing today? Five reasons behind Sensex's 1,000-point plunge",
     "bucket": null,
@@ -1219,6 +1045,101 @@
       "virginia",
       "win",
       "zoom"
+    ]
+  },
+  {
+    "when": "2026-12-04T17:49:14.984282+05:30",
+    "title": "Walmart offers ESOPs buyback to Flipkart employees as IPO delayed",
+    "bucket": null,
+    "lead": [
+      "buyback",
+      "delayed",
+      "employees",
+      "esops",
+      "flipkart",
+      "ipo",
+      "offers",
+      "walmart"
+    ],
+    "tokens": [
+      "back",
+      "buy",
+      "buyback",
+      "delayed",
+      "employees",
+      "esops",
+      "flipkart",
+      "gets",
+      "ipo",
+      "offers",
+      "walmart"
+    ]
+  },
+  {
+    "when": "2026-12-04T17:49:22.006193+05:30",
+    "title": "Soframycin-maker Encube Ethicals IPO Day 2: Rs 2,830 crore issue booked 1.41 times, NIIs lead demand",
+    "bucket": null,
+    "lead": [
+      "830",
+      "booked",
+      "crore",
+      "demand",
+      "encube",
+      "ethicals",
+      "ipo",
+      "issue",
+      "lead",
+      "maker",
+      "niis",
+      "soframycin",
+      "times"
+    ],
+    "tokens": [
+      "35x",
+      "830",
+      "booked",
+      "crore",
+      "demand",
+      "encube",
+      "ethicals",
+      "ipo",
+      "issue",
+      "lead",
+      "maker",
+      "niis",
+      "soframycin",
+      "status",
+      "subscription",
+      "times"
+    ]
+  },
+  {
+    "when": "2026-12-04T17:50:20.172995+05:30",
+    "title": "Special court takes cognisance against Avadhut Sathe in ₹546 cr Sebi case",
+    "bucket": null,
+    "lead": [
+      "546",
+      "against",
+      "avadhut",
+      "case",
+      "cognisance",
+      "court",
+      "sathe",
+      "sebi",
+      "special",
+      "takes"
+    ],
+    "tokens": [
+      "546",
+      "against",
+      "avadhut",
+      "case",
+      "cognisance",
+      "court",
+      "sathe",
+      "sebi",
+      "special",
+      "takes"
     ]
   }
 ]
