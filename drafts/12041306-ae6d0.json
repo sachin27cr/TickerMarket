@@ -1,0 +1,73 @@
+{
+  "id": "12041306-ae6d0",
+  "kind": "news",
+  "created": "2026-12-04T13:06:42.501556+05:30",
+  "images": [
+    "media/2026-12-04/news-130642-d897_1.jpg"
+  ],
+  "caption": "Stock market news | KSH International ₹1,850 crore order lifts shares 15%\n\nKSH International announced it has secured a three-year supply contract valued at approximately ₹1,850 crore to provide specialised magnet winding wires to Virginia Transformer Corporation for projects in the United States and Mexico.\n\nThe announcement sent KSH International's shares up more than 15%, lifting the stock close to a record high and highlighting the impact of large export orders on Indian manufacturers.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #KSHInternational #StockMarket #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | KSH International ₹1,850 crore order lifts shares 15%\n\nKSH International announced it has secured a three-year supply contract valued at approximately ₹1,850 crore to provide specialised magnet winding wires to Virginia Transformer Corporation for projects in the United States and Mexico.\n\n#StockMarketIndia #KSHInternational #StockMarket #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "KSHINTL: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html | https://www.cnbctv18.com/business/companies/ksh-international-bags-rs-1850-crore-order-from-us-based-virginia-transformer-corporation-20047584.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 4 Dec 2026",
+      "theme": "market_up",
+      "seed": "256 850 high international ksh low mutibagger near",
+      "tone": "up",
+      "quotes": [],
+      "label": "BIG ORDER WIN",
+      "headline": "KSH International *₹1,850 crore* order lifts shares *15%*",
+      "points": [
+        "KSH International secured a three-year *₹1,850 crore* contract with Virginia Transformer Corporation.",
+        "The contract involves supplying specialised magnet winding wires to the US and Mexico.",
+        "KSH International shares jumped over *15%* after the order announcement."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A close‑up of copper magnet winding wires coiled on a factory floor beside industrial machinery."
+  },
+  "telegram_message_id": 1769,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ KSHINTL: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/mutibagger-stock-ksh-international-shares-zoom-15-near-record-high-after-rs-1-850-cr-order-win-up-256-from-yearlow-11796363918829.html | https://www.cnbctv18.com/business/companies/ksh-international-bags-rs-1850-crore-order-from-us-based-virginia-transformer-corporation-20047584.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - KSH International ₹1,850 crore order lifts shares 15%",
+  "telegram_media_ids": [
+    1768
+  ]
+}
