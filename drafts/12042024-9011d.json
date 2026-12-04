@@ -101,12 +101,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-04/reel_evening-202411-1c0c.mp4"
   },
   "telegram_message_id": 1813,
-  "posted": {},
+  "posted": {
+    "instagram": "18164737777517147",
+    "facebook": "1020466064434692"
+  },
   "video": "media/2026-12-04/reel_evening-202411-1c0c.mp4",
   "script": [
     "1. Stock market today. The Nifty gained 50 points today, and Nifty IT led the charge. Here is how the day played out.",
@@ -119,5 +122,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     1812
-  ]
+  ],
+  "posted_at": "2026-12-04T20:26:32.277111+05:30"
 }
