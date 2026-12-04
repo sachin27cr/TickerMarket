@@ -1,138 +1,5 @@
 [
   {
-    "when": "2026-12-02T04:31:23.022956+05:30",
-    "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
-    "bucket": null,
-    "lead": [
-      "anthropic",
-      "debut",
-      "ipo",
-      "off",
-      "opening",
-      "post",
-      "price",
-      "shakes",
-      "slump",
-      "surpass"
-    ],
-    "tokens": [
-      "anthropic",
-      "debut",
-      "ipo",
-      "off",
-      "opening",
-      "post",
-      "price",
-      "shakes",
-      "slump",
-      "surpass"
-    ]
-  },
-  {
-    "when": "2026-12-02T04:51:17.170286+05:30",
-    "title": "Tata Steel-APL Apollo deal restructuring: Key things need to know",
-    "bucket": null,
-    "lead": [
-      "apl",
-      "apollo",
-      "deal",
-      "key",
-      "know",
-      "need",
-      "restructuring",
-      "steel",
-      "tata",
-      "things"
-    ],
-    "tokens": [
-      "apl",
-      "apollo",
-      "deal",
-      "forces",
-      "key",
-      "know",
-      "need",
-      "pressure",
-      "redraw",
-      "restructuring",
-      "shareholder",
-      "steel",
-      "tata",
-      "things"
-    ]
-  },
-  {
-    "when": "2026-12-02T05:10:20.265230+05:30",
-    "title": "Who is Sachin Budhraja? Dabur appoints former Reckitt executive as CEO of international business",
-    "bucket": null,
-    "lead": [
-      "appoints",
-      "budhraja",
-      "business",
-      "ceo",
-      "dabur",
-      "executive",
-      "former",
-      "international",
-      "reckitt",
-      "sachin",
-      "who"
-    ],
-    "tokens": [
-      "appoints",
-      "budhraja",
-      "business",
-      "ceo",
-      "dabur",
-      "executive",
-      "former",
-      "international",
-      "lead",
-      "names",
-      "reckitt",
-      "sachin",
-      "who"
-    ]
-  },
-  {
-    "when": "2026-12-02T10:22:58.451113+05:30",
-    "title": "Swara Baby Products' Rs 800 crore IPO opens for subscription. Should you apply or skip?",
-    "bucket": null,
-    "lead": [
-      "800",
-      "apply",
-      "baby",
-      "crore",
-      "ipo",
-      "opens",
-      "products",
-      "should",
-      "skip",
-      "subscription",
-      "swara",
-      "you"
-    ],
-    "tokens": [
-      "240",
-      "800",
-      "anchor",
-      "apply",
-      "baby",
-      "crore",
-      "dec",
-      "investors",
-      "ipo",
-      "opens",
-      "products",
-      "raises",
-      "should",
-      "skip",
-      "subscription",
-      "swara",
-      "you"
-    ]
-  },
-  {
     "when": "2026-12-02T12:47:41.054868+05:30",
     "title": "Stock markets tumble in early trade; Sensex dives 725 points",
     "bucket": null,
@@ -1128,6 +995,102 @@
       "remain",
       "seven",
       "times"
+    ]
+  },
+  {
+    "when": "2026-12-04T11:06:18.420217+05:30",
+    "title": "RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance",
+    "bucket": "rbi_rates",
+    "lead": [
+      "bps",
+      "calibrated",
+      "dec",
+      "hikes",
+      "maintains",
+      "mpc",
+      "policy",
+      "rate",
+      "rbi",
+      "repo",
+      "stance",
+      "tightening"
+    ],
+    "tokens": [
+      "50bps",
+      "bps",
+      "calibrated",
+      "dec",
+      "december",
+      "hikes",
+      "maintains",
+      "mpc",
+      "policy",
+      "raises",
+      "rate",
+      "rbi",
+      "repo",
+      "stance",
+      "tightening"
+    ]
+  },
+  {
+    "when": "2026-12-04T11:18:15.873756+05:30",
+    "title": "Rupee inches higher, forward premiums dip amid competing bets on RBI rate verdict",
+    "bucket": "rupee_forex",
+    "lead": [
+      "bets",
+      "competing",
+      "dip",
+      "forward",
+      "higher",
+      "inches",
+      "premiums",
+      "rate",
+      "rbi",
+      "rupee",
+      "verdict"
+    ],
+    "tokens": [
+      "bets",
+      "competing",
+      "dip",
+      "forward",
+      "higher",
+      "inches",
+      "premiums",
+      "rate",
+      "rbi",
+      "rupee",
+      "verdict"
+    ]
+  },
+  {
+    "when": "2026-12-04T11:30:45.640307+05:30",
+    "title": "Veritas Finance IPO to open on Dec 9; price band fixed at ₹333-351",
+    "bucket": null,
+    "lead": [
+      "333",
+      "351",
+      "band",
+      "dec",
+      "finance",
+      "fixed",
+      "ipo",
+      "open",
+      "price",
+      "veritas"
+    ],
+    "tokens": [
+      "333",
+      "351",
+      "band",
+      "dec",
+      "finance",
+      "fixed",
+      "ipo",
+      "open",
+      "price",
+      "veritas"
     ]
   }
 ]
