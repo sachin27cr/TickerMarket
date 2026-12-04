@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "TMCV",
+        "last": 433.55,
+        "prev": 412.95,
+        "chg": 20.6,
+        "pct": 4.988497396779277,
+        "day_high": 436.3999938964844,
+        "day_low": 411.45001220703125,
+        "year_high": 509.0,
+        "year_low": 349.3500061035156,
+        "name": "Tata Motors"
+      },
+      {
+        "symbol": "BANKBARODA",
+        "last": 289.0,
+        "prev": 276.85,
+        "chg": 12.15,
+        "pct": 4.388658118114494,
+        "day_high": 290.3999938964844,
+        "day_low": 272.8999938964844,
+        "year_high": 325.5,
+        "year_low": 223.82000732421875,
+        "name": "Bank of Baroda"
+      },
+      {
+        "symbol": "HCLTECH",
+        "last": 1438.8,
+        "prev": 1378.5,
+        "chg": 60.3,
+        "pct": 4.374319912948854,
+        "day_high": 1441.0,
+        "day_low": 1392.300048828125,
+        "year_high": 1780.0999755859375,
+        "year_low": 1030.0,
+        "name": "HCLTech"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ULTRACEMCO",
+        "last": 11869.0,
+        "prev": 12223.0,
+        "chg": -354.0,
+        "pct": -2.896179334042379,
+        "day_high": 12248.0,
+        "day_low": 11869.0,
+        "year_high": 13110.0,
+        "year_low": 10325.0,
+        "name": "UltraTech Cement"
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "last": 1060.5,
+        "prev": 1091.1,
+        "chg": -30.6,
+        "pct": -2.8045092108880865,
+        "day_high": 1089.0,
+        "day_low": 1053.4000244140625,
+        "year_high": 1176.4000244140625,
+        "year_low": 787.9000244140625,
+        "name": "Bajaj Finance"
+      },
+      {
+        "symbol": "SIEMENS",
+        "last": 3665.0,
+        "prev": 3765.0,
+        "chg": -100.0,
+        "pct": -2.6560424966799467,
+        "day_high": 3769.10009765625,
+        "day_low": 3664.0,
+        "year_high": 4149.39990234375,
+        "year_low": 2826.0,
+        "name": "Siemens"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "GROWW",
+        "last": 241.09,
+        "prev": 229.57,
+        "chg": 11.52,
+        "pct": 5.018077274905262,
+        "day_high": 242.3800048828125,
+        "day_low": 227.74000549316406,
+        "year_high": 242.3800048828125,
+        "year_low": 142.11000061035156,
+        "name": "Billionbrains Garage Ventures"
+      },
+      {
+        "symbol": "BANKINDIA",
+        "last": 168.59,
+        "prev": 160.98,
+        "chg": 7.61,
+        "pct": 4.727295316188355,
+        "day_high": 170.0,
+        "day_low": 160.3000030517578,
+        "year_high": 178.36000061035156,
+        "year_low": 123.63999938964844,
+        "name": "Bank of India"
+      },
+      {
+        "symbol": "TATAINVEST",
+        "last": 640.7,
+        "prev": 613.6,
+        "chg": 27.1,
+        "pct": 4.416558018252937,
+        "day_high": 646.8499755859375,
+        "day_low": 608.0499877929688,
+        "year_high": 762.25,
+        "year_low": 538.8499755859375,
+        "name": "Tata Investment Corporation"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "DIXON",
+        "last": 12785.0,
+        "prev": 13200.0,
+        "chg": -415.0,
+        "pct": -3.143939393939394,
+        "day_high": 13139.0,
+        "day_low": 12580.0,
+        "year_high": 15000.0,
+        "year_low": 9600.0,
+        "name": "Dixon"
+      },
+      {
+        "symbol": "JKCEMENT",
+        "last": 5198.0,
+        "prev": 5364.5,
+        "chg": -166.5,
+        "pct": -3.1037375337869326,
+        "day_high": 5425.0,
+        "day_low": 5181.5,
+        "year_high": 6105.0,
+        "year_low": 4671.5,
+        "name": "JK Cement"
+      },
+      {
+        "symbol": "GVT&D",
+        "last": 4268.0,
+        "prev": 4395.0,
+        "chg": -127.0,
+        "pct": -2.889647326507395,
+        "day_high": 4328.0,
+        "day_low": 4213.7001953125,
+        "year_high": 5650.0,
+        "year_low": 2523.199951171875,
+        "name": "GE Vernova T&D India"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "OLAELEC",
+        "last": 34.11,
+        "prev": 28.84,
+        "chg": 5.27,
+        "pct": 18.273231622746184,
+        "day_high": 34.599998474121094,
+        "day_low": 29.100000381469727,
+        "year_high": 49.04999923706055,
+        "year_low": 22.25,
+        "name": "Ola Electric Mobility"
+      },
+      {
+        "symbol": "TATACHEM",
+        "last": 709.1,
+        "prev": 656.65,
+        "chg": 52.45,
+        "pct": 7.9875123734105005,
+        "day_high": 714.0,
+        "day_low": 645.8499755859375,
+        "year_high": 854.8499755859375,
+        "year_low": 570.0499877929688,
+        "name": "Tata Chemicals"
+      },
+      {
+        "symbol": "SWANCORP",
+        "last": 239.71,
+        "prev": 226.43,
+        "chg": 13.28,
+        "pct": 5.864947224307734,
+        "day_high": 245.0,
+        "day_low": 223.9499969482422,
+        "year_high": 493.6000061035156,
+        "year_low": 221.85000610351562,
+        "name": "SWAN CORP"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KAYNES",
+        "last": 2747.0,
+        "prev": 2940.0,
+        "chg": -193.0,
+        "pct": -6.5646258503401365,
+        "day_high": 2951.0,
+        "day_low": 2737.0,
+        "year_high": 5307.0,
+        "year_low": 2672.39990234375,
+        "name": "Kaynes Technology India"
+      },
+      {
+        "symbol": "CUB",
+        "last": 212.5,
+        "prev": 225.4,
+        "chg": -12.9,
+        "pct": -5.723158828748893,
+        "day_high": 224.8000030517578,
+        "day_low": 210.63999938964844,
+        "year_high": 253.99000549316406,
+        "year_low": 169.83749389648438,
+        "name": "City Union Bank"
+      },
+      {
+        "symbol": "STLTECH",
+        "last": 636.15,
+        "prev": 669.6,
+        "chg": -33.45,
+        "pct": -4.995519713261656,
+        "day_high": 668.9500122070312,
+        "day_low": 636.1500244140625,
+        "year_high": 1051.0999755859375,
+        "year_low": 84.5999984741211,
+        "name": "Sterlite Technologies"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "INDIGOPNTS",
+        "last": 1123.6,
+        "prev": 1040.45,
+        "chg": 83.15,
+        "pct": 7.991734345715782,
+        "day_high": 1184.0,
+        "day_low": 1041.800048828125,
+        "year_high": 1315.0,
+        "year_low": 708.0499877929688,
+        "name": "Indigo Paints"
+      },
+      {
+        "symbol": "PRECWIRE",
+        "last": 416.75,
+        "prev": 386.1,
+        "chg": 30.65,
+        "pct": 7.938357938357932,
+        "day_high": 419.25,
+        "day_low": 380.04998779296875,
+        "year_high": 524.9000244140625,
+        "year_low": 210.00999450683594,
+        "name": "Precision Wires India"
+      },
+      {
+        "symbol": "PCJEWELLER",
+        "last": 15.16,
+        "prev": 14.1,
+        "chg": 1.06,
+        "pct": 7.517730496453905,
+        "day_high": 15.390000343322754,
+        "day_low": 14.130000114440918,
+        "year_high": 20.100000381469727,
+        "year_low": 7.46999979019165,
+        "name": "PC Jeweller"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VAIBHAVGBL",
+        "last": 149.97,
+        "prev": 159.32,
+        "chg": -9.35,
+        "pct": -5.868691940748176,
+        "day_high": 160.00999450683594,
+        "day_low": 149.4199981689453,
+        "year_high": 282.29998779296875,
+        "year_low": 149.4199981689453,
+        "name": "Vaibhav Global"
+      },
+      {
+        "symbol": "SKYGOLD",
+        "last": 893.45,
+        "prev": 930.25,
+        "chg": -36.8,
+        "pct": -3.95592582639075,
+        "day_high": 933.0,
+        "day_low": 873.6500244140625,
+        "year_high": 1083.949951171875,
+        "year_low": 297.95001220703125,
+        "name": "SKY GOLD AND Diamonds"
+      },
+      {
+        "symbol": "E2E",
+        "last": 507.9,
+        "prev": 527.25,
+        "chg": -19.35,
+        "pct": -3.669985775248937,
+        "day_high": 528.9000244140625,
+        "day_low": 503.8500061035156,
+        "year_high": 765.0,
+        "year_low": 183.36000061035156,
+        "name": "E2E Networks"
+      }
+    ]
+  }
+}

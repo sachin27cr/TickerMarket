@@ -1,0 +1,81 @@
+{
+  "id": "12041617-8a16c",
+  "kind": "cap_movers",
+  "created": "2026-12-04T16:17:27.450469+05:30",
+  "images": [
+    "media/2026-12-04/cap_movers-161727-8851_1.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_2.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_3.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_4.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_5.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_6.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_7.jpg",
+    "media/2026-12-04/cap_movers-161727-8851_8.jpg"
+  ],
+  "caption": "Top gainers and losers by market cap: 4 December 2026\n\nLarge Cap: top gainer Tata Motors (+4.99%), top loser UltraTech Cement (-2.90%).\nMid Cap: top gainer Billionbrains Garage Ventures (+5.02%), top loser Dixon (-3.14%).\nSmall Cap: top gainer Ola Electric Mobility (+18.27%), top loser Kaynes Technology India (-6.56%).\nMicro Cap: top gainer Indigo Paints (+7.99%), top loser Vaibhav Global (-5.87%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "threads_text": "Top gainers and losers by market cap: 4 December 2026\n\nLarge Cap: top gainer Tata Motors (+4.99%), top loser UltraTech Cement (-2.90%).\nMid Cap: top gainer Billionbrains Garage Ventures (+5.02%), top loser Dixon (-3.14%).\nSmall Cap: top gainer Ola Electric Mobility (+18.27%), top loser Kaynes Technology India (-6.56%).\nMicro Cap: top gainer Indigo Paints (+7.99%), top loser Vaibhav Global (-5.87%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "Large Cap (NIFTY 100): 100 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Mid Cap (NIFTY MIDCAP 150): 149 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "ok",
+      "caption: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "awaiting_fii": "2026-12-04",
+    "allowed": [
+      4,
+      2026,
+      5,
+      4.988497396779277,
+      2.896179334042379,
+      5.018077274905262,
+      3.143939393939394,
+      18.273231622746184,
+      6.5646258503401365,
+      7.991734345715782,
+      5.868691940748176
+    ],
+    "headline": "Top gainers and losers by market cap: 4 December 2026",
+    "paras": [
+      "Large Cap: top gainer Tata Motors (+4.99%), top loser UltraTech Cement (-2.90%).\nMid Cap: top gainer Billionbrains Garage Ventures (+5.02%), top loser Dixon (-3.14%).\nSmall Cap: top gainer Ola Electric Mobility (+18.27%), top loser Kaynes Technology India (-6.56%).\nMicro Cap: top gainer Indigo Paints (+7.99%), top loser Vaibhav Global (-5.87%).",
+      "Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group."
+    ],
+    "n_content": 6
+  },
+  "telegram_message_id": 1787,
+  "posted": {},
+  "report_text": "⚠️ Large Cap (NIFTY 100): 100 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Mid Cap (NIFTY MIDCAP 150): 149 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Small Cap (NIFTY SMALLCAP 250): 249 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Top gainers and losers today",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 4 December 2026",
+  "telegram_media_ids": [
+    1779,
+    1780,
+    1781,
+    1782,
+    1783,
+    1784,
+    1785,
+    1786
+  ]
+}
