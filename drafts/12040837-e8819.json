@@ -1,0 +1,52 @@
+{
+  "id": "12040837-e8819",
+  "kind": "day_ahead",
+  "created": "2026-12-04T08:37:29.280598+05:30",
+  "images": [
+    "media/2026-12-04/day_ahead-083729-8687_1.jpg",
+    "media/2026-12-04/day_ahead-083729-8687_2.jpg",
+    "media/2026-12-04/day_ahead-083729-8687_3.jpg",
+    "media/2026-12-04/day_ahead-083729-8687_4.jpg"
+  ],
+  "caption": "Stock market today | What is on for the market on 4 Dec\n\nGlobal & India events today (IST): 10:00 AM  India: RBI policy decision (repo rate), 7:00 PM  US: Average Hourly Earnings m/m, 7:00 PM  US: Non-Farm Employment Change, 7:00 PM  US: Unemployment Rate.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "threads_text": "Stock market today | What is on for the market on 4 Dec\n\nGlobal & India events today (IST): 10:00 AM  India: RBI policy decision (repo rate), 7:00 PM  US: Average Hourly Earnings m/m, 7:00 PM  US: Non-Farm Employment Change, 7:00 PM  US: Unemployment Rate.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "holiday list unavailable (NSE /api/holiday-master: HTTP 403)"
+    ],
+    [
+      "warn",
+      "event calendar unavailable (NSE /api/event-calendar: HTTP 403)"
+    ],
+    [
+      "warn",
+      "corporate actions unavailable (NSE /api/corporates-corporateActions: HTTP 403)"
+    ],
+    [
+      "warn",
+      "IPO list unavailable (NSE /api/ipo-current-issue: HTTP 403)"
+    ],
+    [
+      "ok",
+      "4 high-impact events today (global calendar + RBI schedule)"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 1756,
+  "posted": {},
+  "report_text": "⚠️ holiday list unavailable (NSE /api/holiday-master: HTTP 403)\n⚠️ event calendar unavailable (NSE /api/event-calendar: HTTP 403)\n⚠️ corporate actions unavailable (NSE /api/corporates-corporateActions: HTTP 403)\n⚠️ IPO list unavailable (NSE /api/ipo-current-issue: HTTP 403)\n✅ 4 high-impact events today (global calendar + RBI schedule)\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "alt_text": "Stock market today: Ticker Market India carousel - What is on for the market on 4 Dec",
+  "telegram_media_ids": [
+    1752,
+    1753,
+    1754,
+    1755
+  ]
+}
