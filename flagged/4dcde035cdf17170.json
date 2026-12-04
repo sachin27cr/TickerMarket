@@ -1,0 +1,5 @@
+{
+  "kind": "reel_morning",
+  "title": "reel-am:2026-12-04",
+  "report": "⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ NIFTY 50 25,670.00: Yahoo only, single source - check before approving\n❌ SENSEX: BSE 83,367.37 vs Yahoo 83,630.69 differ 0.316%\n⚠️ NIFTY BANK 63,785.55: Yahoo only, single source - check before approving\n⚠️ NIFTY MIDCAP 100: no source available - left out\n⚠️ NIFTY SMALLCAP 100: no source available - left out\n⚠️ INDIA VIX: no source available - left out\n⚠️ FII/DII unavailable (NSE /api/fiidiiTradeReact: HTTP 403) - scene left out\n✅ voice-over: en-US-BrianMultilingualNeural\n✅ reel: 5 scenes, 40 s, 3.2 MB\n✅ caption: all 26 numbers match source data\n✅ no advice, prediction or rumour language"
+}
