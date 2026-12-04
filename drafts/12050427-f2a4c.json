@@ -1,0 +1,73 @@
+{
+  "id": "12050427-f2a4c",
+  "kind": "news",
+  "created": "2026-12-05T04:27:27.495726+05:30",
+  "images": [
+    "media/2026-12-05/news-042727-0299_1.jpg"
+  ],
+  "caption": "Stock market news | RBL Bank seeks Sebi nod for investment banking entry\n\nRBL Bank has approached the market regulator Sebi for approval to start investment banking operations. The private lender plans to enter this space amid a buoyant IPO market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBLBank #Sebi #InvestmentBanking #TickerMarketIndia",
+  "threads_text": "Stock market news | RBL Bank seeks Sebi nod for investment banking entry\n\nRBL Bank has approached the market regulator Sebi for approval to start investment banking operations. The private lender plans to enter this space amid a buoyant IPO market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBLBank #Sebi #InvestmentBanking #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Business Standard"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "RBLBANK: NSE ₹408.90 vs Yahoo ₹390.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0N0bWhHYVRaSTZLanVGa2F0TGVPRlZoUTg5eDNHd2k5ckJNeGlUOUZwTktQWGpXeUVZSlh5a2lEUndiWHItZnNHRXQzbXAxMkJJT3FhVGNoemhfUy16cUl5aEFHajA4RzhsUWFaX3ZrTTE5ZzYteXhoazZHdVRSSlEzTGxHQ0loMTJTVW1qNUR0MUR4VzhBODc1NmxkTG1UUjd4c0NPMGZJWFlfNXdjUlctbGN5b0VmRERBSWxfWm5tM0c0ZlBGRWJFeHZJRnpXQk9Vc2V6UWtGV0ZFLU930gHkAUFVX3lxTFBORHU4STZnajZlZnRERUkxZER5SmVWUVROMnB2X1QtdUpjNHhKV0o1TzNGUmt6ZFZTZXZMaVcxQmJaWWwtQVBuajJLWThMbnVncjdRREtzMDNSaHJ5Q1I1VTRINGxHX0hoY0F6UTlUOUt1SWI2SzBac3IzQlJ4S2RrNzF2WGlCTnMzUkxwaGZnU1kwcU9tQWRnMC1YY2hkejJ4LTNENE1VX09Ga29Jdjd0WE9jWGFfN1JIYnZkWXFBWEVzbWJkU09UMDBXN3dWN1JYQ0JvaWF4UUMyd3ZPZjdlbnNJTw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 4 Dec 2026",
+      "theme": "bank",
+      "seed": "bank banking buoyant enter investment ipo nod rbl",
+      "tone": null,
+      "quotes": [],
+      "label": "NEW VENTURE",
+      "headline": "RBL Bank seeks Sebi nod for *investment banking* entry",
+      "points": [
+        "RBL Bank applied for Sebi approval to enter investment banking.",
+        "The move comes amid a buoyant Indian IPO market.",
+        "The bank is expanding into new financial market services."
+      ],
+      "source": "Business Standard"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A modern glass office building of a financial institution against a clear sky."
+  },
+  "telegram_message_id": 1824,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Business Standard\n✅ fresh: newest source 4.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ RBLBANK: NSE ₹408.90 vs Yahoo ₹390.00 - no price box\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxON0N0bWhHYVRaSTZLanVGa2F0TGVPRlZoUTg5eDNHd2k5ckJNeGlUOUZwTktQWGpXeUVZSlh5a2lEUndiWHItZnNHRXQzbXAxMkJJT3FhVGNoemhfUy16cUl5aEFHajA4RzhsUWFaX3ZrTTE5ZzYteXhoazZHdVRSSlEzTGxHQ0loMTJTVW1qNUR0MUR4VzhBODc1NmxkTG1UUjd4c0NPMGZJWFlfNXdjUlctbGN5b0VmRERBSWxfWm5tM0c0ZlBGRWJFeHZJRnpXQk9Vc2V6UWtGV0ZFLU930gHkAUFVX3lxTFBORHU4STZnajZlZnRERUkxZER5SmVWUVROMnB2X1QtdUpjNHhKV0o1TzNGUmt6ZFZTZXZMaVcxQmJaWWwtQVBuajJLWThMbnVncjdRREtzMDNSaHJ5Q1I1VTRINGxHX0hoY0F6UTlUOUt1SWI2SzBac3IzQlJ4S2RrNzF2WGlCTnMzUkxwaGZnU1kwcU9tQWRnMC1YY2hkejJ4LTNENE1VX09Ga29Jdjd0WE9jWGFfN1JIYnZkWXFBWEVzbWJkU09UMDBXN3dWN1JYQ0JvaWF4UUMyd3ZPZjdlbnNJTw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - RBL Bank seeks Sebi nod for investment banking entry",
+  "telegram_media_ids": [
+    1823
+  ]
+}
