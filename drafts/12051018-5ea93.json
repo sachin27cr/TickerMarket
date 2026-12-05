@@ -1,0 +1,69 @@
+{
+  "id": "12051018-5ea93",
+  "kind": "news",
+  "created": "2026-12-05T10:18:42.733007+05:30",
+  "images": [
+    "media/2026-12-05/news-101842-c49d_1.jpg"
+  ],
+  "caption": "Stock market news | Swara Baby Products IPO subscribed 66% on final day\n\nSwara Baby Products' ₹800-crore ($86 million) initial public offering was subscribed 66% on its final day. The issue received bids for only 66% of the offered shares.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SwaraBabyProducts #IPO #IPOUpdate #TickerMarketIndia",
+  "threads_text": "Stock market news | Swara Baby Products IPO subscribed 66% on final day\n\nSwara Baby Products' ₹800-crore ($86 million) initial public offering was subscribed 66% on its final day. The issue received bids for only 66% of the offered shares.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SwaraBabyProducts #IPO #IPOUpdate #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: ET Retail, Reuters"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkQ4cEpKSjd2eHJMVlo3blBNOVNER3BZQ1hYUjFZV1dIbzhiZUNBS1pjVzJYdVV2bmVIR3djUTZkU2s1cDBOaUNPbThWVEFWZEJ2QXo5dXY5bEV0UWYwVlNKb05BQmhFQmRVRFA3bktCUFNyRTB0S1MzVXZaNjlENmowY0huQm43SFdBclFwNFAtSWdrSHdVa3dmNW5JVUR4WU9Rc2dSUVE3bEU4MVNBNWFrallTRDVhZzdaMVNNQkxaRDRkMlZWMzUteDMzV2k2Q2t2MEhOZ0jSAd4BQVVfeXFMTXFoREpqNXZuUmEtSmlwc09BSnQwWlNDOGlsWFhTaFpIM2cydmFkT2hxZGI1NW5JQ251QnpaSGt1VVYzYTJ2eVFkZ19EbGFlQm0tVGd4dEtEeVVRUTRtOVAwRHBXYkNCSWxhZFBZc3IyX25kbzQwUWtkcXdVbDhWU3MwU3JYV3E1T0V4aVluaFgzU3oyNWduci1CM1JNUWQ5RzE2QVRsell6SWxnVm1objRwT2ZXNVl5LXdYX1lYQ3NUZUVQS2wyZVVIVktHQjZ0bnd2VHZvRHVDTDZJNnpn?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVNUVFB5bWdGT0c0RVBPWnViUWtDRDJSUVF4cjJ3X3NDWmI4NVg3VHkwdEZNVHVtaU1VbDVXVFFsLXRnaTctTklYb0VmWnkyTXBYRnNqdU9yOVRwNHVFY3NERUZtYmMtOVV1aVFrSXU4ZkNKLW1HQThaQzlYMjFHZzZrWEJBX0hESm15aVZUTTBjeHVFQVRBbVlnbEJVdkJZZFVvLVJXOTMzVEQwY2tadVNBeTAwbW5qU09yWk5oMzk5dw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Sat, 5 Dec 2026",
+      "theme": "ipo",
+      "seed": "baby bids final gets ipo million only products",
+      "tone": "down",
+      "quotes": [],
+      "label": "IPO CLOSURES",
+      "headline": "Swara Baby Products IPO *subscribed 66%* on final day",
+      "points": [
+        "The ₹800-crore IPO of Swara Baby Products closed with 66% subscriptions.",
+        "The issue received bids for only 66% of the offered shares.",
+        "The total issue size of the IPO was $86 million."
+      ],
+      "source": "ET Retail, Reuters"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close-up shot of packaged baby care products and diapers stacked neatly on a retail store shelf."
+  },
+  "telegram_message_id": 1828,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: ET Retail, Reuters\n✅ fresh: newest source 1.7 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkQ4cEpKSjd2eHJMVlo3blBNOVNER3BZQ1hYUjFZV1dIbzhiZUNBS1pjVzJYdVV2bmVIR3djUTZkU2s1cDBOaUNPbThWVEFWZEJ2QXo5dXY5bEV0UWYwVlNKb05BQmhFQmRVRFA3bktCUFNyRTB0S1MzVXZaNjlENmowY0huQm43SFdBclFwNFAtSWdrSHdVa3dmNW5JVUR4WU9Rc2dSUVE3bEU4MVNBNWFrallTRDVhZzdaMVNNQkxaRDRkMlZWMzUteDMzV2k2Q2t2MEhOZ0jSAd4BQVVfeXFMTXFoREpqNXZuUmEtSmlwc09BSnQwWlNDOGlsWFhTaFpIM2cydmFkT2hxZGI1NW5JQ251QnpaSGt1VVYzYTJ2eVFkZ19EbGFlQm0tVGd4dEtEeVVRUTRtOVAwRHBXYkNCSWxhZFBZc3IyX25kbzQwUWtkcXdVbDhWU3MwU3JYV3E1T0V4aVluaFgzU3oyNWduci1CM1JNUWQ5RzE2QVRsell6SWxnVm1objRwT2ZXNVl5LXdYX1lYQ3NUZUVQS2wyZVVIVktHQjZ0bnd2VHZvRHVDTDZJNnpn?oc=5 | https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVNUVFB5bWdGT0c0RVBPWnViUWtDRDJSUVF4cjJ3X3NDWmI4NVg3VHkwdEZNVHVtaU1VbDVXVFFsLXRnaTctTklYb0VmWnkyTXBYRnNqdU9yOVRwNHVFY3NERUZtYmMtOVV1aVFrSXU4ZkNKLW1HQThaQzlYMjFHZzZrWEJBX0hESm15aVZUTTBjeHVFQVRBbVlnbEJVdkJZZFVvLVJXOTMzVEQwY2tadVNBeTAwbW5qU09yWk5oMzk5dw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swara Baby Products IPO subscribed 66% on final day",
+  "telegram_media_ids": [
+    1827
+  ]
+}

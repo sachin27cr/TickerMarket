@@ -1,96 +1,5 @@
 [
   {
-    "when": "2026-12-03T09:57:42.978387+05:30",
-    "title": "Milestone Gears’ Rs 975 crore IPO price band announced. Know listing date, other key details",
-    "bucket": null,
-    "lead": [
-      "975",
-      "announced",
-      "band",
-      "crore",
-      "date",
-      "details",
-      "gears",
-      "ipo",
-      "key",
-      "know",
-      "listing",
-      "milestone",
-      "other",
-      "price"
-    ],
-    "tokens": [
-      "975",
-      "announced",
-      "band",
-      "crore",
-      "date",
-      "details",
-      "gears",
-      "ipo",
-      "key",
-      "know",
-      "listing",
-      "milestone",
-      "other",
-      "price"
-    ]
-  },
-  {
-    "when": "2026-12-03T09:58:42.272589+05:30",
-    "title": "Gold eases after rally as focus shifts to US payrolls report",
-    "bucket": "gold_metals",
-    "lead": [
-      "eases",
-      "focus",
-      "gold",
-      "payrolls",
-      "rally",
-      "report",
-      "shifts"
-    ],
-    "tokens": [
-      "eases",
-      "focus",
-      "gold",
-      "holds",
-      "payrolls",
-      "rally",
-      "report",
-      "shifts",
-      "steady"
-    ]
-  },
-  {
-    "when": "2026-12-03T09:59:26.500574+05:30",
-    "title": "Eternal shares in focus as Deepinder Goyal opens AI platform Ether to external enterprises",
-    "bucket": null,
-    "lead": [
-      "deepinder",
-      "enterprises",
-      "eternal",
-      "ether",
-      "external",
-      "focus",
-      "goyal",
-      "opens",
-      "platform"
-    ],
-    "tokens": [
-      "businesses",
-      "deepinder",
-      "enterprise",
-      "enterprises",
-      "eternal",
-      "ether",
-      "external",
-      "focus",
-      "goyal",
-      "opens",
-      "platform"
-    ]
-  },
-  {
     "when": "2026-12-03T13:02:48.765473+05:30",
     "title": "Foodlink F&B Holdings shares make flat Dalal Street debut",
     "bucket": null,
@@ -1065,6 +974,87 @@
       "ranked",
       "round",
       "weekly"
+    ]
+  },
+  {
+    "when": "2026-12-05T10:18:46.219201+05:30",
+    "title": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
+    "bucket": null,
+    "lead": [
+      "baby",
+      "bids",
+      "final",
+      "gets",
+      "ipo",
+      "million",
+      "only",
+      "products",
+      "swara"
+    ],
+    "tokens": [
+      "800",
+      "baby",
+      "bids",
+      "final",
+      "gets",
+      "ipo",
+      "million",
+      "only",
+      "products",
+      "subscribed",
+      "swara"
+    ]
+  },
+  {
+    "when": "2026-12-05T10:24:53.241149+05:30",
+    "title": "InCred prioritizes lower dilution in IPO, other businesses to list eventually",
+    "bucket": null,
+    "lead": [
+      "businesses",
+      "dilution",
+      "eventually",
+      "incred",
+      "ipo",
+      "list",
+      "lower",
+      "other",
+      "prioritizes"
+    ],
+    "tokens": [
+      "businesses",
+      "dilution",
+      "eventually",
+      "incred",
+      "ipo",
+      "list",
+      "lower",
+      "other",
+      "prioritizes"
+    ]
+  },
+  {
+    "when": "2026-12-05T10:35:38.622754+05:30",
+    "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
+    "bucket": null,
+    "lead": [
+      "bets",
+      "core",
+      "costly",
+      "fund",
+      "heads",
+      "ipo",
+      "profitable",
+      "razorpay"
+    ],
+    "tokens": [
+      "bets",
+      "core",
+      "costly",
+      "fund",
+      "heads",
+      "ipo",
+      "profitable",
+      "razorpay"
     ]
   }
 ]
