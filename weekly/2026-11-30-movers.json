@@ -1,0 +1,322 @@
+{
+  "Large Cap": {
+    "index": "NIFTY 100",
+    "gainers": [
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Labs",
+        "start": 11560.0,
+        "end": 12841.0,
+        "pct": 11.081314878892734
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "name": "Bosch",
+        "start": 49170.0,
+        "end": 53995.0,
+        "pct": 9.812894041081961
+      },
+      {
+        "symbol": "VAML",
+        "name": "Vedanta Aluminium Metal",
+        "start": 370.25,
+        "end": 403.55,
+        "pct": 8.993923024983122
+      },
+      {
+        "symbol": "ENRIN",
+        "name": "Siemens Energy India",
+        "start": 3102.0,
+        "end": 3359.8,
+        "pct": 8.310767246937466
+      },
+      {
+        "symbol": "HAL",
+        "name": "HAL",
+        "start": 5074.0,
+        "end": 5452.0,
+        "pct": 7.449743791880173
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ADANIGREEN",
+        "name": "Adani Green",
+        "start": 1327.6,
+        "end": 1200.0,
+        "pct": -9.611328713467907
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "name": "UltraTech Cement",
+        "start": 12578.0,
+        "end": 11869.0,
+        "pct": -5.63682620448402
+      },
+      {
+        "symbol": "BPCL",
+        "name": "BPCL",
+        "start": 308.55,
+        "end": 292.4,
+        "pct": -5.234159779614336
+      },
+      {
+        "symbol": "MUTHOOTFIN",
+        "name": "Muthoot Finance",
+        "start": 2609.5,
+        "end": 2485.2,
+        "pct": -4.763364629239325
+      },
+      {
+        "symbol": "AMBUJACEM",
+        "name": "Ambuja Cements",
+        "start": 385.3,
+        "end": 368.0,
+        "pct": -4.490007786140673
+      }
+    ],
+    "count": 99,
+    "last_day": "2026-12-04",
+    "prev_day": "2026-11-27"
+  },
+  "Mid Cap": {
+    "index": "NIFTY MIDCAP 150",
+    "gainers": [
+      {
+        "symbol": "TATAINVEST",
+        "name": "Tata Investment Corporation",
+        "start": 579.75,
+        "end": 640.7,
+        "pct": 10.513152220784828
+      },
+      {
+        "symbol": "APARINDS",
+        "name": "Apar Industries",
+        "start": 14160.0,
+        "end": 15567.0,
+        "pct": 9.936440677966102
+      },
+      {
+        "symbol": "GROWW",
+        "name": "Billionbrains Garage Ventures",
+        "start": 222.41,
+        "end": 241.09,
+        "pct": 8.398902927026667
+      },
+      {
+        "symbol": "ITCHOTELS",
+        "name": "ITC Hotels",
+        "start": 184.66,
+        "end": 198.64,
+        "pct": 7.570670421314843
+      },
+      {
+        "symbol": "FLUOROCHEM",
+        "name": "Gujarat Fluorochemicals",
+        "start": 4824.5,
+        "end": 5180.3,
+        "pct": 7.374857498186345
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VMM",
+        "name": "Vishal Mega Mart",
+        "start": 96.15,
+        "end": 88.85,
+        "pct": -7.592303692147698
+      },
+      {
+        "symbol": "HDBFS",
+        "name": "HDB Financial Services",
+        "start": 550.5,
+        "end": 511.45,
+        "pct": -7.093551316984562
+      },
+      {
+        "symbol": "NAM-INDIA",
+        "name": "Nippon AMC",
+        "start": 1047.0,
+        "end": 972.8,
+        "pct": -7.086914995224455
+      },
+      {
+        "symbol": "GODREJPROP",
+        "name": "Godrej Properties",
+        "start": 1943.0,
+        "end": 1825.6,
+        "pct": -6.0422027792074156
+      },
+      {
+        "symbol": "EXIDEIND",
+        "name": "Exide Industries",
+        "start": 399.1,
+        "end": 375.6,
+        "pct": -5.888248559258331
+      }
+    ],
+    "count": 149,
+    "last_day": "2026-12-04",
+    "prev_day": "2026-11-27"
+  },
+  "Small Cap": {
+    "index": "NIFTY SMALLCAP 250",
+    "gainers": [
+      {
+        "symbol": "HEGAM",
+        "name": "HEG Advanced Materials",
+        "start": 285.79,
+        "end": 353.8,
+        "pct": 23.797193743657928
+      },
+      {
+        "symbol": "MTARTECH",
+        "name": "Mtar Technologies",
+        "start": 5800.5,
+        "end": 7019.0,
+        "pct": 21.0068097577795
+      },
+      {
+        "symbol": "IGIL",
+        "name": "IGIL",
+        "start": 429.65,
+        "end": 500.15,
+        "pct": 16.40870475968812
+      },
+      {
+        "symbol": "CYIENT",
+        "name": "Cyient",
+        "start": 1156.9,
+        "end": 1332.1,
+        "pct": 15.143919094130851
+      },
+      {
+        "symbol": "FORCEMOT",
+        "name": "Force Motors",
+        "start": 20179.0,
+        "end": 22945.0,
+        "pct": 13.707319490559492
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KARURVYSYA",
+        "name": "Karur Vysya Bank",
+        "start": 371.1,
+        "end": 327.5,
+        "pct": -11.748854756130427
+      },
+      {
+        "symbol": "J&KBANK",
+        "name": "Jammu & Kashmir Bank",
+        "start": 166.39,
+        "end": 148.68,
+        "pct": -10.643668489692878
+      },
+      {
+        "symbol": "IIFL",
+        "name": "IIFL Finance",
+        "start": 598.5,
+        "end": 541.1,
+        "pct": -9.590643274853797
+      },
+      {
+        "symbol": "JWL",
+        "name": "Jupiter Wagons",
+        "start": 224.84,
+        "end": 203.29,
+        "pct": -9.584593488703083
+      },
+      {
+        "symbol": "RRKABEL",
+        "name": "R R Kabel",
+        "start": 1827.4,
+        "end": 1659.5,
+        "pct": -9.187917259494368
+      }
+    ],
+    "count": 248,
+    "last_day": "2026-12-04",
+    "prev_day": "2026-11-27"
+  },
+  "Micro Cap": {
+    "index": "NIFTY MICROCAP 250",
+    "gainers": [
+      {
+        "symbol": "KITEX",
+        "name": "Kitex Garments",
+        "start": 127.99,
+        "end": 185.11,
+        "pct": 44.628486600515686
+      },
+      {
+        "symbol": "PARAS",
+        "name": "PARAS",
+        "start": 1302.6,
+        "end": 1533.5,
+        "pct": 17.72608628896055
+      },
+      {
+        "symbol": "UTLSOLAR",
+        "name": "Fujiyama Power Systems",
+        "start": 282.75,
+        "end": 326.4,
+        "pct": 15.43766578249336
+      },
+      {
+        "symbol": "ICIL",
+        "name": "Indo Count Industries",
+        "start": 591.6,
+        "end": 681.5,
+        "pct": 15.196078431372545
+      },
+      {
+        "symbol": "INDIGOPNTS",
+        "name": "Indigo Paints",
+        "start": 979.9,
+        "end": 1123.6,
+        "pct": 14.664761710378604
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SGMART",
+        "name": "SG Mart",
+        "start": 913.15,
+        "end": 803.45,
+        "pct": -12.013360346054858
+      },
+      {
+        "symbol": "WAAREERTL",
+        "name": "Waaree Renewable Technologies",
+        "start": 825.7,
+        "end": 729.15,
+        "pct": -11.693108877316224
+      },
+      {
+        "symbol": "RATEGAIN",
+        "name": "Rategain Travel Technologies",
+        "start": 681.7,
+        "end": 610.2,
+        "pct": -10.48848467067625
+      },
+      {
+        "symbol": "PNCINFRA",
+        "name": "PNC Infratech",
+        "start": 125.32,
+        "end": 114.88,
+        "pct": -8.33067347590169
+      },
+      {
+        "symbol": "NORTHARC",
+        "name": "Northern Arc Capital",
+        "start": 274.6,
+        "end": 251.8,
+        "pct": -8.302986161689734
+      }
+    ],
+    "count": 250,
+    "last_day": "2026-12-04",
+    "prev_day": "2026-11-27"
+  }
+}
