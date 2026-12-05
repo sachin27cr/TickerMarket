@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 1866,
-  "posted": {},
+  "posted": {
+    "instagram": "17933143881180738",
+    "facebook": "1374383985767580_122116328469544503"
+  },
   "report_text": "✅ top 10 by market cap: NSE issued shares x price, each within 3% of Yahoo\n✅ caption: all 45 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market India",
   "alt_text": "Stock market India: Ticker Market India carousel - India's 10 most valuable listed companies",
@@ -36,5 +39,6 @@
     1863,
     1864,
     1865
-  ]
+  ],
+  "posted_at": "2026-12-06T03:11:27.087748+05:30"
 }
