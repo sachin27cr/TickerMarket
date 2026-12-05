@@ -1,0 +1,91 @@
+{
+  "id": "12051723-6240f",
+  "kind": "reel_ath",
+  "created": "2026-12-05T17:23:58.091742+05:30",
+  "images": [
+    "media/2026-12-05/reel_ath-172358-cf7d_cover.jpg"
+  ],
+  "caption": "Stocks at all-time high | 48 all-time highs, 21 52-week lows this week\n\nAll-time highs this week (48):\n\nLarge Cap (7): Divi's Labs (+11.08%), Bosch (+9.81%), Kotak Bank (+5.99%), Axis Bank (+4.56%), ICICI Bank (+4.37%), Eternal (Zomato) (+2.33%) and 1 more in the reel\n\nMid Cap (13): Billionbrains Garage Ventures (+8.40%), Gujarat Fluorochemicals (+7.37%), Glenmark Pharmaceuticals (+6.37%), Aurobindo Pharma (+6.13%), Anthem Biosciences (+5.92%), MCX (+5.44%) and 7 more in the reel\n\nSmall Cap (17): Cupid (+12.94%), Sona BLW Precision Forgings (+9.04%), PTC Industries (+8.50%), Honasa Consumer (+8.22%), Sansera Engineering (+7.55%), Wockhardt (+7.08%) and 11 more in the reel\n\nMicro Cap (11): PARAS (+17.73%), Indo Count Industries (+15.20%), QPOWER (+14.40%), Sudeep Pharma (+14.35%), Greaves Cotton (+6.96%), Dynamatic Technologies (+5.98%) and 5 more in the reel\n\n52-week lows this week (21):\n\nMid Cap (2): Container Corporation of India (-1.64%), Swiggy (-1.47%)\n\nSmall Cap (9): Crompton (-9.00%), Creditaccess Grameen (-6.01%), Bata India (-4.24%), Ramco Cements (-3.18%), KEC International (-2.97%), Inox Wind (-2.72%) and 3 more in the reel\n\nMicro Cap (10): PNC Infratech (-8.33%), Vaibhav Global (-5.53%), ION Exchange (-5.00%), Piccadily Agro Industries (-3.68%), Rallis India (-2.75%), C.E. Info Systems (-2.57%) and 4 more in the reel\n\nWeekly % change in brackets.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time high | 48 all-time highs, 21 52-week lows this week\n\nAll-time highs this week (48):\n\nLarge Cap (7): Divi's Labs (+11.08%), Bosch (+9.81%), Kotak Bank (+5.99%), Axis Bank (+4.56%), ICICI Bank (+4.37%), Eternal (Zomato) (+2.33%) and 1 more in the reel\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (27 Nov -> 04 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 98 stocks checked; 7 all-time highs, 0 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 149 stocks checked; 13 all-time highs, 2 52-week lows; 2 listed < 1 year skipped"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 242 stocks checked; 17 all-time highs, 9 52-week lows; 7 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 11 all-time highs, 10 52-week lows; 13 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "16 stock(s) left out - Yahoo history does not match NSE closes: TECHM, IREDA, BBOX, CANHLIFE, HFCL, HONAUT, INOXINDIA, NEULANDLAB, USHAMART, AARTIPHARM, CSBBANK, GUJALKALI"
+    ],
+    [
+      "ok",
+      "voice-over: en-US-BrianMultilingualNeural"
+    ],
+    [
+      "ok",
+      "reel: 17 scenes, 79 s, 7.6 MB"
+    ],
+    [
+      "ok",
+      "caption: all 57 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-05/reel_ath-172358-cf7d.mp4"
+  },
+  "telegram_message_id": 1845,
+  "posted": {},
+  "video": "media/2026-12-05/reel_ath-172358-cf7d.mp4",
+  "script": [
+    "1. Stocks at all-time high. This week, 48 stocks hit an all-time high, and 21 sank to a 52-week low. Here are all the names.",
+    "2. First, all-time highs. In large caps, 7 stocks hit an all-time high.",
+    "3. (on-screen list, no voice)",
+    "4. In mid caps, 13 stocks hit an all-time high.",
+    "5. (on-screen list, no voice)",
+    "6. (on-screen list, no voice)",
+    "7. In small caps, 17 stocks hit an all-time high.",
+    "8. (on-screen list, no voice)",
+    "9. (on-screen list, no voice)",
+    "10. In micro caps, 11 stocks hit an all-time high.",
+    "11. (on-screen list, no voice)",
+    "12. Now the 52-week lows. In mid caps, 2 stocks fell to a 52-week low.",
+    "13. In small caps, 9 stocks fell to a 52-week low.",
+    "14. (on-screen list, no voice)",
+    "15. In micro caps, 10 stocks fell to a 52-week low.",
+    "16. (on-screen list, no voice)",
+    "17. For more market data, visit our page and follow Ticker Market India."
+  ],
+  "report_text": "✅ weekly % from NSE bhavcopy closes (27 Nov -> 04 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 98 stocks checked; 7 all-time highs, 0 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 149 stocks checked; 13 all-time highs, 2 52-week lows; 2 listed < 1 year skipped\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 242 stocks checked; 17 all-time highs, 9 52-week lows; 7 listed < 1 year skipped, 1 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 11 all-time highs, 10 52-week lows; 13 listed < 1 year skipped\n✅ 16 stock(s) left out - Yahoo history does not match NSE closes: TECHM, IREDA, BBOX, CANHLIFE, HFCL, HONAUT, INOXINDIA, NEULANDLAB, USHAMART, AARTIPHARM, CSBBANK, GUJALKALI\n✅ voice-over: en-US-BrianMultilingualNeural\n✅ reel: 17 scenes, 79 s, 7.6 MB\n✅ caption: all 57 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high",
+  "telegram_media_ids": [
+    1844
+  ]
+}
