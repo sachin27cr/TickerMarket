@@ -1,0 +1,74 @@
+{
+  "id": "12052010-4f9c4",
+  "kind": "weekly_ath",
+  "created": "2026-12-05T20:10:21.888806+05:30",
+  "images": [
+    "media/2026-12-05/weekly_ath-201021-3da7_1.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_2.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_3.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_4.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_5.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_6.jpg",
+    "media/2026-12-05/weekly_ath-201021-3da7_7.jpg"
+  ],
+  "caption": "Stocks at all-time highs this week (30 Nov - 4 Dec 2026)\n\n48 stocks across the four market-cap groups made a new all-time high in the week of 30 Nov - 4 Dec 2026.\n\nLarge Cap: 7 stocks - Divi's Labs (+11.08%), Bosch (+9.81%), Kotak Bank (+5.99%)\nMid Cap: 13 stocks - Billionbrains Garage Ventures (+8.40%), Gujarat Fluorochemicals (+7.37%), Glenmark Pharmaceuticals (+6.37%)\nSmall Cap: 17 stocks - Cupid (+12.94%), Sona BLW Precision Forgings (+9.04%), PTC Industries (+8.50%)\nMicro Cap: 11 stocks - PARAS (+17.73%), Indo Count Industries (+15.20%), QPOWER (+14.40%)\n\nWeekly % change shown in brackets. Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Stocks listed for less than 52 weeks are not included. Swipe for up to 10 stocks in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time highs this week (30 Nov - 4 Dec 2026)\n\n48 stocks across the four market-cap groups made a new all-time high in the week of 30 Nov - 4 Dec 2026.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (27 Nov -> 04 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 98 stocks checked; 7 all-time highs, 0 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 149 stocks checked; 13 all-time highs, 2 52-week lows; 2 listed < 1 year skipped"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 242 stocks checked; 17 all-time highs, 9 52-week lows; 7 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 11 all-time highs, 10 52-week lows; 13 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "16 stock(s) left out - Yahoo history does not match NSE closes: TECHM, IREDA, BBOX, CANHLIFE, HFCL, HONAUT, INOXINDIA, NEULANDLAB, USHAMART, AARTIPHARM, CSBBANK, GUJALKALI"
+    ],
+    [
+      "ok",
+      "caption: all 25 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 1861,
+  "posted": {},
+  "report_text": "✅ weekly % from NSE bhavcopy closes (27 Nov -> 04 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 98 stocks checked; 7 all-time highs, 0 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 149 stocks checked; 13 all-time highs, 2 52-week lows; 2 listed < 1 year skipped\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 242 stocks checked; 17 all-time highs, 9 52-week lows; 7 listed < 1 year skipped, 1 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 11 all-time highs, 10 52-week lows; 13 listed < 1 year skipped\n✅ 16 stock(s) left out - Yahoo history does not match NSE closes: TECHM, IREDA, BBOX, CANHLIFE, HFCL, HONAUT, INOXINDIA, NEULANDLAB, USHAMART, AARTIPHARM, CSBBANK, GUJALKALI\n✅ caption: all 25 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high this week",
+  "alt_text": "Stocks at all-time high this week: Ticker Market India carousel - Stocks at all-time highs this week (30 Nov - 4 Dec 2026)",
+  "telegram_media_ids": [
+    1854,
+    1855,
+    1856,
+    1857,
+    1858,
+    1859,
+    1860
+  ]
+}
