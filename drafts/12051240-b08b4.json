@@ -49,12 +49,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-05/reel_weekly-124017-47d8.mp4"
   },
   "telegram_message_id": 1835,
-  "posted": {},
+  "posted": {
+    "instagram": "17917970880515629",
+    "facebook": "1652746502574934"
+  },
   "video": "media/2026-12-05/reel_weekly-124017-47d8.mp4",
   "script": [
     "1. Stock market this week. The Nifty gained 0.36 percent this week. Here is the full week, by index, sector and market cap.",
@@ -72,5 +75,6 @@
   "topic_keyword": "Stock market this week",
   "telegram_media_ids": [
     1834
-  ]
+  ],
+  "posted_at": "2026-12-05T19:17:57.627948+05:30"
 }
