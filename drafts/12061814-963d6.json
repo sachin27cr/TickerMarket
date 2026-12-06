@@ -1,0 +1,77 @@
+{
+  "id": "12061814-963d6",
+  "kind": "news",
+  "created": "2026-12-06T18:14:54.453562+05:30",
+  "images": [
+    "media/2026-12-06/news-181454-8725_1.jpg"
+  ],
+  "caption": "Stock market news | SpiceJet reports ₹705 crore loss, seeks ₹5,500 crore fundraise\n\nSpiceJet posted a standalone net loss of ₹705 crore in the March quarter of FY26, with revenue from operations dropping to ₹1,273.50 crore, widening the loss from the previous quarter.\nTo address the strain, the airline aims to raise ₹5,500 crore and has suspended all scheduled flights until Dec 10, 2026, signaling heightened financial and operational challenges for the carrier.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SpiceJet #IndiaStocks #Earnings #TickerMarketIndia",
+  "threads_text": "Stock market news | SpiceJet reports ₹705 crore loss, seeks ₹5,500 crore fundraise\n\nSpiceJet posted a standalone net loss of ₹705 crore in the March quarter of FY26, with revenue from operations dropping to ₹1,273.50 crore, widening the loss from the previous quarter.\n\n#StockMarketIndia #SpiceJet #IndiaStocks #Earnings #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SpiceJet\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms | https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms | https://www.cnbctv18.com/market/earnings/spicejet-q4-loss-widens-to-rs-705-crore-auditor-flags-negative-net-worth-cash-flow-concerns-20049006.htm | https://www.thehindubusinessline.com/companies/spicejet-posts-705-crore-net-loss-in-march-quarter/article71783139.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Sun, 6 Dec 2026",
+      "theme": "market_down",
+      "seed": "705 airline ajay crore footing fundraise loss net",
+      "tone": "down",
+      "quotes": [],
+      "label": "AIRLINE LOSS",
+      "headline": "SpiceJet reports *₹705 crore* loss, seeks *₹5,500 crore* fundraise",
+      "points": [
+        "Standalone net loss widened to ₹705 crore in March quarter FY26.",
+        "Revenue from operations fell to ₹1,273.50 crore year-on-year.",
+        "Company plans to raise ₹5,500 crore and halt flights until Dec 10, 2026."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Economic Times"
+    },
+    "news_sector": "results",
+    "photo_prompt": "An empty runway with several parked aircraft under a cloudy sky."
+  },
+  "telegram_message_id": 1875,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Economic Times\n✅ fresh: newest source 4.9 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"SpiceJet\" - no price box for it\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms | https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms | https://www.cnbctv18.com/market/earnings/spicejet-q4-loss-widens-to-rs-705-crore-auditor-flags-negative-net-worth-cash-flow-concerns-20049006.htm | https://www.thehindubusinessline.com/companies/spicejet-posts-705-crore-net-loss-in-march-quarter/article71783139.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SpiceJet reports ₹705 crore loss, seeks ₹5,500 crore fundraise",
+  "telegram_media_ids": [
+    1874
+  ]
+}

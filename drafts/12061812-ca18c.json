@@ -1,0 +1,73 @@
+{
+  "id": "12061812-ca18c",
+  "kind": "news",
+  "created": "2026-12-06T18:12:49.593379+05:30",
+  "images": [
+    "media/2026-12-06/news-181249-cc21_1.jpg"
+  ],
+  "caption": "Stock market news | US Fed: Fed rate hike to test Indian markets\n\nThe US Federal Reserve will meet on Dec 8-9 2026. Markets anticipate a rate hike and are watching the Fed's economic projections.\nThe decision could move Indian indices such as Sensex and Nifty and also affect gold prices in India.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #F #e #TickerMarketIndia",
+  "threads_text": "Stock market news | US Fed: Fed rate hike to test Indian markets\n\nThe US Federal Reserve will meet on Dec 8-9 2026. Markets anticipate a rate hike and are watching the Fed's economic projections.\nThe decision could move Indian indices such as Sensex and Nifty and also affect gold prices in India.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #F #e #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Live Mint on MSN, Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline did not name US Fed - added"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html | https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html | https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1556b7b77e46c3b1b91f9dcf407852&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2feconomy%2fhow-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here%2far-AA2iXa2F&c=2675439192461481812&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Sun, 6 Dec 2026",
+      "theme": "market_up",
+      "seed": "affect decoded fed gold here hike how impact",
+      "tone": null,
+      "quotes": [],
+      "label": "FED IMPACT",
+      "headline": "*US Fed*: *Fed* *rate* *hike* to test Indian markets",
+      "points": [
+        "Markets expect a Fed rate hike at the Dec 8-9 2026 meeting.",
+        "Fed's 2027 interest-rate guidance will be closely watched by Indian investors.",
+        "Gold price outlook for December 2026 hinges on the Fed's policy decision."
+      ],
+      "source": "Live Mint on MSN, Livemint, Mint"
+    },
+    "news_sector": "global",
+    "photo_prompt": "A trading desk with multiple monitors displaying market charts, with a subtle US flag outline in the background."
+  },
+  "telegram_message_id": 1872,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Live Mint on MSN, Livemint, Mint\n✅ fresh: newest source 1.0 h old\n✅ headline did not name US Fed - added\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html | https://www.livemint.com/market/stock-market-news/how-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here-11796547579214.html | https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1556b7b77e46c3b1b91f9dcf407852&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2feconomy%2fhow-fed-rate-hike-will-affect-indian-stock-market-impact-on-sensex-nifty-decoded-here%2far-AA2iXa2F&c=2675439192461481812&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - US Fed: Fed rate hike to test Indian markets",
+  "telegram_media_ids": [
+    1871
+  ]
+}
