@@ -1,77 +1,5 @@
 [
   {
-    "when": "2026-12-05T02:17:21.844547+05:30",
-    "title": "Pulse of the Street: Stocks shrug off RBI’s sharp 50-bps hike, post weekly gains",
-    "bucket": "rbi_rates",
-    "lead": [
-      "bps",
-      "gains",
-      "hike",
-      "off",
-      "post",
-      "pulse",
-      "rbi",
-      "sharp",
-      "shrug",
-      "street",
-      "weekly"
-    ],
-    "tokens": [
-      "another",
-      "april",
-      "banks",
-      "bofa",
-      "bps",
-      "gains",
-      "hike",
-      "lead",
-      "off",
-      "post",
-      "pulse",
-      "rate",
-      "rates",
-      "rbi",
-      "recovery",
-      "repo",
-      "securities",
-      "sees",
-      "sharp",
-      "shrug",
-      "street",
-      "terminal",
-      "weekly"
-    ]
-  },
-  {
-    "when": "2026-12-05T02:21:22.374671+05:30",
-    "title": "Rupee rises 13 paise to 92.84 against U.S. dollar ahead of RBI policy",
-    "bucket": "rupee_forex",
-    "lead": [
-      "against",
-      "ahead",
-      "dollar",
-      "paise",
-      "policy",
-      "rbi",
-      "rises",
-      "rupee"
-    ],
-    "tokens": [
-      "against",
-      "ahead",
-      "await",
-      "big",
-      "decision",
-      "dollar",
-      "paise",
-      "policy",
-      "rate",
-      "rbi",
-      "rises",
-      "rupee"
-    ]
-  },
-  {
     "when": "2026-12-05T02:27:47.457850+05:30",
     "title": "Oyo parent PRISM advances IPO plans, eyes IPO launch next week",
     "bucket": null,
@@ -482,6 +410,48 @@
       "spicejet",
       "stable",
       "widens"
+    ]
+  },
+  {
+    "when": "2026-12-07T02:27:26.775664+05:30",
+    "title": "Week ahead: US Fed meeting, inflation data, crude oil prices and FIIs activity among key market triggers to watch",
+    "bucket": "crude_oil",
+    "lead": [
+      "activity",
+      "ahead",
+      "among",
+      "crude",
+      "data",
+      "fed",
+      "fiis",
+      "inflation",
+      "key",
+      "meeting",
+      "oil",
+      "prices",
+      "triggers",
+      "watch"
+    ],
+    "tokens": [
+      "activity",
+      "ahead",
+      "among",
+      "crude",
+      "dalal",
+      "data",
+      "factors",
+      "fed",
+      "fiis",
+      "fomc",
+      "inflation",
+      "key",
+      "meet",
+      "meeting",
+      "oil",
+      "prices",
+      "street",
+      "triggers",
+      "watch"
     ]
   }
 ]
