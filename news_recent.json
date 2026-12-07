@@ -1,86 +1,5 @@
 [
   {
-    "when": "2026-12-05T10:18:46.219201+05:30",
-    "title": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
-    "bucket": null,
-    "lead": [
-      "baby",
-      "bids",
-      "final",
-      "gets",
-      "ipo",
-      "million",
-      "only",
-      "products",
-      "swara"
-    ],
-    "tokens": [
-      "800",
-      "baby",
-      "bids",
-      "final",
-      "gets",
-      "ipo",
-      "million",
-      "only",
-      "products",
-      "subscribed",
-      "swara"
-    ]
-  },
-  {
-    "when": "2026-12-05T10:24:53.241149+05:30",
-    "title": "InCred prioritizes lower dilution in IPO, other businesses to list eventually",
-    "bucket": null,
-    "lead": [
-      "businesses",
-      "dilution",
-      "eventually",
-      "incred",
-      "ipo",
-      "list",
-      "lower",
-      "other",
-      "prioritizes"
-    ],
-    "tokens": [
-      "businesses",
-      "dilution",
-      "eventually",
-      "incred",
-      "ipo",
-      "list",
-      "lower",
-      "other",
-      "prioritizes"
-    ]
-  },
-  {
-    "when": "2026-12-05T10:35:38.622754+05:30",
-    "title": "Razorpay heads to IPO with a profitable core and costly new bets to fund",
-    "bucket": null,
-    "lead": [
-      "bets",
-      "core",
-      "costly",
-      "fund",
-      "heads",
-      "ipo",
-      "profitable",
-      "razorpay"
-    ],
-    "tokens": [
-      "bets",
-      "core",
-      "costly",
-      "fund",
-      "heads",
-      "ipo",
-      "profitable",
-      "razorpay"
-    ]
-  },
-  {
     "when": "2026-12-05T19:13:19.581566+05:30",
     "title": "Indian-flagged tanker carrying 33 sailors targeted in projectile attack off UAE coast; all crew safe",
     "bucket": null,
@@ -475,6 +394,127 @@
       "registrar",
       "services",
       "status"
+    ]
+  },
+  {
+    "when": "2026-12-07T12:42:29.737867+05:30",
+    "title": "OYO parent PRISM sets IPO price band at ₹12-13 per share, issue to open on December 11",
+    "bucket": null,
+    "lead": [
+      "band",
+      "december",
+      "ipo",
+      "issue",
+      "open",
+      "oyo",
+      "parent",
+      "per",
+      "price",
+      "prism",
+      "sets"
+    ],
+    "tokens": [
+      "350",
+      "all",
+      "band",
+      "crore",
+      "dec",
+      "december",
+      "dispute",
+      "equity",
+      "here",
+      "ipo",
+      "know",
+      "need",
+      "opens",
+      "oyo",
+      "parent",
+      "poses",
+      "price",
+      "prism",
+      "risk",
+      "risks",
+      "seeks",
+      "valuation",
+      "you",
+      "zostel"
+    ]
+  },
+  {
+    "when": "2026-12-07T12:48:37.757479+05:30",
+    "title": "Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus | Business News",
+    "bucket": "rbi_rates",
+    "lead": [
+      "bps",
+      "business",
+      "decision",
+      "fed",
+      "flat",
+      "focus",
+      "hike",
+      "nifty",
+      "open",
+      "rate",
+      "rbi",
+      "repo",
+      "sensex"
+    ],
+    "tokens": [
+      "basis",
+      "bps",
+      "business",
+      "contain",
+      "decision",
+      "fed",
+      "flat",
+      "focus",
+      "hike",
+      "inflation",
+      "nifty",
+      "oil",
+      "open",
+      "points",
+      "policy",
+      "raises",
+      "rate",
+      "rbi",
+      "repo",
+      "rising",
+      "sensex",
+      "shocks"
+    ]
+  },
+  {
+    "when": "2026-12-07T12:54:44.525673+05:30",
+    "title": "Rupee rises 14 paise to 92.89 against U.S. dollar in early trade",
+    "bucket": "rupee_forex",
+    "lead": [
+      "against",
+      "dollar",
+      "early",
+      "paise",
+      "rises",
+      "rupee",
+      "trade"
+    ],
+    "tokens": [
+      "against",
+      "december",
+      "dollar",
+      "early",
+      "gains",
+      "hike",
+      "oil",
+      "paise",
+      "rate",
+      "rbi",
+      "recovery",
+      "rises",
+      "rising",
+      "rupee",
+      "strengthens",
+      "sustain",
+      "trade"
     ]
   }
 ]
