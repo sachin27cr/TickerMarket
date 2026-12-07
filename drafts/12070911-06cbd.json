@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 1910,
-  "posted": {},
+  "posted": {
+    "instagram": "18021752468954662",
+    "facebook": "1374383985767580_122116725843544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: YOGIRAJ\n✅ caption: all 5 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Yogiraj Powertech IPO opens today",
@@ -36,5 +39,6 @@
     1907,
     1908,
     1909
-  ]
+  ],
+  "posted_at": "2026-12-07T09:27:51.982927+05:30"
 }
