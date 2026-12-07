@@ -1,90 +1,5 @@
 [
   {
-    "when": "2026-12-05T02:27:47.457850+05:30",
-    "title": "Oyo parent PRISM advances IPO plans, eyes IPO launch next week",
-    "bucket": null,
-    "lead": [
-      "advances",
-      "eyes",
-      "ipo",
-      "launch",
-      "next",
-      "oyo",
-      "parent",
-      "plans",
-      "prism"
-    ],
-    "tokens": [
-      "december",
-      "file",
-      "ipo",
-      "launch",
-      "next",
-      "oyo",
-      "parent",
-      "pones",
-      "pre",
-      "prism",
-      "rhp",
-      "sources"
-    ]
-  },
-  {
-    "when": "2026-12-05T04:27:29.706185+05:30",
-    "title": "RBL Bank seeks Sebi nod to enter investment banking amid buoyant IPO market",
-    "bucket": null,
-    "lead": [
-      "bank",
-      "banking",
-      "buoyant",
-      "enter",
-      "investment",
-      "ipo",
-      "nod",
-      "rbl",
-      "sebi",
-      "seeks"
-    ],
-    "tokens": [
-      "bank",
-      "banking",
-      "buoyant",
-      "enter",
-      "investment",
-      "ipo",
-      "nod",
-      "rbl",
-      "sebi",
-      "seeks"
-    ]
-  },
-  {
-    "when": "2026-12-05T04:44:38.829759+05:30",
-    "title": "Best Oil and Gas Stocks in India (Dec 2026): 5 Companies Ranked",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "best",
-      "companies",
-      "dec",
-      "gas",
-      "oil",
-      "ranked"
-    ],
-    "tokens": [
-      "2026",
-      "best",
-      "companies",
-      "dec",
-      "gas",
-      "nov",
-      "oil",
-      "ranked",
-      "round",
-      "weekly"
-    ]
-  },
-  {
     "when": "2026-12-05T10:18:46.219201+05:30",
     "title": "India's Swara Baby Products' $86 million IPO gets bids for only 66% shares on final day",
     "bucket": null,
@@ -452,6 +367,114 @@
       "street",
       "triggers",
       "watch"
+    ]
+  },
+  {
+    "when": "2026-12-07T10:09:55.905295+05:30",
+    "title": "Fibe parent Social Worth Technologies sets IPO price band at Rs 170-179. Check key dates and details",
+    "bucket": null,
+    "lead": [
+      "170",
+      "179",
+      "band",
+      "check",
+      "dates",
+      "details",
+      "fibe",
+      "ipo",
+      "key",
+      "parent",
+      "price",
+      "sets",
+      "social",
+      "technologies",
+      "worth"
+    ],
+    "tokens": [
+      "170",
+      "179",
+      "418",
+      "800",
+      "band",
+      "check",
+      "dates",
+      "dec",
+      "details",
+      "eyes",
+      "fibe",
+      "ipo",
+      "issue",
+      "key",
+      "launches",
+      "parent",
+      "price",
+      "sets",
+      "social",
+      "technologies",
+      "valuation",
+      "worth"
+    ]
+  },
+  {
+    "when": "2026-12-07T10:10:17.432110+05:30",
+    "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+    "bucket": null,
+    "lead": [
+      "appliance",
+      "atomberg",
+      "cuts",
+      "december",
+      "ipo",
+      "issue",
+      "launch",
+      "maker",
+      "size"
+    ],
+    "tokens": [
+      "425",
+      "atomberg",
+      "crore",
+      "cut",
+      "cuts",
+      "december",
+      "fresh",
+      "ipo",
+      "issue",
+      "launch",
+      "open",
+      "size"
+    ]
+  },
+  {
+    "when": "2026-12-07T10:11:26.655045+05:30",
+    "title": "Monomark Engineering IPO allotment today: How to check status on Bigshare Services, NSE and BSE",
+    "bucket": null,
+    "lead": [
+      "allotment",
+      "bigshare",
+      "bse",
+      "check",
+      "engineering",
+      "how",
+      "ipo",
+      "monomark",
+      "nse",
+      "services",
+      "status"
+    ],
+    "tokens": [
+      "allotment",
+      "bigshare",
+      "bse",
+      "check",
+      "engineering",
+      "how",
+      "ipo",
+      "monomark",
+      "nse",
+      "registrar",
+      "services",
+      "status"
     ]
   }
 ]

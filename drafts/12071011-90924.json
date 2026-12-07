@@ -1,0 +1,73 @@
+{
+  "id": "12071011-90924",
+  "kind": "news",
+  "created": "2026-12-07T10:11:24.017451+05:30",
+  "images": [
+    "media/2026-12-07/news-101124-f4dc_1.jpg"
+  ],
+  "caption": "Stock market news | IPO allotment for Monomark Engineering today\n\nMonomark Engineering completed its IPO allotment on 7 December 2026. Investors can view their allotment status on the BSE, NSE and the Bigshare Services portal.\n\nThose allotted shares will see them credited to their demat accounts, while applicants who did not receive shares will be refunded as the issue was oversubscribed.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #I #P #TickerMarketIndia",
+  "threads_text": "Stock market news | IPO allotment for Monomark Engineering today\n\nMonomark Engineering completed its IPO allotment on 7 December 2026. Investors can view their allotment status on the BSE, NSE and the Bigshare Services portal.\n\nThose allotted shares will see them credited to their demat accounts, while applicants who did not receive shares will be refunded as the issue was oversubscribed.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia # #I #P #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Economic Times, Moneycontrol.com, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Monomark Engineering\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbUpYYktFUDFlZ1E2UEpvWVdqR0phWS0yeU9tZEZHbVJFenRtRmtwMWY3ZEt3Si1mcjl1N29WWXNmTXlOZ1FtNXhrc2E3bXFZVG1sbTZiSFFrTXotUW5WQnVwRW9RT0xMNVlpWlIydlVuVnBnUGw2ZlhpSWluSlNWcndxa1FMUUhzUTFBN2dkQm1fZnpBNjlPY3Y2bWwwRUUzVTJTd1psNWZSZWhDRWtZekFHVGpiY3FWcTk5TkdTbFJPa3pmd1hKWlBhME1mZFNrOGJfV3Z30gHbAUFVX3lxTE1Td3FMVi1sYnNWZmVyaXlPNVk2eG1ic3ZEbzJONEdMc0FlWTliUF9YNVBxLU1vMTRzTnAxc0NBbnBfVWdTRklnUjV1b2dCa2ZJMzhFZlFBN3IybHlEZkRtNkpkalp3QWRocURRM2JDemFZY2ROWEtYdVIxNGxORDhQUGM2a3pudXVTUFVNd21nVTJERm1Gd2lLbmRqVnY4QmlZemdMMlU4bzM2OU8xNmJMTlFIUVhaVWZTTDl6Q3FIeG9rbFlTY3pXWW5oTGpmdkZZa3JvMnBZQ1k4UQ?oc=5 | https://news.google.com/rss/articles/CBMihAJBVV95cUxNRGhiSDJuM0ltVGZPWmdTT2hoZEtreVdFazJxMUpFYnBjOVAyRDRLUkFFY25WWGxuMm1nb3RqOC1KVXF0cjFkRDBjVnlzcEpzS3E2UFdUUFJPQl9ITjE4RzlBUFRvc2xuNk9GRG1aZkkyM05pSmx2M1BYbTBONkdxd2E4czJDbWNHWG9LWDNMM3VRZldxUWZMMGxpSVlPTlUtblVwREotT3VKcVRaTTdiNlYtNGxCZjJuNmVHUktUZGQxLUd3elFvUGFndmdqOVdNNnZGS3paRVkwQzltUTdsWFJEWmdFY3l2Z3BUeVF2ZUQ1TDBEMjdqLVZSSk5ZZ3A0dzlibNIB_gFBVV95cUxNMFJ2TmtjWXRjWHQwU0Z5VDRZNkk1VjR5bWFRVld4OWNoMG12UEVLTXNuS21mT3c0MkZBUm92Z19tUjJtRmZrdFFYR0xBbFVBc3ZfUk9zTkRjaXN5UElSMFZOLVhmbWxjeUQ4Z0hCeWw4cWhzUEE1eXJXZDhXa011WHlNS19rQ2xIOGtwbmwxaFdxYzlhVlFFRG9FNVhyVnhDa0Q0aHVtdFBHQlhGWW5iTDVZNU5DaVpMOUJfVjBDWjBpRGd2ZXpHOWR4Z2tXRWhkSlZycEFhZmtZekZFQWIwNUJpbk9Mci00cVVlSk5UclU3NS1aNHg2WnlwMDRQdw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-allotment-today-how-to-check-status-on-bigshare-services-nse-and-bse/articleshow/136512939.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 7 Dec 2026",
+      "theme": "ipo",
+      "seed": "allotment bigshare bse check engineering how ipo monomark",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO ALLOTMENT",
+      "headline": "*IPO* allotment for *Monomark Engineering* today",
+      "points": [
+        "Allotment for Monomark Engineering IPO occurs on 7 December 2026.",
+        "Investors can check allotment status on BSE, NSE and Bigshare Services.",
+        "Allotted shares are credited to demat accounts; unallotted investors receive refunds."
+      ],
+      "source": "Economic Times, Moneycontrol.com, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close‑up of a stock exchange trading board with ticker symbols and a computer screen displaying market data."
+  },
+  "telegram_message_id": 1931,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Economic Times, Moneycontrol.com, The Economic Times\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Monomark Engineering\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbUpYYktFUDFlZ1E2UEpvWVdqR0phWS0yeU9tZEZHbVJFenRtRmtwMWY3ZEt3Si1mcjl1N29WWXNmTXlOZ1FtNXhrc2E3bXFZVG1sbTZiSFFrTXotUW5WQnVwRW9RT0xMNVlpWlIydlVuVnBnUGw2ZlhpSWluSlNWcndxa1FMUUhzUTFBN2dkQm1fZnpBNjlPY3Y2bWwwRUUzVTJTd1psNWZSZWhDRWtZekFHVGpiY3FWcTk5TkdTbFJPa3pmd1hKWlBhME1mZFNrOGJfV3Z30gHbAUFVX3lxTE1Td3FMVi1sYnNWZmVyaXlPNVk2eG1ic3ZEbzJONEdMc0FlWTliUF9YNVBxLU1vMTRzTnAxc0NBbnBfVWdTRklnUjV1b2dCa2ZJMzhFZlFBN3IybHlEZkRtNkpkalp3QWRocURRM2JDemFZY2ROWEtYdVIxNGxORDhQUGM2a3pudXVTUFVNd21nVTJERm1Gd2lLbmRqVnY4QmlZemdMMlU4bzM2OU8xNmJMTlFIUVhaVWZTTDl6Q3FIeG9rbFlTY3pXWW5oTGpmdkZZa3JvMnBZQ1k4UQ?oc=5 | https://news.google.com/rss/articles/CBMihAJBVV95cUxNRGhiSDJuM0ltVGZPWmdTT2hoZEtreVdFazJxMUpFYnBjOVAyRDRLUkFFY25WWGxuMm1nb3RqOC1KVXF0cjFkRDBjVnlzcEpzS3E2UFdUUFJPQl9ITjE4RzlBUFRvc2xuNk9GRG1aZkkyM05pSmx2M1BYbTBONkdxd2E4czJDbWNHWG9LWDNMM3VRZldxUWZMMGxpSVlPTlUtblVwREotT3VKcVRaTTdiNlYtNGxCZjJuNmVHUktUZGQxLUd3elFvUGFndmdqOVdNNnZGS3paRVkwQzltUTdsWFJEWmdFY3l2Z3BUeVF2ZUQ1TDBEMjdqLVZSSk5ZZ3A0dzlibNIB_gFBVV95cUxNMFJ2TmtjWXRjWHQwU0Z5VDRZNkk1VjR5bWFRVld4OWNoMG12UEVLTXNuS21mT3c0MkZBUm92Z19tUjJtRmZrdFFYR0xBbFVBc3ZfUk9zTkRjaXN5UElSMFZOLVhmbWxjeUQ4Z0hCeWw4cWhzUEE1eXJXZDhXa011WHlNS19rQ2xIOGtwbmwxaFdxYzlhVlFFRG9FNVhyVnhDa0Q0aHVtdFBHQlhGWW5iTDVZNU5DaVpMOUJfVjBDWjBpRGd2ZXpHOWR4Z2tXRWhkSlZycEFhZmtZekZFQWIwNUJpbk9Mci00cVVlSk5UclU3NS1aNHg2WnlwMDRQdw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-allotment-today-how-to-check-status-on-bigshare-services-nse-and-bse/articleshow/136512939.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IPO allotment for Monomark Engineering today",
+  "telegram_media_ids": [
+    1930
+  ]
+}
