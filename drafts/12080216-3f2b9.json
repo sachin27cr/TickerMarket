@@ -1,0 +1,77 @@
+{
+  "id": "12080216-3f2b9",
+  "kind": "news",
+  "created": "2026-12-08T02:16:24.572769+05:30",
+  "images": [
+    "media/2026-12-08/news-021624-14ee_1.jpg"
+  ],
+  "caption": "Stock market news | Bajaj Finance 30% profit rise, targets ₹16 trillion AUM, 20-21% RoE\n\nBajaj Finance announced on 7 December 2026 that it expects net profit to grow more than *30%* in FY27 and has set a target of *₹16 trillion* assets under management by FY31.\n\nThe guidance suggests robust earnings growth for the NBFC, though management warned of tighter margins and a possible RoE dip to 19-20% after a capital raise, which investors will watch closely.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BajajFinance #NBFC #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Bajaj Finance 30% profit rise, targets ₹16 trillion AUM, 20-21% RoE\n\nBajaj Finance announced on 7 December 2026 that it expects net profit to grow more than *30%* in FY27 and has set a target of *₹16 trillion* assets under management by FY31.\n\n#StockMarketIndia #BajajFinance #NBFC #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 16 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "BAJFINANCE: NSE ₹1,087.90 vs Yahoo ₹1,060.50 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html | https://www.cnbctv18.com/market/bajaj-finance-share-price-surges-nbfc-raises-guidance-across-parameters-for-fy27-20049563.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Mon, 7 Dec 2026",
+      "theme": "bank",
+      "seed": "across bajaj finance fy27 guidance nbfc parameters raises",
+      "tone": "up",
+      "quotes": [],
+      "label": "PROFIT BOOST",
+      "headline": "Bajaj Finance *30%* profit rise, targets *₹16 trillion* AUM, *20-21%* RoE",
+      "points": [
+        "Lender expects net profit to rise over *30%* in FY27.",
+        "Targets *₹16 trillion* assets under management by FY31.",
+        "Management expects RoE at *20-21%*, may moderate to 19-20% after capital raise."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A sleek glass office tower with a digital screen showing rising financial graphs, set against a clear sky."
+  },
+  "telegram_message_id": 1993,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 4.3 h old\n✅ headline/banner/points/body: all 16 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ BAJFINANCE: NSE ₹1,087.90 vs Yahoo ₹1,060.50 - no price box\n✅ written by groq; sources: https://www.livemint.com/companies/bajaj-finance-raises-fy27-growth-outlook-targets-16-trillion-aum-by-fy31-11796656974781.html | https://www.cnbctv18.com/market/bajaj-finance-share-price-surges-nbfc-raises-guidance-across-parameters-for-fy27-20049563.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Bajaj Finance 30% profit rise, targets ₹16 trillion AUM, 20-21% RoE",
+  "telegram_media_ids": [
+    1992
+  ]
+}
