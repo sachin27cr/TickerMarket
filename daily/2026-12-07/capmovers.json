@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "TECHM",
+        "last": 963.05,
+        "chg": 49.15,
+        "pct": 5.38,
+        "prev": 913.9,
+        "year_high": 964.0,
+        "year_low": 652.05,
+        "day_high": 964.0,
+        "day_low": 917.0,
+        "name": "Tech Mahindra"
+      },
+      {
+        "symbol": "HCLTECH",
+        "last": 1512.0,
+        "chg": 73.2,
+        "pct": 5.09,
+        "prev": 1438.8,
+        "year_high": 1780.1,
+        "year_low": 1030.0,
+        "day_high": 1516.4,
+        "day_low": 1448.0,
+        "name": "HCLTech"
+      },
+      {
+        "symbol": "LTM",
+        "last": 4470.5,
+        "chg": 209.7,
+        "pct": 4.92,
+        "prev": 4260.8,
+        "year_high": 6429.5,
+        "year_low": 3528.0,
+        "day_high": 4540.0,
+        "day_low": 4268.0,
+        "name": "LTM"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BAJAJHLDNG",
+        "last": 11593.0,
+        "chg": -422.0,
+        "pct": -3.51,
+        "prev": 12015.0,
+        "year_high": 12899.0,
+        "year_low": 8588.0,
+        "day_high": 12015.0,
+        "day_low": 11571.0,
+        "name": "Bajaj Holdings & Investment"
+      },
+      {
+        "symbol": "POWERINDIA",
+        "last": 31250.0,
+        "chg": -1010.0,
+        "pct": -3.13,
+        "prev": 32260.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 32155.0,
+        "day_low": 31080.0,
+        "name": "Hitachi Energy India"
+      },
+      {
+        "symbol": "ENRIN",
+        "last": 3285.0,
+        "chg": -74.8,
+        "pct": -2.23,
+        "prev": 3359.8,
+        "year_high": 3968.0,
+        "year_low": 2115.0,
+        "day_high": 3349.9,
+        "day_low": 3268.0,
+        "name": "Siemens Energy India"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "LAURUSLABS",
+        "last": 2752.0,
+        "chg": 160.0,
+        "pct": 6.17,
+        "prev": 2592.0,
+        "year_high": 2765.0,
+        "year_low": 917.95,
+        "day_high": 2765.0,
+        "day_low": 2583.0,
+        "name": "Laurus Labs"
+      },
+      {
+        "symbol": "COFORGE",
+        "last": 2252.0,
+        "chg": 130.0,
+        "pct": 6.13,
+        "prev": 2122.0,
+        "year_high": 2252.0,
+        "year_low": 1008.1,
+        "day_high": 2252.0,
+        "day_low": 2133.0,
+        "name": "Coforge"
+      },
+      {
+        "symbol": "ANTHEM",
+        "last": 1103.7,
+        "chg": 61.3,
+        "pct": 5.88,
+        "prev": 1042.4,
+        "year_high": 1109.0,
+        "year_low": 579.15,
+        "day_high": 1109.0,
+        "day_low": 1035.7,
+        "name": "Anthem Biosciences"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "LODHA",
+        "last": 1200.2,
+        "chg": -43.8,
+        "pct": -3.52,
+        "prev": 1244.0,
+        "year_high": 1344.95,
+        "year_low": 650.8,
+        "day_high": 1235.4,
+        "day_low": 1185.0,
+        "name": "Lodha"
+      },
+      {
+        "symbol": "PRESTIGE",
+        "last": 1752.8,
+        "chg": -57.2,
+        "pct": -3.16,
+        "prev": 1810.0,
+        "year_high": 1891.9,
+        "year_low": 1090.0,
+        "day_high": 1814.9,
+        "day_low": 1732.6,
+        "name": "Prestige"
+      },
+      {
+        "symbol": "IDFCFIRSTB",
+        "last": 83.98,
+        "chg": -2.52,
+        "pct": -2.91,
+        "prev": 86.5,
+        "year_high": 89.61,
+        "year_low": 58.08,
+        "day_high": 86.89,
+        "day_low": 82.62,
+        "name": "IDFC First Bank"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "BBOX",
+        "last": 1046.65,
+        "prev": 909.95,
+        "chg": 136.7,
+        "pct": 15.022803450739056,
+        "day_high": 1065.0,
+        "day_low": 911.0,
+        "year_high": 1103.0,
+        "year_low": 444.29998779296875,
+        "name": "Black Box"
+      },
+      {
+        "symbol": "INTELLECT",
+        "last": 589.7,
+        "prev": 530.45,
+        "chg": 59.25,
+        "pct": 11.169761523234987,
+        "day_high": 602.7000122070312,
+        "day_low": 531.8499755859375,
+        "year_high": 1069.0,
+        "year_low": 478.0,
+        "name": "Intellect Design Arena"
+      },
+      {
+        "symbol": "KPITTECH",
+        "last": 547.9,
+        "prev": 511.4,
+        "chg": 36.5,
+        "pct": 7.137270238560814,
+        "day_high": 552.4000244140625,
+        "day_low": 511.0,
+        "year_high": 1261.4000244140625,
+        "year_low": 470.1000061035156,
+        "name": "KPIT Tech"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "OLAELEC",
+        "last": 32.27,
+        "prev": 34.11,
+        "chg": -1.84,
+        "pct": -5.394312518323062,
+        "day_high": 33.5099983215332,
+        "day_low": 31.719999313354492,
+        "year_high": 49.04999923706055,
+        "year_low": 22.25,
+        "name": "Ola Electric Mobility"
+      },
+      {
+        "symbol": "STLTECH",
+        "last": 605.3,
+        "prev": 636.15,
+        "chg": -30.85,
+        "pct": -4.849485184311879,
+        "day_high": 633.0,
+        "day_low": 604.3499755859375,
+        "year_high": 1051.0999755859375,
+        "year_low": 84.5999984741211,
+        "name": "Sterlite Technologies"
+      },
+      {
+        "symbol": "FIRSTCRY",
+        "last": 164.35,
+        "prev": 172.64,
+        "chg": -8.29,
+        "pct": -4.80189990732159,
+        "day_high": 170.25,
+        "day_low": 163.69000244140625,
+        "year_high": 312.6499938964844,
+        "year_low": 156.39999389648438,
+        "name": "Brainbees Solutions"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "ZAGGLE",
+        "last": 173.74,
+        "prev": 158.42,
+        "chg": 15.32,
+        "pct": 9.67049614947609,
+        "day_high": 184.24000549316406,
+        "day_low": 158.5500030517578,
+        "year_high": 369.0,
+        "year_low": 146.64999389648438,
+        "name": "Zaggle Prepaid Ocean Services"
+      },
+      {
+        "symbol": "JUBLPHARMA",
+        "last": 1015.55,
+        "prev": 952.1,
+        "chg": 63.45,
+        "pct": 6.664215943703384,
+        "day_high": 1019.0,
+        "day_low": 949.0,
+        "year_high": 1107.800048828125,
+        "year_low": 786.0499877929688,
+        "name": "Jubilant Pharmova"
+      },
+      {
+        "symbol": "RBA",
+        "last": 96.12,
+        "prev": 90.36,
+        "chg": 5.76,
+        "pct": 6.3745019920318775,
+        "day_high": 99.0,
+        "day_low": 90.25,
+        "year_high": 111.1500015258789,
+        "year_low": 57.150001525878906,
+        "name": "Restaurant Brands Asia"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KITEX",
+        "last": 167.76,
+        "prev": 185.11,
+        "chg": -17.35,
+        "pct": -9.372805358975755,
+        "day_high": 182.74000549316406,
+        "day_low": 166.60000610351562,
+        "year_high": 230.89999389648438,
+        "year_low": 110.0,
+        "name": "Kitex Garments"
+      },
+      {
+        "symbol": "GRWRHITECH",
+        "last": 6968.5,
+        "prev": 7504.5,
+        "chg": -536.0,
+        "pct": -7.142381237923913,
+        "day_high": 7559.0,
+        "day_low": 6913.0,
+        "year_high": 8079.5,
+        "year_low": 2690.699951171875,
+        "name": "Garware Hi-Tech Films"
+      },
+      {
+        "symbol": "BLUEJET",
+        "last": 494.25,
+        "prev": 522.5,
+        "chg": -28.25,
+        "pct": -5.4066985645933014,
+        "day_high": 525.0,
+        "day_low": 483.0,
+        "year_high": 647.7999877929688,
+        "year_low": 325.0,
+        "name": "Blue Jet Healthcare"
+      }
+    ]
+  }
+}
