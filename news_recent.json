@@ -1,124 +1,5 @@
 [
   {
-    "when": "2026-12-05T19:13:19.581566+05:30",
-    "title": "Indian-flagged tanker carrying 33 sailors targeted in projectile attack off UAE coast; all crew safe",
-    "bucket": null,
-    "lead": [
-      "all",
-      "attack",
-      "carrying",
-      "coast",
-      "crew",
-      "flagged",
-      "off",
-      "projectile",
-      "safe",
-      "sailors",
-      "tanker",
-      "targeted",
-      "uae"
-    ],
-    "tokens": [
-      "all",
-      "attack",
-      "attacked",
-      "carrying",
-      "coast",
-      "comes",
-      "crew",
-      "flagged",
-      "members",
-      "near",
-      "off",
-      "port",
-      "projectile",
-      "safe",
-      "sailors",
-      "tanker",
-      "targeted",
-      "uae"
-    ]
-  },
-  {
-    "when": "2026-12-05T19:25:46.215736+05:30",
-    "title": "Sebi's new CAS rules kick in December 7: Here's what F&O traders should know",
-    "bucket": null,
-    "lead": [
-      "cas",
-      "december",
-      "f&o",
-      "here",
-      "kick",
-      "know",
-      "rules",
-      "sebi",
-      "should",
-      "traders",
-      "what"
-    ],
-    "tokens": [
-      "cas",
-      "changes",
-      "cut",
-      "dec",
-      "december",
-      "expiry",
-      "f&o",
-      "here",
-      "kick",
-      "know",
-      "off",
-      "rules",
-      "sebi",
-      "settlement",
-      "should",
-      "timings",
-      "traders",
-      "trading",
-      "what"
-    ]
-  },
-  {
-    "when": "2026-12-05T19:31:59.474347+05:30",
-    "title": "Gold Price Fall Poses No Systemic Risk, Says RBI Guv; Rules Out Regulatory Relief for Gold Loan NBFCs",
-    "bucket": "gold_metals",
-    "lead": [
-      "fall",
-      "gold",
-      "guv",
-      "loan",
-      "nbfcs",
-      "out",
-      "poses",
-      "price",
-      "rbi",
-      "regulatory",
-      "relief",
-      "risk",
-      "rules",
-      "systemic"
-    ],
-    "tokens": [
-      "despite",
-      "fall",
-      "gold",
-      "guv",
-      "loan",
-      "loans",
-      "nbfcs",
-      "out",
-      "poses",
-      "price",
-      "rbi",
-      "regulatory",
-      "relief",
-      "risk",
-      "rules",
-      "sees",
-      "systemic"
-    ]
-  },
-  {
     "when": "2026-12-06T18:11:54.773399+05:30",
     "title": "RBI's 50 BPS Repo Rate Hike to 6% May Raise Home Loan EMIs Before Banks Increase FD Interest Rates",
     "bucket": "rbi_rates",
@@ -548,6 +429,95 @@
       "nifty",
       "sensex",
       "trade"
+    ]
+  },
+  {
+    "when": "2026-12-07T21:09:39.362045+05:30",
+    "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
+    "bucket": null,
+    "lead": [
+      "assetgro",
+      "fintech",
+      "float",
+      "gets",
+      "ipo",
+      "nod",
+      "parent",
+      "sebi",
+      "stockgro"
+    ],
+    "tokens": [
+      "assetgro",
+      "fintech",
+      "float",
+      "gets",
+      "ipo",
+      "nod",
+      "parent",
+      "plans",
+      "proceed",
+      "sebi",
+      "stockgro"
+    ]
+  },
+  {
+    "when": "2026-12-07T21:21:08.285100+05:30",
+    "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
+    "bucket": null,
+    "lead": [
+      "firms",
+      "group",
+      "ipo",
+      "plan",
+      "sale",
+      "seek",
+      "sons",
+      "stake",
+      "tata"
+    ],
+    "tokens": [
+      "bloomberg",
+      "firms",
+      "group",
+      "include",
+      "ipo",
+      "plan",
+      "reports",
+      "sale",
+      "sales",
+      "seek",
+      "sons",
+      "stake",
+      "tata"
+    ]
+  },
+  {
+    "when": "2026-12-07T21:27:20.831347+05:30",
+    "title": "Sensex, Nifty post best month in six years as foreign money returns",
+    "bucket": null,
+    "lead": [
+      "best",
+      "foreign",
+      "money",
+      "month",
+      "nifty",
+      "post",
+      "returns",
+      "sensex",
+      "six",
+      "years"
+    ],
+    "tokens": [
+      "best",
+      "foreign",
+      "money",
+      "month",
+      "nifty",
+      "post",
+      "returns",
+      "sensex",
+      "six",
+      "years"
     ]
   }
 ]

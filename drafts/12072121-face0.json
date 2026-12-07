@@ -1,0 +1,106 @@
+{
+  "id": "12072121-face0",
+  "kind": "news",
+  "created": "2026-12-07T21:21:05.284570+05:30",
+  "images": [
+    "media/2026-12-07/news-212105-0da4_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Sons explores group firm stake sales in proposed IPO\n\nTata Sons has started discussions with group firms for its proposed initial public offering. The company is exploring a mix of fresh shares and stake sales by group companies. This issue is potentially one of India's biggest ever.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSons #IPO #TataGroup #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Sons explores group firm stake sales in proposed IPO\n\nTata Sons has started discussions with group firms for its proposed initial public offering. The company is exploring a mix of fresh shares and stake sales by group companies. This issue is potentially one of India's biggest ever.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataSons #IPO #TataGroup #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Bloomberg.com, BusinessLine, Economic Times, Reuters"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TATASTEEL ₹162.50 (+0.37%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "TATAPOWER ₹329.00 (+1.86%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "INDHOTEL ₹906.90 (+0.12%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/article71787077.ece | https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXc4TkJlYVVjVTZkalBGSGxJNlZJZUJCVjdxNjJIUHBscFdBMHF1dEVnU2NUVWlwMXllNnJVNE1HZFd0MFAtdTdNcUptOGhrMHp3UVBrMFdMS0lvbDdMTERlbklsMkJyZEg2M0NaZVdDSnpVMXczTmVESnpTRmVieF9yZFVBQ0xQRGVFZlFIb3hNTXdGZmNkdXJOMHJuZVJNMEpLN2VGTDRwUVVQUEJ3emZMdWtYYUs1UlVMY1lkendCT2fSAcoBQVVfeXFMUDBXdDFTMzZxZjRoMHVRbXBWa2s2aTNsNzFoZmZlc3lWYVpfWFJkLTlYQnNSUEg4VXBUbWdXMjRaRFVDTjlhS3ltTVQ5VkN2S2EwZExkNDdXT0pYUmFrd2ZhSjMxQWhPLUNOMVRPcEFDaU13cEg4RllmbU83VlJ0SkdMdkk2ZnVoenAzR0YyZm9TZzlsRW1mYkVBV0ZUYXVuSk55RFlTbmNiMWZyWmZobWxYb19Ma1FXREVDaGM4WU5RRDNMWXhxRFJZUQ?oc=5 | https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVpd083VlUzTFFqRW4yVF9FSlc1ekVzZS1MSWc2WlJEOGtiWUpwQlFLR01fZEZBUEpxSnNSb3Bzb2tvMjkzbTZEc0FDNldOd2dLa1ItQksyRXFha196MjQwY0pEWXdXdFBSeHNRWUdQYXV3V2s5YlVHRGRVSGp5SnV5bHc1SUVIXzR3UlFSMkRIdjA2R2lfSUR4aHNrQml3Ym8xcGEzWmVNQnQydlZVcGFDcDVJMDM4WGFMZEg2T3M?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 7 Dec 2026",
+      "theme": "ipo",
+      "seed": "firms group ipo plan sale seek sons stake",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tata Steel Ltd",
+          "symbol": "TATASTEEL",
+          "price": 162.5,
+          "chg": 0.6,
+          "pct": 0.37,
+          "time_text": "7 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Tata Power Company Ltd",
+          "symbol": "TATAPOWER",
+          "price": 329.0,
+          "chg": 6.0,
+          "pct": 1.86,
+          "time_text": "7 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "The Indian Hotels Company Ltd",
+          "symbol": "INDHOTEL",
+          "price": 906.9,
+          "chg": 1.05,
+          "pct": 0.12,
+          "time_text": "7 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "PROPOSED IPO PLAN",
+      "headline": "Tata Sons explores group firm stake sales in *proposed IPO*",
+      "points": [
+        "Tata Sons is exploring a mix of fresh shares and stake sales.",
+        "Group companies Tata Steel, Tata Power, and Indian Hotels were approached for discussions.",
+        "Tata Motors Passenger Vehicles and Shapoorji Pallonji Group may also participate."
+      ],
+      "source": "NSE prices, Bloomberg.com, BusinessLine, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern high-rise corporate office building reflection against a clear blue sky."
+  },
+  "telegram_message_id": 1984,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Bloomberg.com, BusinessLine, Economic Times, Reuters\n✅ fresh: newest source 3.0 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ TATASTEEL ₹162.50 (+0.37%): NSE = Yahoo\n✅ TATAPOWER ₹329.00 (+1.86%): NSE = Yahoo\n✅ INDHOTEL ₹906.90 (+0.12%): NSE = Yahoo\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/article71787077.ece | https://news.google.com/rss/articles/CBMiwwFBVV95cUxObXc4TkJlYVVjVTZkalBGSGxJNlZJZUJCVjdxNjJIUHBscFdBMHF1dEVnU2NUVWlwMXllNnJVNE1HZFd0MFAtdTdNcUptOGhrMHp3UVBrMFdMS0lvbDdMTERlbklsMkJyZEg2M0NaZVdDSnpVMXczTmVESnpTRmVieF9yZFVBQ0xQRGVFZlFIb3hNTXdGZmNkdXJOMHJuZVJNMEpLN2VGTDRwUVVQUEJ3emZMdWtYYUs1UlVMY1lkendCT2fSAcoBQVVfeXFMUDBXdDFTMzZxZjRoMHVRbXBWa2s2aTNsNzFoZmZlc3lWYVpfWFJkLTlYQnNSUEg4VXBUbWdXMjRaRFVDTjlhS3ltTVQ5VkN2S2EwZExkNDdXT0pYUmFrd2ZhSjMxQWhPLUNOMVRPcEFDaU13cEg4RllmbU83VlJ0SkdMdkk2ZnVoenAzR0YyZm9TZzlsRW1mYkVBV0ZUYXVuSk55RFlTbmNiMWZyWmZobWxYb19Ma1FXREVDaGM4WU5RRDNMWXhxRFJZUQ?oc=5 | https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVpd083VlUzTFFqRW4yVF9FSlc1ekVzZS1MSWc2WlJEOGtiWUpwQlFLR01fZEZBUEpxSnNSb3Bzb2tvMjkzbTZEc0FDNldOd2dLa1ItQksyRXFha196MjQwY0pEWXdXdFBSeHNRWUdQYXV3V2s5YlVHRGRVSGp5SnV5bHc1SUVIXzR3UlFSMkRIdjA2R2lfSUR4aHNrQml3Ym8xcGEzWmVNQnQydlZVcGFDcDVJMDM4WGFMZEg2T3M?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Sons explores group firm stake sales in proposed IPO",
+  "telegram_media_ids": [
+    1983
+  ]
+}
