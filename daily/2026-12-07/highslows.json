@@ -1,0 +1,226 @@
+{
+  "ath": 27,
+  "hi52": 40,
+  "lo52": 12,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Tech Mahindra",
+          "pct": 5.38
+        },
+        {
+          "name": "Bosch",
+          "pct": 4.27
+        },
+        {
+          "name": "Dr Reddy's",
+          "pct": 3.86
+        }
+      ],
+      "hi52": [
+        {
+          "name": "GAIL",
+          "pct": 2.15
+        },
+        {
+          "name": "HAL",
+          "pct": -0.13
+        }
+      ],
+      "lo52": [],
+      "ath_count": 3,
+      "hi52_count": 5,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Laurus Labs",
+          "pct": 6.17
+        },
+        {
+          "name": "Coforge",
+          "pct": 6.13
+        },
+        {
+          "name": "Anthem Biosciences",
+          "pct": 5.88
+        },
+        {
+          "name": "Gujarat Fluorochemicals",
+          "pct": 3.66
+        },
+        {
+          "name": "Marico",
+          "pct": 1.29
+        },
+        {
+          "name": "Aurobindo Pharma",
+          "pct": 0.7
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Mankind Pharma",
+          "pct": 0.17
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jubilant FoodWorks",
+          "pct": -0.69
+        },
+        {
+          "name": "Astral",
+          "pct": 0.1
+        },
+        {
+          "name": "KEI Industries",
+          "pct": 0.86
+        }
+      ],
+      "ath_count": 9,
+      "hi52_count": 10,
+      "lo52_count": 3
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Sai Life Sciences",
+          "pct": 6.3009438009438
+        },
+        {
+          "name": "Privi Speciality Chemicals",
+          "pct": 4.225766739816948
+        },
+        {
+          "name": "Wockhardt",
+          "pct": 4.111014022385874
+        },
+        {
+          "name": "Acutaas Chemicals",
+          "pct": 3.758463121127309
+        },
+        {
+          "name": "Navin Fluorine International",
+          "pct": 3.2713337695111693
+        },
+        {
+          "name": "Cupid",
+          "pct": 3.148442827915441
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Jyoti CNC Automation",
+          "pct": 5.735727686947204
+        },
+        {
+          "name": "Cyient",
+          "pct": 3.956159447488931
+        },
+        {
+          "name": "BEML",
+          "pct": 3.387671930718296
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": 2.218206741853069
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 0.6372424070116272
+        },
+        {
+          "name": "IGIL",
+          "pct": -2.7991602519244227
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Inox Wind",
+          "pct": -1.3294797687861228
+        },
+        {
+          "name": "Creditaccess Grameen",
+          "pct": -0.9158679446219407
+        }
+      ],
+      "ath_count": 10,
+      "hi52_count": 16,
+      "lo52_count": 2
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Neogen Chemicals",
+          "pct": 3.919749905527497
+        },
+        {
+          "name": "Aarti Pharmalabs",
+          "pct": 1.3488164359088797
+        },
+        {
+          "name": "Indo Count Industries",
+          "pct": 0.9977989728539919
+        },
+        {
+          "name": "QPOWER",
+          "pct": 0.5664564354122762
+        },
+        {
+          "name": "Sudeep Pharma",
+          "pct": -1.947261663286001
+        }
+      ],
+      "hi52": [
+        {
+          "name": "PDS",
+          "pct": 5.09294079724938
+        },
+        {
+          "name": "Indegene",
+          "pct": 3.7838234215736533
+        },
+        {
+          "name": "AKUMS",
+          "pct": 2.1447878716652955
+        },
+        {
+          "name": "Metropolis Healthcare",
+          "pct": 1.7572142511688043
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Valor Estate",
+          "pct": -5.3211468636534365
+        },
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": -2.3349032969235353
+        },
+        {
+          "name": "Vaibhav Global",
+          "pct": -1.353604054144163
+        },
+        {
+          "name": "PNC Infratech",
+          "pct": -1.0880919220055711
+        },
+        {
+          "name": "Rallis India",
+          "pct": -0.6243154435925445
+        },
+        {
+          "name": "C.E. Info Systems",
+          "pct": -0.2837147720824665
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 9,
+      "lo52_count": 7
+    }
+  }
+}
