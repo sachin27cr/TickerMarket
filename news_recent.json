@@ -516,5 +516,38 @@
       "sustain",
       "trade"
     ]
+  },
+  {
+    "when": "2026-12-07T17:47:23.274471+05:30",
+    "title": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "cues",
+      "december",
+      "despite",
+      "global",
+      "green",
+      "midday",
+      "mixed",
+      "nifty",
+      "sensex",
+      "trade"
+    ],
+    "tokens": [
+      "2026",
+      "close",
+      "cues",
+      "december",
+      "despite",
+      "global",
+      "green",
+      "higher",
+      "midday",
+      "mixed",
+      "nifty",
+      "sensex",
+      "trade"
+    ]
   }
 ]
