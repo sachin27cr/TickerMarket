@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2016,
-  "posted": {},
+  "posted": {
+    "instagram": "18454165426134190",
+    "facebook": "1374383985767580_122117055123544503"
+  },
   "report_text": "✅ 17 indices with 1-week, 1-month and 1-year change from NSE\n✅ caption: all 74 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market India",
   "alt_text": "Stock market India: Ticker Market India carousel - Sector scorecard: 1 week, 1 month, 1 year",
@@ -36,5 +39,6 @@
     2013,
     2014,
     2015
-  ]
+  ],
+  "posted_at": "2026-12-08T08:41:27.733065+05:30"
 }
