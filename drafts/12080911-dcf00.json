@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2034,
-  "posted": {},
+  "posted": {
+    "instagram": "18182581204443884",
+    "facebook": "1374383985767580_122117064417544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: VERITASFIN\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Veritas Finance IPO opens 9 Dec",
@@ -36,5 +39,6 @@
     2031,
     2032,
     2033
-  ]
+  ],
+  "posted_at": "2026-12-08T09:27:09.859891+05:30"
 }

@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2029,
-  "posted": {},
+  "posted": {
+    "instagram": "17921629590539028",
+    "facebook": "1374383985767580_122117063973544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: INCRDFIN\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - InCred Holdings IPO opens 9 Dec",
@@ -36,5 +39,6 @@
     2026,
     2027,
     2028
-  ]
+  ],
+  "posted_at": "2026-12-08T09:26:33.784569+05:30"
 }
