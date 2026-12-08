@@ -1,0 +1,94 @@
+{
+  "id": "12082108-2829c",
+  "kind": "news",
+  "created": "2026-12-08T21:08:32.261696+05:30",
+  "images": [
+    "media/2026-12-08/news-210832-ac04_1.jpg"
+  ],
+  "caption": "Stock market news | Federal Bank raises deposit rates after RBI repo hike\n\nThe Reserve Bank of India raised its repo rate on 8 December 2026. In response, Federal Bank and South Indian Bank increased the interest rates on their term deposits.\n\nHigher deposit rates give savers better returns, with senior citizens earning up to 7.75% at Federal Bank, potentially boosting fixed-income appeal.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BankingNews #RBI #DepositRates #TickerMarketIndia",
+  "threads_text": "Stock market news | Federal Bank raises deposit rates after RBI repo hike\n\nThe Reserve Bank of India raised its repo rate on 8 December 2026. In response, Federal Bank and South Indian Bank increased the interest rates on their term deposits.\n\nHigher deposit rates give savers better returns, with senior citizens earning up to 7.75% at Federal Bank, potentially boosting fixed-income appeal.\n\n#StockMarketIndia #BankingNews #RBI #DepositRates #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Livemint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "FEDERALBNK ₹359.00 (+0.14%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "SOUTHBANK ₹56.70 (+0.21%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYjNfTkl0QUhZcVZJNkltWVhKVURaUEx2OWpWMTd4VHBRMnkxdXNuZWVOWlFwaW13dVA1U1ZYeWRJdUNMc1hsSlpUTHNDNTVxallPSWxJYmtsRzhLSndFUXE4NFgtNDhfTk9LS1hCWjQyLVdId2Mxb3hGbXBJU1JDbmgzV19jWnI1UTFuUS1ad2Iwc25VU0EtU001UmpUTEYxOU4wSGlzT0tzOWEzYlhLOUlKZnZ0MkRlYTNkMEdJSWMyWFJVLVdSUkdKeG9KN2R5N0hwNWVhMW1Malp0dWo1R9IB5wFBVV95cUxQSlRQOUVVRnhPWEJhWFNtNzU3bHh6bjVoNG81dS1namVjUzJMejlNTDZsVEZoRTVOWTUtV2loSXVlZzIydmlfcHNNZU55VlRyMFlhWDBtb2pEc3gtTjlKX29EbTV5a2Z6MVBfbWc4WlppZzhNSlEzOGFEby1jenQ1ZUlrdnZscHZMRHp3M1JUSVZoeHVLSDNrTDI0S3F5enIya0tFcERmVi14ZkRkZEt2d19hNmNtYUV6blVLb2cxdzJhOF9EemxLSGFWc3pLZFoxWHBVVFNLRFRFVEVadHpzMHRKTndCOU0?oc=5 | https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMElTeU03V2tqUVdEb2ctcFlUWDNoWWZnUlhIVVYxakJNS2EtdXBVOUN1TWFDM2dmcHBxUlJiN1hRWFk1TEo5VTZOd19vOFpKUzVJSGt2NWdLdW9vVmZHTm1JczdsaFN4aHV3MWg2dVh0ZXpmNnI5N2tnSUpZSTRfdW0zQjVRVmZRT2d5Uk96bVI5LUItalpoeU5YVm9sQ0Z1Vm9CbU00M3lrel9VTWRsX1hlVDVaYVdCRXdkRjNoTG5NWmZFZVBHVGRUNFo1M3FvT3NLWnhiT2tLVk00Z1BaV1g2anlBeE51ZEVkTHA3dTJaUUJneEJnNVhwb0J3bEcwWWMxbVlGNDjSAY4CQVVfeXFMUEdFMXBOYnRETUZGU3I2SFoxaUc0aVVHc0d5QTBkLTdpX0g2RXNEcmFXR0FaeUpxNkJtRmx2OE5jVWpqVHFCdGt3WlV6RjJpdHdCRm1DNjhySUFQSDh6RFpWZmRvbkFRX3JWeTNTS21sLV9tazBXOU9oTmRXaDZaNENKdElia195QWJybGlFM0c4WGxSeFdSTmpnSDE5RzRXZk9LMnNvXzJYWG0xcmxERjhReWI1aDVUT0d5bDBiQm5ROHRlckE5V1hUalJTS3AyZE1xTlU3dEI5YzBXX2pkanhkblNyR1YtSnFFS1JabkhLdW1mSmlpM3VrTWt1ZmNjQ0MxUnlDZEpGbWZaaWN3?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "bank",
+      "seed": "bank citizens deposit earn federal hike interest rate",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "The Federal Bank Ltd",
+          "symbol": "FEDERALBNK",
+          "price": 359.0,
+          "chg": 0.5,
+          "pct": 0.14,
+          "time_text": "8 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "The South Indian Bank Ltd",
+          "symbol": "SOUTHBANK",
+          "price": 56.7,
+          "chg": 0.12,
+          "pct": 0.21,
+          "time_text": "8 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "RBI POLICY",
+      "headline": "Federal Bank *raises* deposit rates after RBI *repo* hike",
+      "points": [
+        "RBI hiked the repo rate, prompting banks to adjust rates.",
+        "Federal Bank revised term deposit rates; senior citizens can earn up to 7.75% interest.",
+        "South Indian Bank also raised its deposit rates following the RBI move."
+      ],
+      "source": "NSE prices, BusinessLine, Livemint"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A bank branch interior with a teller counter and a wall-mounted digital screen displaying financial graphs."
+  },
+  "telegram_message_id": 2097,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Livemint\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ FEDERALBNK ₹359.00 (+0.14%): NSE = Yahoo\n✅ SOUTHBANK ₹56.70 (+0.21%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYjNfTkl0QUhZcVZJNkltWVhKVURaUEx2OWpWMTd4VHBRMnkxdXNuZWVOWlFwaW13dVA1U1ZYeWRJdUNMc1hsSlpUTHNDNTVxallPSWxJYmtsRzhLSndFUXE4NFgtNDhfTk9LS1hCWjQyLVdId2Mxb3hGbXBJU1JDbmgzV19jWnI1UTFuUS1ad2Iwc25VU0EtU001UmpUTEYxOU4wSGlzT0tzOWEzYlhLOUlKZnZ0MkRlYTNkMEdJSWMyWFJVLVdSUkdKeG9KN2R5N0hwNWVhMW1Malp0dWo1R9IB5wFBVV95cUxQSlRQOUVVRnhPWEJhWFNtNzU3bHh6bjVoNG81dS1namVjUzJMejlNTDZsVEZoRTVOWTUtV2loSXVlZzIydmlfcHNNZU55VlRyMFlhWDBtb2pEc3gtTjlKX29EbTV5a2Z6MVBfbWc4WlppZzhNSlEzOGFEby1jenQ1ZUlrdnZscHZMRHp3M1JUSVZoeHVLSDNrTDI0S3F5enIya0tFcERmVi14ZkRkZEt2d19hNmNtYUV6blVLb2cxdzJhOF9EemxLSGFWc3pLZFoxWHBVVFNLRFRFVEVadHpzMHRKTndCOU0?oc=5 | https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMElTeU03V2tqUVdEb2ctcFlUWDNoWWZnUlhIVVYxakJNS2EtdXBVOUN1TWFDM2dmcHBxUlJiN1hRWFk1TEo5VTZOd19vOFpKUzVJSGt2NWdLdW9vVmZHTm1JczdsaFN4aHV3MWg2dVh0ZXpmNnI5N2tnSUpZSTRfdW0zQjVRVmZRT2d5Uk96bVI5LUItalpoeU5YVm9sQ0Z1Vm9CbU00M3lrel9VTWRsX1hlVDVaYVdCRXdkRjNoTG5NWmZFZVBHVGRUNFo1M3FvT3NLWnhiT2tLVk00Z1BaV1g2anlBeE51ZEVkTHA3dTJaUUJneEJnNVhwb0J3bEcwWWMxbVlGNDjSAY4CQVVfeXFMUEdFMXBOYnRETUZGU3I2SFoxaUc0aVVHc0d5QTBkLTdpX0g2RXNEcmFXR0FaeUpxNkJtRmx2OE5jVWpqVHFCdGt3WlV6RjJpdHdCRm1DNjhySUFQSDh6RFpWZmRvbkFRX3JWeTNTS21sLV9tazBXOU9oTmRXaDZaNENKdElia195QWJybGlFM0c4WGxSeFdSTmpnSDE5RzRXZk9LMnNvXzJYWG0xcmxERjhReWI1aDVUT0d5bDBiQm5ROHRlckE5V1hUalJTS3AyZE1xTlU3dEI5YzBXX2pkanhkblNyR1YtSnFFS1JabkhLdW1mSmlpM3VrTWt1ZmNjQ0MxUnlDZEpGbWZaaWN3?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Federal Bank raises deposit rates after RBI repo hike",
+  "telegram_media_ids": [
+    2096
+  ]
+}

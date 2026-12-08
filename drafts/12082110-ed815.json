@@ -1,0 +1,69 @@
+{
+  "id": "12082110-ed815",
+  "kind": "news",
+  "created": "2026-12-08T21:10:15.701293+05:30",
+  "images": [
+    "media/2026-12-08/news-211015-99c7_1.jpg"
+  ],
+  "caption": "Stock market news | PhonePe updates IPO filing targeting $1 billion raise\n\nPhonePe, the Walmart-backed fintech, is preparing to update its draft IPO paperwork this month, adding its latest financial statements to the prospectus.\nThe update signals a revived public offering that could raise about $1 billion, with investor meetings set for early January and a February launch target, impacting the Indian fintech market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PhonePe #IPO #Fintech #TickerMarketIndia",
+  "threads_text": "Stock market news | PhonePe updates IPO filing targeting $1 billion raise\n\nPhonePe, the Walmart-backed fintech, is preparing to update its draft IPO paperwork this month, adding its latest financial statements to the prospectus.\nThe update signals a revived public offering that could raise about $1 billion, with investor meetings set for early January and a February launch target, impacting the Indian fintech market.\n\n#StockMarketIndia #PhonePe #IPO #Fintech #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Bloomberg, BusinessLine, Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRVhuTm1fMWFFNUxSZ3ZBMGlzWU9uSnlWaUk2aE5uWmtJYjJpN09yWU1yWHhWMVZCS0hBUExPaFFia0o0N29fRFRIZHdkQlllazBTQzFOOWlJMXZrOFlNNG9HUnVoZjk2OTlUdko2OF81ZTB4QjRObUxRcnJ1UDRwM1V2dlB5LW1DaWpIclJlZWFPV1h5cDY5aWVZZ0N5YVFaMk1sRlN0WExGRXc2SWRUV0dfbzR1d3R0ZHNfc3loM3RWRFN2eFl0d1JVR3hDT3RnLWNTMHRiLUJjUdIB0wFBVV95cUxPeXlDeW96Zm5qaG9Qb05xc0Y5a1BkYkNqMGhXZGotQ3dkZ0V3di04NDlYUjJsREtyMnpUNG5iSFJBeXVXa3lIaDk0RlpUYkFQa2ppTzhJQmg1ZnhpQ084ZmxoX01Qb2FVekRxMVliZ2t2SFFsMnoxckEwR3hsS3ViZ1VDNVI5WktOTmdLNUliaHVRSG8yLV9pVGhKVkRXZFhhUXU5cmtCbnRGMldDZ0lNYTFDRWY4aEY5dTBsRWFWcTl6WThyeTUteVRremNpeW9WU2ww?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/walmart-owned-phonepe-may-update-ipo-filing-this-month-report/articleshow/136555344.cms | https://www.thehindubusinessline.com/markets/walmarts-phonepe-said-to-plan-update-to-ipo-filing-this-month/article71790620.ece | https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWdVMDNRbVQtUWphc0l6T2RSTzNzMFZ2UmJXRmNFQkZfd3dHNThydUphNTEzWUc2OElKTm5LMmtCOS1KWmY1aHIwNTUxTDNVRU1ZcW5vMXFldERxdmZ2X2tsVmdlVWlObHlMZVZXSFFrUUEzbV95V2IwUnIxWHJjWVlnMmpEUkd5Wi1vYXZkUXpwR2hYN3hhZGhGWUYyS2FHTHVJcmRLUlhodUxXMVhYNlNGZEdRT2x3NEl2WUtQZ0Z5QmtU0gHLAUFVX3lxTE96LUxJNHA2UU9nRjNtSWZpampsS3FRTngtN2pjM0VBaTBua18wTFA2cEZrRVJYYnVBUV9BbWo4bFJERTVERTlobnRDNlZYcVVHMjBIc0h2c2dtcUpBOWg2b0pSZDN3blczWWZlOXhHTUZvM3JJU2dfLXRuTktaVndBNzMxYlZvVmlQcmVZU3RyQ1dLTzNVbl9lWEtJYXlnTU9QTGVRbm1TdVIzcHRMblFoYWMweHMwZDBXQnlpM0JVeXQ4dDlQVXJWQTZF?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "ipo",
+      "seed": "filing ipo month owned phonepe report walmart",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO UPDATE",
+      "headline": "PhonePe *updates* *IPO* filing targeting *$1 billion* raise",
+      "points": [
+        "PhonePe plans to update its draft IPO filing this month.",
+        "It will add its latest financial statements to the prospectus.",
+        "Investor meetings begin first week of January, aiming for a February launch."
+      ],
+      "source": "Bloomberg, BusinessLine, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office desk with a laptop displaying financial charts and a smartphone showing a payment app interface."
+  },
+  "telegram_message_id": 2099,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Bloomberg, BusinessLine, Economic Times, The Economic Times\n✅ fresh: newest source 6.1 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRVhuTm1fMWFFNUxSZ3ZBMGlzWU9uSnlWaUk2aE5uWmtJYjJpN09yWU1yWHhWMVZCS0hBUExPaFFia0o0N29fRFRIZHdkQlllazBTQzFOOWlJMXZrOFlNNG9HUnVoZjk2OTlUdko2OF81ZTB4QjRObUxRcnJ1UDRwM1V2dlB5LW1DaWpIclJlZWFPV1h5cDY5aWVZZ0N5YVFaMk1sRlN0WExGRXc2SWRUV0dfbzR1d3R0ZHNfc3loM3RWRFN2eFl0d1JVR3hDT3RnLWNTMHRiLUJjUdIB0wFBVV95cUxPeXlDeW96Zm5qaG9Qb05xc0Y5a1BkYkNqMGhXZGotQ3dkZ0V3di04NDlYUjJsREtyMnpUNG5iSFJBeXVXa3lIaDk0RlpUYkFQa2ppTzhJQmg1ZnhpQ084ZmxoX01Qb2FVekRxMVliZ2t2SFFsMnoxckEwR3hsS3ViZ1VDNVI5WktOTmdLNUliaHVRSG8yLV9pVGhKVkRXZFhhUXU5cmtCbnRGMldDZ0lNYTFDRWY4aEY5dTBsRWFWcTl6WThyeTUteVRremNpeW9WU2ww?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/walmart-owned-phonepe-may-update-ipo-filing-this-month-report/articleshow/136555344.cms | https://www.thehindubusinessline.com/markets/walmarts-phonepe-said-to-plan-update-to-ipo-filing-this-month/article71790620.ece | https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWdVMDNRbVQtUWphc0l6T2RSTzNzMFZ2UmJXRmNFQkZfd3dHNThydUphNTEzWUc2OElKTm5LMmtCOS1KWmY1aHIwNTUxTDNVRU1ZcW5vMXFldERxdmZ2X2tsVmdlVWlObHlMZVZXSFFrUUEzbV95V2IwUnIxWHJjWVlnMmpEUkd5Wi1vYXZkUXpwR2hYN3hhZGhGWUYyS2FHTHVJcmRLUlhodUxXMVhYNlNGZEdRT2x3NEl2WUtQZ0Z5QmtU0gHLAUFVX3lxTE96LUxJNHA2UU9nRjNtSWZpampsS3FRTngtN2pjM0VBaTBua18wTFA2cEZrRVJYYnVBUV9BbWo4bFJERTVERTlobnRDNlZYcVVHMjBIc0h2c2dtcUpBOWg2b0pSZDN3blczWWZlOXhHTUZvM3JJU2dfLXRuTktaVndBNzMxYlZvVmlQcmVZU3RyQ1dLTzNVbl9lWEtJYXlnTU9QTGVRbm1TdVIzcHRMblFoYWMweHMwZDBXQnlpM0JVeXQ4dDlQVXJWQTZF?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - PhonePe updates IPO filing targeting $1 billion raise",
+  "telegram_media_ids": [
+    2098
+  ]
+}

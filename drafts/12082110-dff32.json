@@ -1,0 +1,69 @@
+{
+  "id": "12082110-dff32",
+  "kind": "news",
+  "created": "2026-12-08T21:10:25.739831+05:30",
+  "images": [
+    "media/2026-12-08/news-211025-7710_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI launches WhatsApp Scam Alert to curb fraud\n\nOn 8 December 2026, SEBI partnered with Meta to launch a WhatsApp Scam Alert feature that flags potentially fraudulent investment messages.\n\nThe optional alert warns users of messages from unknown numbers, helping curb investment scams spreading through social media.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #WhatsAppAlert #InvestmentScam #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI launches WhatsApp Scam Alert to curb fraud\n\nOn 8 December 2026, SEBI partnered with Meta to launch a WhatsApp Scam Alert feature that flags potentially fraudulent investment messages.\n\nThe optional alert warns users of messages from unknown numbers, helping curb investment scams spreading through social media.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #SEBI #WhatsAppAlert #InvestmentScam #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, BusinessLine, ThePrint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXNLRlR0YXRuWHR4TnotQTVCVjZVVUs1WkplUXFtQ3U5YjJMNHYxMFZIVjhuU0JrdFFBWWZHcHh5SERPWk5hX0lEbjVzVUZoWTFjU1ZQRzJObVRkMlhIMnl6RllIX0RMQ2EyOGlmd3g2aXNHS2IzcjJQa1dhTWtjcm9xaDdSLWhicmw1UmVWM2NMZ1B5a2RIRHZ6WjF0dVBIRnEyQ29tSF93MzdSanJUYVk3aEnSAboBQVVfeXFMUHNfb2Q1SDh0a3htY3RRaVFlUE9aUnlKSHc4eGxjdE5rMkZHNnNCcGxSeTdpeV82d1B6dEVoaGpGR0NRUzlNR0x6OU10WC1UMzhSay0wLTZGNlBlSy02ajZBOVBSaWRpaEtrMlZqZEtnMXdSTzcwbE5GMFB4WVYwRjNmdzNESlRtUEpXZE92YmVia2w3VWVqMzdOVHVhdDlWUGRTdmF5YlQydkJfSWwtNjhBQUVtOEV0UFFB?oc=5 | https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGxUdFJvN0R1M0ZMZWJtTFhwMGJseTlPT2c0UGcwTEhFM1N4VUl2YTctV1MwT3FaQWtSdHlwN2tabjZ6ZzNyV2pJUHd1QnkybVpXX1BGUjZldElHRjdqdUJ1LXJ4V3N3N1RFZThqZ2g3RmgxVzVPNmNnT3lGN044eV84Z2J2VVpIeXZxbEVaTk9TWGhncUo0alJVSE53NDhLM3FIUndQODg4MjlVNWI0OTNJLWZDUUk5YlBNa3kwWHlNZUZZU2VTV1ZKeGNQaVF5SGfSAdcBQVVfeXFMTTVEQVk3ZTNlTFF2dzJ3cDNWUGhiOFkyWDdUTWVLZkhNdkNUSG9XZFVoX2JwWkFTa2VzM195cG9odnRwSW5qZWxicTFSY25INlRyeHo5aUpSZFRTU3VqMldNNXZBUmh2aXc2cUlndU5vTjlmOFRianR2WUhDemZIbWRJdVZGNXJCVEVPNFpxWkowRjVyTmhTcXJqUFdfSUFqTmFWUFB1SEp5aEVka0NVVXAxZEg4RnNsV25mTlhUb3F3LURfWHVNblo4amVKdmVQWklLOWUzSTQ?oc=5 | https://www.thehindubusinessline.com/markets/sebi-meta-launch-whatsapp-scam-alerts-to-flag-suspicious-investment-messages/article71790747.ece | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0Z3SkxZV0M5LXVCclJGc0twdGYxbnFxNmtObS01eGhyN2xjWFpYMmVqZmlRMmFVWlJwZkpZeFppYVl3Z2hJWG11U0xKVTRwdUFFZEpuaTJNbjA5bmNGd0g4UEY4SmJnUkd6dkE5dFpqR1BTaUZjOGQ2NXltMS1GNWdWTDE2eVRkM0pVSWtUYkhEdTh4V2NLY0tIZ01XbmEzVEczay1Tck9IUWdaRk1yd1o2Qm92MDVDUzRDdC15cGVzcjVOMXNUYmgwQ0x6dThoUWxXN2tHclXSAd8BQVVfeXFMTVNHVm4ybjFmOXd5TXNqWkQ3bFhyUnVFaXVrbXB1ZUZQUjJQbHBrNUdWNzhnc2FNUXc0RGNneEV2WWE2WXkwZ0hmazE1VHBCSWVXWjBzQkpnWW5EdkxHaU8tOXdpT1BfUlVEb3FfX0hJWG5GaG9XQWpkUE0xQUQtRmlwNm9FWmpZZnRwU0QzbHg4bzNWcXhFcmlRV2hPcC1nVlEtaVFHR2h4eUdhUHNqUVUtbzJjYUQ2S2hqUTF2LWpDTThjMjdSblNXaDB3dFhpZEZ1SzRSUmd4c2JZS2syTQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "alerts flag investment launch messages meta scam sebi",
+      "tone": null,
+      "quotes": [],
+      "label": "SCAM ALERT",
+      "headline": "SEBI launches *WhatsApp* *Scam* *Alert* to curb fraud",
+      "points": [
+        "SEBI and Meta introduced a WhatsApp *Scam Alert* feature on 8 December 2026.",
+        "The optional alert warns users of suspicious investment messages from unknown numbers.",
+        "It aims to curb investment fraud on social media platforms."
+      ],
+      "source": "Business Standard, BusinessLine, ThePrint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A mobile phone showing a chat app with a red warning symbol and alert message."
+  },
+  "telegram_message_id": 2101,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, BusinessLine, ThePrint\n✅ fresh: newest source 3.4 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMitAFBVV95cUxNSXNLRlR0YXRuWHR4TnotQTVCVjZVVUs1WkplUXFtQ3U5YjJMNHYxMFZIVjhuU0JrdFFBWWZHcHh5SERPWk5hX0lEbjVzVUZoWTFjU1ZQRzJObVRkMlhIMnl6RllIX0RMQ2EyOGlmd3g2aXNHS2IzcjJQa1dhTWtjcm9xaDdSLWhicmw1UmVWM2NMZ1B5a2RIRHZ6WjF0dVBIRnEyQ29tSF93MzdSanJUYVk3aEnSAboBQVVfeXFMUHNfb2Q1SDh0a3htY3RRaVFlUE9aUnlKSHc4eGxjdE5rMkZHNnNCcGxSeTdpeV82d1B6dEVoaGpGR0NRUzlNR0x6OU10WC1UMzhSay0wLTZGNlBlSy02ajZBOVBSaWRpaEtrMlZqZEtnMXdSTzcwbE5GMFB4WVYwRjNmdzNESlRtUEpXZE92YmVia2w3VWVqMzdOVHVhdDlWUGRTdmF5YlQydkJfSWwtNjhBQUVtOEV0UFFB?oc=5 | https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGxUdFJvN0R1M0ZMZWJtTFhwMGJseTlPT2c0UGcwTEhFM1N4VUl2YTctV1MwT3FaQWtSdHlwN2tabjZ6ZzNyV2pJUHd1QnkybVpXX1BGUjZldElHRjdqdUJ1LXJ4V3N3N1RFZThqZ2g3RmgxVzVPNmNnT3lGN044eV84Z2J2VVpIeXZxbEVaTk9TWGhncUo0alJVSE53NDhLM3FIUndQODg4MjlVNWI0OTNJLWZDUUk5YlBNa3kwWHlNZUZZU2VTV1ZKeGNQaVF5SGfSAdcBQVVfeXFMTTVEQVk3ZTNlTFF2dzJ3cDNWUGhiOFkyWDdUTWVLZkhNdkNUSG9XZFVoX2JwWkFTa2VzM195cG9odnRwSW5qZWxicTFSY25INlRyeHo5aUpSZFRTU3VqMldNNXZBUmh2aXc2cUlndU5vTjlmOFRianR2WUhDemZIbWRJdVZGNXJCVEVPNFpxWkowRjVyTmhTcXJqUFdfSUFqTmFWUFB1SEp5aEVka0NVVXAxZEg4RnNsV25mTlhUb3F3LURfWHVNblo4amVKdmVQWklLOWUzSTQ?oc=5 | https://www.thehindubusinessline.com/markets/sebi-meta-launch-whatsapp-scam-alerts-to-flag-suspicious-investment-messages/article71790747.ece | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0Z3SkxZV0M5LXVCclJGc0twdGYxbnFxNmtObS01eGhyN2xjWFpYMmVqZmlRMmFVWlJwZkpZeFppYVl3Z2hJWG11U0xKVTRwdUFFZEpuaTJNbjA5bmNGd0g4UEY4SmJnUkd6dkE5dFpqR1BTaUZjOGQ2NXltMS1GNWdWTDE2eVRkM0pVSWtUYkhEdTh4V2NLY0tIZ01XbmEzVEczay1Tck9IUWdaRk1yd1o2Qm92MDVDUzRDdC15cGVzcjVOMXNUYmgwQ0x6dThoUWxXN2tHclXSAd8BQVVfeXFMTVNHVm4ybjFmOXd5TXNqWkQ3bFhyUnVFaXVrbXB1ZUZQUjJQbHBrNUdWNzhnc2FNUXc0RGNneEV2WWE2WXkwZ0hmazE1VHBCSWVXWjBzQkpnWW5EdkxHaU8tOXdpT1BfUlVEb3FfX0hJWG5GaG9XQWpkUE0xQUQtRmlwNm9FWmpZZnRwU0QzbHg4bzNWcXhFcmlRV2hPcC1nVlEtaVFHR2h4eUdhUHNqUVUtbzJjYUQ2S2hqUTF2LWpDTThjMjdSblNXaDB3dFhpZEZ1SzRSUmd4c2JZS2syTQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI launches WhatsApp Scam Alert to curb fraud",
+  "telegram_media_ids": [
+    2100
+  ]
+}
