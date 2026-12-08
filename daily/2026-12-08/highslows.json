@@ -1,0 +1,213 @@
+{
+  "ath": 30,
+  "hi52": 43,
+  "lo52": 7,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Dr Reddy's",
+          "pct": 0.68
+        },
+        {
+          "name": "Bosch",
+          "pct": 0.31
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 0.11
+        },
+        {
+          "name": "Apollo Hospitals",
+          "pct": 0.02
+        },
+        {
+          "name": "Divi's Labs",
+          "pct": -1.32
+        }
+      ],
+      "hi52": [
+        {
+          "name": "GAIL",
+          "pct": 2.34
+        },
+        {
+          "name": "HAL",
+          "pct": 1.1
+        }
+      ],
+      "lo52": [],
+      "ath_count": 5,
+      "hi52_count": 7,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Bank of Maharashtra",
+          "pct": 1.23
+        },
+        {
+          "name": "MCX",
+          "pct": 1.08
+        },
+        {
+          "name": "UNO Minda",
+          "pct": 0.92
+        },
+        {
+          "name": "Coforge",
+          "pct": 0.73
+        },
+        {
+          "name": "Marico",
+          "pct": 0.13
+        },
+        {
+          "name": "Gujarat Fluorochemicals",
+          "pct": 0.05
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Nykaa",
+          "pct": 2.04
+        },
+        {
+          "name": "360 ONE WAM",
+          "pct": 1.71
+        },
+        {
+          "name": "Mankind Pharma",
+          "pct": 0.87
+        },
+        {
+          "name": "Bank of India",
+          "pct": 0.44
+        }
+      ],
+      "lo52": [],
+      "ath_count": 8,
+      "hi52_count": 12,
+      "lo52_count": 0
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aether Industries",
+          "pct": 5.098727979136726
+        },
+        {
+          "name": "Ather Energy",
+          "pct": 4.9672122682914255
+        },
+        {
+          "name": "Asahi India Glass",
+          "pct": 4.5807322422810826
+        },
+        {
+          "name": "Navin Fluorine International",
+          "pct": 3.2672640057923794
+        },
+        {
+          "name": "Black Box",
+          "pct": 2.5939903501647983
+        },
+        {
+          "name": "Anupam Rasayan India",
+          "pct": 1.3405978923220172
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Star Health",
+          "pct": 4.233504216967076
+        },
+        {
+          "name": "Cyient",
+          "pct": 2.6285384170999486
+        },
+        {
+          "name": "BEML",
+          "pct": 1.318058635131802
+        },
+        {
+          "name": "Jyoti CNC Automation",
+          "pct": 0.0
+        },
+        {
+          "name": "Piramal Pharma",
+          "pct": -0.5135643719617383
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Aavas Financiers",
+          "pct": -1.5553265248758465
+        },
+        {
+          "name": "CHAMBLFERT",
+          "pct": -1.090033975084928
+        }
+      ],
+      "ath_count": 13,
+      "hi52_count": 18,
+      "lo52_count": 2
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "QPOWER",
+          "pct": 1.9046512978340504
+        },
+        {
+          "name": "Neogen Chemicals",
+          "pct": -0.5256198347107468
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": -0.7443365695792881
+        },
+        {
+          "name": "Indo Count Industries",
+          "pct": -1.576347522882451
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": 3.1697635621009113
+        },
+        {
+          "name": "Indegene",
+          "pct": -1.0386490496714509
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": -3.5296531910527373
+        },
+        {
+          "name": "Vaibhav Global",
+          "pct": -2.3252670001351885
+        },
+        {
+          "name": "Rallis India",
+          "pct": -0.47393364928910703
+        },
+        {
+          "name": "Blackbuck",
+          "pct": 0.25002500250025006
+        },
+        {
+          "name": "CSB Bank",
+          "pct": 0.6341045415595622
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 6,
+      "lo52_count": 5
+    }
+  }
+}
