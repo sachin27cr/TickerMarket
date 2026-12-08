@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "POLYCAB",
+        "last": 7648.0,
+        "chg": 339.0,
+        "pct": 4.64,
+        "prev": 7309.0,
+        "year_high": 10126.0,
+        "year_low": 6663.0,
+        "day_high": 7648.0,
+        "day_low": 7317.0,
+        "name": "Polycab"
+      },
+      {
+        "symbol": "JINDALSTEL",
+        "last": 1151.9,
+        "chg": 41.9,
+        "pct": 3.77,
+        "prev": 1110.0,
+        "year_high": 1306.2,
+        "year_low": 977.1,
+        "day_high": 1151.9,
+        "day_low": 1114.0,
+        "name": "Jindal Steel"
+      },
+      {
+        "symbol": "TITAN",
+        "last": 4828.7,
+        "chg": 160.3,
+        "pct": 3.43,
+        "prev": 4668.4,
+        "year_high": 5186.7,
+        "year_low": 3751.0,
+        "day_high": 4842.0,
+        "day_low": 4661.2,
+        "name": "Titan"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ADANIPOWER",
+        "last": 186.94,
+        "chg": -10.82,
+        "pct": -5.47,
+        "prev": 197.76,
+        "year_high": 254.2,
+        "year_low": 128.1,
+        "day_high": 193.9,
+        "day_low": 180.2,
+        "name": "Adani Power"
+      },
+      {
+        "symbol": "VAML",
+        "last": 400.0,
+        "chg": -12.85,
+        "pct": -3.11,
+        "prev": 412.85,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 418.2,
+        "day_low": 399.0,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "GODREJCP",
+        "last": 898.7,
+        "chg": -26.3,
+        "pct": -2.84,
+        "prev": 925.0,
+        "year_high": 1273.9,
+        "year_low": 777.2,
+        "day_high": 936.15,
+        "day_low": 897.8,
+        "name": "Godrej Consumer"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "BHARATFORG",
+        "last": 1967.2,
+        "chg": 125.2,
+        "pct": 6.8,
+        "prev": 1842.0,
+        "year_high": 2295.0,
+        "year_low": 1323.8,
+        "day_high": 2049.0,
+        "day_low": 1926.1,
+        "name": "Bharat Forge"
+      },
+      {
+        "symbol": "KEI",
+        "last": 3895.0,
+        "chg": 178.4,
+        "pct": 4.8,
+        "prev": 3716.6,
+        "year_high": 5899.0,
+        "year_low": 3626.0,
+        "day_high": 3990.0,
+        "day_low": 3717.1,
+        "name": "KEI Industries"
+      },
+      {
+        "symbol": "GODREJPROP",
+        "last": 1873.1,
+        "chg": 82.1,
+        "pct": 4.58,
+        "prev": 1791.0,
+        "year_high": 2180.0,
+        "year_low": 1434.0,
+        "day_high": 1881.7,
+        "day_low": 1817.8,
+        "name": "Godrej Properties"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ANTHEM",
+        "last": 1017.0,
+        "chg": -84.6,
+        "pct": -7.68,
+        "prev": 1101.6,
+        "year_high": 1109.0,
+        "year_low": 579.15,
+        "day_high": 1085.0,
+        "day_low": 1001.4,
+        "name": "Anthem Biosciences"
+      },
+      {
+        "symbol": "LINDEINDIA",
+        "last": 6413.5,
+        "chg": -160.0,
+        "pct": -2.43,
+        "prev": 6573.5,
+        "year_high": 8049.0,
+        "year_low": 5544.0,
+        "day_high": 6610.0,
+        "day_low": 6392.0,
+        "name": "Linde India"
+      },
+      {
+        "symbol": "BERGEPAINT",
+        "last": 456.0,
+        "chg": -9.0,
+        "pct": -1.94,
+        "prev": 465.0,
+        "year_high": 569.15,
+        "year_low": 391.1,
+        "day_high": 467.0,
+        "day_low": 454.0,
+        "name": "Berger Paints"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "DATAPATTNS",
+        "last": 4812.0,
+        "prev": 4390.0,
+        "chg": 422.0,
+        "pct": 9.612756264236902,
+        "day_high": 4992.0,
+        "day_low": 4655.0,
+        "year_high": 5000.0,
+        "year_low": 2131.0,
+        "name": "Data Patterns"
+      },
+      {
+        "symbol": "HSCL",
+        "last": 614.1,
+        "prev": 564.0,
+        "chg": 50.1,
+        "pct": 8.88297872340426,
+        "day_high": 639.4000244140625,
+        "day_low": 563.2999877929688,
+        "year_high": 819.5,
+        "year_low": 421.0,
+        "name": "Himadri Speciality Chemical"
+      },
+      {
+        "symbol": "RRKABEL",
+        "last": 1793.5,
+        "prev": 1652.5,
+        "chg": 141.0,
+        "pct": 8.532526475037821,
+        "day_high": 1811.0,
+        "day_low": 1656.199951171875,
+        "year_high": 2983.800048828125,
+        "year_low": 1281.300048828125,
+        "name": "R R Kabel"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PTCIL",
+        "last": 24815.0,
+        "prev": 26610.0,
+        "chg": -1795.0,
+        "pct": -6.745584366779406,
+        "day_high": 27110.0,
+        "day_low": 24430.0,
+        "year_high": 27890.0,
+        "year_low": 14499.0,
+        "name": "PTC Industries"
+      },
+      {
+        "symbol": "WOCKPHARMA",
+        "last": 2398.2,
+        "prev": 2502.1,
+        "chg": -103.9,
+        "pct": -4.152511890012393,
+        "day_high": 2459.0,
+        "day_low": 2386.0,
+        "year_high": 2596.0,
+        "year_low": 1086.699951171875,
+        "name": "Wockhardt"
+      },
+      {
+        "symbol": "GESHIP",
+        "last": 1656.2,
+        "prev": 1722.7,
+        "chg": -66.5,
+        "pct": -3.8602194229987807,
+        "day_high": 1750.0,
+        "day_low": 1650.5,
+        "year_high": 1798.0,
+        "year_low": 1057.0999755859375,
+        "name": "Great Eastern Shipping Company"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "AURIONPRO",
+        "last": 680.15,
+        "prev": 566.8,
+        "chg": 113.35,
+        "pct": 19.998235709244888,
+        "day_high": 680.1500244140625,
+        "day_low": 572.2000122070312,
+        "year_high": 1184.9000244140625,
+        "year_low": 514.25,
+        "name": "Aurionpro Solutions"
+      },
+      {
+        "symbol": "ACI",
+        "last": 536.25,
+        "prev": 469.3,
+        "chg": 66.95,
+        "pct": 14.265927977839333,
+        "day_high": 545.9000244140625,
+        "day_low": 471.5,
+        "year_high": 639.7999877929688,
+        "year_low": 413.79998779296875,
+        "name": "Archean Chemical Industries"
+      },
+      {
+        "symbol": "VIKRAMSOLR",
+        "last": 165.96,
+        "prev": 145.61,
+        "chg": 20.35,
+        "pct": 13.97568848293386,
+        "day_high": 169.5,
+        "day_low": 146.49000549316406,
+        "year_high": 254.75,
+        "year_low": 124.5,
+        "name": "Vikram Solar"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "HGINFRA",
+        "last": 380.85,
+        "prev": 397.6,
+        "chg": -16.75,
+        "pct": -4.212776659959759,
+        "day_high": 405.45001220703125,
+        "day_low": 377.6499938964844,
+        "year_high": 829.0999755859375,
+        "year_low": 373.75,
+        "name": "H.G. Infra Engineering"
+      },
+      {
+        "symbol": "UTLSOLAR",
+        "last": 303.25,
+        "prev": 315.2,
+        "chg": -11.95,
+        "pct": -3.7912436548223316,
+        "day_high": 320.3500061035156,
+        "day_low": 301.75,
+        "year_high": 494.25,
+        "year_low": 172.0,
+        "name": "Fujiyama Power Systems"
+      },
+      {
+        "symbol": "PICCADIL",
+        "last": 470.1,
+        "prev": 487.3,
+        "chg": -17.2,
+        "pct": -3.5296531910527373,
+        "day_high": 492.25,
+        "day_low": 468.5,
+        "year_high": 809.7000122070312,
+        "year_low": 468.5,
+        "name": "Piccadily Agro Industries"
+      }
+    ]
+  }
+}
