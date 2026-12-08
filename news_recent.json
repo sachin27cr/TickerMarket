@@ -635,5 +635,65 @@
       "targets",
       "trillion"
     ]
+  },
+  {
+    "when": "2026-12-08T07:37:38.121996+05:30",
+    "title": "Milestone Gears IPO opens on December 8; company raises ₹292.5 crore from anchor investors",
+    "bucket": null,
+    "lead": [
+      "292",
+      "anchor",
+      "company",
+      "crore",
+      "december",
+      "gears",
+      "investors",
+      "ipo",
+      "milestone",
+      "opens",
+      "raises"
+    ],
+    "tokens": [
+      "292",
+      "anchor",
+      "company",
+      "crore",
+      "december",
+      "gears",
+      "investors",
+      "ipo",
+      "milestone",
+      "opens",
+      "raises"
+    ]
+  },
+  {
+    "when": "2026-12-08T08:02:03.240280+05:30",
+    "title": "Scripbox engages IIFL, Nuvama to raise ₹700-800 crore via IPO",
+    "bucket": null,
+    "lead": [
+      "700",
+      "800",
+      "crore",
+      "engages",
+      "iifl",
+      "ipo",
+      "nuvama",
+      "raise",
+      "scripbox",
+      "via"
+    ],
+    "tokens": [
+      "700",
+      "800",
+      "crore",
+      "engages",
+      "iifl",
+      "ipo",
+      "nuvama",
+      "raise",
+      "scripbox",
+      "via"
+    ]
   }
 ]
