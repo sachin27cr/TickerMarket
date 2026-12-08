@@ -1,0 +1,98 @@
+{
+  "id": "12081747-30089",
+  "kind": "news",
+  "created": "2026-12-08T17:47:33.447757+05:30",
+  "images": [
+    "media/2026-12-08/news-174733-ab48_1.jpg"
+  ],
+  "caption": "Stock market news | The Sensex ends nearly flat on 8 December 2026\n\nOn 8 December 2026, the Sensex and Nifty ended nearly flat on weekly expiry day, giving up most intraday gains. Financial stocks remained under pressure, while Adani Power, Anthem Biosciences, and SpiceJet were among the major market losers.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #S #e #TickerMarketIndia",
+  "threads_text": "Stock market news | The Sensex ends nearly flat on 8 December 2026\n\nOn 8 December 2026, the Sensex and Nifty ended nearly flat on weekly expiry day, giving up most intraday gains. Financial stocks remained under pressure, while Adani Power, Anthem Biosciences, and SpiceJet were among the major market losers.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #S #e #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ADANIPOWER ₹186.94 (-5.47%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "ANTHEM ₹1,017.00 (-7.68%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SpiceJet\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/sensex-nifty-end-nearly-flat-on-weekly-expiry-5-factors-that-drove-dalal-street-today-20050616.htm | https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXJyT2ZFNjMxUElWbEwzcE5HVkU2MEx6OFFEUGg3RFpRemozTm10ZXdja3pNU091M0M5OEZLMHhpNEUwaEVsRFhQdHY2VHRGcmNad2hFcWhvT0ZseTR2N2lyMFp5WkctOWZaY0VHdHBBRG01RmwwWGNfblM3NEZGWWY1X0FIVUlzRkhOZU5SZE92Y2pMZW00dlRwenhsNnVJV3lkVnpwellybG1mOVpIWFIzZTVna3Vfc1Y0Mw?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmRXOFg5WnFVQzdfbUZPOEtYZHhHY3dlb19ab0hwUERCSjd5bTB1YzA0LVF0QkpFVjBVU0N1bVcxdDQyMHlDZW1VbzJyajVvV0ZhbWdOYVZKUUJoTGxUTThMNENQUVpvNE5NYjcwa0dYNkgxd195WWhTR3VENzlsbGl0VlFSR3FCVXRXRWRLT0xFYXZ2by0yd3FSZld0c3MwYWs5Y0VhclhMMFQzaFNfc05GREttVW5RNW9vcHFwNnN5aUZHNEFsN0dsRTlRT2PSAc8BQVVfeXFMTk5kVzhYOVpxVUM3X21GTzhLWGR4R2N3ZW9fWm9IcFBEQko3eW0wdWMwNC1RdEJKRVYwVVNDdW1XMXQ0MjB5Q2VtVW8ycmo1b1dGYW1nTmFWSlFCaExsVE04TDRDUFFabzROTWI3MGtHWDZIMXdfeVloU0d1RDc5bGxpdFZRUkdxQlV0V0VkS09MRWF2dm8tMndxUmZXdHNzMGFrOWNFYXJYTDBUM2hTX3NORkRLbVVuUTVvb3BxcDZzeWlGRzRBbDdHbEU5UU9j?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17f511d53e4c68b611ff816a5f0d72&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-end-nearly-flat-on-weekly-expiry-5-factors-that-drove-dalal-street-today-20050616.htm&c=8984055671026049395&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_down",
+      "seed": "dalal drove end expiry factors flat nearly nifty",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Adani Power Ltd",
+          "symbol": "ADANIPOWER",
+          "price": 186.94,
+          "chg": -10.82,
+          "pct": -5.47,
+          "time_text": "8 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Anthem Biosciences Ltd",
+          "symbol": "ANTHEM",
+          "price": 1017.0,
+          "chg": -84.6,
+          "pct": -7.68,
+          "time_text": "8 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MARKET CLOSING UPDATE",
+      "headline": "The *Sensex* ends nearly flat on 8 December 2026",
+      "points": [
+        "The Sensex fell 71 points to close at 84,407.",
+        "The Nifty slipped 14 points to finish at 25,935.",
+        "Financial stocks stayed under pressure during the session."
+      ],
+      "source": "NSE prices, CNBC TV18, CNBC-TV18, CNBCTV18"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A modern financial trading floor displaying generic glowing price charts and stock market index lines on dark digital display boards."
+  },
+  "telegram_message_id": 2075,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ ADANIPOWER ₹186.94 (-5.47%): NSE = Yahoo\n✅ ANTHEM ₹1,017.00 (-7.68%): NSE = Yahoo\n⚠️ no NSE listing matched \"SpiceJet\" - no price box for it\n✅ written by gemini; sources: https://www.cnbctv18.com/market/sensex-nifty-end-nearly-flat-on-weekly-expiry-5-factors-that-drove-dalal-street-today-20050616.htm | https://news.google.com/rss/articles/CBMivAFBVV95cUxPdXJyT2ZFNjMxUElWbEwzcE5HVkU2MEx6OFFEUGg3RFpRemozTm10ZXdja3pNU091M0M5OEZLMHhpNEUwaEVsRFhQdHY2VHRGcmNad2hFcWhvT0ZseTR2N2lyMFp5WkctOWZaY0VHdHBBRG01RmwwWGNfblM3NEZGWWY1X0FIVUlzRkhOZU5SZE92Y2pMZW00dlRwenhsNnVJV3lkVnpwellybG1mOVpIWFIzZTVna3Vfc1Y0Mw?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmRXOFg5WnFVQzdfbUZPOEtYZHhHY3dlb19ab0hwUERCSjd5bTB1YzA0LVF0QkpFVjBVU0N1bVcxdDQyMHlDZW1VbzJyajVvV0ZhbWdOYVZKUUJoTGxUTThMNENQUVpvNE5NYjcwa0dYNkgxd195WWhTR3VENzlsbGl0VlFSR3FCVXRXRWRLT0xFYXZ2by0yd3FSZld0c3MwYWs5Y0VhclhMMFQzaFNfc05GREttVW5RNW9vcHFwNnN5aUZHNEFsN0dsRTlRT2PSAc8BQVVfeXFMTk5kVzhYOVpxVUM3X21GTzhLWGR4R2N3ZW9fWm9IcFBEQko3eW0wdWMwNC1RdEJKRVYwVVNDdW1XMXQ0MjB5Q2VtVW8ycmo1b1dGYW1nTmFWSlFCaExsVE04TDRDUFFabzROTWI3MGtHWDZIMXdfeVloU0d1RDc5bGxpdFZRUkdxQlV0V0VkS09MRWF2dm8tMndxUmZXdHNzMGFrOWNFYXJYTDBUM2hTX3NORkRLbVVuUTVvb3BxcDZzeWlGRzRBbDdHbEU5UU9j?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17f511d53e4c68b611ff816a5f0d72&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-end-nearly-flat-on-weekly-expiry-5-factors-that-drove-dalal-street-today-20050616.htm&c=8984055671026049395&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - The Sensex ends nearly flat on 8 December 2026",
+  "telegram_media_ids": [
+    2074
+  ]
+}

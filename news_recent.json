@@ -769,5 +769,117 @@
       "support",
       "trade"
     ]
+  },
+  {
+    "when": "2026-12-08T17:47:35.963084+05:30",
+    "title": "Sensex, Nifty end nearly flat on weekly expiry: 5 factors that drove Dalal Street today",
+    "bucket": null,
+    "lead": [
+      "dalal",
+      "drove",
+      "end",
+      "expiry",
+      "factors",
+      "flat",
+      "nearly",
+      "nifty",
+      "sensex",
+      "street",
+      "weekly"
+    ],
+    "tokens": [
+      "cnbc",
+      "dalal",
+      "drove",
+      "end",
+      "expiry",
+      "factors",
+      "flat",
+      "nearly",
+      "nifty",
+      "sensex",
+      "street",
+      "tv18",
+      "weekly"
+    ]
+  },
+  {
+    "when": "2026-12-08T17:49:23.069977+05:30",
+    "title": "Integris MedtechIPO Day 3: Stent maker’s Rs 1,113-crore issue booked 26% so far. Should you apply?",
+    "bucket": null,
+    "lead": [
+      "113",
+      "apply",
+      "booked",
+      "crore",
+      "far",
+      "integris",
+      "issue",
+      "maker",
+      "medtechipo",
+      "should",
+      "stent",
+      "you"
+    ],
+    "tokens": [
+      "112",
+      "662",
+      "bidding",
+      "booked",
+      "crore",
+      "demand",
+      "far",
+      "final",
+      "fully",
+      "integris",
+      "ipo",
+      "issue",
+      "medtech",
+      "portion",
+      "retail",
+      "sees",
+      "status",
+      "subscribed",
+      "subscription",
+      "tech",
+      "tepid",
+      "travelstack"
+    ]
+  },
+  {
+    "when": "2026-12-08T17:52:03.854828+05:30",
+    "title": "IndiGo, Asian Paints, Indian Oil, HPCL shares surge: Oil-sensitive stocks gain on 4.6% pullback in crude oil prices",
+    "bucket": "crude_oil",
+    "lead": [
+      "asian",
+      "crude",
+      "gain",
+      "hpcl",
+      "indigo",
+      "oil",
+      "paints",
+      "prices",
+      "pullback",
+      "sensitive",
+      "surge"
+    ],
+    "tokens": [
+      "asian",
+      "bpcl",
+      "crude",
+      "decline",
+      "gain",
+      "hpcl",
+      "indigo",
+      "oil",
+      "paints",
+      "price",
+      "prices",
+      "pullback",
+      "rally",
+      "sensitive",
+      "surge",
+      "tyre"
+    ]
   }
 ]
