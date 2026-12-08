@@ -695,5 +695,116 @@
       "scripbox",
       "via"
     ]
+  },
+  {
+    "when": "2026-12-08T10:12:33.899778+05:30",
+    "title": "IndiGo, Asian Paints, Indian Oil shares in focus: Oil-sensitive stocks likely to gain from 4.6% pullback in crude prices",
+    "bucket": "crude_oil",
+    "lead": [
+      "asian",
+      "crude",
+      "focus",
+      "gain",
+      "indigo",
+      "likely",
+      "oil",
+      "paints",
+      "prices",
+      "pullback",
+      "sensitive"
+    ],
+    "tokens": [
+      "asian",
+      "crude",
+      "easing",
+      "focus",
+      "gain",
+      "indigo",
+      "jump",
+      "likely",
+      "oil",
+      "paints",
+      "prices",
+      "pullback",
+      "rally",
+      "rise",
+      "sensitive",
+      "support"
+    ]
+  },
+  {
+    "when": "2026-12-08T10:18:44.883662+05:30",
+    "title": "Tips Films delisting: Promoters offer ₹400 per share to buy out public shareholders; 18% premium to floor price",
+    "bucket": null,
+    "lead": [
+      "400",
+      "buy",
+      "delisting",
+      "films",
+      "floor",
+      "offer",
+      "out",
+      "per",
+      "premium",
+      "price",
+      "promoters",
+      "public",
+      "shareholders",
+      "tips"
+    ],
+    "tokens": [
+      "400",
+      "422",
+      "approves",
+      "band",
+      "board",
+      "buy",
+      "delisting",
+      "engineering",
+      "films",
+      "floor",
+      "inr",
+      "ipo",
+      "lalbaba",
+      "offer",
+      "out",
+      "per",
+      "premium",
+      "price",
+      "promoters",
+      "public",
+      "sets",
+      "shareholders",
+      "tips",
+      "voluntary"
+    ]
+  },
+  {
+    "when": "2026-12-08T10:29:56.669560+05:30",
+    "title": "Sensex, Nifty trade flat in early deals amid mixed sectoral trends",
+    "bucket": null,
+    "lead": [
+      "deals",
+      "early",
+      "flat",
+      "mixed",
+      "nifty",
+      "sectoral",
+      "sensex",
+      "trade",
+      "trends"
+    ],
+    "tokens": [
+      "deals",
+      "early",
+      "flat",
+      "mixed",
+      "nifty",
+      "rise",
+      "sectoral",
+      "sensex",
+      "trade",
+      "trends"
+    ]
   }
 ]

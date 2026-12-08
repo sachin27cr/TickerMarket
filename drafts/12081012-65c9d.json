@@ -1,0 +1,106 @@
+{
+  "id": "12081012-65c9d",
+  "kind": "news",
+  "created": "2026-12-08T10:12:31.083633+05:30",
+  "images": [
+    "media/2026-12-08/news-101231-ddde_1.jpg"
+  ],
+  "caption": "Markets Rise as IT Stocks Jump 4.6% on Easing Crude\n\nIndian stock markets rose on 07 December 2026 as IT stocks jumped by 4.6 percent. A 4.6 percent pullback in crude oil prices supported the market rally.\n\nOil-sensitive stocks including IndiGo, Asian Paints, and Indian Oil were in focus following the fall in crude oil prices.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #ITStocks #CrudeOil #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Markets Rise as IT Stocks Jump 4.6% on Easing Crude\n\nIndian stock markets rose on 07 December 2026 as IT stocks jumped by 4.6 percent. A 4.6 percent pullback in crude oil prices supported the market rally.\n\nOil-sensitive stocks including IndiGo, Asian Paints, and Indian Oil were in focus following the fall in crude oil prices.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #ITStocks #CrudeOil #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Dailyhunt"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "INDIGO ₹5,626.00 (+0.82%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "ASIANPAINT ₹2,614.80 (+2.42%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "IOC ₹146.69 (+1.17%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMioAJBVV95cUxOVEo5Q210cjkyV0lmNUJHTnNMYWxaSTNVTlRhbWtQdVIxQXFwS1NTRDFzME11TUsxdmhwNmhuRnVqcHVLSlJGaFZPLWdrQ0dTUGdJdlZXeWE5S1pSa2lSNnJnTmxBeU5UaXQ1V3I2TFRjYjFYbnFFUUQ3UVNkcTZCZG8yc1AwWF85QVJhOTc1RjZYZWRRZkJPMjlmVzdzTnZJTWU1a1FIOUtpNjJaU20zbm5YeDZHenM2NEFobHRTbThWSDNmNGtiTF9HTDFxVDlmUjNsRTU2YlphT21odnNHQ2NpcXJqU1J3UGZTMVVCckVDM3FXdXFRYmhFZ09BZDVwT0ZqT2stdFZUaG5McDA1UW0tcTNNRHd4bUdMZElQV0k?oc=5 | https://news.google.com/rss/articles/CBMi1gFBVV95cUxObldRTEpYd1V3R0hWSWVXTDN6dG1CZ0NKLUJ5UEZEb3IwdnYxYk44VkJoTUVCVlJSZVdqVjVIcTVUNVdwR2ZWY0VaVGxvelVjYklLT1NMUnd5NkQ2SFMzX1pyY2hwaUk5WkJnUTc5TXF6Q3FwX0ZYZUxRb0tURjlEb3RqMkdmd21zX0h3c3NPMEhZQjRxODhZRE5Ock9YU205STd6dWpHRzFxTTZvMHM3cjNfVWN1aHdSWkwyODA1ZDNNRXJUd0dUdHFsQ3hKbks4RHljUTVR0gHbAUFVX3lxTE9LQWlWY0FxTThVTFZTb1BvMUZobFJyTmt1Z3hveHJKbEVFOUM4M0FpbUFqZmtBQm1wZTJWSndLSzVva2lSb3VxZDUzRmZmSFJpZF81UjlXR1VvbjlsRnVKaEY5T3RyTjNtV2gyQURMZ2lITy0xTUlRTUVlVjByTUVqSkFlM3VnZlByQ1JXdmZiWk9LX2VCMlZ5REdtY25RLW92NGVtbmE1RXBEZ1AtbUxaMDU2N2lLWkMzNVFRWHBpWGR1cXg0OTdKMnFkUlNTQVJKWWswblVYd29TNA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "asian crude focus gain indigo likely oil paints",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "InterGlobe Aviation Ltd",
+          "symbol": "INDIGO",
+          "price": 5626.0,
+          "chg": 46.0,
+          "pct": 0.82,
+          "time_text": "8 Dec, 10:12 AM IST"
+        },
+        {
+          "name": "Asian Paints Ltd",
+          "symbol": "ASIANPAINT",
+          "price": 2614.8,
+          "chg": 61.8,
+          "pct": 2.42,
+          "time_text": "8 Dec, 10:11 AM IST"
+        },
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "symbol": "IOC",
+          "price": 146.69,
+          "chg": 1.69,
+          "pct": 1.17,
+          "time_text": "8 Dec, 10:12 AM IST"
+        }
+      ],
+      "label": "MARKET RALLY",
+      "headline": "Markets Rise as *IT Stocks* Jump 4.6% on Easing Crude",
+      "points": [
+        "IT stocks jumped 4.6 percent as markets rose on 07 December 2026.",
+        "Easing crude oil prices supported the stock market rally.",
+        "Crude oil prices experienced a 4.6 percent pullback."
+      ],
+      "source": "NSE prices, Business Standard, Dailyhunt"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A glowing computer display screen showing colorful glowing data lines inside a modern corporate building."
+  },
+  "telegram_message_id": 2044,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Dailyhunt\n✅ fresh: newest source 1.4 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ INDIGO ₹5,626.00 (+0.82%): NSE = Yahoo\n✅ ASIANPAINT ₹2,614.80 (+2.42%): NSE = Yahoo\n✅ IOC ₹146.69 (+1.17%): NSE = Yahoo\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMioAJBVV95cUxOVEo5Q210cjkyV0lmNUJHTnNMYWxaSTNVTlRhbWtQdVIxQXFwS1NTRDFzME11TUsxdmhwNmhuRnVqcHVLSlJGaFZPLWdrQ0dTUGdJdlZXeWE5S1pSa2lSNnJnTmxBeU5UaXQ1V3I2TFRjYjFYbnFFUUQ3UVNkcTZCZG8yc1AwWF85QVJhOTc1RjZYZWRRZkJPMjlmVzdzTnZJTWU1a1FIOUtpNjJaU20zbm5YeDZHenM2NEFobHRTbThWSDNmNGtiTF9HTDFxVDlmUjNsRTU2YlphT21odnNHQ2NpcXJqU1J3UGZTMVVCckVDM3FXdXFRYmhFZ09BZDVwT0ZqT2stdFZUaG5McDA1UW0tcTNNRHd4bUdMZElQV0k?oc=5 | https://news.google.com/rss/articles/CBMi1gFBVV95cUxObldRTEpYd1V3R0hWSWVXTDN6dG1CZ0NKLUJ5UEZEb3IwdnYxYk44VkJoTUVCVlJSZVdqVjVIcTVUNVdwR2ZWY0VaVGxvelVjYklLT1NMUnd5NkQ2SFMzX1pyY2hwaUk5WkJnUTc5TXF6Q3FwX0ZYZUxRb0tURjlEb3RqMkdmd21zX0h3c3NPMEhZQjRxODhZRE5Ock9YU205STd6dWpHRzFxTTZvMHM3cjNfVWN1aHdSWkwyODA1ZDNNRXJUd0dUdHFsQ3hKbks4RHljUTVR0gHbAUFVX3lxTE9LQWlWY0FxTThVTFZTb1BvMUZobFJyTmt1Z3hveHJKbEVFOUM4M0FpbUFqZmtBQm1wZTJWSndLSzVva2lSb3VxZDUzRmZmSFJpZF81UjlXR1VvbjlsRnVKaEY5T3RyTjNtV2gyQURMZ2lITy0xTUlRTUVlVjByTUVqSkFlM3VnZlByQ1JXdmZiWk9LX2VCMlZ5REdtY25RLW92NGVtbmE1RXBEZ1AtbUxaMDU2N2lLWkMzNVFRWHBpWGR1cXg0OTdKMnFkUlNTQVJKWWswblVYd29TNA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Markets Rise as IT Stocks Jump 4.6% on Easing Crude",
+  "telegram_media_ids": [
+    2043
+  ]
+}

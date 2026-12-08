@@ -1,0 +1,82 @@
+{
+  "id": "12081018-451d8",
+  "kind": "news",
+  "created": "2026-12-08T10:18:41.747386+05:30",
+  "images": [
+    "media/2026-12-08/news-101841-690e_1.jpg"
+  ],
+  "caption": "Stock market news | Tips Films Board Approves Voluntary Delisting at ₹400 Per Share\n\nThe board of Tips Films has approved a voluntary delisting proposal from the BSE and NSE. Promoters Kumar and Ramesh Taurani are seeking to buy out public shareholders who hold a 25.02% stake in the company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #T #i #TickerMarketIndia",
+  "threads_text": "Stock market news | Tips Films Board Approves Voluntary Delisting at ₹400 Per Share\n\nThe board of Tips Films has approved a voluntary delisting proposal from the BSE and NSE. Promoters Kumar and Ramesh Taurani are seeking to buy out public shareholders who hold a 25.02% stake in the company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #T #i #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Mint, Tube & Pipe India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TIPSFILMS ₹378.15 (+3.49%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NamZ3LWZZVC1hWWxOVHRiX0RQcjJUNXBTb0tWQWRSWmh1VDJMQkhpSnVfb0RJYTR3aHlDalJWZEFFT2FTeUppMnlqUE83M0NtbGFnZ2wwZ19xNks3eFlKQzl3bjFNQQ?oc=5 | https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html | https://www.cnbctv18.com/market/tips-films-approves-voluntary-delisting-rs-400-per-share-promoters-to-acquire-stake-20049905.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "400 buy delisting films floor offer out per",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tips Films Ltd",
+          "symbol": "TIPSFILMS",
+          "price": 378.15,
+          "chg": 12.75,
+          "pct": 3.49,
+          "time_text": "8 Dec, 10:18 AM IST"
+        }
+      ],
+      "label": "DELISTING OFFER",
+      "headline": "Tips Films Board Approves *Voluntary Delisting* at ₹400 Per Share",
+      "points": [
+        "Promoters offer ₹400 per share to acquire public stake in Tips Films.",
+        "The fixed offer price is an 18% premium to floor price.",
+        "The promoter acquisition is valued at about ₹43.27 crore."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint, Tube & Pipe India"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A film reel and clapperboard resting on a wooden table inside a dimly lit movie production office."
+  },
+  "telegram_message_id": 2046,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Mint, Tube & Pipe India\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ TIPSFILMS ₹378.15 (+3.49%): NSE = Yahoo\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NamZ3LWZZVC1hWWxOVHRiX0RQcjJUNXBTb0tWQWRSWmh1VDJMQkhpSnVfb0RJYTR3aHlDalJWZEFFT2FTeUppMnlqUE83M0NtbGFnZ2wwZ19xNks3eFlKQzl3bjFNQQ?oc=5 | https://www.livemint.com/market/stock-market-news/tips-films-delisting-promoters-offer-rs-400-per-share-to-buy-out-public-shareholders-18-premium-to-floor-price-11796660553984.html | https://www.cnbctv18.com/market/tips-films-approves-voluntary-delisting-rs-400-per-share-promoters-to-acquire-stake-20049905.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tips Films Board Approves Voluntary Delisting at ₹400 Per Share",
+  "telegram_media_ids": [
+    2045
+  ]
+}
