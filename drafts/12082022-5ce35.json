@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2094,
-  "posted": {},
+  "posted": {
+    "instagram": "18102835334426990",
+    "facebook": "1374383985767580_122117219013544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: AELNCD4\n✅ caption: all 6 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Adani Enterprises IPO opens 9 Dec",
@@ -36,5 +39,6 @@
     2091,
     2092,
     2093
-  ]
+  ],
+  "posted_at": "2026-12-08T20:36:34.855366+05:30"
 }
