@@ -1,0 +1,69 @@
+{
+  "id": "12081041-07f8c",
+  "kind": "news",
+  "created": "2026-12-08T10:41:04.849684+05:30",
+  "images": [
+    "media/2026-12-08/news-104104-3212_1.jpg"
+  ],
+  "caption": "Sensex stays flat as IT stocks slide, realty backs market\n\nOn 8 December 2026 the Sensex and Nifty ended the session almost unchanged, with the indices trading flat as sectoral gains offset an IT sell-off.\n\nSupport came from realty shares and PSU banks, while falling crude prices and renewed foreign institutional investor buying helped keep the market resilient.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "threads_text": "Sensex stays flat as IT stocks slide, realty backs market\n\nOn 8 December 2026 the Sensex and Nifty ended the session almost unchanged, with the indices trading flat as sectoral gains offset an IT sell-off.\n\nSupport came from realty shares and PSU banks, while falling crude prices and renewed foreign institutional investor buying helped keep the market resilient.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: India Today, India Today on MSN"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTks4NXZyMFJSU3VXNkI2UFJReW54MGFQWjg3dFFqMU83alJfNXpoNlB6aWdCd2NNV1QxR3pqXzFGWjVRRzVLYTdvbktFbWl5SUxILXNnVkVTaHcyeGZyTUhZRGhleGJnVUl6NXJXYmhBX05QbUpoZXZKUHBLZ09NdExjR0toYkVibExhZ2xnbUdlNU1PaUVESWJ5eTExNjFXenFtUXFYa1NRZFMyaWxJODRoZ0tEXy1vbTNNUjRFMFZjSXhySTdKTjdNTzZKc0loNWN6VTloODB2Y03SAeABQVVfeXFMT1A5N2dsVnBqUFdqUzA5Y0RTVVpPM2J2RVhmUFBvSEdMQzJWNDZYUWlLZHl2bHdVSzdjUlFsdlFETFlfcTd6bnAtU045dk02WkVDVU8yOWV5NUF2NHBLTEdCbWpNUGRhMGVlZ25EX2dvY2VIVVJKQnhyLW04OGRJbHdoeF92NlY0VE9pVHVvOFhWR3ZGb3VRaUVkZWlNNVdrbV9pTjlCNExFODZoMHphN2JSczR4eE5NbEo4emlza2ExbTFtQVFwak9LN2YtY0JrcUF3dUJkZ2U4M3M1akhraTY?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17893eb25e461e90eaf1957c7f69b6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2ftop-stocks%2fsensex-nifty-trade-flat-as-it-stocks-slide-realty-and-psu-banks-support-market%2far-AA2j4v2Z&c=16370452429277109463&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "banks flat nifty psu realty sensex slide support",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET STABILITY",
+      "headline": "Sensex stays *flat* as *IT* stocks slide, *realty* backs market",
+      "points": [
+        "Sensex and Nifty traded marginally higher, staying near flat levels.",
+        "IT sector experienced a sell-off, pulling indices down.",
+        "Realty stocks and PSU banks, lower crude and fresh FII buying, supported market."
+      ],
+      "source": "India Today, India Today on MSN"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with screens showing index charts and commodity price tickers."
+  },
+  "telegram_message_id": 2052,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: India Today, India Today on MSN\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTks4NXZyMFJSU3VXNkI2UFJReW54MGFQWjg3dFFqMU83alJfNXpoNlB6aWdCd2NNV1QxR3pqXzFGWjVRRzVLYTdvbktFbWl5SUxILXNnVkVTaHcyeGZyTUhZRGhleGJnVUl6NXJXYmhBX05QbUpoZXZKUHBLZ09NdExjR0toYkVibExhZ2xnbUdlNU1PaUVESWJ5eTExNjFXenFtUXFYa1NRZFMyaWxJODRoZ0tEXy1vbTNNUjRFMFZjSXhySTdKTjdNTzZKc0loNWN6VTloODB2Y03SAeABQVVfeXFMT1A5N2dsVnBqUFdqUzA5Y0RTVVpPM2J2RVhmUFBvSEdMQzJWNDZYUWlLZHl2bHdVSzdjUlFsdlFETFlfcTd6bnAtU045dk02WkVDVU8yOWV5NUF2NHBLTEdCbWpNUGRhMGVlZ25EX2dvY2VIVVJKQnhyLW04OGRJbHdoeF92NlY0VE9pVHVvOFhWR3ZGb3VRaUVkZWlNNVdrbV9pTjlCNExFODZoMHphN2JSczR4eE5NbEo4emlza2ExbTFtQVFwak9LN2YtY0JrcUF3dUJkZ2U4M3M1akhraTY?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b17893eb25e461e90eaf1957c7f69b6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2ftop-stocks%2fsensex-nifty-trade-flat-as-it-stocks-slide-realty-and-psu-banks-support-market%2far-AA2j4v2Z&c=16370452429277109463&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex stays flat as IT stocks slide, realty backs market",
+  "telegram_media_ids": [
+    2051
+  ]
+}
