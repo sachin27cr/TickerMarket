@@ -1,0 +1,73 @@
+{
+  "id": "12100356-6e42b",
+  "kind": "news",
+  "created": "2026-12-10T03:56:47.071523+05:30",
+  "images": [
+    "media/2026-12-10/news-035647-43b4_1.jpg"
+  ],
+  "caption": "Stock market news | Aurionpro secures ₹150 crore Nagpur Metro fare system\n\nAurionpro announced it has secured a ₹150 crore order to provide an open-loop automatic fare collection system for Nagpur Metro Phase 2.\n\nThe solution will enable payments via bank cards, National Common Mobility Cards and QR codes, expanding digital ticketing and supporting the metro's four-year rollout.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Aurionpro #NagpurMetro #SmartTransit #TickerMarketIndia",
+  "threads_text": "Stock market news | Aurionpro secures ₹150 crore Nagpur Metro fare system\n\nAurionpro announced it has secured a ₹150 crore order to provide an open-loop automatic fare collection system for Nagpur Metro Phase 2.\n\nThe solution will enable payments via bank cards, National Common Mobility Cards and QR codes, expanding digital ticketing and supporting the metro's four-year rollout.\n\n#StockMarketIndia #Aurionpro #NagpurMetro #SmartTransit #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "AURIONPRO: NSE ₹692.55 vs Yahoo ₹680.15 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/aurionpro-bags-rs150-crore-order-to-install-ticketing-system-for-nagpur-metro-phase-2-20051709.htm | https://www.thehindubusinessline.com/companies/aurionpro-wins-150-crore-nagpur-metro-fare-system-order/article71794534.ece | https://www.thehindubusinessline.com/companies/aurionpro-wins-150-crore-nagpur-metro-fare-system-order/article71794534.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "tech",
+      "seed": "150 aurionpro bags crore install metro nagpur order",
+      "tone": null,
+      "quotes": [],
+      "label": "BIG ORDER WIN",
+      "headline": "Aurionpro secures *₹150 crore* *Nagpur Metro* fare system",
+      "points": [
+        "Aurionpro won a ₹150 crore contract for Nagpur Metro Phase 2 fare collection.",
+        "The system will support bank cards, NCMC cards and QR-code tickets.",
+        "Project includes design, supply, installation, testing and commissioning over four years."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern metro station platform with electronic ticket gates and QR code scanners."
+  },
+  "telegram_message_id": 2218,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 5.7 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ AURIONPRO: NSE ₹692.55 vs Yahoo ₹680.15 - no price box\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/aurionpro-bags-rs150-crore-order-to-install-ticketing-system-for-nagpur-metro-phase-2-20051709.htm | https://www.thehindubusinessline.com/companies/aurionpro-wins-150-crore-nagpur-metro-fare-system-order/article71794534.ece | https://www.thehindubusinessline.com/companies/aurionpro-wins-150-crore-nagpur-metro-fare-system-order/article71794534.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Aurionpro secures ₹150 crore Nagpur Metro fare system",
+  "telegram_media_ids": [
+    2217
+  ]
+}
