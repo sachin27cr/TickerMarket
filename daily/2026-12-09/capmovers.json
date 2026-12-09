@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "ETERNAL",
+        "last": 402.35,
+        "chg": 22.95,
+        "pct": 6.05,
+        "prev": 379.4,
+        "year_high": 405.65,
+        "year_low": 212.6,
+        "day_high": 405.65,
+        "day_low": 381.5,
+        "name": "Eternal (Zomato)"
+      },
+      {
+        "symbol": "HCLTECH",
+        "last": 1604.6,
+        "chg": 49.6,
+        "pct": 3.19,
+        "prev": 1555.0,
+        "year_high": 1780.1,
+        "year_low": 1030.0,
+        "day_high": 1604.8,
+        "day_low": 1540.2,
+        "name": "HCLTech"
+      },
+      {
+        "symbol": "MOTHERSON",
+        "last": 169.8,
+        "chg": 4.8,
+        "pct": 2.91,
+        "prev": 165.0,
+        "year_high": 173.27,
+        "year_low": 102.82,
+        "day_high": 171.5,
+        "day_low": 163.56,
+        "name": "Motherson"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ADANIENSOL",
+        "last": 1290.0,
+        "chg": -54.2,
+        "pct": -4.03,
+        "prev": 1344.2,
+        "year_high": 1789.0,
+        "year_low": 803.1,
+        "day_high": 1349.2,
+        "day_low": 1286.3,
+        "name": "Adani Energy"
+      },
+      {
+        "symbol": "VAML",
+        "last": 389.1,
+        "chg": -13.25,
+        "pct": -3.29,
+        "prev": 402.35,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 405.7,
+        "day_low": 384.65,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "VBL",
+        "last": 433.0,
+        "chg": -13.9,
+        "pct": -3.11,
+        "prev": 446.9,
+        "year_high": 555.8,
+        "year_low": 381.0,
+        "day_high": 444.4,
+        "day_low": 431.1,
+        "name": "Varun Beverages"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "NAUKRI",
+        "last": 1300.0,
+        "chg": 82.6,
+        "pct": 6.78,
+        "prev": 1217.4,
+        "year_high": 1391.0,
+        "year_low": 908.3,
+        "day_high": 1306.4,
+        "day_low": 1209.4,
+        "name": "Info Edge (Naukri)"
+      },
+      {
+        "symbol": "ENDURANCE",
+        "last": 2671.6,
+        "chg": 145.9,
+        "pct": 5.78,
+        "prev": 2525.7,
+        "year_high": 3072.0,
+        "year_low": 2142.8,
+        "day_high": 2688.0,
+        "day_low": 2515.5,
+        "name": "Endurance Technologies"
+      },
+      {
+        "symbol": "MAHABANK",
+        "last": 105.7,
+        "chg": 5.58,
+        "pct": 5.57,
+        "prev": 100.12,
+        "year_high": 106.57,
+        "year_low": 55.51,
+        "day_high": 106.57,
+        "day_low": 100.29,
+        "name": "Bank of Maharashtra"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "DIXON",
+        "last": 12895.0,
+        "chg": -771.0,
+        "pct": -5.64,
+        "prev": 13666.0,
+        "year_high": 15000.0,
+        "year_low": 9600.0,
+        "day_high": 13747.0,
+        "day_low": 12801.0,
+        "name": "Dixon"
+      },
+      {
+        "symbol": "BHARATFORG",
+        "last": 1888.5,
+        "chg": -78.7,
+        "pct": -4.0,
+        "prev": 1967.2,
+        "year_high": 2295.0,
+        "year_low": 1323.8,
+        "day_high": 1985.0,
+        "day_low": 1885.3,
+        "name": "Bharat Forge"
+      },
+      {
+        "symbol": "PIIND",
+        "last": 1603.2,
+        "chg": -50.8,
+        "pct": -3.07,
+        "prev": 1654.0,
+        "year_high": 3414.8,
+        "year_low": 1568.4,
+        "day_high": 1654.0,
+        "day_low": 1585.3,
+        "name": "PI Industries"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "SAMMAANCAP",
+        "last": 129.42,
+        "prev": 119.11,
+        "chg": 10.31,
+        "pct": 8.655864327092594,
+        "day_high": 134.72999572753906,
+        "day_low": 119.0,
+        "year_high": 192.33999633789062,
+        "year_low": 111.41999816894531,
+        "name": "Sammaan Capital"
+      },
+      {
+        "symbol": "OLAELEC",
+        "last": 33.97,
+        "prev": 31.4,
+        "chg": 2.57,
+        "pct": 8.184713375796179,
+        "day_high": 34.439998626708984,
+        "day_low": 31.530000686645508,
+        "year_high": 49.04999923706055,
+        "year_low": 22.25,
+        "name": "Ola Electric Mobility"
+      },
+      {
+        "symbol": "PWL",
+        "last": 147.16,
+        "prev": 137.92,
+        "chg": 9.24,
+        "pct": 6.699535962877038,
+        "day_high": 150.77000427246094,
+        "day_low": 138.6999969482422,
+        "year_high": 159.42999267578125,
+        "year_low": 77.72000122070312,
+        "name": "Physicswallah"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PTCIL",
+        "last": 23725.0,
+        "prev": 24815.0,
+        "chg": -1090.0,
+        "pct": -4.392504533548257,
+        "day_high": 25000.0,
+        "day_low": 23625.0,
+        "year_high": 27890.0,
+        "year_low": 14499.0,
+        "name": "PTC Industries"
+      },
+      {
+        "symbol": "PFOCUS",
+        "last": 235.07,
+        "prev": 245.81,
+        "chg": -10.74,
+        "pct": -4.3692282657337005,
+        "day_high": 248.3800048828125,
+        "day_low": 233.14999389648438,
+        "year_high": 367.0,
+        "year_low": 178.60000610351562,
+        "name": "Prime Focus"
+      },
+      {
+        "symbol": "DATAPATTNS",
+        "last": 4609.9,
+        "prev": 4812.0,
+        "chg": -202.1,
+        "pct": -4.199916874480473,
+        "day_high": 4922.89990234375,
+        "day_low": 4550.7001953125,
+        "year_high": 5000.0,
+        "year_low": 2131.0,
+        "name": "Data Patterns"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "GOKEX",
+        "last": 879.1,
+        "prev": 813.6,
+        "chg": 65.5,
+        "pct": 8.05063913470993,
+        "day_high": 893.9000244140625,
+        "day_low": 813.0,
+        "year_high": 894.7000122070312,
+        "year_low": 531.0,
+        "name": "Gokaldas Exports"
+      },
+      {
+        "symbol": "MASTEK",
+        "last": 1609.0,
+        "prev": 1501.8,
+        "chg": 107.2,
+        "pct": 7.138100945532032,
+        "day_high": 1677.5999755859375,
+        "day_low": 1503.0,
+        "year_high": 2243.0,
+        "year_low": 1334.199951171875,
+        "name": "Mastek"
+      },
+      {
+        "symbol": "SUDEEPPHRM",
+        "last": 1614.2,
+        "prev": 1513.4,
+        "chg": 100.8,
+        "pct": 6.660499537465306,
+        "day_high": 1650.0,
+        "day_low": 1528.5,
+        "year_high": 1650.0,
+        "year_low": 524.0499877929688,
+        "name": "Sudeep Pharma"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CENTUM",
+        "last": 4424.1,
+        "prev": 4698.3,
+        "chg": -274.2,
+        "pct": -5.8361535023306255,
+        "day_high": 4779.0,
+        "day_low": 4404.0,
+        "year_high": 4999.5,
+        "year_low": 2044.199951171875,
+        "name": "Centum Electronics"
+      },
+      {
+        "symbol": "JSLL",
+        "last": 322.35,
+        "prev": 338.85,
+        "chg": -16.5,
+        "pct": -4.869411243913236,
+        "day_high": 340.54998779296875,
+        "day_low": 320.1499938964844,
+        "year_high": 809.0,
+        "year_low": 280.0,
+        "name": "Jeena Sikho Lifecare"
+      },
+      {
+        "symbol": "RATEGAIN",
+        "last": 650.2,
+        "prev": 680.0,
+        "chg": -29.8,
+        "pct": -4.382352941176464,
+        "day_high": 691.3499755859375,
+        "day_low": 644.2000122070312,
+        "year_high": 1050.0,
+        "year_low": 437.0,
+        "name": "Rategain Travel Technologies"
+      }
+    ]
+  }
+}
