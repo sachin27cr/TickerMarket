@@ -1,0 +1,86 @@
+{
+  "id": "12090541-94570",
+  "kind": "news",
+  "created": "2026-12-09T05:41:24.847709+05:30",
+  "images": [
+    "media/2026-12-09/news-054124-9142_1.jpg"
+  ],
+  "caption": "Stock market news | Godrej Consumer appoints CFO from Jubilant FoodWorks\n\nGodrej Consumer announced that Hegde, the finance chief of Jubilant FoodWorks, will take over as its new CFO. He succeeds Vishal Kedia, who has been in the role since the interim CEO Aasif Malbari was appointed in August.\nThe change strengthens Godrej Consumer's finance leadership, bringing experience from a leading food services company, and marks a routine corporate transition.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GodrejConsumer #CFO #JubilantFoodWorks #TickerMarketIndia",
+  "threads_text": "Stock market news | Godrej Consumer appoints CFO from Jubilant FoodWorks\n\nGodrej Consumer announced that Hegde, the finance chief of Jubilant FoodWorks, will take over as its new CFO. He succeeds Vishal Kedia, who has been in the role since the interim CEO Aasif Malbari was appointed in August.\n\n#StockMarketIndia #GodrejConsumer #CFO #JubilantFoodWorks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Godrej Consumer\" - no price box for it"
+    ],
+    [
+      "ok",
+      "JUBLFOOD ₹412.40 (+0.39%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/godrej-consumer-names-jubilant-foodworks-finance-boss-as-cfo/article71792093.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "boss cfo consumer finance foodworks godrej jubilant names",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Jubilant Foodworks Ltd",
+          "symbol": "JUBLFOOD",
+          "price": 412.4,
+          "chg": 1.6,
+          "pct": 0.39,
+          "time_text": "8 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "CFO APPOINTMENT",
+      "headline": "Godrej Consumer appoints *CFO* from *Jubilant* FoodWorks",
+      "points": [
+        "Hegde will become CFO of Godrej Consumer.",
+        "He replaces Vishal Kedia, who served as CFO.",
+        "Vishal Kedia took the role after interim CEO Aasif Malbari's August appointment."
+      ],
+      "source": "NSE prices, BusinessLine"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A sleek office conference room with a polished wooden table, a laptop, and a coffee mug, no people visible."
+  },
+  "telegram_message_id": 2119,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 7.4 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Godrej Consumer\" - no price box for it\n✅ JUBLFOOD ₹412.40 (+0.39%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/godrej-consumer-names-jubilant-foodworks-finance-boss-as-cfo/article71792093.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Godrej Consumer appoints CFO from Jubilant FoodWorks",
+  "telegram_media_ids": [
+    2118
+  ]
+}

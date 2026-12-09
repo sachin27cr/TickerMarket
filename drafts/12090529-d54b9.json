@@ -1,0 +1,69 @@
+{
+  "id": "12090529-d54b9",
+  "kind": "news",
+  "created": "2026-12-09T05:29:10.550902+05:30",
+  "images": [
+    "media/2026-12-09/news-052910-49c2_1.jpg"
+  ],
+  "caption": "Stock market news | Federal Reserve expected to hike interest rates by 25 bps\n\nThe US Federal Reserve is expected to raise interest rates by 25 basis points at its final meeting of the year. Inflation remains above the target level. The rate hike will take the benchmark rate to around 4.1%.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #USFed #GlobalMarkets #InterestRates #TickerMarketIndia",
+  "threads_text": "Stock market news | Federal Reserve expected to hike interest rates by 25 bps\n\nThe US Federal Reserve is expected to raise interest rates by 25 basis points at its final meeting of the year. Inflation remains above the target level. The rate hike will take the benchmark rate to around 4.1%.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #USFed #GlobalMarkets #InterestRates #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 12.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html | https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Tue, 8 Dec 2026",
+      "theme": "market_up",
+      "seed": "bets bonds bps does dollar fed high hike",
+      "tone": null,
+      "quotes": [],
+      "label": "FED RATE DECISION",
+      "headline": "*Federal Reserve* expected to hike interest rates by 25 bps",
+      "points": [
+        "Federal Reserve is expected to hike interest rates by 0.25 percentage points.",
+        "The rate hike will take the benchmark rate to around 4.1%.",
+        "Inflation remains above target ahead of the final meeting of the year."
+      ],
+      "source": "Economic Times, Mint"
+    },
+    "news_sector": "global",
+    "photo_prompt": "A close-up shot of a wooden gavel sitting on a polished wooden table in a dimly lit conference room."
+  },
+  "telegram_message_id": 2117,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, Mint\n✅ fresh: newest source 12.2 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html | https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/fed-set-for-another-25-bps-rate-hike-inflation-worries-trump-pressure-and-what-lies-ahead/slideshow/136557894.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Federal Reserve expected to hike interest rates by 25 bps",
+  "telegram_media_ids": [
+    2116
+  ]
+}
