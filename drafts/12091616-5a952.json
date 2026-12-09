@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-09T16:16:51.662752+05:30",
   "images": [
-    "media/2026-12-09/cap_movers-161651-9375_1.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_2.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_3.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_4.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_5.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_6.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_7.jpg",
-    "media/2026-12-09/cap_movers-161651-9375_8.jpg"
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_1.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_2.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_3.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_4.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_5.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_6.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_7.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_8.jpg",
+    "media/2026-12-09/cap_movers-fii-202111-b2b5_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 9 December 2026\n\nLarge Cap: top gainer Eternal (Zomato) (+6.05%), top loser Adani Energy (-4.03%).\nMid Cap: top gainer Info Edge (Naukri) (+6.78%), top loser Dixon (-5.64%).\nSmall Cap: top gainer Sammaan Capital (+8.66%), top loser PTC Industries (-4.39%).\nMicro Cap: top gainer Gokaldas Exports (+8.05%), top loser Centum Electronics (-5.84%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 9 December 2026\n\nLarge Cap: top gainer Eternal (Zomato) (+6.05%), top loser Adani Energy (-4.03%).\nMid Cap: top gainer Info Edge (Naukri) (+6.78%), top loser Dixon (-5.64%).\nSmall Cap: top gainer Sammaan Capital (+8.66%), top loser PTC Industries (-4.39%).\nMicro Cap: top gainer Gokaldas Exports (+8.05%), top loser Centum Electronics (-5.84%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 9 December 2026\n\nLarge Cap: top gainer Eternal (Zomato) (+6.05%), top loser Adani Energy (-4.03%).\nMid Cap: top gainer Info Edge (Naukri) (+6.78%), top loser Dixon (-5.64%).\nSmall Cap: top gainer Sammaan Capital (+8.66%), top loser PTC Industries (-4.39%).\nMicro Cap: top gainer Gokaldas Exports (+8.05%), top loser Centum Electronics (-5.84%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 9 December 2026, foreign institutional investors (FIIs) were net buyers of ₹3,412.23 crore in the cash market, while domestic institutional investors (DIIs) were net sellers of ₹654.44 crore.\n\nDecember so far (6 sessions): FIIs -4,698.37 crore, DIIs +20,461.42 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 9 December 2026\n\nLarge Cap: top gainer Eternal (Zomato) (+6.05%), top loser Adani Energy (-4.03%).\nMid Cap: top gainer Info Edge (Naukri) (+6.78%), top loser Dixon (-5.64%).\nSmall Cap: top gainer Sammaan Capital (+8.66%), top loser PTC Industries (-4.39%).\nMicro Cap: top gainer Gokaldas Exports (+8.05%), top loser Centum Electronics (-5.84%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 9 December 2026: FII +3,412.23, DII -654.44 crore"
+    ],
+    [
+      "warn",
+      "F&O file does not add up (opt_idx_put_short: 4065972 vs 4065971) - section left out"
+    ],
+    [
+      "ok",
+      "month FII total: total -4,698.37 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-09",
+    "awaiting_fii": null,
     "allowed": [
       9,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 2172,
+  "telegram_message_id": 2199,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 9 December 2026: FII +3,412.23, DII -654.44 crore\n⚠️ F&O file does not add up (opt_idx_put_short: 4065972 vs 4065971) - section left out\n✅ month FII total: total -4,698.37 = sum of rows\n✅ caption: all 18 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 9 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 9 December 2026",
   "telegram_media_ids": [
-    2164,
-    2165,
-    2166,
-    2167,
-    2168,
-    2169,
-    2170,
-    2171
+    2190,
+    2191,
+    2192,
+    2193,
+    2194,
+    2195,
+    2196,
+    2197,
+    2198
   ]
 }
