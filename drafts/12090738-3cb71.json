@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-09/reel_morning-073844-e0da.mp4"
   },
   "telegram_message_id": 2128,
-  "posted": {},
+  "posted": {
+    "instagram": "18092894189278350",
+    "facebook": "1857771928894300"
+  },
   "video": "media/2026-12-09/reel_morning-073844-e0da.mp4",
   "script": [
     "1. Stock market today. Wall Street closed higher. crude jumped 1.00 percent. Your 60-second brief before the bell.",
@@ -74,5 +77,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     2127
-  ]
+  ],
+  "posted_at": "2026-12-09T07:52:43.968515+05:30"
 }
