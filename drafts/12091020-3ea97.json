@@ -1,0 +1,82 @@
+{
+  "id": "12091020-3ea97",
+  "kind": "news",
+  "created": "2026-12-09T10:20:33.887044+05:30",
+  "images": [
+    "media/2026-12-09/news-102033-2103_1.jpg"
+  ],
+  "caption": "Stock market news | Swiggy Instamart Plans Exits From 10 Smaller Cities\n\nSwiggy Instamart is planning to exit 10 smaller tier-II and tier-III cities following a viability review. The proposed exits come amid rising operating losses, workforce cuts, and a broader cost rationalisation exercise.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Swiggy #Instamart #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Swiggy Instamart Plans Exits From 10 Smaller Cities\n\nSwiggy Instamart is planning to exit 10 smaller tier-II and tier-III cities following a viability review. The proposed exits come amid rising operating losses, workforce cuts, and a broader cost rationalisation exercise.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Swiggy #Instamart #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SWIGGY ₹191.12 (+9.40%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/swiggy-share-price-instamart-plan-to-exit-10-tier-ii-and-iii-cities-biz-viability-losses-20051028.htm | https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "market_up",
+      "seed": "cities exit iii instamart lows plans recover swiggy",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Swiggy Ltd",
+          "symbol": "SWIGGY",
+          "price": 191.12,
+          "chg": 16.42,
+          "pct": 9.4,
+          "time_text": "9 Dec, 10:16 AM IST"
+        }
+      ],
+      "label": "BUSINESS EXIT PLAN",
+      "headline": "Swiggy Instamart Plans Exits From *10 Smaller Cities*",
+      "points": [
+        "Swiggy Instamart plans to exit 10 tier-II and III cities.",
+        "Adjusted EBITDA loss widened to ₹895 crore in the September quarter.",
+        "The June quarter adjusted EBITDA loss stood at ₹778 crore."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A delivery scooter parked outside a grocery warehouse filled with packed brown cardboard delivery boxes."
+  },
+  "telegram_message_id": 2153,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ SWIGGY ₹191.12 (+9.40%): NSE = Yahoo\n✅ written by gemini; sources: https://www.cnbctv18.com/market/swiggy-share-price-instamart-plan-to-exit-10-tier-ii-and-iii-cities-biz-viability-losses-20051028.htm | https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swiggy Instamart Plans Exits From 10 Smaller Cities",
+  "telegram_media_ids": [
+    2152
+  ]
+}

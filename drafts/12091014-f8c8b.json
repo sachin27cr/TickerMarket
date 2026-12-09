@@ -1,0 +1,73 @@
+{
+  "id": "12091014-f8c8b",
+  "kind": "news",
+  "created": "2026-12-09T10:14:22.606475+05:30",
+  "images": [
+    "media/2026-12-09/news-101422-11b1_1.jpg"
+  ],
+  "caption": "Stock market news | InCred Holdings IPO ₹1,494 crore launch, ₹445 crore anchor funding\n\nInCred Holdings, backed by KKR, opened its IPO on 9 December 2026, offering a total issue of ₹1,494 crore. The company cut its fresh issue size to ₹750 crore and lowered the OFS to 5.72 crore shares.\n\nAnchor investors such as SBI Mutual Fund, Quant MF, BlackRock Global Funds and others pledged ₹445 crore, showing strong institutional interest and supporting the IPO's pricing. The reduced issue size may affect allocation and demand dynamics.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #InCredIPO #IndianStocks #IPO2026 #TickerMarketIndia",
+  "threads_text": "Stock market news | InCred Holdings IPO ₹1,494 crore launch, ₹445 crore anchor funding\n\nInCred Holdings, backed by KKR, opened its IPO on 9 December 2026, offering a total issue of ₹1,494 crore. The company cut its fresh issue size to ₹750 crore and lowered the OFS to 5.72 crore shares.\n\n#StockMarketIndia #InCredIPO #IndianStocks #IPO2026 #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"InCred Holdings\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136578440.cms | https://www.cnbctv18.com/market/incred-holdings-ipo-subscription-opens-today-should-you-bid-gmp-price-band-issue-lot-size-20051015.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "ipo",
+      "seed": "494 backed crore holdings incred ipo issue kkr",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "InCred Holdings IPO *₹1,494 crore* launch, *₹445 crore* anchor funding",
+      "points": [
+        "InCred cut fresh issue size to ₹750 crore from ₹1,250 crore",
+        "OFS reduced to 5.72 crore shares from 9.9 crore shares",
+        "Anchor investors pledged ₹445 crore, including SBI Mutual Fund, Quant MF, BlackRock and others"
+      ],
+      "source": "CNBC-TV18, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A stock exchange ticker board with scrolling numbers and an IPO highlight"
+  },
+  "telegram_message_id": 2151,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Economic Times\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"InCred Holdings\" - no price box for it\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136578440.cms | https://www.cnbctv18.com/market/incred-holdings-ipo-subscription-opens-today-should-you-bid-gmp-price-band-issue-lot-size-20051015.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - InCred Holdings IPO ₹1,494 crore launch, ₹445 crore anchor funding",
+  "telegram_media_ids": [
+    2150
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "12091026-68714",
+  "kind": "news",
+  "created": "2026-12-09T10:26:41.096729+05:30",
+  "images": [
+    "media/2026-12-09/news-102641-7ac5_1.jpg"
+  ],
+  "caption": "Stock market news | Veritas Finance IPO opens today in ₹333-351 price band\n\nThe IPO of Kedaara Capital-backed Veritas Finance opens on 9 December 2026 and will remain open until 11 December 2026. The price band for the initial share sale is set at ₹333 to ₹351 per equity share.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #VeritasFinance #IPO #IPONews #TickerMarketIndia",
+  "threads_text": "Stock market news | Veritas Finance IPO opens today in ₹333-351 price band\n\nThe IPO of Kedaara Capital-backed Veritas Finance opens on 9 December 2026 and will remain open until 11 December 2026. The price band for the initial share sale is set at ₹333 to ₹351 per equity share.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #VeritasFinance #IPO #IPONews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/veritas-finance-ipo-opens-today-in-333-351-price-band/article71794079.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/kedaara-capital-backed-veritas-finance-ipo-opens-today-check-price-band-lot-size-financials-and-key-dates/articleshow/136578066.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/aditya-creative-ornaments-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136577845.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "ipo",
+      "seed": "aditya band creative dates details ipo key lot",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO OPENS TODAY",
+      "headline": "*Veritas Finance IPO* opens today in ₹333-351 price band",
+      "points": [
+        "The IPO opens on 9 December 2026 and closes on 11 December 2026.",
+        "The price band is fixed at ₹333 to ₹351 per share.",
+        "Bids can be made for a minimum of 42 equity shares."
+      ],
+      "source": "BusinessLine, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern financial office building exterior shot in sunlight with blue glass windows."
+  },
+  "telegram_message_id": 2155,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Economic Times\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/veritas-finance-ipo-opens-today-in-333-351-price-band/article71794079.ece | https://economictimes.indiatimes.com/markets/ipos/fpos/kedaara-capital-backed-veritas-finance-ipo-opens-today-check-price-band-lot-size-financials-and-key-dates/articleshow/136578066.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/aditya-creative-ornaments-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136577845.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Veritas Finance IPO opens today in ₹333-351 price band",
+  "telegram_media_ids": [
+    2154
+  ]
+}
