@@ -1,0 +1,73 @@
+{
+  "id": "12092354-726ad",
+  "kind": "news",
+  "created": "2026-12-09T23:54:29.189451+05:30",
+  "images": [
+    "media/2026-12-09/news-235429-a8a9_1.jpg"
+  ],
+  "caption": "Stock market news | Swara plans ₹100-150 crore acquisitions after muted IPO\n\nSwara, a diaper maker, listed on 9 December 2026 with a reduced IPO size. Investor demand was muted and the stock opened with a lackluster debut. \nThe firm announced plans to use ₹100-150 crore for acquisitions, signalling confidence in growth despite the weak listing and high valuations.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Swara #IPO #Acquisitions #TickerMarketIndia",
+  "threads_text": "Stock market news | Swara plans ₹100-150 crore acquisitions after muted IPO\n\nSwara, a diaper maker, listed on 9 December 2026 with a reduced IPO size. Investor demand was muted and the stock opened with a lackluster debut. \nThe firm announced plans to use ₹100-150 crore for acquisitions, signalling confidence in growth despite the weak listing and high valuations.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Swara #IPO #Acquisitions #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "warn",
+      "second opinion (groq (backup)) only queried the date: The draft states Swara 'listed on 9 December 2026', but the sources only state the article was published on that date and describe the listing as having already occurred ('muted listing', 'stock market debut'); the specific listing date is not explicitly provided in the sources."
+    ],
+    [
+      "warn",
+      "SWARA: % change does not match prices - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/despite-muted-listing-after-reduced-ipo-swara-remains-bullish-on-acquisitions/article71794448.ece | https://www.thehindubusinessline.com/companies/despite-muted-listing-after-reduced-ipo-swara-remains-bullish-on-acquisitions/article71794448.ece | https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWhyS1FKNkJIelpKalZjeXo0c25XVVZjcVpUMndfVDg2ZlZSTkNndWRrTWludElLQlR3SmpuMjdRLVNzZEZ0emhaZ2VaZ0QxTHpvdzhaOF8zYnVwQ1d6Y3ZHSTRBcE1LTWVPMWJMNU5vendRZmp2WnB2NHNUclgyQVQzeFpCLXNiV3YwS2I2YTJ4Tm1xUHNBVFRhTUw2NURJV2s0cVc3bWlRQXJjOUlXU1EtQWZmc2Z5eGtaNWVHOC1QVWYxVWVCZTlOak94VzhwYVpTbENiVnNVZ19L0gHjAUFVX3lxTE16NWhIM3NUOVFVU29mOXBpN3lTaW1GcTFYTFpCS0paVXdTTzBrOWtENTNaWklveTBOY3RnNV9GZlplRWl2ek1LRHZqVWQ5UmFacWN1VGhFTHp4YmwtbEt5MmNFZkRSeU9nR1hqR1Z4cmk3d213Q1Flb1BzOVAwRGNDa292aDBSbGUyUk1jZUEycXdtY19tczRpb25LWXNaY2NXQWp5ejBaRFB5SHVPNzVfd09MY213cHUwaGpzdDhDQzNnSlJYSWEwTktUYUpTTUtXVjJENUtVMVQzM2lzSHlXT2Jz?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "market_up",
+      "seed": "acquisitions bullish despite ipo listing muted reduced remains",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO UPDATE",
+      "headline": "Swara plans *₹100-150 crore* *acquisitions* after *muted* IPO",
+      "points": [
+        "Swara's IPO was reduced and saw weak demand",
+        "The company aims to spend ₹100-150 crore on acquisitions",
+        "Despite rich valuations, the stock debuted lacklusterly"
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A warehouse aisle stacked with packaged diapers and shipping pallets."
+  },
+  "telegram_message_id": 2213,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 4.7 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n⚠️ second opinion (groq (backup)) only queried the date: The draft states Swara 'listed on 9 December 2026', but the sources only state the article was published on that date and describe the listing as having already occurred ('muted listing', 'stock market debut'); the specific listing date is not explicitly provided in the sources.\n⚠️ SWARA: % change does not match prices - no price box\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/despite-muted-listing-after-reduced-ipo-swara-remains-bullish-on-acquisitions/article71794448.ece | https://www.thehindubusinessline.com/companies/despite-muted-listing-after-reduced-ipo-swara-remains-bullish-on-acquisitions/article71794448.ece | https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOWhyS1FKNkJIelpKalZjeXo0c25XVVZjcVpUMndfVDg2ZlZSTkNndWRrTWludElLQlR3SmpuMjdRLVNzZEZ0emhaZ2VaZ0QxTHpvdzhaOF8zYnVwQ1d6Y3ZHSTRBcE1LTWVPMWJMNU5vendRZmp2WnB2NHNUclgyQVQzeFpCLXNiV3YwS2I2YTJ4Tm1xUHNBVFRhTUw2NURJV2s0cVc3bWlRQXJjOUlXU1EtQWZmc2Z5eGtaNWVHOC1QVWYxVWVCZTlOak94VzhwYVpTbENiVnNVZ19L0gHjAUFVX3lxTE16NWhIM3NUOVFVU29mOXBpN3lTaW1GcTFYTFpCS0paVXdTTzBrOWtENTNaWklveTBOY3RnNV9GZlplRWl2ek1LRHZqVWQ5UmFacWN1VGhFTHp4YmwtbEt5MmNFZkRSeU9nR1hqR1Z4cmk3d213Q1Flb1BzOVAwRGNDa292aDBSbGUyUk1jZUEycXdtY19tczRpb25LWXNaY2NXQWp5ejBaRFB5SHVPNzVfd09MY213cHUwaGpzdDhDQzNnSlJYSWEwTktUYUpTTUtXVjJENUtVMVQzM2lzSHlXT2Jz?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swara plans ₹100-150 crore acquisitions after muted IPO",
+  "telegram_media_ids": [
+    2212
+  ]
+}

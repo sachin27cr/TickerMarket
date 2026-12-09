@@ -1,0 +1,82 @@
+{
+  "id": "12092350-8091a",
+  "kind": "news",
+  "created": "2026-12-09T23:50:42.973934+05:30",
+  "images": [
+    "media/2026-12-09/news-235042-e478_1.jpg"
+  ],
+  "caption": "Stock market news | Government to sell up to 7% stake in SAIL\n\nThe government is selling up to a 7% stake in SAIL through an offer for sale at ₹148 per share. The sale can fetch up to ₹4,279 crore. The government will retain a majority stake in the company after the sale.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SAIL #OFS #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Government to sell up to 7% stake in SAIL\n\nThe government is selling up to a 7% stake in SAIL through an offer for sale at ₹148 per share. The sale can fetch up to ₹4,279 crore. The government will retain a majority stake in the company after the sale.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SAIL #OFS #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SAIL ₹162.25 (+0.43%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html | https://www.thehindubusinessline.com/companies/centre-to-offload-up-to-7-stake-in-sail/article71796711.ece | https://www.cnbctv18.com/market/sail-ofs-launched-at-rs-148-per-share-government-eyes-up-to-rs-4279-crore-20051537.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "market_up",
+      "seed": "148 279 crore eyes government launched ofs per",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Steel Authority of India Ltd",
+          "symbol": "SAIL",
+          "price": 162.25,
+          "chg": 0.7,
+          "pct": 0.43,
+          "time_text": "9 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "STAKE SALE",
+      "headline": "Government to sell up to 7% stake in *SAIL*",
+      "points": [
+        "Government will sell up to 7% stake in SAIL through an OFS.",
+        "The offer for sale is launched at a price of ₹148 per share.",
+        "The stake sale can fetch up to ₹4,279 crore for the government."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18, Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "Heavy steel coils stacked inside a large industrial metal manufacturing factory."
+  },
+  "telegram_message_id": 2211,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ SAIL ₹162.25 (+0.43%): NSE = Yahoo\n✅ written by gemini; sources: https://www.livemint.com/companies/news/govt-to-sell-up-to-7-stake-in-sail-through-ofs-steelmaker-11796831260822.html | https://www.thehindubusinessline.com/companies/centre-to-offload-up-to-7-stake-in-sail/article71796711.ece | https://www.cnbctv18.com/market/sail-ofs-launched-at-rs-148-per-share-government-eyes-up-to-rs-4279-crore-20051537.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Government to sell up to 7% stake in SAIL",
+  "telegram_media_ids": [
+    2210
+  ]
+}

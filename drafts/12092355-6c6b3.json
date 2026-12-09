@@ -1,0 +1,106 @@
+{
+  "id": "12092355-6c6b3",
+  "kind": "news",
+  "created": "2026-12-09T23:55:09.395424+05:30",
+  "images": [
+    "media/2026-12-09/news-235509-cead_1.jpg"
+  ],
+  "caption": "Stock market news | NSE adds seven stocks to F&O from December 30\n\nThe National Stock Exchange announced that futures and options contracts will be introduced on seven stocks, including Cupid, Groww, HBL Engineering and Lenskart Solutions, effective December 30, 2026, subject to eligibility criteria. \nThis expansion adds new derivative instruments, giving investors more hedging options and potentially increasing liquidity for the listed securities.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #NSE #Futures #Options #TickerMarketIndia",
+  "threads_text": "Stock market news | NSE adds seven stocks to F&O from December 30\n\nThe National Stock Exchange announced that futures and options contracts will be introduced on seven stocks, including Cupid, Groww, HBL Engineering and Lenskart Solutions, effective December 30, 2026, subject to eligibility criteria.\n\n#StockMarketIndia #NSE #Futures #Options #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "CUPID ₹469.95 (+5.96%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "GROWW ₹237.00 (+0.13%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "LENSKART ₹713.50 (-1.08%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms | https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms | https://www.cnbctv18.com/market/nse-to-add-seven-stocks-to-f-cupid-groww-lenskart-in-list-20051624.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "market_up",
+      "seed": "add cupid december f&o groww lenskart list nse",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Cupid Ltd",
+          "symbol": "CUPID",
+          "price": 469.95,
+          "chg": 26.45,
+          "pct": 5.96,
+          "time_text": "9 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Billionbrains Garage Ventures Ltd",
+          "symbol": "GROWW",
+          "price": 237.0,
+          "chg": 0.31,
+          "pct": 0.13,
+          "time_text": "9 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Lenskart Solutions Ltd",
+          "symbol": "LENSKART",
+          "price": 713.5,
+          "chg": -7.8,
+          "pct": -1.08,
+          "time_text": "9 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DERIVATIVES UPDATE",
+      "headline": "*NSE* adds *seven* stocks to F&O from *December 30*",
+      "points": [
+        "NSE will launch futures and options contracts on seven individual securities.",
+        "Launch date is December 30, 2026, pending eligibility criteria.",
+        "Market lots and strike schemes will be announced on December 29, 2026."
+      ],
+      "source": "NSE prices, CNBC-TV18, Economic Times"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A modern stock exchange trading hall with large LED screens displaying market data and traders' workstations."
+  },
+  "telegram_message_id": 2215,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Economic Times\n✅ fresh: newest source 2.9 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ CUPID ₹469.95 (+5.96%): NSE = Yahoo\n✅ GROWW ₹237.00 (+0.13%): NSE = Yahoo\n✅ LENSKART ₹713.50 (-1.08%): NSE = Yahoo\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms | https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms | https://www.cnbctv18.com/market/nse-to-add-seven-stocks-to-f-cupid-groww-lenskart-in-list-20051624.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NSE adds seven stocks to F&O from December 30",
+  "telegram_media_ids": [
+    2214
+  ]
+}

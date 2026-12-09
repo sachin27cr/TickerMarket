@@ -1,94 +1,5 @@
 [
   {
-    "when": "2026-12-07T21:09:39.362045+05:30",
-    "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
-    "bucket": null,
-    "lead": [
-      "assetgro",
-      "fintech",
-      "float",
-      "gets",
-      "ipo",
-      "nod",
-      "parent",
-      "sebi",
-      "stockgro"
-    ],
-    "tokens": [
-      "assetgro",
-      "fintech",
-      "float",
-      "gets",
-      "ipo",
-      "nod",
-      "parent",
-      "plans",
-      "proceed",
-      "sebi",
-      "stockgro"
-    ]
-  },
-  {
-    "when": "2026-12-07T21:21:08.285100+05:30",
-    "title": "Tata Sons said to seek stake sale by group firms in IPO plan",
-    "bucket": null,
-    "lead": [
-      "firms",
-      "group",
-      "ipo",
-      "plan",
-      "sale",
-      "seek",
-      "sons",
-      "stake",
-      "tata"
-    ],
-    "tokens": [
-      "bloomberg",
-      "firms",
-      "group",
-      "include",
-      "ipo",
-      "plan",
-      "reports",
-      "sale",
-      "sales",
-      "seek",
-      "sons",
-      "stake",
-      "tata"
-    ]
-  },
-  {
-    "when": "2026-12-07T21:27:20.831347+05:30",
-    "title": "Sensex, Nifty post best month in six years as foreign money returns",
-    "bucket": null,
-    "lead": [
-      "best",
-      "foreign",
-      "money",
-      "month",
-      "nifty",
-      "post",
-      "returns",
-      "sensex",
-      "six",
-      "years"
-    ],
-    "tokens": [
-      "best",
-      "foreign",
-      "money",
-      "month",
-      "nifty",
-      "post",
-      "returns",
-      "sensex",
-      "six",
-      "years"
-    ]
-  },
-  {
     "when": "2026-12-08T02:15:26.839175+05:30",
     "title": "Goldman Sachs-backed Travelstack Tech IPO Day 2: Rs 663-crore issue subscribed just 26%, QIBs lead demand",
     "bucket": null,
@@ -1147,6 +1058,101 @@
       "slip",
       "subdued",
       "titan"
+    ]
+  },
+  {
+    "when": "2026-12-09T23:50:47.952118+05:30",
+    "title": "SAIL OFS launched at ₹148 per share; government eyes up to ₹4,279 crore",
+    "bucket": null,
+    "lead": [
+      "148",
+      "279",
+      "crore",
+      "eyes",
+      "government",
+      "launched",
+      "ofs",
+      "per",
+      "sail"
+    ],
+    "tokens": [
+      "148",
+      "279",
+      "centre",
+      "crore",
+      "eyes",
+      "government",
+      "govt",
+      "launched",
+      "offer",
+      "offload",
+      "ofs",
+      "per",
+      "sail",
+      "sale",
+      "sell",
+      "stake",
+      "through"
+    ]
+  },
+  {
+    "when": "2026-12-09T23:54:35.945591+05:30",
+    "title": "Despite muted listing after reduced IPO, Swara remains bullish on acquisitions",
+    "bucket": null,
+    "lead": [
+      "acquisitions",
+      "bullish",
+      "despite",
+      "ipo",
+      "listing",
+      "muted",
+      "reduced",
+      "remains",
+      "swara"
+    ],
+    "tokens": [
+      "acquisitions",
+      "bullish",
+      "despite",
+      "ipo",
+      "listing",
+      "muted",
+      "reduced",
+      "remains",
+      "swara"
+    ]
+  },
+  {
+    "when": "2026-12-09T23:55:11.152650+05:30",
+    "title": "NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list",
+    "bucket": null,
+    "lead": [
+      "add",
+      "cupid",
+      "december",
+      "f&o",
+      "groww",
+      "lenskart",
+      "list",
+      "nse",
+      "segment",
+      "seven"
+    ],
+    "tokens": [
+      "add",
+      "contracts",
+      "cupid",
+      "december",
+      "f&o",
+      "groww",
+      "individual",
+      "introduce",
+      "lenskart",
+      "list",
+      "nse",
+      "securities",
+      "segment",
+      "seven"
     ]
   }
 ]
