@@ -1,0 +1,190 @@
+{
+  "ath": 22,
+  "hi52": 34,
+  "lo52": 7,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 6.05
+        },
+        {
+          "name": "Bosch",
+          "pct": 0.75
+        },
+        {
+          "name": "Tech Mahindra",
+          "pct": 0.4
+        }
+      ],
+      "hi52": [
+        {
+          "name": "GAIL",
+          "pct": -1.24
+        }
+      ],
+      "lo52": [],
+      "ath_count": 3,
+      "hi52_count": 4,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Bank of Maharashtra",
+          "pct": 5.57
+        },
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 2.45
+        },
+        {
+          "name": "Indian Hotels (Taj)",
+          "pct": 1.81
+        },
+        {
+          "name": "MCX",
+          "pct": 0.75
+        },
+        {
+          "name": "Coforge",
+          "pct": 0.42
+        }
+      ],
+      "hi52": [
+        {
+          "name": "MOTILALOFS",
+          "pct": 4.46
+        },
+        {
+          "name": "Bank of India",
+          "pct": 3.12
+        },
+        {
+          "name": "Nykaa",
+          "pct": 2.97
+        },
+        {
+          "name": "360 ONE WAM",
+          "pct": 2.88
+        },
+        {
+          "name": "Petronet LNG",
+          "pct": 2.08
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Swiggy",
+          "pct": 4.36
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 10,
+      "lo52_count": 1
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Cupid",
+          "pct": 5.862457722660654
+        },
+        {
+          "name": "Black Box",
+          "pct": 4.065002793816362
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 3.932302710204711
+        },
+        {
+          "name": "Acutaas Chemicals",
+          "pct": 1.2758428012665344
+        },
+        {
+          "name": "Navin Fluorine International",
+          "pct": 0.8588957055214724
+        },
+        {
+          "name": "Anupam Rasayan India",
+          "pct": 0.2758913412563732
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Zen Technologies",
+          "pct": 6.349541187638427
+        },
+        {
+          "name": "Cyient",
+          "pct": 2.8778497044750817
+        },
+        {
+          "name": "Cohance Lifesciences",
+          "pct": 2.5818018825638687
+        },
+        {
+          "name": "Piramal Pharma",
+          "pct": 1.6195767821255407
+        },
+        {
+          "name": "Star Health",
+          "pct": -1.047120418848153
+        }
+      ],
+      "lo52": [
+        {
+          "name": "India Cements",
+          "pct": -0.674273858921158
+        },
+        {
+          "name": "Aavas Financiers",
+          "pct": 0.6567050537736617
+        }
+      ],
+      "ath_count": 12,
+      "hi52_count": 17,
+      "lo52_count": 2
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Sudeep Pharma",
+          "pct": 6.660499537465306
+        },
+        {
+          "name": "Tilaknagar Industries",
+          "pct": -3.5035880118193328
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": 0.5799040927846473
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Indian Metals & Ferro Alloys",
+          "pct": -1.201983272399459
+        },
+        {
+          "name": "VIP Industries",
+          "pct": -1.1032713277742074
+        },
+        {
+          "name": "Rallis India",
+          "pct": -0.6478405315614549
+        },
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": 1.7762178259944619
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 4
+    }
+  }
+}
