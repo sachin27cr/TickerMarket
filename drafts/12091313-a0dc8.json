@@ -1,0 +1,73 @@
+{
+  "id": "12091313-a0dc8",
+  "kind": "news",
+  "created": "2026-12-09T13:13:03.804537+05:30",
+  "images": [
+    "media/2026-12-09/news-131303-d70b_1.jpg"
+  ],
+  "caption": "Stock market news | Swara Baby Products makes flat debut after weak IPO response\n\nSwara Baby Products made a muted debut on the stock market on 9 December 2026. The shares listed nearly flat at their IPO issue price following a weak overall response from investors during the subscription period.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SwaraBabyProducts #IPOListing #IPONews #TickerMarketIndia",
+  "threads_text": "Stock market news | Swara Baby Products makes flat debut after weak IPO response\n\nSwara Baby Products made a muted debut on the stock market on 9 December 2026. The shares listed nearly flat at their IPO issue price following a weak overall response from investors during the subscription period.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SwaraBabyProducts #IPOListing #IPONews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, CNBC-TV18, Entrackr"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "SWARA: % change does not match prices - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWRwT2JNYlo5VVl3UVlMUC02X1IyaGszb3luTWN4VnNJTThTVmpRWWM3LUNUNTFsZkprNkZ0X2Q5bkxRMlA2NnJONXRtbE9RelNVN3ZLdVF5REFmLW5kY0NxYThGOEJ4bm9mMXE3WFRiaW02NUtjMTBpRGpuVFhRMmNac1NmTV9RNWlFYUFLbmNiNGxFQWJSMDkxaVQ4YkxkN2JNaWN6dDJsd9IBqgFBVV95cUxQRWRwT2JNYlo5VVl3UVlMUC02X1IyaGszb3luTWN4VnNJTThTVmpRWWM3LUNUNTFsZkprNkZ0X2Q5bkxRMlA2NnJONXRtbE9RelNVN3ZLdVF5REFmLW5kY0NxYThGOEJ4bm9mMXE3WFRiaW02NUtjMTBpRGpuVFhRMmNac1NmTV9RNWlFYUFLbmNiNGxFQWJSMDkxaVQ4YkxkN2JNaWN6dDJsdw?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUtKOFY4eVlFbXZVdkZZcmFsZXhqSUlxMzNnbFlTU1FsOEdHekE3T2RtTVZMQ3VDYXhhN2w3ZjUyX1JCTWVRZlZJVGtaR01fUkRNUnpBT2p1SDIxQnNEejRGNjJ6QndCY3FTQVo2ZXJhaXRNVGNyWk1nLWc2OXhqTGVuUXU4OTNhc09vQ1VzbmFFQmt2NUdZUnFfd283RS1FZEdtQzBicDhyWmRxbmg3Y20yb0F0Z3FZZTlCaHZkcFFlRzNVVUgzU2lMbjFaMlNYOHpKdDdONNIB3AFBVV95cUxQVXZDeHVKeWt0eXRsX0FzbnFvUXJObEltLVpGQ0dsczZIVTBzUnZsaUFCOUVLMUVGZ04zanF5cEZzOUI5NEg4cjJUcXdzYmw2X25GcUxVX2YwZUNpMFp5V0NRRXFqWjRDcnZTWk1GNDJaN0dXMV9yWG80bzZBVkxWelVDeFBNZDZ3VVhMSnAzV1pHUUNSbUxPUWpvWjBjaU56Sloxc01XdElTT2t2cC04MHNTMFZGOVp2SEswbDVKOU5JS1gwUjNBUHRYUy03bERGWGVjUVlvOThWZXFk?oc=5 | https://www.cnbctv18.com/market/swara-baby-products-ipo-listing-share-price-makes-muted-stock-market-debut-issue-subscription-20051144.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "ipo",
+      "seed": "baby debut gets ipo makes muted products subscription",
+      "tone": null,
+      "quotes": [],
+      "label": "MUTED LISTING",
+      "headline": "Swara Baby Products makes *flat debut* after weak IPO response",
+      "points": [
+        "Swara Baby Products listed nearly flat at its IPO price.",
+        "The overall IPO was subscribed 0.7 times by the close.",
+        "Institutional investors drove demand with QIB subscribed 1.69 times."
+      ],
+      "source": "Business Standard, CNBC-TV18, Entrackr"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A soft-focus close-up of manufactured baby hygiene products resting on a clean conveyor belt inside a modern factory setup."
+  },
+  "telegram_message_id": 2161,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, CNBC-TV18, Entrackr\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ SWARA: % change does not match prices - no price box\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWRwT2JNYlo5VVl3UVlMUC02X1IyaGszb3luTWN4VnNJTThTVmpRWWM3LUNUNTFsZkprNkZ0X2Q5bkxRMlA2NnJONXRtbE9RelNVN3ZLdVF5REFmLW5kY0NxYThGOEJ4bm9mMXE3WFRiaW02NUtjMTBpRGpuVFhRMmNac1NmTV9RNWlFYUFLbmNiNGxFQWJSMDkxaVQ4YkxkN2JNaWN6dDJsd9IBqgFBVV95cUxQRWRwT2JNYlo5VVl3UVlMUC02X1IyaGszb3luTWN4VnNJTThTVmpRWWM3LUNUNTFsZkprNkZ0X2Q5bkxRMlA2NnJONXRtbE9RelNVN3ZLdVF5REFmLW5kY0NxYThGOEJ4bm9mMXE3WFRiaW02NUtjMTBpRGpuVFhRMmNac1NmTV9RNWlFYUFLbmNiNGxFQWJSMDkxaVQ4YkxkN2JNaWN6dDJsdw?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRUtKOFY4eVlFbXZVdkZZcmFsZXhqSUlxMzNnbFlTU1FsOEdHekE3T2RtTVZMQ3VDYXhhN2w3ZjUyX1JCTWVRZlZJVGtaR01fUkRNUnpBT2p1SDIxQnNEejRGNjJ6QndCY3FTQVo2ZXJhaXRNVGNyWk1nLWc2OXhqTGVuUXU4OTNhc09vQ1VzbmFFQmt2NUdZUnFfd283RS1FZEdtQzBicDhyWmRxbmg3Y20yb0F0Z3FZZTlCaHZkcFFlRzNVVUgzU2lMbjFaMlNYOHpKdDdONNIB3AFBVV95cUxQVXZDeHVKeWt0eXRsX0FzbnFvUXJObEltLVpGQ0dsczZIVTBzUnZsaUFCOUVLMUVGZ04zanF5cEZzOUI5NEg4cjJUcXdzYmw2X25GcUxVX2YwZUNpMFp5V0NRRXFqWjRDcnZTWk1GNDJaN0dXMV9yWG80bzZBVkxWelVDeFBNZDZ3VVhMSnAzV1pHUUNSbUxPUWpvWjBjaU56Sloxc01XdElTT2t2cC04MHNTMFZGOVp2SEswbDVKOU5JS1gwUjNBUHRYUy03bERGWGVjUVlvOThWZXFk?oc=5 | https://www.cnbctv18.com/market/swara-baby-products-ipo-listing-share-price-makes-muted-stock-market-debut-issue-subscription-20051144.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swara Baby Products makes flat debut after weak IPO response",
+  "telegram_media_ids": [
+    2160
+  ]
+}
