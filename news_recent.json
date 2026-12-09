@@ -1,126 +1,5 @@
 [
   {
-    "when": "2026-12-07T12:42:29.737867+05:30",
-    "title": "OYO parent PRISM sets IPO price band at ₹12-13 per share, issue to open on December 11",
-    "bucket": null,
-    "lead": [
-      "band",
-      "december",
-      "ipo",
-      "issue",
-      "open",
-      "oyo",
-      "parent",
-      "per",
-      "price",
-      "prism",
-      "sets"
-    ],
-    "tokens": [
-      "350",
-      "all",
-      "band",
-      "crore",
-      "dec",
-      "december",
-      "dispute",
-      "equity",
-      "here",
-      "ipo",
-      "know",
-      "need",
-      "opens",
-      "oyo",
-      "parent",
-      "poses",
-      "price",
-      "prism",
-      "risk",
-      "risks",
-      "seeks",
-      "valuation",
-      "you",
-      "zostel"
-    ]
-  },
-  {
-    "when": "2026-12-07T12:48:37.757479+05:30",
-    "title": "Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus | Business News",
-    "bucket": "rbi_rates",
-    "lead": [
-      "bps",
-      "business",
-      "decision",
-      "fed",
-      "flat",
-      "focus",
-      "hike",
-      "nifty",
-      "open",
-      "rate",
-      "rbi",
-      "repo",
-      "sensex"
-    ],
-    "tokens": [
-      "basis",
-      "bps",
-      "business",
-      "contain",
-      "decision",
-      "fed",
-      "flat",
-      "focus",
-      "hike",
-      "inflation",
-      "nifty",
-      "oil",
-      "open",
-      "points",
-      "policy",
-      "raises",
-      "rate",
-      "rbi",
-      "repo",
-      "rising",
-      "sensex",
-      "shocks"
-    ]
-  },
-  {
-    "when": "2026-12-07T12:54:44.525673+05:30",
-    "title": "Rupee rises 14 paise to 92.89 against U.S. dollar in early trade",
-    "bucket": "rupee_forex",
-    "lead": [
-      "against",
-      "dollar",
-      "early",
-      "paise",
-      "rises",
-      "rupee",
-      "trade"
-    ],
-    "tokens": [
-      "against",
-      "december",
-      "dollar",
-      "early",
-      "gains",
-      "hike",
-      "oil",
-      "paise",
-      "rate",
-      "rbi",
-      "recovery",
-      "rises",
-      "rising",
-      "rupee",
-      "strengthens",
-      "sustain",
-      "trade"
-    ]
-  },
-  {
     "when": "2026-12-07T17:47:23.274471+05:30",
     "title": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues",
     "bucket": null,
@@ -1135,6 +1014,86 @@
       "subscription",
       "swara",
       "weak"
+    ]
+  },
+  {
+    "when": "2026-12-09T17:46:34.530773+05:30",
+    "title": "Veritas Finance, InCred Holdings IPOs Day 1: Check subscription status, price bands and key details about the issues",
+    "bucket": null,
+    "lead": [
+      "bands",
+      "check",
+      "details",
+      "finance",
+      "holdings",
+      "incred",
+      "ipos",
+      "issues",
+      "key",
+      "price",
+      "status",
+      "subscription",
+      "veritas"
+    ],
+    "tokens": [
+      "cloud",
+      "hitech",
+      "industries",
+      "interiors",
+      "ipo",
+      "issue",
+      "mehta",
+      "powertech",
+      "status",
+      "subscribed",
+      "subscription",
+      "times",
+      "yogiraj"
+    ]
+  },
+  {
+    "when": "2026-12-09T17:46:52.878113+05:30",
+    "title": "SAT orders Sebi to share additional documents with Jane Street",
+    "bucket": null,
+    "lead": [
+      "additional",
+      "documents",
+      "jane",
+      "orders",
+      "sat",
+      "sebi",
+      "street"
+    ],
+    "tokens": [
+      "directs",
+      "documents",
+      "firm",
+      "jane",
+      "regulator",
+      "sat",
+      "sebi",
+      "select",
+      "street",
+      "trading"
+    ]
+  },
+  {
+    "when": "2026-12-09T17:48:37.708646+05:30",
+    "title": "Carlsberg is said to value India unit at $2.7 billion for IPO",
+    "bucket": null,
+    "lead": [
+      "billion",
+      "carlsberg",
+      "ipo",
+      "unit",
+      "value"
+    ],
+    "tokens": [
+      "billion",
+      "carlsberg",
+      "ipo",
+      "unit",
+      "value"
     ]
   }
 ]

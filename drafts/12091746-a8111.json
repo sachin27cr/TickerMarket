@@ -1,0 +1,73 @@
+{
+  "id": "12091746-a8111",
+  "kind": "news",
+  "created": "2026-12-09T17:46:31.639012+05:30",
+  "images": [
+    "media/2026-12-09/news-174631-8b47_1.jpg"
+  ],
+  "caption": "Stock market news | Cloud Interiors IPO Subscribed 21.14 Times On Day 3\n\nCloud Interiors IPO received strong demand from investors on its third day of bidding. The issue was subscribed 21.14 times by 9 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CloudInteriors #IPO #IPOWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | Cloud Interiors IPO Subscribed 21.14 Times On Day 3\n\nCloud Interiors IPO received strong demand from investors on its third day of bidding. The issue was subscribed 21.14 times by 9 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CloudInteriors #IPO #IPOWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 7 outlets: Economic Times, Groww, HDFC Sky, Inc42, Kotak Neo, The Economic Times, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Cloud Interiors\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMifEFVX3lxTE5xOUJfT3B4bkI2T1BKVFF5ZGppYm1fb0xxNVdzLWVfRnRMbzNScldoLWduaDNkeUdWX1hTXzRkUjhFUnlSWUlJanhtbFNCempwMER0dW9JYWZFWmNIM213OS1Tckg4ZVl1aHFzSHk4UVFqTUF0cnFTQ2hHNkg?oc=5 | https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW9vcnZYaDFFTjh3elYtUmJZQ2hfV0ZHUmV3eG1OVzhhMUExNGRRbHdkM1ItRlR4QXJhT1EzNmZxSjkxcmhoTEdaeURZSlBvOVVKTGhWVlFpdVIzdnRUb0h2aXZmVXpYSVhNUlBmYU92bkozblJxNHd1V2UtZkhsOHA0cEs5V2Q4SzBKajJoTlFCajdlX1JUU0Y1OUNHYjVW?oc=5 | https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3NCRlh2RHhFT2xuWWtKTXo3UURwSEhObS16SG12RUJDUG84Vm50dTM0dk1YbFc0MmpoRDJGYnFVYUticFJxZ0wxYlZ1c3N1UlVURkJIRkdVWFJwdlduT3NOc0tDanMxS1JkeWduekJaZG94djJRenNsVHYtVE94cUZ6XzA?oc=5 | https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcjRYQUlNOFhzUDlabHpVa3lHd1pMbVRJQlpIV0Vuc011OEFZWHpvdzlkTFRLb1ozamFXY0FBVV9RRE13U3lJcDh5cHcxdXU5eGs4X25jMHFkT2dQYVdjN1lSdDByQlpNaHAzbjlpdEJDU3ZhMi0xM3RsRUxFOVNwaEswTmNLb3VsZE5sNkFxQ3VOdG1ra3ZNZmYybG1KQlQ3VXRSM2M3VW5JWHZSVmxkZXRXM0dCQ05TclRrUS14ZzJ6LTVyN1RIU1hncXZQckhrSDhNU2FUc0lxOHR3RDBTWnd1ZWd3aXk5d1FwVTI1SXZJWnBIcXfSAfsBQVVfeXFMT1RQZWdZYk0xdDNyMDRKaHREVDlPeEZQWDRTZmllN2FNS3VxT3d5bGw4aXJHMTZSY0xmUDh4MW9uLW9vSV9LNnI4TURvaUtKYkxDcnNOTF9IR3dKa0pEdFlzU1N0V3NKSDJzcUpWc0V2RzNqcy1fRlB2RVJyMERJcnlMVFhKamRnV3pBdEN1bF9lc0J1RXhmWDlkaHV4TnVDZjdhWVpuYUkyQkRyVGl4MzRiMGR0cGRsR2N4ZWFEbDJweHhJM2lBbEwxUlF0U2ltS3BiZnB4WFRkU0FUNEFZYnVKU2tiS1dkUVVVN05zTlB1X3RORHA5blNTeDA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "ipo",
+      "seed": "bands check details finance holdings incred ipos issues",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO UPDATE",
+      "headline": "Cloud Interiors IPO Subscribed *21.14 Times* On Day 3",
+      "points": [
+        "Cloud Interiors IPO reached 21.14 times subscription on day 3.",
+        "The updates were published on 9 December 2026.",
+        "Subscription status was reported by HDFC Sky."
+      ],
+      "source": "Economic Times, Groww, HDFC Sky"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern styled house interior with wooden furniture and subtle lighting in a living room space."
+  },
+  "telegram_message_id": 2184,
+  "posted": {},
+  "report_text": "✅ confirmed by 7 outlets: Economic Times, Groww, HDFC Sky, Inc42, Kotak Neo, The Economic Times, Upstox\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Cloud Interiors\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMifEFVX3lxTE5xOUJfT3B4bkI2T1BKVFF5ZGppYm1fb0xxNVdzLWVfRnRMbzNScldoLWduaDNkeUdWX1hTXzRkUjhFUnlSWUlJanhtbFNCempwMER0dW9JYWZFWmNIM213OS1Tckg4ZVl1aHFzSHk4UVFqTUF0cnFTQ2hHNkg?oc=5 | https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW9vcnZYaDFFTjh3elYtUmJZQ2hfV0ZHUmV3eG1OVzhhMUExNGRRbHdkM1ItRlR4QXJhT1EzNmZxSjkxcmhoTEdaeURZSlBvOVVKTGhWVlFpdVIzdnRUb0h2aXZmVXpYSVhNUlBmYU92bkozblJxNHd1V2UtZkhsOHA0cEs5V2Q4SzBKajJoTlFCajdlX1JUU0Y1OUNHYjVW?oc=5 | https://news.google.com/rss/articles/CBMihAFBVV95cUxPS3NCRlh2RHhFT2xuWWtKTXo3UURwSEhObS16SG12RUJDUG84Vm50dTM0dk1YbFc0MmpoRDJGYnFVYUticFJxZ0wxYlZ1c3N1UlVURkJIRkdVWFJwdlduT3NOc0tDanMxS1JkeWduekJaZG94djJRenNsVHYtVE94cUZ6XzA?oc=5 | https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcjRYQUlNOFhzUDlabHpVa3lHd1pMbVRJQlpIV0Vuc011OEFZWHpvdzlkTFRLb1ozamFXY0FBVV9RRE13U3lJcDh5cHcxdXU5eGs4X25jMHFkT2dQYVdjN1lSdDByQlpNaHAzbjlpdEJDU3ZhMi0xM3RsRUxFOVNwaEswTmNLb3VsZE5sNkFxQ3VOdG1ra3ZNZmYybG1KQlQ3VXRSM2M3VW5JWHZSVmxkZXRXM0dCQ05TclRrUS14ZzJ6LTVyN1RIU1hncXZQckhrSDhNU2FUc0lxOHR3RDBTWnd1ZWd3aXk5d1FwVTI1SXZJWnBIcXfSAfsBQVVfeXFMT1RQZWdZYk0xdDNyMDRKaHREVDlPeEZQWDRTZmllN2FNS3VxT3d5bGw4aXJHMTZSY0xmUDh4MW9uLW9vSV9LNnI4TURvaUtKYkxDcnNOTF9IR3dKa0pEdFlzU1N0V3NKSDJzcUpWc0V2RzNqcy1fRlB2RVJyMERJcnlMVFhKamRnV3pBdEN1bF9lc0J1RXhmWDlkaHV4TnVDZjdhWVpuYUkyQkRyVGl4MzRiMGR0cGRsR2N4ZWFEbDJweHhJM2lBbEwxUlF0U2ltS3BiZnB4WFRkU0FUNEFZYnVKU2tiS1dkUVVVN05zTlB1X3RORHA5blNTeDA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Cloud Interiors IPO Subscribed 21.14 Times On Day 3",
+  "telegram_media_ids": [
+    2183
+  ]
+}
