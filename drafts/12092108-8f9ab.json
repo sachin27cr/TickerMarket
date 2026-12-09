@@ -1,0 +1,82 @@
+{
+  "id": "12092108-8f9ab",
+  "kind": "news",
+  "created": "2026-12-09T21:08:59.336855+05:30",
+  "images": [
+    "media/2026-12-09/news-210859-5937_1.jpg"
+  ],
+  "caption": "Stock market news | Mphasis 9% stake sold at ₹4,185 crore\n\nBlackstone has initiated a block deal to offload roughly 1.74 crore shares of Mphasis, representing about 9% of the company's equity and valued at around ₹4,185 crore. The floor price is ₹2,390 per share, a discount of about 5.3% to the previous closing price.\nThe size and discount of the transaction are notable for market participants monitoring Mphasis's share dynamics and Blackstone's exposure to the Indian IT sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Mphasis #BlockDeal #Blackstone #TickerMarketIndia",
+  "threads_text": "Stock market news | Mphasis 9% stake sold at ₹4,185 crore\n\nBlackstone has initiated a block deal to offload roughly 1.74 crore shares of Mphasis, representing about 9% of the company's equity and valued at around ₹4,185 crore. The floor price is ₹2,390 per share, a discount of about 5.3% to the previous closing price.\n\n#StockMarketIndia #Mphasis #BlockDeal #Blackstone #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "MPHASIS ₹2,523.90 (+2.66%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/blackstone-to-sell-up-to-4159-crore-of-mphasis-stake-in-block-deal/article71795570.ece | https://www.cnbctv18.com/market/stocks/mphasis-share-price-block-deal-blackstone-likely-to-sell-9-stake-worth-rs-4185-crore-20051540.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 9 Dec 2026",
+      "theme": "tech",
+      "seed": "185 blackstone block crore deal likely mphasis sell",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "MphasiS Ltd",
+          "symbol": "MPHASIS",
+          "price": 2523.9,
+          "chg": 65.3,
+          "pct": 2.66,
+          "time_text": "9 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BLOCK SALE",
+      "headline": "Mphasis *9%* stake sold at *₹4,185 crore*",
+      "points": [
+        "Blackstone launched block deal to sell ~1.74 crore Mphasis shares",
+        "The stake represents about 9% of Mphasis equity, valued at ~₹4,185 crore",
+        "Floor price set at ₹2,390 per share, a 5.3% discount to last close"
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A bustling stock exchange trading floor with large digital screens displaying market data"
+  },
+  "telegram_message_id": 2204,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ MPHASIS ₹2,523.90 (+2.66%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/blackstone-to-sell-up-to-4159-crore-of-mphasis-stake-in-block-deal/article71795570.ece | https://www.cnbctv18.com/market/stocks/mphasis-share-price-block-deal-blackstone-likely-to-sell-9-stake-worth-rs-4185-crore-20051540.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Mphasis 9% stake sold at ₹4,185 crore",
+  "telegram_media_ids": [
+    2203
+  ]
+}

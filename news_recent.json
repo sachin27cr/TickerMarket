@@ -1,38 +1,5 @@
 [
   {
-    "when": "2026-12-07T17:47:23.274471+05:30",
-    "title": "Market Midday, 7 December 2026: Sensex and Nifty 50 Trade in Green Despite Mixed Global Cues",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "cues",
-      "december",
-      "despite",
-      "global",
-      "green",
-      "midday",
-      "mixed",
-      "nifty",
-      "sensex",
-      "trade"
-    ],
-    "tokens": [
-      "2026",
-      "close",
-      "cues",
-      "december",
-      "despite",
-      "global",
-      "green",
-      "higher",
-      "midday",
-      "mixed",
-      "nifty",
-      "sensex",
-      "trade"
-    ]
-  },
-  {
     "when": "2026-12-07T21:09:39.362045+05:30",
     "title": "StockGro parent AssetGro Fintech gets Sebi nod to float IPO",
     "bucket": null,
@@ -1094,6 +1061,92 @@
       "ipo",
       "unit",
       "value"
+    ]
+  },
+  {
+    "when": "2026-12-09T21:09:01.929787+05:30",
+    "title": "Mphasis Block Deal: Blackstone likely to sell 9% stake worth ₹4,185 crore",
+    "bucket": null,
+    "lead": [
+      "185",
+      "blackstone",
+      "block",
+      "crore",
+      "deal",
+      "likely",
+      "mphasis",
+      "sell",
+      "stake",
+      "worth"
+    ],
+    "tokens": [
+      "159",
+      "185",
+      "blackstone",
+      "block",
+      "crore",
+      "deal",
+      "likely",
+      "mphasis",
+      "sell",
+      "stake",
+      "worth"
+    ]
+  },
+  {
+    "when": "2026-12-09T21:09:11.382273+05:30",
+    "title": "SEBI extends deadline to June 2027 for merchant bankers to implement SBU framework",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "bankers",
+      "deadline",
+      "extends",
+      "framework",
+      "implement",
+      "june",
+      "merchant",
+      "sbu",
+      "sebi"
+    ],
+    "tokens": [
+      "2027",
+      "bankers",
+      "deadline",
+      "extends",
+      "framework",
+      "implement",
+      "jun",
+      "june",
+      "merchant",
+      "sbu",
+      "sebi"
+    ]
+  },
+  {
+    "when": "2026-12-09T21:09:28.957211+05:30",
+    "title": "Gold subdued as US Fed rate decision looms",
+    "bucket": "gold_metals",
+    "lead": [
+      "decision",
+      "fed",
+      "gold",
+      "looms",
+      "rate",
+      "subdued"
+    ],
+    "tokens": [
+      "ahead",
+      "decision",
+      "eases",
+      "fed",
+      "gold",
+      "looms",
+      "price",
+      "rate",
+      "slip",
+      "subdued",
+      "titan"
     ]
   }
 ]
