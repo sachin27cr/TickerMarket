@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2147,
-  "posted": {},
+  "posted": {
+    "instagram": "18090969764702683",
+    "facebook": "1374383985767580_122117398071544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: LALBABA\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Lalbaba Engineering IPO opens 10 Dec",
@@ -36,5 +39,6 @@
     2144,
     2145,
     2146
-  ]
+  ],
+  "posted_at": "2026-12-09T09:27:20.542802+05:30"
 }

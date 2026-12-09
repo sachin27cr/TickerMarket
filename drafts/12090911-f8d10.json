@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2142,
-  "posted": {},
+  "posted": {
+    "instagram": "17970317459984438",
+    "facebook": "1374383985767580_122117397531544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: FIBE\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Social Worth Technologies IPO opens 10 Dec",
@@ -36,5 +39,6 @@
     2139,
     2140,
     2141
-  ]
+  ],
+  "posted_at": "2026-12-09T09:26:39.449440+05:30"
 }
