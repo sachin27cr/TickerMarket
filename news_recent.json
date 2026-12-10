@@ -1194,5 +1194,30 @@
       "issue",
       "ncd"
     ]
+  },
+  {
+    "when": "2026-12-10T10:43:01.990169+05:30",
+    "title": "SEBI seeks clarification from KKR-backed Serentica over InvIT IPO",
+    "bucket": null,
+    "lead": [
+      "backed",
+      "clarification",
+      "invit",
+      "ipo",
+      "kkr",
+      "sebi",
+      "seeks",
+      "serentica"
+    ],
+    "tokens": [
+      "backed",
+      "clarification",
+      "invit",
+      "ipo",
+      "kkr",
+      "sebi",
+      "seeks",
+      "serentica"
+    ]
   }
 ]
