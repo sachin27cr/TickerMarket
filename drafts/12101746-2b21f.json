@@ -1,0 +1,73 @@
+{
+  "id": "12101746-2b21f",
+  "kind": "news",
+  "created": "2026-12-10T17:46:30.195131+05:30",
+  "images": [
+    "media/2026-12-10/news-174630-dd65_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Rupee: State-run lender's strong dollar bids drag rupee\n\nA large state-run lender placed strong bids for dollars throughout most of the trading session on 10 December 2026. Foreign banks initially offered dollars in early trade but later turned into dollar buyers during the second half of the session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianRupee #EconomyNews #ForexMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Rupee: State-run lender's strong dollar bids drag rupee\n\nA large state-run lender placed strong bids for dollars throughout most of the trading session on 10 December 2026. Foreign banks initially offered dollars in early trade but later turned into dollar buyers during the second half of the session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #IndianRupee #EconomyNews #ForexMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, Reuters"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline did not name Indian Rupee - added"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms | https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnhIOEJPeTNHTHFoZ2FqYmROVC01ZE5lMnBMRV8xQzZCX2JzU2VjZ3hvMkxVRjNzQ3hNX3YxNDItNkprTGRIeHl0WUJCS3htVGlnaEVYc3p1Szc3QjZNRUVRb3k3QUpIdDRUWjdYOHZVMkNkUGdoa0VTT1p0YTdPSVNYd2NjWkxXYlFUaTREQXBjUEZiaUZGOU9YSWNFOHVHaEpfaVJPNUMxSXM?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_down",
+      "seed": "bids dollar drag fuel intervention lender rbi run",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY MOVEMENT",
+      "headline": "*Indian Rupee*: *State-run lender's* strong dollar bids drag *rupee*",
+      "points": [
+        "A state-run lender bid for dollars through most of the session on 10 December 2026.",
+        "Foreign banks offered dollars early but turned buyers in the latter half.",
+        "The dollar bidding dragged the rupee and fueled RBI intervention speculation."
+      ],
+      "source": "Economic Times, Reuters"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A close-up shot of Indian currency notes lying alongside US dollar banknotes on a polished wooden office desk."
+  },
+  "telegram_message_id": 2303,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, Reuters\n✅ fresh: newest source 1.9 h old\n✅ headline did not name Indian Rupee - added\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://economictimes.indiatimes.com/markets/forex/state-run-lenders-strong-dollar-bids-drag-rupee-fuel-rbi-intervention-speculation/articleshow/136618822.cms | https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnhIOEJPeTNHTHFoZ2FqYmROVC01ZE5lMnBMRV8xQzZCX2JzU2VjZ3hvMkxVRjNzQ3hNX3YxNDItNkprTGRIeHl0WUJCS3htVGlnaEVYc3p1Szc3QjZNRUVRb3k3QUpIdDRUWjdYOHZVMkNkUGdoa0VTT1p0YTdPSVNYd2NjWkxXYlFUaTREQXBjUEZiaUZGOU9YSWNFOHVHaEpfaVJPNUMxSXM?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Rupee: State-run lender's strong dollar bids drag rupee",
+  "telegram_media_ids": [
+    2302
+  ]
+}

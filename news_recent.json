@@ -1285,5 +1285,103 @@
       "silver",
       "slips"
     ]
+  },
+  {
+    "when": "2026-12-10T17:45:59.939462+05:30",
+    "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
+    "bucket": null,
+    "lead": [
+      "250",
+      "billion",
+      "deepseek",
+      "early",
+      "february",
+      "filing",
+      "ipo",
+      "people",
+      "say",
+      "valuation",
+      "weighs"
+    ],
+    "tokens": [
+      "250",
+      "aims",
+      "billion",
+      "deepseek",
+      "early",
+      "february",
+      "filing",
+      "ipo",
+      "people",
+      "plans",
+      "report",
+      "say",
+      "valuation",
+      "weighs"
+    ]
+  },
+  {
+    "when": "2026-12-10T17:46:32.268860+05:30",
+    "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+    "bucket": "rupee_forex",
+    "lead": [
+      "bids",
+      "dollar",
+      "drag",
+      "fuel",
+      "intervention",
+      "lender",
+      "rbi",
+      "run",
+      "rupee",
+      "speculation",
+      "state",
+      "strong"
+    ],
+    "tokens": [
+      "bids",
+      "dollar",
+      "drag",
+      "fuel",
+      "intervention",
+      "lender",
+      "rbi",
+      "run",
+      "rupee",
+      "speculation",
+      "state",
+      "strong"
+    ]
+  },
+  {
+    "when": "2026-12-10T17:47:00.081805+05:30",
+    "title": "Quadria Capital secures partial exit in Encube Ethicals IPO amid strong investor demand",
+    "bucket": null,
+    "lead": [
+      "capital",
+      "demand",
+      "encube",
+      "ethicals",
+      "exit",
+      "investor",
+      "ipo",
+      "partial",
+      "quadria",
+      "secures",
+      "strong"
+    ],
+    "tokens": [
+      "capital",
+      "demand",
+      "encube",
+      "ethicals",
+      "exit",
+      "investor",
+      "ipo",
+      "partial",
+      "quadria",
+      "secures",
+      "strong"
+    ]
   }
 ]
