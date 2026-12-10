@@ -1,0 +1,193 @@
+{
+  "ath": 16,
+  "hi52": 26,
+  "lo52": 10,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 1.07
+        },
+        {
+          "name": "HAL",
+          "pct": 0.68
+        },
+        {
+          "name": "Bosch",
+          "pct": -0.14
+        },
+        {
+          "name": "Motherson",
+          "pct": -2.83
+        }
+      ],
+      "hi52": [],
+      "lo52": [],
+      "ath_count": 4,
+      "hi52_count": 4,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Bank of Maharashtra",
+          "pct": -0.25
+        },
+        {
+          "name": "Coforge",
+          "pct": -1.89
+        },
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": -2.22
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Narayana Hrudayalaya",
+          "pct": 1.23
+        },
+        {
+          "name": "Petronet LNG",
+          "pct": -0.33
+        },
+        {
+          "name": "MCX",
+          "pct": -1.13
+        },
+        {
+          "name": "360 ONE WAM",
+          "pct": -1.63
+        },
+        {
+          "name": "Nykaa",
+          "pct": -2.96
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Vishal Mega Mart",
+          "pct": -3.11
+        },
+        {
+          "name": "Supreme Industries",
+          "pct": -2.08
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 8,
+      "lo52_count": 2
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Craftsman Automation",
+          "pct": 1.4736339015453241
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": 1.3820975950503964
+        },
+        {
+          "name": "Black Box",
+          "pct": 0.7696093784956739
+        },
+        {
+          "name": "Cupid",
+          "pct": 0.12779552715655437
+        },
+        {
+          "name": "Welspun Living",
+          "pct": -0.32545392257622086
+        },
+        {
+          "name": "Aditya Infotech",
+          "pct": -2.422435685105439
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": 0.9293225727561779
+        },
+        {
+          "name": "INOX India",
+          "pct": -2.814345991561174
+        }
+      ],
+      "lo52": [
+        {
+          "name": "APTUS",
+          "pct": -2.162347691779647
+        },
+        {
+          "name": "Inox Wind",
+          "pct": -1.266809588774129
+        },
+        {
+          "name": "India Cements",
+          "pct": -0.4351610095735422
+        },
+        {
+          "name": "ZFCVINDIA",
+          "pct": -0.2220827499638084
+        }
+      ],
+      "ath_count": 6,
+      "hi52_count": 8,
+      "lo52_count": 4
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Aarti Pharmalabs",
+          "pct": 6.082680750318699
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 0.7405963749756442
+        },
+        {
+          "name": "Indo Count Industries",
+          "pct": -2.5806451612903225
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Diamond Power Infrastructure",
+          "pct": 2.532928064842958
+        },
+        {
+          "name": "AKUMS",
+          "pct": 0.8925601507927783
+        },
+        {
+          "name": "Gokaldas Exports",
+          "pct": -0.2673188488226621
+        }
+      ],
+      "lo52": [
+        {
+          "name": "CSB Bank",
+          "pct": -2.2366399180467855
+        },
+        {
+          "name": "VIP Industries",
+          "pct": -2.153327279802836
+        },
+        {
+          "name": "H.G. Infra Engineering",
+          "pct": -1.2768197972884092
+        },
+        {
+          "name": "Rallis India",
+          "pct": -0.9028590536699573
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 6,
+      "lo52_count": 4
+    }
+  }
+}
