@@ -1,0 +1,98 @@
+{
+  "id": "12101244-f45da",
+  "kind": "news",
+  "created": "2026-12-10T12:44:30.677795+05:30",
+  "images": [
+    "media/2026-12-10/news-124430-c6bc_1.jpg"
+  ],
+  "caption": "Stock market news | NIFTY India Defence Index gains over 2% on 10 December 2026\n\nThe NIFTY India Defence Index gained over 2% on 10 December 2026. Defence stocks including HAL, BDL, Paras Defence, Data Patterns, and Zen Technologies rallied up to 5% during the trading session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DefenceIndex #HAL #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | NIFTY India Defence Index gains over 2% on 10 December 2026\n\nThe NIFTY India Defence Index gained over 2% on 10 December 2026. Defence stocks including HAL, BDL, Paras Defence, Data Patterns, and Zen Technologies rallied up to 5% during the trading session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DefenceIndex #HAL #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 17 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "HAL ₹5,512.00 (+1.36%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "BDL ₹1,138.30 (+0.97%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Zen Tech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVZYdk0zdE9SOHVqWm1UdkI1WGRMUnhJbFAyRWtMVXRkSVBaWUlqWVVyUDVhU0lpYlMwTkpCVVQ4c0VLaktPZnVrdFY5Wkd1MUdsU3llM3R3a19mSjZNQkZ3bFNjbkQ3TndpOG1xNEN6ZlVyVmtIZlNIaUZqSk5mNGxTMmdpc1ZkZE5odkMyNS1SSlRxcVMxcEc3RGhxMVNzLUlQc0M4cl9nblExUGpXMmFPNERrbXlNVW9hNVFqOEZhNkZwQXNRTms1OVVPYlhMcWtqdGhJazYwX2V2U0JV?oc=5 | https://www.business-standard.com/markets/news/defence-index-surges-2-hal-bdl-paras-data-patterns-zen-rally-up-to-5-126121000212_1.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3BWUEh4RmxSRXZfNTBGWHNxeDRLZnoxQ1hXS2hhQ256UGNJRFFiSE1KV3p5UEJFOGEtRm9hX1hrb3ZWRFdPeTdWd0U5NlpEbHJ3Ym5kc21OOUlCM3NhSFVXSE5TSVI1ekdqenNXMzhXT21SOUdCMGNvMUpYemtuQXlIbVJyaFFna0k3ai10YV9UMmlhaHdWNS1vRml3T2lyVEwyVUFKZDZjMW5XRU9uamlfc0w0NVp6ZUlscVdFUkE1ZmZpRmlKWndjUS1tUjhF0gHWAUFVX3lxTFB5eHhxUU5DN1paWVhWeW5xc3lSNU5NR3o2cEZzamhmRC1NWWJOVmFIaUF2X1lsSGVjX18zZzRBcGxnME44SUozQmdnSkRnbHBCVWZrSXBzZ29uUGs3UHkxTU1ydy1objA5YldEbElMWm1qeGRYQkZIeE43QXNWNElqb3l1a1FuaGZlR0xFaG1Wb2NqT19yekNxclBHN1ViWkdOYXV2dTJzc2pVNUFyUU9wOXlxXzB2VjdYZGNtUFJJUUhLQkpOcTk0X1lKdE1BaldYN241VUE?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_up",
+      "seed": "bdl data defence hal index paras patterns rally",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Hindustan Aeronautics Ltd",
+          "symbol": "HAL",
+          "price": 5512.0,
+          "chg": 74.0,
+          "pct": 1.36,
+          "time_text": "10 Dec, 12:44 PM IST"
+        },
+        {
+          "name": "Bharat Dynamics Ltd",
+          "symbol": "BDL",
+          "price": 1138.3,
+          "chg": 10.9,
+          "pct": 0.97,
+          "time_text": "10 Dec, 12:43 PM IST"
+        }
+      ],
+      "label": "DEFENCE STOCKS SURGE",
+      "headline": "*NIFTY India Defence Index* gains over 2% on 10 December 2026",
+      "points": [
+        "NIFTY India Defence Index gained over 2% on 10 December 2026.",
+        "HAL shares rallied 5% during the trading session on 10 December 2026.",
+        "The defence index rallied 13% in 12 trading days since 23 November 2026."
+      ],
+      "source": "NSE prices, Business Standard, Upstox"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A modern military helicopter resting inside an industrial manufacturing hangar with bright overhead lighting."
+  },
+  "telegram_message_id": 2268,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Upstox\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 17 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ HAL ₹5,512.00 (+1.36%): NSE = Yahoo\n✅ BDL ₹1,138.30 (+0.97%): NSE = Yahoo\n⚠️ no NSE listing matched \"Zen Tech\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVZYdk0zdE9SOHVqWm1UdkI1WGRMUnhJbFAyRWtMVXRkSVBaWUlqWVVyUDVhU0lpYlMwTkpCVVQ4c0VLaktPZnVrdFY5Wkd1MUdsU3llM3R3a19mSjZNQkZ3bFNjbkQ3TndpOG1xNEN6ZlVyVmtIZlNIaUZqSk5mNGxTMmdpc1ZkZE5odkMyNS1SSlRxcVMxcEc3RGhxMVNzLUlQc0M4cl9nblExUGpXMmFPNERrbXlNVW9hNVFqOEZhNkZwQXNRTms1OVVPYlhMcWtqdGhJazYwX2V2U0JV?oc=5 | https://www.business-standard.com/markets/news/defence-index-surges-2-hal-bdl-paras-data-patterns-zen-rally-up-to-5-126121000212_1.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3BWUEh4RmxSRXZfNTBGWHNxeDRLZnoxQ1hXS2hhQ256UGNJRFFiSE1KV3p5UEJFOGEtRm9hX1hrb3ZWRFdPeTdWd0U5NlpEbHJ3Ym5kc21OOUlCM3NhSFVXSE5TSVI1ekdqenNXMzhXT21SOUdCMGNvMUpYemtuQXlIbVJyaFFna0k3ai10YV9UMmlhaHdWNS1vRml3T2lyVEwyVUFKZDZjMW5XRU9uamlfc0w0NVp6ZUlscVdFUkE1ZmZpRmlKWndjUS1tUjhF0gHWAUFVX3lxTFB5eHhxUU5DN1paWVhWeW5xc3lSNU5NR3o2cEZzamhmRC1NWWJOVmFIaUF2X1lsSGVjX18zZzRBcGxnME44SUozQmdnSkRnbHBCVWZrSXBzZ29uUGs3UHkxTU1ydy1objA5YldEbElMWm1qeGRYQkZIeE43QXNWNElqb3l1a1FuaGZlR0xFaG1Wb2NqT19yekNxclBHN1ViWkdOYXV2dTJzc2pVNUFyUU9wOXlxXzB2VjdYZGNtUFJJUUhLQkpOcTk0X1lKdE1BaldYN241VUE?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NIFTY India Defence Index gains over 2% on 10 December 2026",
+  "telegram_media_ids": [
+    2267
+  ]
+}

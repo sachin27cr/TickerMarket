@@ -1,0 +1,69 @@
+{
+  "id": "12101258-bcff7",
+  "kind": "news",
+  "created": "2026-12-10T12:58:09.179688+05:30",
+  "images": [
+    "media/2026-12-10/news-125809-d91b_1.jpg"
+  ],
+  "caption": "Stock market news | Gold ₹1.30 lakh slides as Fed hikes rates\n\nGold and silver prices on MCX dropped on 10 Dec 2026, with gold near ₹1.30 lakh per 10g and silver around ₹1.60 lakh per kg.\nThe decline follows the US Federal Reserve's rate hike and a hawkish outlook for 2027, which typically pressures precious metal prices and influences Indian investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GoldPrice #SilverPrice #MCX #TickerMarketIndia",
+  "threads_text": "Stock market news | Gold ₹1.30 lakh slides as Fed hikes rates\n\nGold and silver prices on MCX dropped on 10 Dec 2026, with gold near ₹1.30 lakh per 10g and silver around ₹1.60 lakh per kg.\nThe decline follows the US Federal Reserve's rate hike and a hawkish outlook for 2027, which typically pressures precious metal prices and influences Indian investors.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #GoldPrice #SilverPrice #MCX #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, Economic Times, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-on-mcx-after-us-fed-raises-interest-rates-126121000318_1.html | https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html | https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms | https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "gold",
+      "seed": "2026 2027 dec dips dot fed gold hawkish",
+      "tone": "down",
+      "quotes": [],
+      "label": "PRECIOUS METAL DROP",
+      "headline": "Gold *₹1.30 lakh* slides as Fed hikes rates",
+      "points": [
+        "MCX gold futures near ₹1.30 lakh per 10 grams on 10 Dec 2026.",
+        "MCX silver prices around ₹1.60 lakh per kilogram on 10 Dec 2026.",
+        "Prices fell after US Fed signaled further hikes and hawkish 2027 dot plot."
+      ],
+      "source": "Business Standard, Economic Times, Mint"
+    },
+    "news_sector": "gold",
+    "photo_prompt": "A close‑up of gold and silver bullion bars displayed on a trading desk beside a chart showing falling prices."
+  },
+  "telegram_message_id": 2270,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, Economic Times, Mint\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.business-standard.com/markets/commodities/gold-silver-prices-fall-on-mcx-after-us-fed-raises-interest-rates-126121000318_1.html | https://www.livemint.com/market/commodities/gold-silver-prices-today-10-dec-2026-mcx-gold-silver-rates-in-india-dips-after-us-fed-meet-hawkish-2027-dot-print-11796872873441.html | https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms | https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Gold ₹1.30 lakh slides as Fed hikes rates",
+  "telegram_media_ids": [
+    2269
+  ]
+}
