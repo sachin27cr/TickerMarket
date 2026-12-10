@@ -1,0 +1,82 @@
+{
+  "id": "12100839-3424c",
+  "kind": "news",
+  "created": "2026-12-10T08:39:45.400918+05:30",
+  "images": [
+    "media/2026-12-10/news-083945-b508_1.jpg"
+  ],
+  "caption": "Stock market news | Adani Enterprises NCD issue receives 3x bids on Day 1\n\nAdani Enterprises opened its fourth public non-convertible debenture issue with a base size of 500 crore rupees and a 500 crore rupees greenshoe option. On 9 December 2026, the issue attracted nearly 1,500 crore rupees in total bids.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #A #d #TickerMarketIndia",
+  "threads_text": "Stock market news | Adani Enterprises NCD issue receives 3x bids on Day 1\n\nAdani Enterprises opened its fourth public non-convertible debenture issue with a base size of 500 crore rupees and a 500 crore rupees greenshoe option. On 9 December 2026, the issue attracted nearly 1,500 crore rupees in total bids.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #A #d #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ADANIENT ₹2,514.00 (-2.06%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi0gFBVV95cUxObnhBQjQ3Zl9nWjJhb0t5d05JeWhEZmpibXVHRGJuM3RXNkJDQnJyVVZDY3JkTnQtV2Y2Tm8xdTEwZ0VoYUszLUszZU5MUTQyUDMxWE9MenRkSjVMRjlaQ1lWSnZtVVRyWFg5M2Nhd2dxU0t0RF85OTZ2cXlPamFaM0NQd2RIZi1GR2hKTC1lV1FwVTdtRG1lTEZpdzdabkoyYXhKUjZEZGRyd0xDY2ZFTDhzUDBJY0ozVVV4VmIxSV9XNWRuWW4zQmVNOTJPUUVicHfSAcsBQVVfeXFMT25jLTY2S0libHZyVTRpUlFhY01IejJnUXJKaUliYW15YUpPa05DdTVjMFp2TFBsUlBEUjdEc1NnRXZoSTdHU2wzNzVib2RxdnNsMHNYWFRrN2VLWmEzY3NsNEdpR0tNczFGeXk0NlA2OWNoN210ci1kZkVvQUR4ZmlKQ1JqZGMzVXlmZjl3NEc3VmdKMm81LUU5WnRwZE9SdF9zWGJnSXhJbG41NHJQc2R5eDdWXzZFbjJkWEpmNE8zdEQtS05JanlPem8?oc=5 | https://www.cnbctv18.com/market/stocks/adani-enterprises-share-price-rs-1000-crore-ncd-issue-draws-rs-1500-crore-bids-on-day-1-20051609.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_down",
+      "seed": "000 500 adani bids crore draws enterprises issue",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Adani Enterprises Ltd",
+          "symbol": "ADANIENT",
+          "price": 2514.0,
+          "chg": -52.8,
+          "pct": -2.06,
+          "time_text": "9 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "NCD ISSUE RESPONSE",
+      "headline": "Adani Enterprises NCD issue receives *3x bids* on Day 1",
+      "points": [
+        "Adani Enterprises launched its fourth public NCD issue for 1,000 crore rupees.",
+        "Day 1 received nearly 1,500 crore rupees in bids for the issue.",
+        "Secured bonds offer effective annual yields ranging from 8.99% to 9.25%."
+      ],
+      "source": "NSE prices, CNBC-TV18, The Economic Times"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern high-rise commercial corporate building featuring glass windows under a clear sky."
+  },
+  "telegram_message_id": 2247,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, The Economic Times\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ ADANIENT ₹2,514.00 (-2.06%): NSE = Yahoo\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi0gFBVV95cUxObnhBQjQ3Zl9nWjJhb0t5d05JeWhEZmpibXVHRGJuM3RXNkJDQnJyVVZDY3JkTnQtV2Y2Tm8xdTEwZ0VoYUszLUszZU5MUTQyUDMxWE9MenRkSjVMRjlaQ1lWSnZtVVRyWFg5M2Nhd2dxU0t0RF85OTZ2cXlPamFaM0NQd2RIZi1GR2hKTC1lV1FwVTdtRG1lTEZpdzdabkoyYXhKUjZEZGRyd0xDY2ZFTDhzUDBJY0ozVVV4VmIxSV9XNWRuWW4zQmVNOTJPUUVicHfSAcsBQVVfeXFMT25jLTY2S0libHZyVTRpUlFhY01IejJnUXJKaUliYW15YUpPa05DdTVjMFp2TFBsUlBEUjdEc1NnRXZoSTdHU2wzNzVib2RxdnNsMHNYWFRrN2VLWmEzY3NsNEdpR0tNczFGeXk0NlA2OWNoN210ci1kZkVvQUR4ZmlKQ1JqZGMzVXlmZjl3NEc3VmdKMm81LUU5WnRwZE9SdF9zWGJnSXhJbG41NHJQc2R5eDdWXzZFbjJkWEpmNE8zdEQtS05JanlPem8?oc=5 | https://www.cnbctv18.com/market/stocks/adani-enterprises-share-price-rs-1000-crore-ncd-issue-draws-rs-1500-crore-bids-on-day-1-20051609.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Adani Enterprises NCD issue receives 3x bids on Day 1",
+  "telegram_media_ids": [
+    2246
+  ]
+}

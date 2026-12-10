@@ -1,65 +1,5 @@
 [
   {
-    "when": "2026-12-08T07:37:38.121996+05:30",
-    "title": "Milestone Gears IPO opens on December 8; company raises ₹292.5 crore from anchor investors",
-    "bucket": null,
-    "lead": [
-      "292",
-      "anchor",
-      "company",
-      "crore",
-      "december",
-      "gears",
-      "investors",
-      "ipo",
-      "milestone",
-      "opens",
-      "raises"
-    ],
-    "tokens": [
-      "292",
-      "anchor",
-      "company",
-      "crore",
-      "december",
-      "gears",
-      "investors",
-      "ipo",
-      "milestone",
-      "opens",
-      "raises"
-    ]
-  },
-  {
-    "when": "2026-12-08T08:02:03.240280+05:30",
-    "title": "Scripbox engages IIFL, Nuvama to raise ₹700-800 crore via IPO",
-    "bucket": null,
-    "lead": [
-      "700",
-      "800",
-      "crore",
-      "engages",
-      "iifl",
-      "ipo",
-      "nuvama",
-      "raise",
-      "scripbox",
-      "via"
-    ],
-    "tokens": [
-      "700",
-      "800",
-      "crore",
-      "engages",
-      "iifl",
-      "ipo",
-      "nuvama",
-      "raise",
-      "scripbox",
-      "via"
-    ]
-  },
-  {
     "when": "2026-12-08T10:24:57.812776+05:30",
     "title": "Tips Films delisting: Promoters offer ₹400 per share to buy out public shareholders; 18% premium to floor price",
     "bucket": null,
@@ -1141,6 +1081,118 @@
       "signals",
       "trump",
       "two"
+    ]
+  },
+  {
+    "when": "2026-12-10T08:30:17.996029+05:30",
+    "title": "RBI panel proposes quantum-readiness framework for financial sector, targets full adoption by 2029",
+    "bucket": "rbi_rates",
+    "lead": [
+      "2029",
+      "adoption",
+      "financial",
+      "framework",
+      "full",
+      "panel",
+      "proposes",
+      "quantum",
+      "rbi",
+      "readiness",
+      "sector",
+      "targets"
+    ],
+    "tokens": [
+      "2029",
+      "adoption",
+      "banks",
+      "committee",
+      "expert",
+      "financial",
+      "framework",
+      "full",
+      "get",
+      "institutions",
+      "lays",
+      "must",
+      "out",
+      "panel",
+      "proposes",
+      "quantum",
+      "rbi",
+      "readiness",
+      "ready",
+      "recommendatio",
+      "safe",
+      "sector",
+      "sets",
+      "systems",
+      "target",
+      "targets"
+    ]
+  },
+  {
+    "when": "2026-12-10T08:33:27.176591+05:30",
+    "title": "Market Pulse: Key triggers to watch before the December 10 trading session",
+    "bucket": null,
+    "lead": [
+      "december",
+      "key",
+      "pulse",
+      "session",
+      "trading",
+      "triggers",
+      "watch"
+    ],
+    "tokens": [
+      "2026",
+      "bell",
+      "bse",
+      "choppy",
+      "closing",
+      "december",
+      "end",
+      "green",
+      "guide",
+      "intraday",
+      "key",
+      "nifty",
+      "pulse",
+      "resistances",
+      "sensex",
+      "session",
+      "supports",
+      "trading",
+      "triggers",
+      "watch",
+      "witness"
+    ]
+  },
+  {
+    "when": "2026-12-10T08:39:47.669648+05:30",
+    "title": "Adani Enterprises' ₹1,000 crore NCD issue draws ₹1,500 crore bids on day 1",
+    "bucket": null,
+    "lead": [
+      "000",
+      "500",
+      "adani",
+      "bids",
+      "crore",
+      "draws",
+      "enterprises",
+      "issue",
+      "ncd"
+    ],
+    "tokens": [
+      "000",
+      "500",
+      "adani",
+      "attracts",
+      "bids",
+      "crore",
+      "draws",
+      "enterprises",
+      "issue",
+      "ncd"
     ]
   }
 ]

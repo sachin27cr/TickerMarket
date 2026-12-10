@@ -1,0 +1,94 @@
+{
+  "id": "12100833-24c1a",
+  "kind": "news",
+  "created": "2026-12-10T08:33:24.741702+05:30",
+  "images": [
+    "media/2026-12-10/news-083324-dd51_1.jpg"
+  ],
+  "caption": "Indian markets track US Fed rate decision and domestic stock triggers\n\nIndian markets are tracking global and domestic triggers on 10 December 2026. Global factors include the US Fed's final rate decision of the year, alongside November CPI data and weekly jobless claims.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianStockMarket #Nifty50 #Sensex #TickerMarketIndia",
+  "threads_text": "Indian markets track US Fed rate decision and domestic stock triggers\n\nIndian markets are tracking global and domestic triggers on 10 December 2026. Global factors include the US Fed's final rate decision of the year, alongside November CPI data and weekly jobless claims.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianStockMarket #Nifty50 #Sensex #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SAIL ₹162.25 (+0.43%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "MPHASIS ₹2,523.90 (+2.66%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Z4bHViNzFuc0FRRkVXcTJZTUhfdm9hRmxRN1U5NmZZR2JuTlc0WGdaX3NrRUdkX3NWd2FOcHZxalJhTnJ1Y25wZ2IxajdHN2dyd2lmLUdzdV92cG5lVDYxcFgwZUZzSk9iOGtOUzYyTG5MTHBfc0laN0R0NUJzUDA4dDZqU2U0bG5EVmQ4aXJ0RXVUTi1mYmJ5akNmN3pJYTJKVHVBYXoxUGUzd29fOEhodXVTQjc3VXc?oc=5 | https://www.cnbctv18.com/photos/market/market-pulse-key-triggers-to-watch-before-the-december-10-trading-session-20051753.htm | https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjVCQUdQRnZjdFVQUW5UQ0tWd2stTjZXX0dWX0U0LW9RMGZJanNlUnJKRmp2REw5Z2phbVRTV2hCZzJtT1haV0E2a0NmRXlxa1lqQl9kdW56azhJWmJVSjVKY2JVSVRwU21ReHNnMmdESFNvUExYQmloaW1sWXE3NlBpdlBkeTVib0NURGdocGNfTzlvLUpGUWR3S0dnaXVOQUNkLWhrY1RMRnJvRTJySVFQek1KT3lwREhNVndJYTh4YmkxYXhPMXpONXd0a0w2alg4MEJn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_up",
+      "seed": "december key pulse session trading triggers watch",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Steel Authority of India Ltd",
+          "symbol": "SAIL",
+          "price": 162.25,
+          "chg": 0.7,
+          "pct": 0.43,
+          "time_text": "9 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "MphasiS Ltd",
+          "symbol": "MPHASIS",
+          "price": 2523.9,
+          "chg": 65.3,
+          "pct": 2.66,
+          "time_text": "9 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MARKET TRIGGERS",
+      "headline": "Indian markets track *US Fed rate decision* and domestic stock triggers",
+      "points": [
+        "Indian markets track the US Fed's final rate decision of the year.",
+        "SAIL OFS and Blackstone's Mphasis block deal are domestic stock-specific triggers.",
+        "BSE Sensex and Nifty 50 ended in green on 9 December 2026."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A financial district skyline with modern glass corporate towers during morning light with reflections on nearby water."
+  },
+  "telegram_message_id": 2240,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Kotak Neo\n✅ fresh: newest source 2.0 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ SAIL ₹162.25 (+0.43%): NSE = Yahoo\n✅ MPHASIS ₹2,523.90 (+2.66%): NSE = Yahoo\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Z4bHViNzFuc0FRRkVXcTJZTUhfdm9hRmxRN1U5NmZZR2JuTlc0WGdaX3NrRUdkX3NWd2FOcHZxalJhTnJ1Y25wZ2IxajdHN2dyd2lmLUdzdV92cG5lVDYxcFgwZUZzSk9iOGtOUzYyTG5MTHBfc0laN0R0NUJzUDA4dDZqU2U0bG5EVmQ4aXJ0RXVUTi1mYmJ5akNmN3pJYTJKVHVBYXoxUGUzd29fOEhodXVTQjc3VXc?oc=5 | https://www.cnbctv18.com/photos/market/market-pulse-key-triggers-to-watch-before-the-december-10-trading-session-20051753.htm | https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjVCQUdQRnZjdFVQUW5UQ0tWd2stTjZXX0dWX0U0LW9RMGZJanNlUnJKRmp2REw5Z2phbVRTV2hCZzJtT1haV0E2a0NmRXlxa1lqQl9kdW56azhJWmJVSjVKY2JVSVRwU21ReHNnMmdESFNvUExYQmloaW1sWXE3NlBpdlBkeTVib0NURGdocGNfTzlvLUpGUWR3S0dnaXVOQUNkLWhrY1RMRnJvRTJySVFQek1KT3lwREhNVndJYTh4YmkxYXhPMXpONXd0a0w2alg4MEJn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian markets track US Fed rate decision and domestic stock triggers",
+  "telegram_media_ids": [
+    2239
+  ]
+}
