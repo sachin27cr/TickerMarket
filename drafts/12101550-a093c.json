@@ -99,10 +99,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2278,
-  "posted": {},
+  "posted": {
+    "instagram": "18035868158917227",
+    "facebook": "1374383985767580_122117817339544503"
+  },
   "report_text": "✅ NIFTY 50 25,719.45: NSE = Yahoo (gap 0.000%)\n✅ SENSEX 83,839.77: BSE = Yahoo (gap 0.048%)\n✅ NIFTY BANK 63,869.55: NSE = Yahoo (gap 0.000%)\n✅ NIFTY MIDCAP 100 62,282.25: NSE (official)\n✅ NIFTY SMALLCAP 100 19,923.70: NSE (official)\n✅ INDIA VIX 14.52: NSE (official)\n✅ IT 34,495.10: NSE = Yahoo (gap 0.000%)\n✅ BANK 63,869.55: NSE = Yahoo (gap 0.000%)\n✅ AUTO 28,235.90: NSE = Yahoo (gap 0.000%)\n✅ PHARMA 30,259.00: NSE = Yahoo (gap 0.000%)\n✅ FMCG 49,034.35: NSE = Yahoo (gap 0.000%)\n✅ METAL 11,744.85: NSE = Yahoo (gap 0.000%)\n✅ REALTY 936.00: NSE = Yahoo (gap 0.000%)\n✅ ENERGY 36,734.00: NSE = Yahoo (gap 0.000%)\n✅ PSU BANK 9,790.10: NSE = Yahoo (gap 0.000%)\n✅ MEDIA 1,646.75: NSE (official)\n✅ FIN SERVICE 28,524.75: NSE (official)\n✅ OIL & GAS 11,200.90: NSE (official)\n✅ Nifty 50 movers from NSE\n✅ caption: all 19 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market today",
   "alt_text": "Stock market today: Ticker Market India carousel - Nifty falls 244 points; Sensex ends at 83,840",
@@ -114,5 +117,6 @@
     2275,
     2276,
     2277
-  ]
+  ],
+  "posted_at": "2026-12-10T17:31:32.544410+05:30"
 }
