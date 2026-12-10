@@ -1,79 +1,5 @@
 [
   {
-    "when": "2026-12-08T10:24:57.812776+05:30",
-    "title": "Tips Films delisting: Promoters offer ₹400 per share to buy out public shareholders; 18% premium to floor price",
-    "bucket": null,
-    "lead": [
-      "400",
-      "buy",
-      "delisting",
-      "films",
-      "floor",
-      "offer",
-      "out",
-      "per",
-      "premium",
-      "price",
-      "promoters",
-      "public",
-      "shareholders",
-      "tips"
-    ],
-    "tokens": [
-      "400",
-      "422",
-      "approves",
-      "band",
-      "board",
-      "buy",
-      "delisting",
-      "engineering",
-      "films",
-      "floor",
-      "inr",
-      "ipo",
-      "lalbaba",
-      "offer",
-      "out",
-      "per",
-      "premium",
-      "price",
-      "promoters",
-      "public",
-      "sets",
-      "shareholders",
-      "tips",
-      "voluntary"
-    ]
-  },
-  {
-    "when": "2026-12-08T10:41:07.775222+05:30",
-    "title": "Sensex, Nifty trade flat as IT stocks slide; realty and PSU banks support market",
-    "bucket": null,
-    "lead": [
-      "banks",
-      "flat",
-      "nifty",
-      "psu",
-      "realty",
-      "sensex",
-      "slide",
-      "support",
-      "trade"
-    ],
-    "tokens": [
-      "banks",
-      "flat",
-      "nifty",
-      "psu",
-      "realty",
-      "sensex",
-      "slide",
-      "support",
-      "trade"
-    ]
-  },
-  {
     "when": "2026-12-08T17:47:35.963084+05:30",
     "title": "Sensex, Nifty end nearly flat on weekly expiry: 5 factors that drove Dalal Street today",
     "bucket": null,
@@ -1218,6 +1144,29 @@
       "sebi",
       "seeks",
       "serentica"
+    ]
+  },
+  {
+    "when": "2026-12-10T11:45:22.184279+05:30",
+    "title": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
+    "bucket": null,
+    "lead": [
+      "545",
+      "change",
+      "crore",
+      "fall",
+      "hands",
+      "mphasis",
+      "worth"
+    ],
+    "tokens": [
+      "545",
+      "change",
+      "crore",
+      "fall",
+      "hands",
+      "mphasis",
+      "worth"
     ]
   }
 ]

@@ -1,0 +1,82 @@
+{
+  "id": "12101145-c9884",
+  "kind": "news",
+  "created": "2026-12-10T11:45:18.973424+05:30",
+  "images": [
+    "media/2026-12-10/news-114518-95e8_1.jpg"
+  ],
+  "caption": "Stock market news | Mphasis shares fall 4% after large share transaction\n\nMphasis shares dropped 4 per cent after shares worth ₹5,545 crore changed hands. The transaction occurred amid a proposed stake sale by promoter Blackstone, which is looking to offload up to 9.5 per cent of the IT services company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Mphasis #ITStock #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Mphasis shares fall 4% after large share transaction\n\nMphasis shares dropped 4 per cent after shares worth ₹5,545 crore changed hands. The transaction occurred amid a proposed stake sale by promoter Blackstone, which is looking to offload up to 9.5 per cent of the IT services company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Mphasis #ITStock #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Business Standard"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "MPHASIS ₹2,448.00 (-3.01%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "tech",
+      "seed": "545 change crore fall hands mphasis worth",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "MphasiS Ltd",
+          "symbol": "MPHASIS",
+          "price": 2448.0,
+          "chg": -75.9,
+          "pct": -3.01,
+          "time_text": "10 Dec, 11:45 AM IST"
+        }
+      ],
+      "label": "STAKE SALE",
+      "headline": "Mphasis shares fall *4%* after large share transaction",
+      "points": [
+        "Mphasis shares fell 4% following a major share transaction.",
+        "Shares worth ₹5,545 crore changed hands in the transaction.",
+        "Promoter Blackstone proposed selling up to a 9.5 per cent stake."
+      ],
+      "source": "NSE prices, Business Standard"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern corporate office building with glass windows reflecting the sky, representing an IT services company."
+  },
+  "telegram_message_id": 2264,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Business Standard\n✅ fresh: newest source 2.0 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ MPHASIS ₹2,448.00 (-3.01%): NSE = Yahoo\n✅ written by gemini; sources: https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Mphasis shares fall 4% after large share transaction",
+  "telegram_media_ids": [
+    2263
+  ]
+}
