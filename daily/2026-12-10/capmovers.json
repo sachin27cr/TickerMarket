@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "BAJAJHLDNG",
+        "last": 11825.0,
+        "chg": 401.0,
+        "pct": 3.51,
+        "prev": 11424.0,
+        "year_high": 12899.0,
+        "year_low": 8588.0,
+        "day_high": 11895.0,
+        "day_low": 11486.0,
+        "name": "Bajaj Holdings & Investment"
+      },
+      {
+        "symbol": "ADANIENSOL",
+        "last": 1327.8,
+        "chg": 37.8,
+        "pct": 2.93,
+        "prev": 1290.0,
+        "year_high": 1789.0,
+        "year_low": 803.1,
+        "day_high": 1347.4,
+        "day_low": 1296.7,
+        "name": "Adani Energy"
+      },
+      {
+        "symbol": "PIDILITIND",
+        "last": 1599.8,
+        "chg": 39.8,
+        "pct": 2.55,
+        "prev": 1560.0,
+        "year_high": 1707.5,
+        "year_low": 1259.0,
+        "day_high": 1621.1,
+        "day_low": 1556.3,
+        "name": "Pidilite"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "RELIANCE",
+        "last": 1278.8,
+        "chg": -46.1,
+        "pct": -3.48,
+        "prev": 1324.9,
+        "year_high": 1611.8,
+        "year_low": 1152.2,
+        "day_high": 1323.5,
+        "day_low": 1275.0,
+        "name": "Reliance"
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "last": 1315.0,
+        "chg": -43.6,
+        "pct": -3.21,
+        "prev": 1358.6,
+        "year_high": 1370.0,
+        "year_low": 1073.2,
+        "day_high": 1356.0,
+        "day_low": 1311.2,
+        "name": "JSW Steel"
+      },
+      {
+        "symbol": "HCLTECH",
+        "last": 1556.5,
+        "chg": -48.1,
+        "pct": -3.0,
+        "prev": 1604.6,
+        "year_high": 1780.1,
+        "year_low": 1030.0,
+        "day_high": 1597.6,
+        "day_low": 1556.5,
+        "name": "HCLTech"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 192.8,
+        "chg": 10.49,
+        "pct": 5.75,
+        "prev": 182.31,
+        "year_high": 421.6,
+        "year_low": 169.0,
+        "day_high": 196.39,
+        "day_low": 181.87,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "SUNDARMFIN",
+        "last": 4298.0,
+        "chg": 180.7,
+        "pct": 4.39,
+        "prev": 4117.3,
+        "year_high": 5642.0,
+        "year_low": 3816.0,
+        "day_high": 4349.0,
+        "day_low": 4091.6,
+        "name": "Sundaram Finance"
+      },
+      {
+        "symbol": "IOB",
+        "last": 31.88,
+        "chg": 1.23,
+        "pct": 4.01,
+        "prev": 30.65,
+        "year_high": 38.02,
+        "year_low": 28.32,
+        "day_high": 32.45,
+        "day_low": 30.36,
+        "name": "Indian Overseas Bank"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "JSWINFRA",
+        "last": 328.55,
+        "chg": -20.05,
+        "pct": -5.75,
+        "prev": 348.6,
+        "year_high": 375.5,
+        "year_low": 233.42,
+        "day_high": 353.2,
+        "day_low": 325.15,
+        "name": "JSW Infrastructure"
+      },
+      {
+        "symbol": "APARINDS",
+        "last": 15272.0,
+        "chg": -545.0,
+        "pct": -3.45,
+        "prev": 15817.0,
+        "year_high": 19265.0,
+        "year_low": 6801.0,
+        "day_high": 15985.0,
+        "day_low": 15191.0,
+        "name": "Apar Industries"
+      },
+      {
+        "symbol": "MEESHO",
+        "last": 265.4,
+        "chg": -8.75,
+        "pct": -3.19,
+        "prev": 274.15,
+        "year_high": 278.45,
+        "year_low": 125.56,
+        "day_high": 271.0,
+        "day_low": 262.35,
+        "name": "Meesho"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "TRIDENT",
+        "last": 27.9,
+        "prev": 25.26,
+        "chg": 2.64,
+        "pct": 10.45130641330165,
+        "day_high": 28.579999923706055,
+        "day_low": 25.209999084472656,
+        "year_high": 30.940000534057617,
+        "year_low": 20.149999618530273,
+        "name": "Trident"
+      },
+      {
+        "symbol": "KEC",
+        "last": 318.25,
+        "prev": 293.5,
+        "chg": 24.75,
+        "pct": 8.432708688245315,
+        "day_high": 324.6000061035156,
+        "day_low": 292.29998779296875,
+        "year_high": 764.7999877929688,
+        "year_low": 281.1499938964844,
+        "name": "KEC International"
+      },
+      {
+        "symbol": "AAVAS",
+        "last": 1120.7,
+        "prev": 1057.6,
+        "chg": 63.1,
+        "pct": 5.966338880484128,
+        "day_high": 1132.9000244140625,
+        "day_low": 1058.0,
+        "year_high": 1574.9000244140625,
+        "year_low": 1045.0999755859375,
+        "name": "Aavas Financiers"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "GESHIP",
+        "last": 1624.0,
+        "prev": 1725.9,
+        "chg": -101.9,
+        "pct": -5.904165942406865,
+        "day_high": 1720.5,
+        "day_low": 1616.0999755859375,
+        "year_high": 1798.0,
+        "year_low": 1065.0,
+        "name": "Great Eastern Shipping Company"
+      },
+      {
+        "symbol": "BSOFT",
+        "last": 295.0,
+        "prev": 310.75,
+        "chg": -15.75,
+        "pct": -5.068382944489139,
+        "day_high": 310.75,
+        "day_low": 293.0,
+        "year_high": 474.0,
+        "year_low": 267.04998779296875,
+        "name": "Birlasoft"
+      },
+      {
+        "symbol": "IGIL",
+        "last": 462.7,
+        "prev": 487.35,
+        "chg": -24.65,
+        "pct": -5.057966553811436,
+        "day_high": 490.8999938964844,
+        "day_low": 457.0,
+        "year_high": 507.3500061035156,
+        "year_low": 287.0,
+        "name": "IGIL"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "JUBLPHARMA",
+        "last": 1069.95,
+        "prev": 991.2,
+        "chg": 78.75,
+        "pct": 7.944915254237288,
+        "day_high": 1085.0,
+        "day_low": 991.9500122070312,
+        "year_high": 1107.800048828125,
+        "year_low": 786.0499877929688,
+        "name": "Jubilant Pharmova"
+      },
+      {
+        "symbol": "MEDPLUS",
+        "last": 655.7,
+        "prev": 609.65,
+        "chg": 46.05,
+        "pct": 7.55351431149021,
+        "day_high": 659.9000244140625,
+        "day_low": 606.5999755859375,
+        "year_high": 1022.2000122070312,
+        "year_low": 565.5999755859375,
+        "name": "Medplus Health Services"
+      },
+      {
+        "symbol": "AARTIPHARM",
+        "last": 1165.0,
+        "prev": 1098.2,
+        "chg": 66.8,
+        "pct": 6.082680750318699,
+        "day_high": 1191.300048828125,
+        "day_low": 1092.699951171875,
+        "year_high": 1191.300048828125,
+        "year_low": 585.0,
+        "name": "Aarti Pharmalabs"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "AURIONPRO",
+        "last": 651.9,
+        "prev": 701.25,
+        "chg": -49.35,
+        "pct": -7.037433155080216,
+        "day_high": 691.4000244140625,
+        "day_low": 642.2999877929688,
+        "year_high": 1184.9000244140625,
+        "year_low": 514.25,
+        "name": "Aurionpro Solutions"
+      },
+      {
+        "symbol": "BECTORFOOD",
+        "last": 217.6,
+        "prev": 231.33,
+        "chg": -13.73,
+        "pct": -5.935244023689109,
+        "day_high": 231.22000122070312,
+        "day_low": 216.94000244140625,
+        "year_high": 279.8999938964844,
+        "year_low": 165.0,
+        "name": "Mrs. Bectors Food Specialities"
+      },
+      {
+        "symbol": "POWERICA",
+        "last": 445.6,
+        "prev": 472.95,
+        "chg": -27.35,
+        "pct": -5.782852309969335,
+        "day_high": 479.6000061035156,
+        "day_low": 441.0,
+        "year_high": 676.9500122070312,
+        "year_low": 365.1000061035156,
+        "name": "Powerica"
+      }
+    ]
+  }
+}
