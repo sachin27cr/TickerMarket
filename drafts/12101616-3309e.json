@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-10T16:16:35.018674+05:30",
   "images": [
-    "media/2026-12-10/cap_movers-161634-b194_1.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_2.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_3.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_4.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_5.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_6.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_7.jpg",
-    "media/2026-12-10/cap_movers-161634-b194_8.jpg"
+    "media/2026-12-10/cap_movers-fii-202045-8499_1.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_2.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_3.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_4.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_5.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_6.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_7.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_8.jpg",
+    "media/2026-12-10/cap_movers-fii-202045-8499_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 10 December 2026\n\nLarge Cap: top gainer Bajaj Holdings & Investment (+3.51%), top loser Reliance (-3.48%).\nMid Cap: top gainer Swiggy (+5.75%), top loser JSW Infrastructure (-5.75%).\nSmall Cap: top gainer Trident (+10.45%), top loser Great Eastern Shipping Company (-5.90%).\nMicro Cap: top gainer Jubilant Pharmova (+7.94%), top loser Aurionpro Solutions (-7.04%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 10 December 2026\n\nLarge Cap: top gainer Bajaj Holdings & Investment (+3.51%), top loser Reliance (-3.48%).\nMid Cap: top gainer Swiggy (+5.75%), top loser JSW Infrastructure (-5.75%).\nSmall Cap: top gainer Trident (+10.45%), top loser Great Eastern Shipping Company (-5.90%).\nMicro Cap: top gainer Jubilant Pharmova (+7.94%), top loser Aurionpro Solutions (-7.04%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 10 December 2026\n\nLarge Cap: top gainer Bajaj Holdings & Investment (+3.51%), top loser Reliance (-3.48%).\nMid Cap: top gainer Swiggy (+5.75%), top loser JSW Infrastructure (-5.75%).\nSmall Cap: top gainer Trident (+10.45%), top loser Great Eastern Shipping Company (-5.90%).\nMicro Cap: top gainer Jubilant Pharmova (+7.94%), top loser Aurionpro Solutions (-7.04%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 10 December 2026, foreign institutional investors (FIIs) were net buyers of ₹4,985.56 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹3,944.39 crore.\n\nDecember so far (7 sessions): FIIs +287.19 crore, DIIs +24,405.81 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 10 December 2026\n\nLarge Cap: top gainer Bajaj Holdings & Investment (+3.51%), top loser Reliance (-3.48%).\nMid Cap: top gainer Swiggy (+5.75%), top loser JSW Infrastructure (-5.75%).\nSmall Cap: top gainer Trident (+10.45%), top loser Great Eastern Shipping Company (-5.90%).\nMicro Cap: top gainer Jubilant Pharmova (+7.94%), top loser Aurionpro Solutions (-7.04%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 10 December 2026: FII +4,985.56, DII +3,944.39 crore"
+    ],
+    [
+      "warn",
+      "F&O file does not add up (opt_idx_put_long: 4540469 vs 4540468) - section left out"
+    ],
+    [
+      "ok",
+      "month FII total: total 287.19 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-10",
+    "awaiting_fii": null,
     "allowed": [
       10,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 2287,
+  "telegram_message_id": 2316,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 10 December 2026: FII +4,985.56, DII +3,944.39 crore\n⚠️ F&O file does not add up (opt_idx_put_long: 4540469 vs 4540468) - section left out\n✅ month FII total: total 287.19 = sum of rows\n✅ caption: all 18 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 10 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 10 December 2026",
   "telegram_media_ids": [
-    2279,
-    2280,
-    2281,
-    2282,
-    2283,
-    2284,
-    2285,
-    2286
+    2307,
+    2308,
+    2309,
+    2310,
+    2311,
+    2312,
+    2313,
+    2314,
+    2315
   ]
 }
