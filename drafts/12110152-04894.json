@@ -1,0 +1,73 @@
+{
+  "id": "12110152-04894",
+  "kind": "news",
+  "created": "2026-12-11T01:52:20.357287+05:30",
+  "images": [
+    "media/2026-12-11/news-015220-8a01_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex declines 673 pts as IT and metal stocks drag\n\nOn 10 December 2026, the Sensex dropped 673 points, while the Nifty50 closed at 25,719. IT, metal, media, and financial stocks led the market decline. Reliance Industries saw its stock fall by 3 percent during the session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #S #e #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex declines 673 pts as IT and metal stocks drag\n\nOn 10 December 2026, the Sensex dropped 673 points, while the Nifty50 closed at 25,719. IT, metal, media, and financial stocks led the market decline. Reliance Industries saw its stock fall by 3 percent during the session.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #S #e #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, Moneycontrol, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 9.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"RIL\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSTd4S0xtdVNqYkNwUDBJekoxVlV6M1JueGtSUWxJbTFJVmNIaUFZbThqak13UG91VHA4eGZQMWZfSExoMDJyWHZBcnFQVVJXTFRlSE1rcVJIRnlPcDUwZDRkNUptdVEtWVdYM1c0aDVtTWFjVWRsZ2pnNE9RV2dxOU42M2t4MzJTS01Ca3NiTk9PWW9fcHd2YS1HU1liWGl5VXVnd0NwcGRMdmhFR21LVThwMWZSYmFGZ1pXZDVhWFBwRERxR0hNWDRpcVBZUF9ZenFjSUs2SnNEOVhVWDBDLWs3cFIxQWFoRjVPUmVtUGV0Zw?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b057d668a446b8528d13e97af4a1b&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fmarkets%2fstock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-10-12-2026-alpha-liveblog-14100240.html&c=7914405914211664914&mkt=en-in | https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_down",
+      "seed": "673 750 bell below closing drag media metal",
+      "tone": "down",
+      "quotes": [],
+      "label": "THE SELLOFF",
+      "headline": "*Sensex* declines *673 pts* as IT and metal stocks drag",
+      "points": [
+        "Sensex fell 673 pts on 10 December 2026.",
+        "Nifty50 ended at 25,719 on 10 December 2026.",
+        "IT, metal, and Reliance Industries stocks dragged the market lower."
+      ],
+      "source": "Business Standard, Moneycontrol, Upstox"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A glowing financial trading board in a dark room showing declining market index charts."
+  },
+  "telegram_message_id": 2328,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, Moneycontrol, Upstox\n✅ fresh: newest source 9.8 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"RIL\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSTd4S0xtdVNqYkNwUDBJekoxVlV6M1JueGtSUWxJbTFJVmNIaUFZbThqak13UG91VHA4eGZQMWZfSExoMDJyWHZBcnFQVVJXTFRlSE1rcVJIRnlPcDUwZDRkNUptdVEtWVdYM1c0aDVtTWFjVWRsZ2pnNE9RV2dxOU42M2t4MzJTS01Ca3NiTk9PWW9fcHd2YS1HU1liWGl5VXVnd0NwcGRMdmhFR21LVThwMWZSYmFGZ1pXZDVhWFBwRERxR0hNWDRpcVBZUF9ZenFjSUs2SnNEOVhVWDBDLWs3cFIxQWFoRjVPUmVtUGV0Zw?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b057d668a446b8528d13e97af4a1b&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fmarkets%2fstock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-10-12-2026-alpha-liveblog-14100240.html&c=7914405914211664914&mkt=en-in | https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex declines 673 pts as IT and metal stocks drag",
+  "telegram_media_ids": [
+    2327
+  ]
+}
