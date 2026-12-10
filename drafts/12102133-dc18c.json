@@ -1,0 +1,94 @@
+{
+  "id": "12102133-dc18c",
+  "kind": "news",
+  "created": "2026-12-10T21:33:14.670849+05:30",
+  "images": [
+    "media/2026-12-10/news-213314-29a8_1.jpg"
+  ],
+  "caption": "Stock market news | Vedanta to Invest ₹80,000 Crore in Rajasthan Zinc Expansion\n\nVedanta announced an investment of ₹80,000 crore in Rajasthan to expand Hindustan Zinc. This commitment exceeds the company's ₹1 lakh crore investment commitment made last year.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Vedanta #HindustanZinc #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Vedanta to Invest ₹80,000 Crore in Rajasthan Zinc Expansion\n\nVedanta announced an investment of ₹80,000 crore in Rajasthan to expand Hindustan Zinc. This commitment exceeds the company's ₹1 lakh crore investment commitment made last year.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Vedanta #HindustanZinc #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "VEDL ₹237.27 (-2.36%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "HINDZINC ₹541.00 (-2.70%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/companies/vedanta-to-invest-80000-crore-in-rajasthan-for-hindustan-zinc-expansion/article71800014.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_down",
+      "seed": "000 crore expansion hindustan invest rajasthan vedanta zinc",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Vedanta Ltd",
+          "symbol": "VEDL",
+          "price": 237.27,
+          "chg": -5.73,
+          "pct": -2.36,
+          "time_text": "10 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Hindustan Zinc Ltd",
+          "symbol": "HINDZINC",
+          "price": 541.0,
+          "chg": -15.0,
+          "pct": -2.7,
+          "time_text": "10 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MASSIVE EXPANSION PLAN",
+      "headline": "Vedanta to Invest *₹80,000 Crore* in Rajasthan Zinc Expansion",
+      "points": [
+        "Vedanta announces ₹80,000 crore investment in Rajasthan for Hindustan Zinc expansion.",
+        "The new investment exceeds Vedanta's ₹1 lakh crore commitment from last year.",
+        "The expansion will create lakhs of jobs and boost thousands of MSMEs."
+      ],
+      "source": "NSE prices, BusinessLine"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "An aerial view of a large industrial metal processing plant with heavy machinery and storage facilities under a clear sky."
+  },
+  "telegram_message_id": 2323,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 1.8 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ VEDL ₹237.27 (-2.36%): NSE = Yahoo\n✅ HINDZINC ₹541.00 (-2.70%): NSE = Yahoo\n✅ written by gemini; sources: https://www.thehindubusinessline.com/companies/vedanta-to-invest-80000-crore-in-rajasthan-for-hindustan-zinc-expansion/article71800014.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Vedanta to Invest ₹80,000 Crore in Rajasthan Zinc Expansion",
+  "telegram_media_ids": [
+    2322
+  ]
+}

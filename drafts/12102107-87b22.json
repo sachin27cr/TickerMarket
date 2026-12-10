@@ -1,0 +1,69 @@
+{
+  "id": "12102107-87b22",
+  "kind": "news",
+  "created": "2026-12-10T21:07:00.663567+05:30",
+  "images": [
+    "media/2026-12-10/news-210700-1b66_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI Proposes Routing Erroneous Trade Profits to Investor Protection Fund\n\nSEBI has proposed transferring profits from liquidating erroneous non-institutional trades held in brokers' designated error accounts directly to stock exchanges' Investor Protection Funds. This proposal comes despite protests from stockbrokers regarding the transfer of these funds.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #IndianStockMarket #TradingNews #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI Proposes Routing Erroneous Trade Profits to Investor Protection Fund\n\nSEBI has proposed transferring profits from liquidating erroneous non-institutional trades held in brokers' designated error accounts directly to stock exchanges' Investor Protection Funds. This proposal comes despite protests from stockbrokers regarding the transfer of these funds.\n\n#StockMarketIndia #SEBI #IndianStockMarket #TradingNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: BusinessLine, CNBC-TV18, Moneycontrol.com, Rediff MoneyWiz"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/sebi-proposes-routing-profits-from-brokers-erroneous-trades-to-investor-protection-fund-20052505.htm | https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcWFZODFrZW9MVnBEdVdWWkhhVkdkMHN5T0tIZHFnWDZJY1gycTU3b2Y2VV9VcFlRbnFVakpOdnVfYkVEZUM1eTVDbFhSTF9RUk5qWEsxcF9uUVROWnVpdktzM25ZZG5JbXRxcmltMkI3aEJTelh5Q0xBQjlRUzFVTmVLSGNhQ091MHpJTloxZklKWXVqamtxNE5vMGI1clR6WW9IaXpIYWg2TkxIcUNZbXR2S29MUEs4ZkN6MnhTdGZ4amY2QWU0bUE0dGFnQmFxSU0xYmRweFMyODJ6akFjaDZiZ1cyLVdZT291V21wWGRUallDR2Y5YzlfSzjSAYICQVVfeXFMUHJKT3ZxcTlkNDNKM25jNFBnMHBoZEZVUGR3OU52S0J6QWFld2lrdC16LURpRC1OTHliSFdwblBXMzZOSHBWTkJjVEdMRTJzUk9NX0pCVGZ1bFE0ckR3aFFSMWo0eUtZQ2pfbnhsb3NvckpJU3NWSFhkY25EUkJhczA3R2VZd1F6V3FvamxJZFV3cU9GNVdSdkM1UkJCQXB5RUhTUElLQXowbV9GRFgwbFQ0M1Z5RmUzMzBJVmxQcVB4TVBIY3JyS2RtMzRSUmZSRlRaaFI0YkxxblJZNlZpVmhnWjBlUGpyeWNpdHBWV2RTRjYxdVF5Y09WOUpSUjZPdnlB?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxNYzVBZGgzeHIxZTU0QjRaM1VvZ3hlSHVUOFJMTHdSZE41eWhqSFlTY2NTVlRSb1M5LV81Vjd6T1k1a1BLWHpnQ0ZsVWpRYTA0T2I4MEtTa09mYUQ5WlZSVnVpaVBTeDJ0V0dhOGxkdUJ2VWQ4dDM0TnQta21FYlliNDBoanExM3llQXFsZlhuREZncWNIV2w2blU5S3pERkMwekJIbEZiS1RiZ0NT0gGyAUFVX3lxTE5JX29XSGZlRml4YkFWN0Z3RHZBQUdXV1RtdHMxVThpQWNsZG42aHZVYWdOLTVycEM1ZGFxVnNHWWRLbGFfOWdMZWNJcUI0VjF3ZUdnX3lBUXR1NlFwQ2VMV1M1YVdBdUZkYnd6WUo5LWxuM2RwekdCaFNqR0hIT0pudm9ZZHFhYWl3TWxWTTBfdG5neW1haHM5NnB1TjBHaUNkQnlNc2wzQWJXMWY0SndSc0E?oc=5 | https://www.thehindubusinessline.com/markets/sebi-proposes-routing-brokers-error-account-profits-to-investor-protection-fund/article71800453.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_up",
+      "seed": "brokers erroneous fund investor profits proposes protection routing",
+      "tone": null,
+      "quotes": [],
+      "label": "SEBI PROPOSAL",
+      "headline": "*SEBI* Proposes Routing Erroneous Trade Profits to Investor Protection Fund",
+      "points": [
+        "SEBI proposed sending profits from brokers' erroneous trades to Investor Protection Funds.",
+        "The rule applies to liquidating non-institutional trades in brokers' designated error accounts.",
+        "Brokers protested the proposal to transfer error-account profits to stock exchange funds."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Moneycontrol.com"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern financial trading floor desk displaying multiple computer monitors showing stock market candlestick charts and price data."
+  },
+  "telegram_message_id": 2319,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: BusinessLine, CNBC-TV18, Moneycontrol.com, Rediff MoneyWiz\n✅ fresh: newest source 0.1 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.cnbctv18.com/market/sebi-proposes-routing-profits-from-brokers-erroneous-trades-to-investor-protection-fund-20052505.htm | https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcWFZODFrZW9MVnBEdVdWWkhhVkdkMHN5T0tIZHFnWDZJY1gycTU3b2Y2VV9VcFlRbnFVakpOdnVfYkVEZUM1eTVDbFhSTF9RUk5qWEsxcF9uUVROWnVpdktzM25ZZG5JbXRxcmltMkI3aEJTelh5Q0xBQjlRUzFVTmVLSGNhQ091MHpJTloxZklKWXVqamtxNE5vMGI1clR6WW9IaXpIYWg2TkxIcUNZbXR2S29MUEs4ZkN6MnhTdGZ4amY2QWU0bUE0dGFnQmFxSU0xYmRweFMyODJ6akFjaDZiZ1cyLVdZT291V21wWGRUallDR2Y5YzlfSzjSAYICQVVfeXFMUHJKT3ZxcTlkNDNKM25jNFBnMHBoZEZVUGR3OU52S0J6QWFld2lrdC16LURpRC1OTHliSFdwblBXMzZOSHBWTkJjVEdMRTJzUk9NX0pCVGZ1bFE0ckR3aFFSMWo0eUtZQ2pfbnhsb3NvckpJU3NWSFhkY25EUkJhczA3R2VZd1F6V3FvamxJZFV3cU9GNVdSdkM1UkJCQXB5RUhTUElLQXowbV9GRFgwbFQ0M1Z5RmUzMzBJVmxQcVB4TVBIY3JyS2RtMzRSUmZSRlRaaFI0YkxxblJZNlZpVmhnWjBlUGpyeWNpdHBWV2RTRjYxdVF5Y09WOUpSUjZPdnlB?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxNYzVBZGgzeHIxZTU0QjRaM1VvZ3hlSHVUOFJMTHdSZE41eWhqSFlTY2NTVlRSb1M5LV81Vjd6T1k1a1BLWHpnQ0ZsVWpRYTA0T2I4MEtTa09mYUQ5WlZSVnVpaVBTeDJ0V0dhOGxkdUJ2VWQ4dDM0TnQta21FYlliNDBoanExM3llQXFsZlhuREZncWNIV2w2blU5S3pERkMwekJIbEZiS1RiZ0NT0gGyAUFVX3lxTE5JX29XSGZlRml4YkFWN0Z3RHZBQUdXV1RtdHMxVThpQWNsZG42aHZVYWdOLTVycEM1ZGFxVnNHWWRLbGFfOWdMZWNJcUI0VjF3ZUdnX3lBUXR1NlFwQ2VMV1M1YVdBdUZkYnd6WUo5LWxuM2RwekdCaFNqR0hIT0pudm9ZZHFhYWl3TWxWTTBfdG5neW1haHM5NnB1TjBHaUNkQnlNc2wzQWJXMWY0SndSc0E?oc=5 | https://www.thehindubusinessline.com/markets/sebi-proposes-routing-brokers-error-account-profits-to-investor-protection-fund/article71800453.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI Proposes Routing Erroneous Trade Profits to Investor Protection Fund",
+  "telegram_media_ids": [
+    2318
+  ]
+}

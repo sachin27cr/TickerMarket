@@ -1,0 +1,82 @@
+{
+  "id": "12102128-e9ba7",
+  "kind": "news",
+  "created": "2026-12-10T21:28:40.106347+05:30",
+  "images": [
+    "media/2026-12-10/news-212840-af8b_1.jpg"
+  ],
+  "caption": "Stock market news | IndusInd Bank SAT rejects Khurana plea\n\nThe Securities Appellate Tribunal (SAT) rejected former IndusInd Bank CEO Khurana's plea for wider document access in the SEBI investigation.\nThe decision limits his access to only documents SEBI relied on so far, indicating the probe remains ongoing.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndusIndBank #SEBI #Regulation #TickerMarketIndia",
+  "threads_text": "Stock market news | IndusInd Bank SAT rejects Khurana plea\n\nThe Securities Appellate Tribunal (SAT) rejected former IndusInd Bank CEO Khurana's plea for wider document access in the SEBI investigation.\nThe decision limits his access to only documents SEBI relied on so far, indicating the probe remains ongoing.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndusIndBank #SEBI #Regulation #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "INDUSINDBK ₹969.90 (-0.83%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/sat-rejects-former-indusind-bank-ceo-khuranas-plea-for-wider-document-access/article71800235.ece | https://www.business-standard.com/markets/news/indusind-bank-probe-sat-rejects-khurana-s-plea-for-wider-document-access-126121000820_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "bank",
+      "seed": "access bank ceo document former indusind khurana plea",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "IndusInd Bank Ltd",
+          "symbol": "INDUSINDBK",
+          "price": 969.9,
+          "chg": -8.1,
+          "pct": -0.83,
+          "time_text": "10 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "REGULATORY RULING",
+      "headline": "IndusInd Bank *SAT* rejects *Khurana* plea",
+      "points": [
+        "SAT ruled Khurana can only see documents SEBI used so far",
+        "The order is ex parte interim, limiting document access",
+        "Investigation remains ongoing, per tribunal statement"
+      ],
+      "source": "NSE prices, Business Standard, BusinessLine"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A close-up of a courtroom gavel on a wooden desk with legal documents spread out."
+  },
+  "telegram_message_id": 2321,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, BusinessLine\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ INDUSINDBK ₹969.90 (-0.83%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/sat-rejects-former-indusind-bank-ceo-khuranas-plea-for-wider-document-access/article71800235.ece | https://www.business-standard.com/markets/news/indusind-bank-probe-sat-rejects-khurana-s-plea-for-wider-document-access-126121000820_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IndusInd Bank SAT rejects Khurana plea",
+  "telegram_media_ids": [
+    2320
+  ]
+}

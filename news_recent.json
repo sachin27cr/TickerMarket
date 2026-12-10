@@ -1,117 +1,5 @@
 [
   {
-    "when": "2026-12-08T17:47:35.963084+05:30",
-    "title": "Sensex, Nifty end nearly flat on weekly expiry: 5 factors that drove Dalal Street today",
-    "bucket": null,
-    "lead": [
-      "dalal",
-      "drove",
-      "end",
-      "expiry",
-      "factors",
-      "flat",
-      "nearly",
-      "nifty",
-      "sensex",
-      "street",
-      "weekly"
-    ],
-    "tokens": [
-      "cnbc",
-      "dalal",
-      "drove",
-      "end",
-      "expiry",
-      "factors",
-      "flat",
-      "nearly",
-      "nifty",
-      "sensex",
-      "street",
-      "tv18",
-      "weekly"
-    ]
-  },
-  {
-    "when": "2026-12-08T17:49:23.069977+05:30",
-    "title": "Integris MedtechIPO Day 3: Stent maker’s Rs 1,113-crore issue booked 26% so far. Should you apply?",
-    "bucket": null,
-    "lead": [
-      "113",
-      "apply",
-      "booked",
-      "crore",
-      "far",
-      "integris",
-      "issue",
-      "maker",
-      "medtechipo",
-      "should",
-      "stent",
-      "you"
-    ],
-    "tokens": [
-      "112",
-      "662",
-      "bidding",
-      "booked",
-      "crore",
-      "demand",
-      "far",
-      "final",
-      "fully",
-      "integris",
-      "ipo",
-      "issue",
-      "medtech",
-      "portion",
-      "retail",
-      "sees",
-      "status",
-      "subscribed",
-      "subscription",
-      "tech",
-      "tepid",
-      "travelstack"
-    ]
-  },
-  {
-    "when": "2026-12-08T17:52:03.854828+05:30",
-    "title": "IndiGo, Asian Paints, Indian Oil, HPCL shares surge: Oil-sensitive stocks gain on 4.6% pullback in crude oil prices",
-    "bucket": "crude_oil",
-    "lead": [
-      "asian",
-      "crude",
-      "gain",
-      "hpcl",
-      "indigo",
-      "oil",
-      "paints",
-      "prices",
-      "pullback",
-      "sensitive",
-      "surge"
-    ],
-    "tokens": [
-      "asian",
-      "bpcl",
-      "crude",
-      "decline",
-      "gain",
-      "hpcl",
-      "indigo",
-      "oil",
-      "paints",
-      "price",
-      "prices",
-      "pullback",
-      "rally",
-      "sensitive",
-      "surge",
-      "tyre"
-    ]
-  },
-  {
     "when": "2026-12-08T21:08:34.710594+05:30",
     "title": "Federal Bank revises term deposit rates after RBI repo rate hike: Senior citizens can earn up to 7.75% interest",
     "bucket": "rbi_rates",
@@ -1382,6 +1270,96 @@
       "quadria",
       "secures",
       "strong"
+    ]
+  },
+  {
+    "when": "2026-12-10T21:07:03.387317+05:30",
+    "title": "SEBI proposes routing profits from brokers' erroneous trades to investor protection fund",
+    "bucket": null,
+    "lead": [
+      "brokers",
+      "erroneous",
+      "fund",
+      "investor",
+      "profits",
+      "proposes",
+      "protection",
+      "routing",
+      "sebi",
+      "trades"
+    ],
+    "tokens": [
+      "brokers",
+      "despite",
+      "erroneous",
+      "fund",
+      "investor",
+      "profits",
+      "proposes",
+      "protection",
+      "protest",
+      "routing",
+      "sebi",
+      "sending",
+      "trade",
+      "trades"
+    ]
+  },
+  {
+    "when": "2026-12-10T21:28:42.804013+05:30",
+    "title": "SAT rejects former IndusInd Bank CEO Khurana's plea for wider document access",
+    "bucket": null,
+    "lead": [
+      "access",
+      "bank",
+      "ceo",
+      "document",
+      "former",
+      "indusind",
+      "khurana",
+      "plea",
+      "rejects",
+      "sat",
+      "wider"
+    ],
+    "tokens": [
+      "access",
+      "bank",
+      "ceo",
+      "document",
+      "former",
+      "indusind",
+      "khurana",
+      "plea",
+      "probe",
+      "rejects",
+      "sat",
+      "wider"
+    ]
+  },
+  {
+    "when": "2026-12-10T21:33:17.246968+05:30",
+    "title": "Vedanta to invest ₹80,000 crore in Rajasthan for Hindustan Zinc expansion",
+    "bucket": null,
+    "lead": [
+      "000",
+      "crore",
+      "expansion",
+      "hindustan",
+      "invest",
+      "rajasthan",
+      "vedanta",
+      "zinc"
+    ],
+    "tokens": [
+      "000",
+      "crore",
+      "expansion",
+      "hindustan",
+      "invest",
+      "rajasthan",
+      "vedanta",
+      "zinc"
     ]
   }
 ]
