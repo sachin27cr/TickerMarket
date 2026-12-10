@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2258,
-  "posted": {},
+  "posted": {
+    "instagram": "18461804053193146",
+    "facebook": "1374383985767580_122117713767544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: PRISMOYO\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Oravel Stays IPO opens 11 Dec",
@@ -36,5 +39,6 @@
     2255,
     2256,
     2257
-  ]
+  ],
+  "posted_at": "2026-12-10T09:26:53.483525+05:30"
 }
