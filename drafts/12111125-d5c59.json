@@ -1,0 +1,73 @@
+{
+  "id": "12111125-d5c59",
+  "kind": "news",
+  "created": "2026-12-11T11:25:13.759073+05:30",
+  "images": [
+    "media/2026-12-11/news-112513-f194_1.jpg"
+  ],
+  "caption": "Stock market news | TMC Transformers lists at 9% premium on NSE debut\n\nTMC Transformers made its market debut on 11 December 2026. Shares listed on the NSE at ₹700, reflecting a 9.03% premium over the IPO issue price of ₹642.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TMCTransformers #IPONews #NSE #TickerMarketIndia",
+  "threads_text": "Stock market news | TMC Transformers lists at 9% premium on NSE debut\n\nTMC Transformers made its market debut on 11 December 2026. Shares listed on the NSE at ₹700, reflecting a 9.03% premium over the IPO issue price of ₹642.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TMCTransformers #IPONews #NSE #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, CNBC-TV18, Kotak Neo, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"TMC Transformers\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiygFBVV95cUxNall5LTlRRWxHcGVnMkhDQ2xXbnJGZ1V1NmVJbGs1M3c2U24wQW52YmQxMFZ2YnY5Z25FNUdZTHR4NEFBVERMZERaTVFsbzlQM1ltZ3BwOFB4S3hsVzIydWJXckp5Wm0xd1VCalp3Qzd6eDFEUERJQXR3N3FjbU5kU2JKV01YMGZRMEZYMHFkRERsSkYwZDhnQnIwbXdweXBaUGZqbWF6elZENWZ4YTNEeGRWdEUyQXd1aDk1eTJMUEZiUXRZSU5kdnV3?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2xwTms0dk12V1ZRaDk3UHRFSVVScGF6UUxCNFZTX1R0OGtnaFBXT3hiZGY3dk9Qb3ViRWNFQWFWTFltRXktMFBMWkV0QU8tUjhqdlFIZ1lDT2pUSnBaQThNNTNSeGk0ZlRTRTB2Wnk1dEtyVktlcHB2U0hKYUIwNUI1clYwSi10a3VGSVlrZzQ2T2E4bXMzM3lLQ0xXUVB5c216UVFRR2R0VHE4aWhXTDBNcW1zcTFaandrOUZ4RExJWHVVeVJrdkhpY055bkk?oc=5 | https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html | https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1lEMkpXbWJmbGwyTFJwaV9oVkxGazBwU0ZMak9ZUmV0NzZwa1RhV2tjVkZTVmZEbHlxenpXTXZlc25KNGNvQjZpdVhUUW5OX3lxZXFfR3pyODBmVnJPVXZUdE5OUEtQWEs0RWlyVFJpbmlkcFlwOVRVdkw5dDN0ZEhfVUU1WlpWUFlCaHhlLUZVM2h4NXhYd1lCaVN0blFCWEFsSndVUkhUOEZ2ZFBNMFZGb0tSLWpmeXV3WlpKY0RPQVZBYjQ00gHMAUFVX3lxTFBJTVVsc1hyZERNOHZyQjk5UWx0MEREUm81YTJaOThJSTl1a3lVRDVJaE9fSkdrM2NwNVpKMF9KUENYZkp3SVRGT0Q5MFB6R3o0eUFjcnhlMF80RkRkaVVwQ0x4aDI2ckZUZWR0bk5WR2M3TjEtOEhQNXdHN0dWTEpKbUgzVDhpMmM5UjVfakg3Nzl2eGhWdkdKeVF5SWxmc0Foclk3cXpyVExpYTBjRHo0UE9tYnR6em1zTV9VZUJ5QUFYZjVCaVlBM0JEZQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "ipo",
+      "seed": "debut ipo listing premium tmc transformers",
+      "tone": "up",
+      "quotes": [],
+      "label": "IPO LISTING",
+      "headline": "TMC Transformers *lists at 9% premium* on NSE debut",
+      "points": [
+        "Shares debuted at ₹700 on the NSE.",
+        "The issue price was ₹642 per share.",
+        "The ₹550-crore IPO was subscribed 3.32 times."
+      ],
+      "source": "Business Standard, CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A large electrical power transformer positioned inside a high-voltage industrial distribution yard."
+  },
+  "telegram_message_id": 2365,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, CNBC-TV18, Kotak Neo, NDTV Profit\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"TMC Transformers\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiygFBVV95cUxNall5LTlRRWxHcGVnMkhDQ2xXbnJGZ1V1NmVJbGs1M3c2U24wQW52YmQxMFZ2YnY5Z25FNUdZTHR4NEFBVERMZERaTVFsbzlQM1ltZ3BwOFB4S3hsVzIydWJXckp5Wm0xd1VCalp3Qzd6eDFEUERJQXR3N3FjbU5kU2JKV01YMGZRMEZYMHFkRERsSkYwZDhnQnIwbXdweXBaUGZqbWF6elZENWZ4YTNEeGRWdEUyQXd1aDk1eTJMUEZiUXRZSU5kdnV3?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2xwTms0dk12V1ZRaDk3UHRFSVVScGF6UUxCNFZTX1R0OGtnaFBXT3hiZGY3dk9Qb3ViRWNFQWFWTFltRXktMFBMWkV0QU8tUjhqdlFIZ1lDT2pUSnBaQThNNTNSeGk0ZlRTRTB2Wnk1dEtyVktlcHB2U0hKYUIwNUI1clYwSi10a3VGSVlrZzQ2T2E4bXMzM3lLQ0xXUVB5c216UVFRR2R0VHE4aWhXTDBNcW1zcTFaandrOUZ4RExJWHVVeVJrdkhpY055bkk?oc=5 | https://www.business-standard.com/markets/news/tmc-transformers-shares-list-at-over-9-premium-over-ipo-price-126121100204_1.html | https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1lEMkpXbWJmbGwyTFJwaV9oVkxGazBwU0ZMak9ZUmV0NzZwa1RhV2tjVkZTVmZEbHlxenpXTXZlc25KNGNvQjZpdVhUUW5OX3lxZXFfR3pyODBmVnJPVXZUdE5OUEtQWEs0RWlyVFJpbmlkcFlwOVRVdkw5dDN0ZEhfVUU1WlpWUFlCaHhlLUZVM2h4NXhYd1lCaVN0blFCWEFsSndVUkhUOEZ2ZFBNMFZGb0tSLWpmeXV3WlpKY0RPQVZBYjQ00gHMAUFVX3lxTFBJTVVsc1hyZERNOHZyQjk5UWx0MEREUm81YTJaOThJSTl1a3lVRDVJaE9fSkdrM2NwNVpKMF9KUENYZkp3SVRGT0Q5MFB6R3o0eUFjcnhlMF80RkRkaVVwQ0x4aDI2ckZUZWR0bk5WR2M3TjEtOEhQNXdHN0dWTEpKbUgzVDhpMmM5UjVfakg3Nzl2eGhWdkdKeVF5SWxmc0Foclk3cXpyVExpYTBjRHo0UE9tYnR6em1zTV9VZUJ5QUFYZjVCaVlBM0JEZQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - TMC Transformers lists at 9% premium on NSE debut",
+  "telegram_media_ids": [
+    2364
+  ]
+}

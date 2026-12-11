@@ -1,0 +1,69 @@
+{
+  "id": "12111138-ebd62",
+  "kind": "news",
+  "created": "2026-12-11T11:38:01.350989+05:30",
+  "images": [
+    "media/2026-12-11/news-113801-78bb_1.jpg"
+  ],
+  "caption": "Stock market news | Sachin Bansal-led Navi files draft papers for ₹3,000 crore IPO\n\nSachin Bansal-led fintech firm Navi has filed draft red herring prospectus papers to raise ₹3,000 crore through an initial public offering. The company reported a consolidated net profit of ₹130.8 crore for the six months ended September 2026.\n\nFrom the total proposed IPO proceeds, Navi plans to deploy ₹1,200 crore to strengthen the capital base of its subsidiary, Navi Finserv.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Navi #IPO #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Sachin Bansal-led Navi files draft papers for ₹3,000 crore IPO\n\nSachin Bansal-led fintech firm Navi has filed draft red herring prospectus papers to raise ₹3,000 crore through an initial public offering. The company reported a consolidated net profit of ₹130.8 crore for the six months ended September 2026.\n\n#StockMarketIndia #Navi #IPO #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Inc42, bwdisrupt"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/navi-ipo-sachin-bansal-led-company-files-drhp-draft-papers-for-3000-crore-issue-20052766.htm | https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmgydElocEpUTFpGdTgzM2cyUjEtejR6bDFSV3BzbHRrejc3ZDVHMGtPMEhmWUtXMndVMVZiZlhPVWQweUNvR2EwUmRrdDU2d2dyOUpHelF4LWFQQXRCNVJxeE9oQllqM0tmaFFydGgycDZDMmlhS0lWWVFUa0VpZEg5MGN1UjhRX3FQanp1ckhHUFZYbjVN?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3E1MHFmYU1xWkVPbTlveWZaa1lKRkk4YVlnUkY2YzlmbE14WHd3c2pCbElPbFFjUk1MSnhBVUtiVi1tVmxLS3FncWZybm52WEtmOVVpMXRmYWxHWnkxLS1fbDdtX0ZYMGxfdXBKYkltQUlrMlNqQl9DemhZa0VQYXo2Tmpadw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "ipo",
+      "seed": "000 bansal crore draft files ipo led navi",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO DRAFT PAPERS",
+      "headline": "Sachin Bansal-led Navi files draft papers for *₹3,000 crore* IPO",
+      "points": [
+        "Sachin Bansal-led Navi filed draft papers for a ₹3,000 crore IPO.",
+        "It plans to use ₹1,200 crore to strengthen Navi Finserv capital base.",
+        "Navi reported ₹130.8 crore net profit for six months ended September 2026."
+      ],
+      "source": "CNBC-TV18, Inc42, bwdisrupt"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern digital smartphone showing financial graphs and banking application interface elements on a sleek wooden office desk."
+  },
+  "telegram_message_id": 2369,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Inc42, bwdisrupt\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.cnbctv18.com/market/navi-ipo-sachin-bansal-led-company-files-drhp-draft-papers-for-3000-crore-issue-20052766.htm | https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmgydElocEpUTFpGdTgzM2cyUjEtejR6bDFSV3BzbHRrejc3ZDVHMGtPMEhmWUtXMndVMVZiZlhPVWQweUNvR2EwUmRrdDU2d2dyOUpHelF4LWFQQXRCNVJxeE9oQllqM0tmaFFydGgycDZDMmlhS0lWWVFUa0VpZEg5MGN1UjhRX3FQanp1ckhHUFZYbjVN?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3E1MHFmYU1xWkVPbTlveWZaa1lKRkk4YVlnUkY2YzlmbE14WHd3c2pCbElPbFFjUk1MSnhBVUtiVi1tVmxLS3FncWZybm52WEtmOVVpMXRmYWxHWnkxLS1fbDdtX0ZYMGxfdXBKYkltQUlrMlNqQl9DemhZa0VQYXo2Tmpadw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sachin Bansal-led Navi files draft papers for ₹3,000 crore IPO",
+  "telegram_media_ids": [
+    2368
+  ]
+}
