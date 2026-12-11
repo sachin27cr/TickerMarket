@@ -1,0 +1,73 @@
+{
+  "id": "12110538-2d030",
+  "kind": "news",
+  "created": "2026-12-11T05:38:00.262015+05:30",
+  "images": [
+    "media/2026-12-11/news-053800-ac2e_1.jpg"
+  ],
+  "caption": "Stock market news | AU Small Finance Bank raises ₹6,000 crore through QIP\n\nAU Small Finance Bank raised ₹6,000 crore through a Qualified Institutions Placement to strengthen its capital base. The bank originally aimed to raise ₹4,000 crore, but demand from foreign and domestic institutional investors prompted an additional ₹2,000 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AUSmallFinanceBank #QIP #BankingNews #TickerMarketIndia",
+  "threads_text": "Stock market news | AU Small Finance Bank raises ₹6,000 crore through QIP\n\nAU Small Finance Bank raised ₹6,000 crore through a Qualified Institutions Placement to strengthen its capital base. The bank originally aimed to raise ₹4,000 crore, but demand from foreign and domestic institutional investors prompted an additional ₹2,000 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #AUSmallFinanceBank #QIP #BankingNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "AUBANK: NSE ₹951.00 vs Yahoo ₹968.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms | https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms | https://www.cnbctv18.com/market/stocks/au-small-finance-bank-raises-rs-6000-crore-through-qip-20052514.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "bank",
+      "seed": "000 finance qip raises small via",
+      "tone": "up",
+      "quotes": [],
+      "label": "CAPITAL RAISE",
+      "headline": "AU Small Finance Bank raises *₹6,000 crore* through QIP",
+      "points": [
+        "AU Small Finance Bank raised ₹6,000 crore through a QIP.",
+        "The original aim was ₹4,000 crore, but demand added ₹2,000 crore.",
+        "The issue price was set at ₹960 per share."
+      ],
+      "source": "CNBC-TV18, Economic Times"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A modern glass building of a commercial bank illuminated at night with streetlights nearby."
+  },
+  "telegram_message_id": 2335,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Economic Times\n✅ fresh: newest source 6.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ AUBANK: NSE ₹951.00 vs Yahoo ₹968.00 - no price box\n✅ written by gemini; sources: https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms | https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms | https://www.cnbctv18.com/market/stocks/au-small-finance-bank-raises-rs-6000-crore-through-qip-20052514.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - AU Small Finance Bank raises ₹6,000 crore through QIP",
+  "telegram_media_ids": [
+    2334
+  ]
+}

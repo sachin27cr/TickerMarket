@@ -1,50 +1,5 @@
 [
   {
-    "when": "2026-12-09T05:10:57.535972+05:30",
-    "title": "Who is Rakesh Singh? Meet top executive who has quit HDFC Bank in first major senior management exit under Anup Bagchi",
-    "bucket": null,
-    "lead": [
-      "anup",
-      "bagchi",
-      "bank",
-      "executive",
-      "exit",
-      "first",
-      "has",
-      "hdfc",
-      "major",
-      "management",
-      "meet",
-      "quit",
-      "rakesh",
-      "senior",
-      "singh",
-      "top",
-      "who"
-    ],
-    "tokens": [
-      "anup",
-      "bagchi",
-      "bank",
-      "executive",
-      "exit",
-      "first",
-      "has",
-      "hdfc",
-      "major",
-      "management",
-      "meet",
-      "quit",
-      "rakesh",
-      "resigns",
-      "senior",
-      "singh",
-      "top",
-      "who",
-      "years"
-    ]
-  },
-  {
     "when": "2026-12-09T05:29:13.076336+05:30",
     "title": "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?",
     "bucket": "global",
@@ -1271,6 +1226,82 @@
       "sends",
       "sons",
       "tata"
+    ]
+  },
+  {
+    "when": "2026-12-11T05:29:42.864858+05:30",
+    "title": "Union Bank of India issues 10-year bonds worth ₹7,000 crore at 7.94% coupon",
+    "bucket": null,
+    "lead": [
+      "000",
+      "bank",
+      "bonds",
+      "coupon",
+      "crore",
+      "issues",
+      "union",
+      "worth"
+    ],
+    "tokens": [
+      "000",
+      "bank",
+      "bonds",
+      "coupon",
+      "crore",
+      "issues",
+      "union",
+      "worth"
+    ]
+  },
+  {
+    "when": "2026-12-11T05:38:02.606936+05:30",
+    "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+    "bucket": null,
+    "lead": [
+      "000",
+      "finance",
+      "qip",
+      "raises",
+      "small",
+      "via"
+    ],
+    "tokens": [
+      "000",
+      "bank",
+      "crore",
+      "finance",
+      "qip",
+      "raises",
+      "small",
+      "through",
+      "via"
+    ]
+  },
+  {
+    "when": "2026-12-11T05:51:00.037826+05:30",
+    "title": "Rupee at close | Rupee falls 24 paise to 92.77/$, snaps three-day winning streak",
+    "bucket": "rupee_forex",
+    "lead": [
+      "close",
+      "falls",
+      "paise",
+      "rupee",
+      "snaps",
+      "streak",
+      "three",
+      "winning"
+    ],
+    "tokens": [
+      "against",
+      "close",
+      "dollar",
+      "falls",
+      "paise",
+      "rupee",
+      "snaps",
+      "streak",
+      "three",
+      "winning"
     ]
   }
 ]

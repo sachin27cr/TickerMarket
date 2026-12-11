@@ -1,0 +1,73 @@
+{
+  "id": "12110529-60b51",
+  "kind": "news",
+  "created": "2026-12-11T05:29:40.462588+05:30",
+  "images": [
+    "media/2026-12-11/news-052940-677e_1.jpg"
+  ],
+  "caption": "Stock market news | Union Bank of India issues ₹7,000 crore bonds at 7.94%\n\nUnion Bank of India has accepted bids for long-term bonds worth ₹7,000 crore. The 10-year bonds carry an annual coupon rate of 7.94%.\n\nThe bank is raising these funds to finance infrastructure projects and affordable housing. Credit rating agencies CARE and ICRA have assigned AAA/Stable ratings to the issue.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #UnionBankOfIndia #BankingNews #BondMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Union Bank of India issues ₹7,000 crore bonds at 7.94%\n\nUnion Bank of India has accepted bids for long-term bonds worth ₹7,000 crore. The 10-year bonds carry an annual coupon rate of 7.94%.\n\nThe bank is raising these funds to finance infrastructure projects and affordable housing. Credit rating agencies CARE and ICRA have assigned AAA/Stable ratings to the issue.\n\n#StockMarketIndia #UnionBankOfIndia #BankingNews #BondMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 9.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "UNIONBANK: NSE ₹213.92 vs Yahoo ₹211.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/stocks/union-bank-of-india-share-price-issues-10-year-bonds-worth-rs-7000-crore-at-7-94-coupon-20052444.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "bank",
+      "seed": "000 bank bonds coupon crore issues union worth",
+      "tone": null,
+      "quotes": [],
+      "label": "BOND ISSUE",
+      "headline": "Union Bank of India issues *₹7,000 crore* bonds at 7.94%",
+      "points": [
+        "Union Bank of India accepted bids for its ₹7,000 crore bond issue.",
+        "The 10-year bonds carry an annual coupon rate of 7.94%.",
+        "The bonds are rated CARE AAA/Stable and ICRA AAA/Stable."
+      ],
+      "source": "CNBC-TV18"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "Modern construction cranes building residential towers against a clear sky, highlighting infrastructure and housing development without any logos or text."
+  },
+  "telegram_message_id": 2333,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 9.8 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ UNIONBANK: NSE ₹213.92 vs Yahoo ₹211.00 - no price box\n✅ written by gemini; sources: https://www.cnbctv18.com/market/stocks/union-bank-of-india-share-price-issues-10-year-bonds-worth-rs-7000-crore-at-7-94-coupon-20052444.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Union Bank of India issues ₹7,000 crore bonds at 7.94%",
+  "telegram_media_ids": [
+    2332
+  ]
+}

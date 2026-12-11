@@ -1,0 +1,69 @@
+{
+  "id": "12110550-d9312",
+  "kind": "news",
+  "created": "2026-12-11T05:50:57.649206+05:30",
+  "images": [
+    "media/2026-12-11/news-055057-dbe2_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Rupee Falls 17 Paise Against US Dollar\n\nThe Indian rupee ended its three-day winning streak on 10 December 2026. The local currency dropped 17 paise to settle at a provisional close of 92.75 against the US dollar after reaching an intra-day low of 92.81.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #IndianEconomy #USDollar #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Rupee Falls 17 Paise Against US Dollar\n\nThe Indian rupee ended its three-day winning streak on 10 December 2026. The local currency dropped 17 paise to settle at a provisional close of 92.75 against the US dollar after reaching an intra-day low of 92.81.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #IndianEconomy #USDollar #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 12.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/currency/rupee-at-close-rupee-falls-24-paise-to-92-77-snaps-three-day-winning-streak-20052279.htm | https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Thu, 10 Dec 2026",
+      "theme": "market_down",
+      "seed": "close falls paise rupee snaps streak three winning",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY DROP",
+      "headline": "Indian Rupee *Falls 17 Paise* Against US Dollar",
+      "points": [
+        "The Indian rupee closed lower at 92.75 against the US dollar.",
+        "The currency hit an intra-day high of 92.42 and low of 92.81.",
+        "Sensex and Nifty snapped their four-session winning streak amid broad-based selling."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A stack of foreign exchange currencies sitting on a polished desk inside an office."
+  },
+  "telegram_message_id": 2337,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 12.4 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.cnbctv18.com/market/currency/rupee-at-close-rupee-falls-24-paise-to-92-77-snaps-three-day-winning-streak-20052279.htm | https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Rupee Falls 17 Paise Against US Dollar",
+  "telegram_media_ids": [
+    2336
+  ]
+}
