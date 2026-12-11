@@ -1,0 +1,69 @@
+{
+  "id": "12111306-c8b4a",
+  "kind": "news",
+  "created": "2026-12-11T13:06:27.159219+05:30",
+  "images": [
+    "media/2026-12-11/news-130627-c36e_1.jpg"
+  ],
+  "caption": "Stock market news | APPL Containers ₹307-cr IPO Opens on 17 December 2026\n\nAPPL Containers has announced its ₹307-crore initial public offering. The public offer is scheduled to open for subscription on 17 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #APPLContainers #IPO #IPONews #TickerMarketIndia",
+  "threads_text": "Stock market news | APPL Containers ₹307-cr IPO Opens on 17 December 2026\n\nAPPL Containers has announced its ₹307-crore initial public offering. The public offer is scheduled to open for subscription on 17 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #APPLContainers #IPO #IPONews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Rediff MoneyWiz"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece | https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUZ4UDg5M0JVTVdhSDg2NkI5VUYtZG1iTnFqYVlsYkNtbjdpUkJwNFZlbklkSWFFaDV0aTlMU2pKTFdIVGluakZHblVCb2xLbGFQYngycHA1X0JLWXktZWdrVDY3cTN3bnd4b1VPMkkzVzg0SXk3Y1JIMmN2Rmc0LVpudlZMakI2a21lTmJVb0c5MEdMaGJLdUZfYjhwZDdWUTZaV2RQQnZGOVc5RkHSAbQBQVVfeXFMUDVYYTk4TFFrV211ZERmZ3NMS2psXy14WGVtMlJoRXkxSjVwV3oxcHJRcWI0aFI3TGFpbTlWRC02X3BJZi1tbFJWVGxYbzdadHFlUVU5VllmWE5LSWswRjgwcWJYUWNtV1lXVzNDTEVGR0xjRUlmam43bWs4TG1aeFVzNnhVNUVXdk9IS0ZNMUVZdUtoc2ZITzhNV3d5eWxZYjRvZXdJS3BFUFNydUoxR1F0VUhq?oc=5 | https://news.google.com/rss/articles/CBMipwFBVV95cUxOZldxbEtGWWpnNTdLSlJHeXQ2UjJYeU1LRUNiYVJsaUlMTHF0cVlTbFUxMjQwMFlJbVJwWWpKRWxqVXMwRU81V1lfYkxiRlZlLXVDOVZTXzNnT3RCWUhfZ3JmQXYyRFpmOGF4VkhXRWJIdzJWaG9ldWF0bjZWWE5sNUJlS1RGODJXS0UtbHl5S2ZGV1o2YmFJaDk0MGVBY2JVUUtUVmdpRdIBrAFBVV95cUxORG11aUVKazkxMzJEM01wR3RtSWpkbGk5NEREekZXZDF1cDEwU19MTS1NNk5GRElyQjRpcjRtc2FhLWkycDBjYXd4OFhIMThXZU9FZUpjNDlKY3ZSNG9uN282ODVreEZCVjA4QXJfemEzX1ZmMEZnRnk2TGNqNEZZeGw3NXhVdXd5NkZsUEYtbnlOeVhlNzVkTmZYdkUzOTFZVmhlRmdfUVA0Ujcw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "ipo",
+      "seed": "307 appl containers dec ipo open",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO OPENING DATE",
+      "headline": "APPL Containers *₹307-cr IPO* Opens on 17 December 2026",
+      "points": [
+        "APPL Containers ₹307-crore IPO will open on 17 December 2026.",
+        "The issue includes a fresh issue of 12.3 lakh equity shares.",
+        "Promoters will offer 25.15 lakh shares through an Offer For Sale."
+      ],
+      "source": "BusinessLine, Rediff MoneyWiz"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "Industrial shipping containers stacked neatly inside a large commercial cargo yard under bright daytime lighting."
+  },
+  "telegram_message_id": 2375,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Rediff MoneyWiz\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece | https://news.google.com/rss/articles/CBMirgFBVV95cUxOcUZ4UDg5M0JVTVdhSDg2NkI5VUYtZG1iTnFqYVlsYkNtbjdpUkJwNFZlbklkSWFFaDV0aTlMU2pKTFdIVGluakZHblVCb2xLbGFQYngycHA1X0JLWXktZWdrVDY3cTN3bnd4b1VPMkkzVzg0SXk3Y1JIMmN2Rmc0LVpudlZMakI2a21lTmJVb0c5MEdMaGJLdUZfYjhwZDdWUTZaV2RQQnZGOVc5RkHSAbQBQVVfeXFMUDVYYTk4TFFrV211ZERmZ3NMS2psXy14WGVtMlJoRXkxSjVwV3oxcHJRcWI0aFI3TGFpbTlWRC02X3BJZi1tbFJWVGxYbzdadHFlUVU5VllmWE5LSWswRjgwcWJYUWNtV1lXVzNDTEVGR0xjRUlmam43bWs4TG1aeFVzNnhVNUVXdk9IS0ZNMUVZdUtoc2ZITzhNV3d5eWxZYjRvZXdJS3BFUFNydUoxR1F0VUhq?oc=5 | https://news.google.com/rss/articles/CBMipwFBVV95cUxOZldxbEtGWWpnNTdLSlJHeXQ2UjJYeU1LRUNiYVJsaUlMTHF0cVlTbFUxMjQwMFlJbVJwWWpKRWxqVXMwRU81V1lfYkxiRlZlLXVDOVZTXzNnT3RCWUhfZ3JmQXYyRFpmOGF4VkhXRWJIdzJWaG9ldWF0bjZWWE5sNUJlS1RGODJXS0UtbHl5S2ZGV1o2YmFJaDk0MGVBY2JVUUtUVmdpRdIBrAFBVV95cUxORG11aUVKazkxMzJEM01wR3RtSWpkbGk5NEREekZXZDF1cDEwU19MTS1NNk5GRElyQjRpcjRtc2FhLWkycDBjYXd4OFhIMThXZU9FZUpjNDlKY3ZSNG9uN282ODVreEZCVjA4QXJfemEzX1ZmMEZnRnk2TGNqNEZZeGw3NXhVdXd5NkZsUEYtbnlOeVhlNzVkTmZYdkUzOTFZVmhlRmdfUVA0Ujcw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - APPL Containers ₹307-cr IPO Opens on 17 December 2026",
+  "telegram_media_ids": [
+    2374
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "12111259-d5e02",
+  "kind": "news",
+  "created": "2026-12-11T12:59:15.913289+05:30",
+  "images": [
+    "media/2026-12-11/news-125915-54ca_1.jpg"
+  ],
+  "caption": "Stock market news | Reliance to pay ₹16,371 crore to settle KG-D6 dispute\n\nReliance and the Government of India have ended a 13-year dispute regarding the KG-D6 block. Reliance will pay ₹16,371 crore to settle allegations that it extracted natural gas from adjoining ONGC fields. The Supreme Court mediated the settlement.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Reliance #KG-D6 #ONGC #TickerMarketIndia",
+  "threads_text": "Stock market news | Reliance to pay ₹16,371 crore to settle KG-D6 dispute\n\nReliance and the Government of India have ended a 13-year dispute regarding the KG-D6 block. Reliance will pay ₹16,371 crore to settle allegations that it extracted natural gas from adjoining ONGC fields. The Supreme Court mediated the settlement.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Reliance #KG-D6 #ONGC #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "RELIANCE ₹1,286.80 (+0.63%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "ONGC ₹220.55 (-0.38%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/news/variety/reliance-to-pay-rs-16371-cr-to-settle-kg-d6-gas-migration-dispute-with-govt/article71803051.ece | https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "solar",
+      "seed": "371 centre crore dispute end gas reliance settlement",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Reliance Industries Ltd",
+          "symbol": "RELIANCE",
+          "price": 1286.8,
+          "chg": 8.0,
+          "pct": 0.63,
+          "time_text": "11 Dec, 12:58 PM IST"
+        },
+        {
+          "name": "Oil & Natural Gas Corporation Ltd",
+          "symbol": "ONGC",
+          "price": 220.55,
+          "chg": -0.85,
+          "pct": -0.38,
+          "time_text": "11 Dec, 12:58 PM IST"
+        }
+      ],
+      "label": "DISPUTE SETTLED",
+      "headline": "Reliance to pay *₹16,371 crore* to settle KG-D6 dispute",
+      "points": [
+        "Reliance will pay ₹16,371 crore to settle the KG-D6 gas migration dispute.",
+        "The Supreme Court mediated the settlement between Reliance and the Government.",
+        "The settlement ends a 13-year legal battle over adjoining ONGC gas fields."
+      ],
+      "source": "NSE prices, BusinessLine, Mint"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "An offshore oil and gas drilling rig standing in the middle of a vast calm ocean under a blue sky."
+  },
+  "telegram_message_id": 2373,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Mint\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ RELIANCE ₹1,286.80 (+0.63%): NSE = Yahoo\n✅ ONGC ₹220.55 (-0.38%): NSE = Yahoo\n✅ written by gemini; sources: https://www.thehindubusinessline.com/news/variety/reliance-to-pay-rs-16371-cr-to-settle-kg-d6-gas-migration-dispute-with-govt/article71803051.ece | https://www.livemint.com/companies/news/ril-centre-settle-2-8-billion-kg-d6-gas-migration-dispute-through-mediation-11796968315135.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Reliance to pay ₹16,371 crore to settle KG-D6 dispute",
+  "telegram_media_ids": [
+    2372
+  ]
+}

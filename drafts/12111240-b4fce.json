@@ -1,0 +1,69 @@
+{
+  "id": "12111240-b4fce",
+  "kind": "news",
+  "created": "2026-12-11T12:40:32.627849+05:30",
+  "images": [
+    "media/2026-12-11/news-124032-1e10_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI Proposes Easing ESG Rating Provider Norms\n\nUnder the proposed framework, global players may be permitted to enter the Indian market. The proposal also allows for dual business models and enables providers to undertake foreign operations.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #ESG #IndianEconomy #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI Proposes Easing ESG Rating Provider Norms\n\nUnder the proposed framework, global players may be permitted to enter the Indian market. The proposal also allows for dual business models and enables providers to undertake foreign operations.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #ESG #IndianEconomy #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, ETLegalWorld"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2t6MEZoV3Y5aUhmejFoaU93bGZSNTJpS2FQUVRhcC1nSWZXelRJWXdpeFZRS2QtS2J0LVVVYVN3alYyckJrTmtxclJTTV8yQUFoQnVNR21WUUdVVHRPSjJzZnVNOVJNdVJ0MTNQbTNYVHR1dXhBSnJxY19lcmtpbHFSWmp2S2VDRG1TRHJJT2FITHIza3lqaVVYQ054c0Nkcm5WSk5TbGt1Z0FTUzIyeWhWWXBoWWFaNDZFbWUtNVN4TWRGZkRQc1RRMnpPVV91VHJWY2dFSVZzaGJpbXZ4YS13QUFVQdIB6wFBVV95cUxNSDZaNWhYcFpyc3lyb1dERmVITVI0bVJ5LVdRSk96aUU0cFJZamhfT0VPVTh6dVp6UXc0LWlNbTZzSXRMclJ2NHZjMEpLXzd3akFEdi1UQWQ1STVjRWpaRUxMd3J0WnVCbnFQVGNPV0dBdXJyc1Q0VlVLRTJRM3lVN2dNcHNDU2pPVjhqVjRPbC1pVzMxclA2VXRkTWUzQ3BrUGEzUXFGYjRhc05MUEl6UFBGS0hTanA4OTZYejVBODFhRnpRZm50ODJ5SjM1UWE4RGNRZ3FMdHp6THNESXRPdzFxWnFrYmE4eEQ4?oc=5 | https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece | https://www.cnbctv18.com/market/indias-market-regulator-sebi-proposes-easing-esg-rating-provider-rules-20052437.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "market_up",
+      "seed": "easing esg proposes provider rating regulator rules sebi",
+      "tone": null,
+      "quotes": [],
+      "label": "SEBI PROPOSALS",
+      "headline": "*SEBI* Proposes Easing ESG Rating Provider Norms",
+      "points": [
+        "SEBI proposed easing ESG rating provider rules on 10 December 2026.",
+        "The proposals include lower net worth requirements to reduce entry barriers.",
+        "Global players, foreign operations, and dual business models may be allowed."
+      ],
+      "source": "BusinessLine, CNBC-TV18, ETLegalWorld"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A modern office building facade made of glass and steel reflecting the daylight outdoors."
+  },
+  "telegram_message_id": 2371,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, ETLegalWorld\n✅ fresh: newest source 3.7 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQd2t6MEZoV3Y5aUhmejFoaU93bGZSNTJpS2FQUVRhcC1nSWZXelRJWXdpeFZRS2QtS2J0LVVVYVN3alYyckJrTmtxclJTTV8yQUFoQnVNR21WUUdVVHRPSjJzZnVNOVJNdVJ0MTNQbTNYVHR1dXhBSnJxY19lcmtpbHFSWmp2S2VDRG1TRHJJT2FITHIza3lqaVVYQ054c0Nkcm5WSk5TbGt1Z0FTUzIyeWhWWXBoWWFaNDZFbWUtNVN4TWRGZkRQc1RRMnpPVV91VHJWY2dFSVZzaGJpbXZ4YS13QUFVQdIB6wFBVV95cUxNSDZaNWhYcFpyc3lyb1dERmVITVI0bVJ5LVdRSk96aUU0cFJZamhfT0VPVTh6dVp6UXc0LWlNbTZzSXRMclJ2NHZjMEpLXzd3akFEdi1UQWQ1STVjRWpaRUxMd3J0WnVCbnFQVGNPV0dBdXJyc1Q0VlVLRTJRM3lVN2dNcHNDU2pPVjhqVjRPbC1pVzMxclA2VXRkTWUzQ3BrUGEzUXFGYjRhc05MUEl6UFBGS0hTanA4OTZYejVBODFhRnpRZm50ODJ5SjM1UWE4RGNRZ3FMdHp6THNESXRPdzFxWnFrYmE4eEQ4?oc=5 | https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece | https://www.cnbctv18.com/market/indias-market-regulator-sebi-proposes-easing-esg-rating-provider-rules-20052437.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI Proposes Easing ESG Rating Provider Norms",
+  "telegram_media_ids": [
+    2370
+  ]
+}

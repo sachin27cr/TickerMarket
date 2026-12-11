@@ -1349,5 +1349,90 @@
       "papers",
       "sachin"
     ]
+  },
+  {
+    "when": "2026-12-11T12:40:35.690029+05:30",
+    "title": "India's market regulator SEBI proposes easing ESG rating provider rules",
+    "bucket": null,
+    "lead": [
+      "easing",
+      "esg",
+      "proposes",
+      "provider",
+      "rating",
+      "regulator",
+      "rules",
+      "sebi"
+    ],
+    "tokens": [
+      "allows",
+      "easing",
+      "enter",
+      "entry",
+      "esg",
+      "global",
+      "norms",
+      "players",
+      "proposes",
+      "provider",
+      "rating",
+      "regulator",
+      "rules",
+      "sebi"
+    ]
+  },
+  {
+    "when": "2026-12-11T12:59:18.968890+05:30",
+    "title": "Reliance, Centre end KG-D6 gas dispute with ₹16,371 crore settlement",
+    "bucket": null,
+    "lead": [
+      "371",
+      "centre",
+      "crore",
+      "dispute",
+      "end",
+      "gas",
+      "reliance",
+      "settlement"
+    ],
+    "tokens": [
+      "371",
+      "centre",
+      "crore",
+      "dispute",
+      "end",
+      "gas",
+      "govt",
+      "migration",
+      "pay",
+      "reliance",
+      "settle",
+      "settlement"
+    ]
+  },
+  {
+    "when": "2026-12-11T13:06:30.137950+05:30",
+    "title": "APPL Containers' ₹307-cr IPO to open on Dec 17",
+    "bucket": null,
+    "lead": [
+      "307",
+      "appl",
+      "containers",
+      "dec",
+      "ipo",
+      "open"
+    ],
+    "tokens": [
+      "307",
+      "appl",
+      "containers",
+      "dates",
+      "dec",
+      "details",
+      "ipo",
+      "open",
+      "opens",
+      "price"
+    ]
   }
 ]
