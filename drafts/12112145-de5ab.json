@@ -1,0 +1,69 @@
+{
+  "id": "12112145-de5ab",
+  "kind": "news",
+  "created": "2026-12-11T21:45:07.307280+05:30",
+  "images": [
+    "media/2026-12-11/news-214507-b233_1.jpg"
+  ],
+  "caption": "Stock market news | OYO IPO 40% subscribed on Day 1 bidding\n\nOravel Stays, known as OYO, launched an IPO worth ₹3,350 crore. On the first day of bidding, 40% of the issue was subscribed, and the public offer remains open until 15 December.\nThe company says the funds will help reduce debt and support its Singapore subsidiary. Share allotment is set for 16 December, with a tentative listing on 18 December.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #OYOIPO #IndianStocks #IPOWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | OYO IPO 40% subscribed on Day 1 bidding\n\nOravel Stays, known as OYO, launched an IPO worth ₹3,350 crore. On the first day of bidding, 40% of the issue was subscribed, and the public offer remains open until 15 December.\nThe company says the funds will help reduce debt and support its Singapore subsidiary. Share allotment is set for 16 December, with a tentative listing on 18 December.\n\n#StockMarketIndia #OYOIPO #IndianStocks #IPOWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, YourStory.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMifkFVX3lxTE5qT0NtR2pkVHRsT1VNMjZpSVZmN1k0WjI4RDA5VC1TbUI4XzIzSjhRT0R0ZERHTEJhbGdtNWhVOWlwNzlLb0xtNnoxcmZBQVIzTzZ1aFFFOEpIdkhRU3RsVlVpVFR2WHJHN1B5b3BsaUVmXy00U1VMWW1SRjJZZw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "ipo",
+      "seed": "booked check demand details drive ipo key oyo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "OYO IPO *40%* subscribed on *Day 1* bidding",
+      "points": [
+        "IPO size is ₹3,350 crore.",
+        "40% of shares were subscribed on the first bidding day.",
+        "Proceeds will be used to cut debt and fund the Singapore subsidiary."
+      ],
+      "source": "Economic Times, YourStory.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A sleek office interior with a conference table and large screen displaying stock market graphs."
+  },
+  "telegram_message_id": 2420,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, YourStory.com\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMifkFVX3lxTE5qT0NtR2pkVHRsT1VNMjZpSVZmN1k0WjI4RDA5VC1TbUI4XzIzSjhRT0R0ZERHTEJhbGdtNWhVOWlwNzlLb0xtNnoxcmZBQVIzTzZ1aFFFOEpIdkhRU3RsVlVpVFR2WHJHN1B5b3BsaUVmXy00U1VMWW1SRjJZZw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - OYO IPO 40% subscribed on Day 1 bidding",
+  "telegram_media_ids": [
+    2419
+  ]
+}
