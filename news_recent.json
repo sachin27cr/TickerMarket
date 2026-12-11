@@ -1,186 +1,5 @@
 [
   {
-    "when": "2026-12-09T21:09:01.929787+05:30",
-    "title": "Mphasis Block Deal: Blackstone likely to sell 9% stake worth ₹4,185 crore",
-    "bucket": null,
-    "lead": [
-      "185",
-      "blackstone",
-      "block",
-      "crore",
-      "deal",
-      "likely",
-      "mphasis",
-      "sell",
-      "stake",
-      "worth"
-    ],
-    "tokens": [
-      "159",
-      "185",
-      "blackstone",
-      "block",
-      "crore",
-      "deal",
-      "likely",
-      "mphasis",
-      "sell",
-      "stake",
-      "worth"
-    ]
-  },
-  {
-    "when": "2026-12-09T21:09:11.382273+05:30",
-    "title": "SEBI extends deadline to June 2027 for merchant bankers to implement SBU framework",
-    "bucket": null,
-    "lead": [
-      "2027",
-      "bankers",
-      "deadline",
-      "extends",
-      "framework",
-      "implement",
-      "june",
-      "merchant",
-      "sbu",
-      "sebi"
-    ],
-    "tokens": [
-      "2027",
-      "bankers",
-      "deadline",
-      "extends",
-      "framework",
-      "implement",
-      "jun",
-      "june",
-      "merchant",
-      "sbu",
-      "sebi"
-    ]
-  },
-  {
-    "when": "2026-12-09T21:09:28.957211+05:30",
-    "title": "Gold subdued as US Fed rate decision looms",
-    "bucket": "gold_metals",
-    "lead": [
-      "decision",
-      "fed",
-      "gold",
-      "looms",
-      "rate",
-      "subdued"
-    ],
-    "tokens": [
-      "ahead",
-      "decision",
-      "eases",
-      "fed",
-      "gold",
-      "looms",
-      "price",
-      "rate",
-      "slip",
-      "subdued",
-      "titan"
-    ]
-  },
-  {
-    "when": "2026-12-09T23:50:47.952118+05:30",
-    "title": "SAIL OFS launched at ₹148 per share; government eyes up to ₹4,279 crore",
-    "bucket": null,
-    "lead": [
-      "148",
-      "279",
-      "crore",
-      "eyes",
-      "government",
-      "launched",
-      "ofs",
-      "per",
-      "sail"
-    ],
-    "tokens": [
-      "148",
-      "279",
-      "centre",
-      "crore",
-      "eyes",
-      "government",
-      "govt",
-      "launched",
-      "offer",
-      "offload",
-      "ofs",
-      "per",
-      "sail",
-      "sale",
-      "sell",
-      "stake",
-      "through"
-    ]
-  },
-  {
-    "when": "2026-12-09T23:54:35.945591+05:30",
-    "title": "Despite muted listing after reduced IPO, Swara remains bullish on acquisitions",
-    "bucket": null,
-    "lead": [
-      "acquisitions",
-      "bullish",
-      "despite",
-      "ipo",
-      "listing",
-      "muted",
-      "reduced",
-      "remains",
-      "swara"
-    ],
-    "tokens": [
-      "acquisitions",
-      "bullish",
-      "despite",
-      "ipo",
-      "listing",
-      "muted",
-      "reduced",
-      "remains",
-      "swara"
-    ]
-  },
-  {
-    "when": "2026-12-09T23:55:11.152650+05:30",
-    "title": "NSE to add seven stocks to F&O segment from December 30; Cupid, Groww, Lenskart in list",
-    "bucket": null,
-    "lead": [
-      "add",
-      "cupid",
-      "december",
-      "f&o",
-      "groww",
-      "lenskart",
-      "list",
-      "nse",
-      "segment",
-      "seven"
-    ],
-    "tokens": [
-      "add",
-      "contracts",
-      "cupid",
-      "december",
-      "f&o",
-      "groww",
-      "individual",
-      "introduce",
-      "lenskart",
-      "list",
-      "nse",
-      "securities",
-      "segment",
-      "seven"
-    ]
-  },
-  {
     "when": "2026-12-10T03:56:49.896063+05:30",
     "title": "Aurionpro bags ₹150 crore order to install ticketing system for Nagpur Metro Phase 2",
     "bucket": null,
@@ -1415,6 +1234,99 @@
       "oyo",
       "qibs",
       "subscribed"
+    ]
+  },
+  {
+    "when": "2026-12-12T02:53:50.917406+05:30",
+    "title": "Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil",
+    "bucket": null,
+    "lead": [
+      "202",
+      "765",
+      "easing",
+      "highlights",
+      "nifty",
+      "oil",
+      "pts",
+      "sensex"
+    ],
+    "tokens": [
+      "202",
+      "752",
+      "765",
+      "900",
+      "closing",
+      "crude",
+      "easing",
+      "falling",
+      "gains",
+      "highlights",
+      "jumps",
+      "lower",
+      "nifty",
+      "oil",
+      "points",
+      "pts",
+      "rebound",
+      "reclaims",
+      "sensex",
+      "sharply"
+    ]
+  },
+  {
+    "when": "2026-12-12T03:12:22.634402+05:30",
+    "title": "IPO jackpots of 2026: 5 stocks that delivered up to 465% returns — Indo-MIM, Accretion Nutraveda to Devson Catalyst",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "465",
+      "accretion",
+      "catalyst",
+      "delivered",
+      "devson",
+      "indo",
+      "ipo",
+      "jackpots",
+      "mim",
+      "nutraveda",
+      "returns"
+    ],
+    "tokens": [
+      "2026",
+      "465",
+      "accretion",
+      "catalyst",
+      "delivered",
+      "devson",
+      "indo",
+      "ipo",
+      "jackpots",
+      "mim",
+      "nutraveda",
+      "returns"
+    ]
+  },
+  {
+    "when": "2026-12-12T03:24:32.042655+05:30",
+    "title": "RBI steps to boost rupee, economy disappoints markets: 10 developments",
+    "bucket": "rupee_forex",
+    "lead": [
+      "boost",
+      "developments",
+      "disappoints",
+      "economy",
+      "rbi",
+      "rupee",
+      "steps"
+    ],
+    "tokens": [
+      "boost",
+      "developments",
+      "disappoints",
+      "economy",
+      "rbi",
+      "rupee",
+      "steps"
     ]
   }
 ]

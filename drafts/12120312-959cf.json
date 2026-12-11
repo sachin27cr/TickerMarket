@@ -1,0 +1,69 @@
+{
+  "id": "12120312-959cf",
+  "kind": "news",
+  "created": "2026-12-12T03:12:20.293411+05:30",
+  "images": [
+    "media/2026-12-12/news-031220-a711_1.jpg"
+  ],
+  "caption": "Stock market news | BSE saw 248 IPO listings in 2026\n\nIndia's IPO market stayed active in 2026. A total of 248 listings took place on the BSE so far. Vans Electroengineerings delivered the highest returns among them, rising nearly 465 percent from its issue price.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPONews #BSE #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | BSE saw 248 IPO listings in 2026\n\nIndia's IPO market stayed active in 2026. A total of 248 listings took place on the BSE so far. Vans Electroengineerings delivered the highest returns among them, rising nearly 465 percent from its issue price.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPONews #BSE #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html | https://news.google.com/rss/articles/CBMikwJBVV95cUxQVkh5UU04RTNDWm1zNXRuLVhVNGFxV29PbFVWaUF4TF9qSUV4bWloWHJYdEV6LTFxQV9xVm5wTEJBdWRyNnNJbno2MUxSRlBoUWs2eWFZX3Y3UGhRMDRld2ZjcVFaUmdsRkl1WlhyQXRVUjM3SUNHb282dkkwM1VVeHRPNnJpdEhHVXZCV0N5UVdtU3FvTUtydHR1LUVlMW9ZclUyOU9zMDM0bHJkcWVHN3M3VFFmTGRqQS1lWDE5RlZtVkNaMG1fZG13Qk1LWTEza0l4UTBwY202aDFWZEhBM3ZKdlEzdkhsYmJsT1g4V3J2Y1c0bHVyS2JrSnBpdkh5anRBOWxsSkhrMWhfaHdfX3Axa9IBmAJBVV95cUxOVk90NER1b25JQ0Rka09JVlFBVmxkZkxkSTBwNmdrNk84aEMzRjhhWlE0bXBwMkRaU0RvbHRmblE1Q19TWGc4ZjZCeWlOUjZKVEl5NGs3Z25SYnY5XzNFaTQ0LU8zQjlKYzM2V0FDWE5vcHEyaFVQal83eDR0bjNKLTd4Y2hQdGRWcmJsUUp2cjAzclQ5YWktLVNIU2R5Ul9uNHR4MHpraVJRQ240ZVpxbE1KLTkwczRHUHh2Zkh4OUlMeTgxN19ZRGFNdHh4SkZlNnBsVzZPTDRmdzgtOWNuOTdhRXZsaVdpNHpKSkljMXk1YlJoQ1dzZThMTm9EVW5mdVpja0dicHgxaHJnek5LbFRCNG9kSWF0?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "ipo",
+      "seed": "2026 465 accretion catalyst delivered devson indo ipo",
+      "tone": "up",
+      "quotes": [],
+      "label": "IPO MARKET UPDATE",
+      "headline": "*BSE* saw 248 IPO listings in 2026",
+      "points": [
+        "India's IPO market recorded 248 BSE listings so far in 2026.",
+        "Vans Electroengineerings led gains delivering returns of nearly 465 percent from issue price.",
+        "187 mainboard IPO stocks traded above issue price and 61 traded below."
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close-up shot of a wooden gavel resting on a desk in a modern corporate office building with glowing lights in the background."
+  },
+  "telegram_message_id": 2431,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 6.4 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html | https://news.google.com/rss/articles/CBMikwJBVV95cUxQVkh5UU04RTNDWm1zNXRuLVhVNGFxV29PbFVWaUF4TF9qSUV4bWloWHJYdEV6LTFxQV9xVm5wTEJBdWRyNnNJbno2MUxSRlBoUWs2eWFZX3Y3UGhRMDRld2ZjcVFaUmdsRkl1WlhyQXRVUjM3SUNHb282dkkwM1VVeHRPNnJpdEhHVXZCV0N5UVdtU3FvTUtydHR1LUVlMW9ZclUyOU9zMDM0bHJkcWVHN3M3VFFmTGRqQS1lWDE5RlZtVkNaMG1fZG13Qk1LWTEza0l4UTBwY202aDFWZEhBM3ZKdlEzdkhsYmJsT1g4V3J2Y1c0bHVyS2JrSnBpdkh5anRBOWxsSkhrMWhfaHdfX3Axa9IBmAJBVV95cUxOVk90NER1b25JQ0Rka09JVlFBVmxkZkxkSTBwNmdrNk84aEMzRjhhWlE0bXBwMkRaU0RvbHRmblE1Q19TWGc4ZjZCeWlOUjZKVEl5NGs3Z25SYnY5XzNFaTQ0LU8zQjlKYzM2V0FDWE5vcHEyaFVQal83eDR0bjNKLTd4Y2hQdGRWcmJsUUp2cjAzclQ5YWktLVNIU2R5Ul9uNHR4MHpraVJRQ240ZVpxbE1KLTkwczRHUHh2Zkh4OUlMeTgxN19ZRGFNdHh4SkZlNnBsVzZPTDRmdzgtOWNuOTdhRXZsaVdpNHpKSkljMXk1YlJoQ1dzZThMTm9EVW5mdVpja0dicHgxaHJnek5LbFRCNG9kSWF0?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - BSE saw 248 IPO listings in 2026",
+  "telegram_media_ids": [
+    2430
+  ]
+}
