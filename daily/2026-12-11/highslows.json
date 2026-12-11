@@ -1,0 +1,215 @@
+{
+  "ath": 11,
+  "hi52": 22,
+  "lo52": 22,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Axis Bank",
+          "pct": 3.05
+        },
+        {
+          "name": "Apollo Hospitals",
+          "pct": 0.92
+        },
+        {
+          "name": "Eicher Motors",
+          "pct": 0.59
+        }
+      ],
+      "hi52": [
+        {
+          "name": "IndiGo",
+          "pct": 2.75
+        },
+        {
+          "name": "GAIL",
+          "pct": 0.17
+        }
+      ],
+      "lo52": [
+        {
+          "name": "ONGC",
+          "pct": -0.95
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 5,
+      "lo52_count": 1
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Gujarat Fluorochemicals",
+          "pct": 2.26
+        },
+        {
+          "name": "Bank of Maharashtra",
+          "pct": 1.63
+        },
+        {
+          "name": "Marico",
+          "pct": 1.52
+        }
+      ],
+      "hi52": [
+        {
+          "name": "MOTILALOFS",
+          "pct": 0.97
+        },
+        {
+          "name": "Narayana Hrudayalaya",
+          "pct": 0.02
+        }
+      ],
+      "lo52": [
+        {
+          "name": "PI Industries",
+          "pct": -15.27
+        },
+        {
+          "name": "Patanjali Foods",
+          "pct": -15.2
+        },
+        {
+          "name": "Vishal Mega Mart",
+          "pct": -1.39
+        },
+        {
+          "name": "Thermax",
+          "pct": -1.0
+        },
+        {
+          "name": "Supreme Industries",
+          "pct": -0.23
+        },
+        {
+          "name": "Container Corporation of India",
+          "pct": -0.22
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 5,
+      "lo52_count": 7
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Craftsman Automation",
+          "pct": 6.805871732475076
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 0.7569683975016381
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": 1.6900896535013383
+        },
+        {
+          "name": "Piramal Pharma",
+          "pct": 1.227256788872863
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": -0.8711058615089347
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jaiprakash Power Ventures",
+          "pct": -2.4162120031176966
+        },
+        {
+          "name": "India Cements",
+          "pct": -0.8391608391608312
+        },
+        {
+          "name": "APTUS",
+          "pct": -0.6899374378763999
+        },
+        {
+          "name": "Inox Wind",
+          "pct": -0.49348598499802615
+        },
+        {
+          "name": "JBM Auto",
+          "pct": -0.02143622722401345
+        },
+        {
+          "name": "ZFCVINDIA",
+          "pct": 0.04354768471476707
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 5,
+      "lo52_count": 7
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 2.893780429266958
+        },
+        {
+          "name": "Aarti Pharmalabs",
+          "pct": 1.69957081545064
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 0.9479589862642708
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Banco Products",
+          "pct": 14.743727985047814
+        },
+        {
+          "name": "Jubilant Pharmova",
+          "pct": 4.037571849151834
+        },
+        {
+          "name": "Diamond Power Infrastructure",
+          "pct": 3.0508893280632323
+        },
+        {
+          "name": "Gokaldas Exports",
+          "pct": 1.2432278300541748
+        }
+      ],
+      "lo52": [
+        {
+          "name": "ION Exchange",
+          "pct": -1.6223612197028952
+        },
+        {
+          "name": "H.G. Infra Engineering",
+          "pct": -1.4533333333333303
+        },
+        {
+          "name": "CSB Bank",
+          "pct": 0.017464198393297718
+        },
+        {
+          "name": "C.E. Info Systems",
+          "pct": 0.08826125330978839
+        },
+        {
+          "name": "VIP Industries",
+          "pct": 0.5700649608909013
+        },
+        {
+          "name": "Rallis India",
+          "pct": 1.327259434227538
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 7,
+      "lo52_count": 7
+    }
+  }
+}
