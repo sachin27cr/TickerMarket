@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Why West Asia tensions could keep oil prices volatile in 2027",
+  "report": "✅ confirmed by 5 outlets: CNBC TV18, CNBC-TV18, The Financial Express, The Times of India, The Tribune\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states that 'Higher demand and diversified sourcing could impact India's trade balance and fuel costs for consumers.' This specific impact on trade balance and consumer fuel costs is not mentioned in the provided sources.; The draft includes a forecast ('S&P Global forecasts...'), which triggers the advice_or_prediction flag.\n✅ no advice, prediction or rumour language"
+}

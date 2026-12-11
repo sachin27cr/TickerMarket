@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Atomberg Technologies IPO Day 1: Issue fully booked within hours of opening; retail investors lead demand",
+  "report": "✅ confirmed by 2 outlets: Economic Times, Kotak Neo\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states that 'NII and retail portions fully booked' and 'NII Fully Subscribed', but the Kotak Neo source (Day 2) explicitly lists NII subscription at 0.96x and Retail at 0.82x, which contradicts the claim that they are fully booked (1.0x or higher). The Economic Times source mentions they are fully booked, but the specific numbers in the other source contradict the draft's definitive statement without qualification.; The draft claims the subscription supports 'capital-raising goals for growth and expansion', but the sources do not mention Lalbaba Engineering's specific use of proceeds or growth goals (the Atomberg source mentions growth initiatives, but not Lalbaba's).\n✅ no advice, prediction or rumour language"
+}

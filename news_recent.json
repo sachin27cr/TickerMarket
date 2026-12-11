@@ -1,121 +1,5 @@
 [
   {
-    "when": "2026-12-09T12:42:34.228612+05:30",
-    "title": "PhonePe files addendum to IPO papers, reports first-ever consolidated profit of ₹201 crore for 1H FY27",
-    "bucket": null,
-    "lead": [
-      "201",
-      "addendum",
-      "consolidated",
-      "crore",
-      "ever",
-      "files",
-      "first",
-      "fy27",
-      "ipo",
-      "papers",
-      "phonepe",
-      "profit",
-      "reports"
-    ],
-    "tokens": [
-      "201",
-      "addendum",
-      "consolidated",
-      "crore",
-      "ever",
-      "files",
-      "financials",
-      "first",
-      "fresh",
-      "fy27",
-      "h1fy27",
-      "ipo",
-      "papers",
-      "phonepe",
-      "posts",
-      "process",
-      "profit",
-      "profitable",
-      "reports",
-      "resumes",
-      "turns"
-    ]
-  },
-  {
-    "when": "2026-12-09T12:54:46.329358+05:30",
-    "title": "Integris MedTech IPO allotment today: Here's how to check status online on BSE, NSE and KFin Tech",
-    "bucket": null,
-    "lead": [
-      "allotment",
-      "bse",
-      "check",
-      "here",
-      "how",
-      "integris",
-      "ipo",
-      "kfin",
-      "medtech",
-      "nse",
-      "online",
-      "status",
-      "tech"
-    ],
-    "tokens": [
-      "2026",
-      "allotment",
-      "bse",
-      "check",
-      "here",
-      "how",
-      "integris",
-      "ipo",
-      "medtech",
-      "nse",
-      "online",
-      "registrar",
-      "result",
-      "status",
-      "tech",
-      "travelstack"
-    ]
-  },
-  {
-    "when": "2026-12-09T13:13:07.000200+05:30",
-    "title": "Swara Baby Products makes muted stock market debut after IPO gets 70% subscription",
-    "bucket": null,
-    "lead": [
-      "baby",
-      "debut",
-      "gets",
-      "ipo",
-      "makes",
-      "muted",
-      "products",
-      "subscription",
-      "swara"
-    ],
-    "tokens": [
-      "baby",
-      "bourses",
-      "debut",
-      "flat",
-      "gets",
-      "ipo",
-      "list",
-      "make",
-      "makes",
-      "muted",
-      "nearly",
-      "price",
-      "products",
-      "response",
-      "subscription",
-      "swara",
-      "weak"
-    ]
-  },
-  {
     "when": "2026-12-09T17:46:34.530773+05:30",
     "title": "Veritas Finance, InCred Holdings IPOs Day 1: Check subscription status, price bands and key details about the issues",
     "bucket": null,
@@ -1433,6 +1317,64 @@
       "open",
       "opens",
       "price"
+    ]
+  },
+  {
+    "when": "2026-12-11T18:08:18.696378+05:30",
+    "title": "SEBI probes SpiceJet over possible disclosure violations",
+    "bucket": null,
+    "lead": [
+      "disclosure",
+      "possible",
+      "probes",
+      "sebi",
+      "spicejet",
+      "violations"
+    ],
+    "tokens": [
+      "airline",
+      "alleged",
+      "disclosure",
+      "financial",
+      "irregularities",
+      "lapses",
+      "possible",
+      "price",
+      "probes",
+      "reportedly",
+      "sebi",
+      "spicejet",
+      "violations"
+    ]
+  },
+  {
+    "when": "2026-12-11T18:21:55.193691+05:30",
+    "title": "Crompton Greaves enters industrial motor segment under Energion brand, shares jump 4%",
+    "bucket": null,
+    "lead": [
+      "brand",
+      "crompton",
+      "energion",
+      "enters",
+      "greaves",
+      "industrial",
+      "jump",
+      "motor",
+      "segment"
+    ],
+    "tokens": [
+      "brand",
+      "crompton",
+      "energion",
+      "enters",
+      "greaves",
+      "industrial",
+      "jump",
+      "motor",
+      "motors",
+      "powers",
+      "range",
+      "segment"
     ]
   }
 ]

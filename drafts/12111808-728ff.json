@@ -1,0 +1,73 @@
+{
+  "id": "12111808-728ff",
+  "kind": "news",
+  "created": "2026-12-11T18:08:16.386883+05:30",
+  "images": [
+    "media/2026-12-11/news-180816-06ae_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI probes SpiceJet over alleged disclosure violations and financial irregularities\n\nSEBI has launched a probe into SpiceJet over alleged disclosure lapses and financial irregularities. The regulator considers the airline's repeated failure to make key disclosures to investors on time a serious issue.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SpiceJet #SEBI #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI probes SpiceJet over alleged disclosure violations and financial irregularities\n\nSEBI has launched a probe into SpiceJet over alleged disclosure lapses and financial irregularities. The regulator considers the airline's repeated failure to make key disclosures to investors on time a serious issue.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SpiceJet #SEBI #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Kotak Neo, MorungExpress"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SpiceJet\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFlLUV9ocGFybDlxTHVHeEo3XzEwNUd1NWZpamRrajFyUFB6QUl3TERJMnVGemFyWWV4S01JdHRtY3o5NjJROWdQVHdMd05waTBWYXVtVzlWdEZ0RUNLMmdOd2JYSE9RTV9qdV9Sd0N1eFZ0RjJwTDNnemFnY0xodHZ6RVlSUkViV1EteFdITXVmVThvWU5paXBISlA2czRDRDFlQWFTaUZtQQ?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYWYxVW14WThpdDZ1NVBqMzM5d25qVS1nOTBHcFRvUVNDMzFRRnRSaTNFSENHX1NCaTlpMWVyMTVjY3BHc1Y5SFRERUpBZldLb3dfb2dfaFMzTnM2UUI0bUtEOFdHZmp0ZkFqQnZ6MkxVeWEyd0wxTEtxVlFabV9NeFJ3aTJRRVY4QWNyazk5ZE5nM21kYWVMLUdjSjlldU1tWGdCRExUeHVlQXVJcnhzemotYzE5SE45WWNHUkRzWVI0WUQtakJSX1F2ak9XWU9NQm9uazBpaDY?oc=5 | https://www.thehindubusinessline.com/markets/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say/article71803074.ece | https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWRtdzF4ZFgwT1hlcEVmY0ppT09GYy1Ma0dPMXE3ajNyUG9aT0RtQl92bGd3WWFSdWUzQmNSRlI1QlpuRzQ1NW9fWUJPdWFQTTFJVFl4UW1yS2pPZllnMG1GYTJpRXpqYVBiSk4zUWJiMkdaN2Y3dkJPZXhoNEtvM1Q4MEJiR2k5R0lXN1NNYUttclJUOEhMSV8tQ1prdnlLT0VjTUF1U3ppOVFMdmJESk8yUU9iX1k0Z0VEQnktZkhidi1zaUJfREtWcWpCVmPSAdYBQVVfeXFMUG5qeE9LMkI5dWl3WU9CUXJIV3l5ZUIycFV0a2xVWHlTaTlVeHZnTndVNEpSdWZydmJMWHJZQXJYMlpWQU1tWndyZ2dpSm80TkNqb0thanpZdV9aMVhTWjh6czhNSFRXYjZpS3RQSnNTLUtBbTI4TkhnSUtnQmIxTG1IRDVIRHdVdnc1RHREcnlWX1ZmN2dYZllCbVplaFBrWmZ0ckoydUR6aHV1eWNXbjJPXzFqZmNySmFGN013elo4RmxtQW5GYW05RWxnQjlFeFh2Slhxdw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "market_down",
+      "seed": "disclosure possible probes sebi spicejet violations",
+      "tone": "down",
+      "quotes": [],
+      "label": "REGULATORY PROBE",
+      "headline": "SEBI probes *SpiceJet* over alleged disclosure violations and financial irregularities",
+      "points": [
+        "SEBI is probing SpiceJet over alleged disclosure lapses and financial irregularities.",
+        "SpiceJet stock price traded at ₹8.01 on 11 December 2026.",
+        "SpiceJet repeatedly failed to make key investor disclosures on time."
+      ],
+      "source": "BusinessLine, Kotak Neo, MorungExpress"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A commercial passenger airplane parked on an airport tarmac under a cloudy sky."
+  },
+  "telegram_message_id": 2398,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Kotak Neo, MorungExpress\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"SpiceJet\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUFlLUV9ocGFybDlxTHVHeEo3XzEwNUd1NWZpamRrajFyUFB6QUl3TERJMnVGemFyWWV4S01JdHRtY3o5NjJROWdQVHdMd05waTBWYXVtVzlWdEZ0RUNLMmdOd2JYSE9RTV9qdV9Sd0N1eFZ0RjJwTDNnemFnY0xodHZ6RVlSUkViV1EteFdITXVmVThvWU5paXBISlA2czRDRDFlQWFTaUZtQQ?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYWYxVW14WThpdDZ1NVBqMzM5d25qVS1nOTBHcFRvUVNDMzFRRnRSaTNFSENHX1NCaTlpMWVyMTVjY3BHc1Y5SFRERUpBZldLb3dfb2dfaFMzTnM2UUI0bUtEOFdHZmp0ZkFqQnZ6MkxVeWEyd0wxTEtxVlFabV9NeFJ3aTJRRVY4QWNyazk5ZE5nM21kYWVMLUdjSjlldU1tWGdCRExUeHVlQXVJcnhzemotYzE5SE45WWNHUkRzWVI0WUQtakJSX1F2ak9XWU9NQm9uazBpaDY?oc=5 | https://www.thehindubusinessline.com/markets/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say/article71803074.ece | https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWRtdzF4ZFgwT1hlcEVmY0ppT09GYy1Ma0dPMXE3ajNyUG9aT0RtQl92bGd3WWFSdWUzQmNSRlI1QlpuRzQ1NW9fWUJPdWFQTTFJVFl4UW1yS2pPZllnMG1GYTJpRXpqYVBiSk4zUWJiMkdaN2Y3dkJPZXhoNEtvM1Q4MEJiR2k5R0lXN1NNYUttclJUOEhMSV8tQ1prdnlLT0VjTUF1U3ppOVFMdmJESk8yUU9iX1k0Z0VEQnktZkhidi1zaUJfREtWcWpCVmPSAdYBQVVfeXFMUG5qeE9LMkI5dWl3WU9CUXJIV3l5ZUIycFV0a2xVWHlTaTlVeHZnTndVNEpSdWZydmJMWHJZQXJYMlpWQU1tWndyZ2dpSm80TkNqb0thanpZdV9aMVhTWjh6czhNSFRXYjZpS3RQSnNTLUtBbTI4TkhnSUtnQmIxTG1IRDVIRHdVdnc1RHREcnlWX1ZmN2dYZllCbVplaFBrWmZ0ckoydUR6aHV1eWNXbjJPXzFqZmNySmFGN013elo4RmxtQW5GYW05RWxnQjlFeFh2Slhxdw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI probes SpiceJet over alleged disclosure violations and financial irregularities",
+  "telegram_media_ids": [
+    2397
+  ]
+}
