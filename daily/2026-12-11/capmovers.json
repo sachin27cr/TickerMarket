@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "TVSMOTOR",
+        "last": 4480.0,
+        "chg": 160.0,
+        "pct": 3.7,
+        "prev": 4320.0,
+        "year_high": 4636.1,
+        "year_low": 3228.0,
+        "day_high": 4493.7,
+        "day_low": 4272.6,
+        "name": "TVS Motor"
+      },
+      {
+        "symbol": "TMPV",
+        "last": 266.65,
+        "chg": 8.65,
+        "pct": 3.35,
+        "prev": 258.0,
+        "year_high": 408.0,
+        "year_low": 251.5,
+        "day_high": 269.9,
+        "day_low": 253.85,
+        "name": "Tata Motors Passenger Vehicles"
+      },
+      {
+        "symbol": "BAJAJHLDNG",
+        "last": 12227.0,
+        "chg": 394.0,
+        "pct": 3.33,
+        "prev": 11833.0,
+        "year_high": 12899.0,
+        "year_low": 8588.0,
+        "day_high": 12227.0,
+        "day_low": 11704.0,
+        "name": "Bajaj Holdings & Investment"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "POWERINDIA",
+        "last": 30450.0,
+        "chg": -1100.0,
+        "pct": -3.49,
+        "prev": 31550.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 30870.0,
+        "day_low": 30070.0,
+        "name": "Hitachi Energy India"
+      },
+      {
+        "symbol": "DRREDDY",
+        "last": 1367.8,
+        "chg": -49.2,
+        "pct": -3.47,
+        "prev": 1417.0,
+        "year_high": 1452.3,
+        "year_low": 1101.0,
+        "day_high": 1420.1,
+        "day_low": 1366.8,
+        "name": "Dr Reddy's"
+      },
+      {
+        "symbol": "MUTHOOTFIN",
+        "last": 2491.0,
+        "chg": -76.3,
+        "pct": -2.97,
+        "prev": 2567.3,
+        "year_high": 4149.5,
+        "year_low": 2305.0,
+        "day_high": 2512.7,
+        "day_low": 2463.6,
+        "name": "Muthoot Finance"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 217.23,
+        "chg": 24.43,
+        "pct": 12.67,
+        "prev": 192.8,
+        "year_high": 421.6,
+        "year_low": 169.0,
+        "day_high": 219.72,
+        "day_low": 191.5,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "ENDURANCE",
+        "last": 2756.0,
+        "chg": 90.9,
+        "pct": 3.41,
+        "prev": 2665.1,
+        "year_high": 3072.0,
+        "year_low": 2142.8,
+        "day_high": 2768.6,
+        "day_low": 2633.5,
+        "name": "Endurance Technologies"
+      },
+      {
+        "symbol": "JSWENERGY",
+        "last": 493.75,
+        "chg": 15.45,
+        "pct": 3.23,
+        "prev": 478.3,
+        "year_high": 617.35,
+        "year_low": 427.75,
+        "day_high": 496.5,
+        "day_low": 460.0,
+        "name": "JSW Energy"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PIIND",
+        "last": 1348.1,
+        "chg": -242.9,
+        "pct": -15.27,
+        "prev": 1591.0,
+        "year_high": 3414.8,
+        "year_low": 1342.8,
+        "day_high": 1575.9,
+        "day_low": 1342.8,
+        "name": "PI Industries"
+      },
+      {
+        "symbol": "GVT&D",
+        "last": 4156.0,
+        "chg": -174.9,
+        "pct": -4.04,
+        "prev": 4330.9,
+        "year_high": 5650.0,
+        "year_low": 2523.2,
+        "day_high": 4200.0,
+        "day_low": 4090.0,
+        "name": "GE Vernova T&D India"
+      },
+      {
+        "symbol": "APARINDS",
+        "last": 14730.0,
+        "chg": -542.0,
+        "pct": -3.55,
+        "prev": 15272.0,
+        "year_high": 19265.0,
+        "year_low": 6801.0,
+        "day_high": 15201.0,
+        "day_low": 14685.0,
+        "name": "Apar Industries"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "CRAFTSMAN",
+        "last": 13606.0,
+        "prev": 12739.0,
+        "chg": 867.0,
+        "pct": 6.805871732475076,
+        "day_high": 13721.0,
+        "day_low": 12602.0,
+        "year_high": 13721.0,
+        "year_low": 6451.5,
+        "name": "Craftsman Automation"
+      },
+      {
+        "symbol": "CARBORUNIV",
+        "last": 1088.9,
+        "prev": 1035.2,
+        "chg": 53.7,
+        "pct": 5.187403400309123,
+        "day_high": 1185.800048828125,
+        "day_low": 1076.0,
+        "year_high": 1368.9000244140625,
+        "year_low": 735.2000122070312,
+        "name": "Carborundum Universal"
+      },
+      {
+        "symbol": "CROMPTON",
+        "last": 202.72,
+        "prev": 193.12,
+        "chg": 9.6,
+        "pct": 4.97100248550124,
+        "day_high": 204.38999938964844,
+        "day_low": 190.39999389648438,
+        "year_high": 310.5,
+        "year_low": 189.3000030517578,
+        "name": "Crompton"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "STLTECH",
+        "last": 584.9,
+        "prev": 615.65,
+        "chg": -30.75,
+        "pct": -4.994721026557297,
+        "day_high": 595.0,
+        "day_low": 584.9000244140625,
+        "year_high": 1051.0999755859375,
+        "year_low": 84.5999984741211,
+        "name": "Sterlite Technologies"
+      },
+      {
+        "symbol": "BBOX",
+        "last": 1076.1,
+        "prev": 1126.05,
+        "chg": -49.95,
+        "pct": -4.435859864126819,
+        "day_high": 1117.5,
+        "day_low": 1072.0,
+        "year_high": 1165.0,
+        "year_low": 444.29998779296875,
+        "name": "Black Box"
+      },
+      {
+        "symbol": "WELCORP",
+        "last": 2202.6,
+        "prev": 2300.9,
+        "chg": -98.3,
+        "pct": -4.272241296883836,
+        "day_high": 2305.0,
+        "day_low": 2191.0,
+        "year_high": 2900.0,
+        "year_low": 710.0,
+        "name": "Welspun Corp"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "BANCOINDIA",
+        "last": 798.1,
+        "prev": 695.55,
+        "chg": 102.55,
+        "pct": 14.743727985047814,
+        "day_high": 834.0,
+        "day_low": 689.1500244140625,
+        "year_high": 834.0,
+        "year_low": 502.0,
+        "name": "Banco Products"
+      },
+      {
+        "symbol": "DBREALTY",
+        "last": 84.89,
+        "prev": 77.83,
+        "chg": 7.06,
+        "pct": 9.071052293460108,
+        "day_high": 85.73999786376953,
+        "day_low": 76.0199966430664,
+        "year_high": 148.3000030517578,
+        "year_low": 74.7699966430664,
+        "name": "Valor Estate"
+      },
+      {
+        "symbol": "SUNDRMFAST",
+        "last": 1074.2,
+        "prev": 1016.7,
+        "chg": 57.5,
+        "pct": 5.655552276974525,
+        "day_high": 1082.0,
+        "day_low": 1010.0,
+        "year_high": 1347.199951171875,
+        "year_low": 730.0999755859375,
+        "name": "Sundram Fasteners"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PCJEWELLER",
+        "last": 13.86,
+        "prev": 15.03,
+        "chg": -1.17,
+        "pct": -7.784431137724551,
+        "day_high": 14.880000114440918,
+        "day_low": 13.75,
+        "year_high": 20.100000381469727,
+        "year_low": 7.46999979019165,
+        "name": "PC Jeweller"
+      },
+      {
+        "symbol": "NEOGEN",
+        "last": 2887.3,
+        "prev": 3071.1,
+        "chg": -183.8,
+        "pct": -5.984826283741973,
+        "day_high": 3045.0,
+        "day_low": 2788.5,
+        "year_high": 3100.0,
+        "year_low": 995.2000122070312,
+        "name": "Neogen Chemicals"
+      },
+      {
+        "symbol": "E2E",
+        "last": 462.0,
+        "prev": 486.3,
+        "chg": -24.3,
+        "pct": -4.996915484268972,
+        "day_high": 480.0,
+        "day_low": 462.0,
+        "year_high": 765.0,
+        "year_low": 183.36000061035156,
+        "name": "E2E Networks"
+      }
+    ]
+  }
+}
