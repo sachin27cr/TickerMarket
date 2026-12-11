@@ -105,12 +105,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-11/reel_evening-202344-2c09.mp4"
   },
   "telegram_message_id": 2413,
-  "posted": {},
+  "posted": {
+    "instagram": "18104096918420379",
+    "facebook": "2208405646381171"
+  },
   "video": "media/2026-12-11/reel_evening-202344-2c09.mp4",
   "script": [
     "1. Stock market today. The Nifty gained 202 points today, and Nifty Auto led the charge. Here is how the day played out.",
@@ -125,5 +128,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     2412
-  ]
+  ],
+  "posted_at": "2026-12-11T20:27:20.031489+05:30"
 }
