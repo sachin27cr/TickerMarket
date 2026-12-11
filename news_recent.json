@@ -1,71 +1,5 @@
 [
   {
-    "when": "2026-12-09T05:29:13.076336+05:30",
-    "title": "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?",
-    "bucket": "global",
-    "lead": [
-      "bets",
-      "bonds",
-      "bps",
-      "does",
-      "dollar",
-      "fed",
-      "high",
-      "hike",
-      "mean",
-      "meeting",
-      "rate",
-      "what"
-    ],
-    "tokens": [
-      "ahead",
-      "another",
-      "bets",
-      "bonds",
-      "bps",
-      "does",
-      "dollar",
-      "fed",
-      "high",
-      "hike",
-      "inflation",
-      "lies",
-      "mean",
-      "meeting",
-      "pressure",
-      "rate",
-      "set",
-      "trump",
-      "what",
-      "worries"
-    ]
-  },
-  {
-    "when": "2026-12-09T05:41:28.167543+05:30",
-    "title": "Godrej Consumer names Jubilant FoodWorks finance boss as CFO",
-    "bucket": null,
-    "lead": [
-      "boss",
-      "cfo",
-      "consumer",
-      "finance",
-      "foodworks",
-      "godrej",
-      "jubilant",
-      "names"
-    ],
-    "tokens": [
-      "boss",
-      "cfo",
-      "consumer",
-      "finance",
-      "foodworks",
-      "godrej",
-      "jubilant",
-      "names"
-    ]
-  },
-  {
     "when": "2026-12-09T10:14:25.528793+05:30",
     "title": "KKR-backed InCred Holdings IPO opens today: Should you subscribe to the ₹1,494.05 crore issue?",
     "bucket": null,
@@ -1302,6 +1236,117 @@
       "streak",
       "three",
       "winning"
+    ]
+  },
+  {
+    "when": "2026-12-11T10:08:53.105340+05:30",
+    "title": "Ananya Birla’s Svatantra Microfin fixes IPO price band for Rs 2,115 crore offer. Check all important details",
+    "bucket": null,
+    "lead": [
+      "115",
+      "all",
+      "ananya",
+      "band",
+      "birla",
+      "check",
+      "crore",
+      "details",
+      "fixes",
+      "important",
+      "ipo",
+      "microfin",
+      "offer",
+      "price",
+      "svatantra"
+    ],
+    "tokens": [
+      "104",
+      "110",
+      "115",
+      "200",
+      "advent",
+      "ananya",
+      "backed",
+      "band",
+      "birla",
+      "crore",
+      "firm",
+      "ipo",
+      "microfin",
+      "price",
+      "sets",
+      "svatantra",
+      "targets",
+      "valuation"
+    ]
+  },
+  {
+    "when": "2026-12-11T10:14:01.257393+05:30",
+    "title": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags",
+    "bucket": null,
+    "lead": [
+      "700",
+      "around",
+      "drags",
+      "flat",
+      "hcl",
+      "hindalco",
+      "infosys",
+      "nifty",
+      "sensex",
+      "tech",
+      "top",
+      "turns"
+    ],
+    "tokens": [
+      "700",
+      "around",
+      "drags",
+      "flat",
+      "hcl",
+      "hindalco",
+      "infosys",
+      "nifty",
+      "sensex",
+      "tech",
+      "top",
+      "turns"
+    ]
+  },
+  {
+    "when": "2026-12-11T10:17:02.870061+05:30",
+    "title": "SAIL OFS opens for retail investors today: Should you participate in Rs 4,279 crore offer?",
+    "bucket": null,
+    "lead": [
+      "279",
+      "crore",
+      "investors",
+      "offer",
+      "ofs",
+      "opens",
+      "participate",
+      "retail",
+      "sail",
+      "should",
+      "you"
+    ],
+    "tokens": [
+      "279",
+      "answer",
+      "crore",
+      "experts",
+      "here",
+      "how",
+      "investors",
+      "offer",
+      "ofs",
+      "opens",
+      "participate",
+      "retail",
+      "sail",
+      "should",
+      "subscribe",
+      "you"
     ]
   }
 ]

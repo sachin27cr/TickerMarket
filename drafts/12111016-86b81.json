@@ -1,0 +1,82 @@
+{
+  "id": "12111016-86b81",
+  "kind": "news",
+  "created": "2026-12-11T10:16:59.925046+05:30",
+  "images": [
+    "media/2026-12-11/news-101659-6b30_1.jpg"
+  ],
+  "caption": "Stock market news | SAIL OFS Opens For Retail Subscription At Floor Price Of ₹148\n\nOn 11 December 2026, the Offer for Sale of Steel Authority of India (SAIL) opened for retail investor subscription. The government is selling a 3.5% stake in the company. The floor price for the offer has been fixed at ₹148 per share.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SAIL #OFS #IndianShareMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | SAIL OFS Opens For Retail Subscription At Floor Price Of ₹148\n\nOn 11 December 2026, the Offer for Sale of Steel Authority of India (SAIL) opened for retail investor subscription. The government is selling a 3.5% stake in the company. The floor price for the offer has been fixed at ₹148 per share.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SAIL #OFS #IndianShareMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Economic Times, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SAIL ₹156.92 (-1.15%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/sail-share-price-ofs-opens-for-retail-investors-today-cut-off-price-how-to-subscribe-explained-20052639.htm | https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html | https://economictimes.indiatimes.com/markets/ipos/fpos/sail-ofs-opens-for-retail-investors-today-should-you-participate-in-rs-4279-crore-offer/articleshow/136641180.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 11 Dec 2026",
+      "theme": "market_down",
+      "seed": "279 crore investors offer ofs opens participate retail",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Steel Authority of India Ltd",
+          "symbol": "SAIL",
+          "price": 156.92,
+          "chg": -1.82,
+          "pct": -1.15,
+          "time_text": "11 Dec, 10:16 AM IST"
+        }
+      ],
+      "label": "STAKE SALE",
+      "headline": "*SAIL OFS* Opens For Retail Subscription At Floor Price Of ₹148",
+      "points": [
+        "The government is selling a 3.5% stake in SAIL worth ₹4,279 crore.",
+        "Institutional investors subscribed to the SAIL OFS 6.74 times.",
+        "The floor price for the SAIL OFS is fixed at ₹148."
+      ],
+      "source": "NSE prices, CNBC-TV18, Economic Times, Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A large industrial steel plant with molten metal flowing into molds inside a manufacturing facility."
+  },
+  "telegram_message_id": 2362,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Economic Times, Mint\n✅ fresh: newest source 1.4 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ SAIL ₹156.92 (-1.15%): NSE = Yahoo\n✅ written by gemini; sources: https://www.cnbctv18.com/market/sail-share-price-ofs-opens-for-retail-investors-today-cut-off-price-how-to-subscribe-explained-20052639.htm | https://www.livemint.com/market/stock-market-news/sail-ofs-for-retail-investors-opens-today-should-you-subscribe-experts-answer-11796958546738.html | https://economictimes.indiatimes.com/markets/ipos/fpos/sail-ofs-opens-for-retail-investors-today-should-you-participate-in-rs-4279-crore-offer/articleshow/136641180.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SAIL OFS Opens For Retail Subscription At Floor Price Of ₹148",
+  "telegram_media_ids": [
+    2361
+  ]
+}
