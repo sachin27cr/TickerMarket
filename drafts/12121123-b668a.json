@@ -1,0 +1,93 @@
+{
+  "id": "12121123-b668a",
+  "kind": "reel_ath",
+  "created": "2026-12-12T11:23:24.259932+05:30",
+  "images": [
+    "media/2026-12-12/reel_ath-112324-de76_cover.jpg"
+  ],
+  "caption": "Stocks at all-time high | 49 all-time highs, 26 52-week lows this week\n\nAll-time highs this week (49):\n\nLarge Cap (10): Eternal (Zomato) (+9.84%), Bosch (+5.38%), Tech Mahindra (+4.55%), Motherson (+3.63%), Eicher Motors (+2.48%), Axis Bank (+1.70%) and 4 more in the reel\n\nMid Cap (13): Gujarat Fluorochemicals (+9.41%), Bank of Maharashtra (+7.17%), Coforge (+6.93%), Laurus Labs (+5.09%), Marico (+2.48%), UNO Minda (+1.92%) and 7 more in the reel\n\nSmall Cap (20): Black Box (+18.26%), Sai Life Sciences (+8.01%), Navin Fluorine International (+6.61%), Sansera Engineering (+5.96%), Cupid (+5.75%), Asahi India Glass (+4.92%) and 14 more in the reel\n\nMicro Cap (6): Pearl Global Industries (+3.71%), Sudeep Pharma (+3.08%), Tilaknagar Industries (+1.48%), Indo Count Industries (+0.29%), QPOWER (-0.19%), Neogen Chemicals (-0.81%)\n\n52-week lows this week (26):\n\nLarge Cap (1): ONGC (-1.28%)\n\nMid Cap (9): PI Industries (-16.62%), Patanjali Foods (-15.14%), Vishal Mega Mart (-6.55%), Supreme Industries (-2.97%), Thermax (-2.67%), Container Corporation of India (-2.24%) and 3 more in the reel\n\nSmall Cap (7): Jaiprakash Power Ventures (-4.35%), CHAMBLFERT (-1.37%), ZFCVINDIA (-1.27%), JBM Auto (+0.20%), Bata India (+1.46%), Creditaccess Grameen (+2.39%) and 1 more in the reel\n\nMicro Cap (9): Piccadily Agro Industries (-6.19%), VIP Industries (-6.12%), Vaibhav Global (-1.27%), Equitas Small Finance Bank (-1.08%), Indian Metals & Ferro Alloys (-0.45%), C.E. Info Systems (+0.09%) and 3 more in the reel\n\nWeekly % change in brackets.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time high | 49 all-time highs, 26 52-week lows this week\n\nAll-time highs this week (49):\n\nLarge Cap (10): Eternal (Zomato) (+9.84%), Bosch (+5.38%), Tech Mahindra (+4.55%), Motherson (+3.63%), Eicher Motors (+2.48%), Axis Bank (+1.70%) and 4 more in the reel\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (04 Dec -> 11 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks checked; 10 all-time highs, 1 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 13 all-time highs, 9 52-week lows; 1 listed < 1 year skipped"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 247 stocks checked; 20 all-time highs, 7 52-week lows; 7 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 6 all-time highs, 9 52-week lows; 12 listed < 1 year skipped, 6 dropped (Yahoo and NSE levels differ), 1 without data for this week"
+    ],
+    [
+      "ok",
+      "9 stock(s) left out - Yahoo history does not match NSE closes: TEJASNET, NIACL, BANCOINDIA, DYNAMATECH, EMBDL, KRBL, PCJEWELLER, SIGMAADV, STYLAMIND"
+    ],
+    [
+      "ok",
+      "voice-over: en-US-BrianMultilingualNeural"
+    ],
+    [
+      "ok",
+      "reel: 19 scenes, 86 s, 8.3 MB"
+    ],
+    [
+      "ok",
+      "caption: all 63 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-12/reel_ath-112324-de76.mp4"
+  },
+  "telegram_message_id": 2454,
+  "posted": {},
+  "video": "media/2026-12-12/reel_ath-112324-de76.mp4",
+  "script": [
+    "1. Stocks at all-time high. This week, 49 stocks hit an all-time high, and 26 sank to a 52-week low. Here are all the names.",
+    "2. First, all-time highs. In large caps, 10 stocks hit an all-time high.",
+    "3. (on-screen list, no voice)",
+    "4. In mid caps, 13 stocks hit an all-time high.",
+    "5. (on-screen list, no voice)",
+    "6. (on-screen list, no voice)",
+    "7. In small caps, 20 stocks hit an all-time high.",
+    "8. (on-screen list, no voice)",
+    "9. (on-screen list, no voice)",
+    "10. (on-screen list, no voice)",
+    "11. In micro caps, 6 stocks hit an all-time high.",
+    "12. Now the 52-week lows. In large caps, 1 stock fell to a 52-week low.",
+    "13. In mid caps, 9 stocks fell to a 52-week low.",
+    "14. (on-screen list, no voice)",
+    "15. In small caps, 7 stocks fell to a 52-week low.",
+    "16. (on-screen list, no voice)",
+    "17. In micro caps, 9 stocks fell to a 52-week low.",
+    "18. (on-screen list, no voice)",
+    "19. For more market data, visit our page and follow Ticker Market India."
+  ],
+  "report_text": "✅ weekly % from NSE bhavcopy closes (04 Dec -> 11 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 10 all-time highs, 1 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 13 all-time highs, 9 52-week lows; 1 listed < 1 year skipped\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 247 stocks checked; 20 all-time highs, 7 52-week lows; 7 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 6 all-time highs, 9 52-week lows; 12 listed < 1 year skipped, 6 dropped (Yahoo and NSE levels differ), 1 without data for this week\n✅ 9 stock(s) left out - Yahoo history does not match NSE closes: TEJASNET, NIACL, BANCOINDIA, DYNAMATECH, EMBDL, KRBL, PCJEWELLER, SIGMAADV, STYLAMIND\n✅ voice-over: en-US-BrianMultilingualNeural\n✅ reel: 19 scenes, 86 s, 8.3 MB\n✅ caption: all 63 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high",
+  "telegram_media_ids": [
+    2453
+  ]
+}
