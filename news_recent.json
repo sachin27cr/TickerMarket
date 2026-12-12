@@ -1,193 +1,5 @@
 [
   {
-    "when": "2026-12-10T17:45:59.939462+05:30",
-    "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
-    "bucket": null,
-    "lead": [
-      "250",
-      "billion",
-      "deepseek",
-      "early",
-      "february",
-      "filing",
-      "ipo",
-      "people",
-      "say",
-      "valuation",
-      "weighs"
-    ],
-    "tokens": [
-      "250",
-      "aims",
-      "billion",
-      "deepseek",
-      "early",
-      "february",
-      "filing",
-      "ipo",
-      "people",
-      "plans",
-      "report",
-      "say",
-      "valuation",
-      "weighs"
-    ]
-  },
-  {
-    "when": "2026-12-10T17:46:32.268860+05:30",
-    "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
-    "bucket": "rupee_forex",
-    "lead": [
-      "bids",
-      "dollar",
-      "drag",
-      "fuel",
-      "intervention",
-      "lender",
-      "rbi",
-      "run",
-      "rupee",
-      "speculation",
-      "state",
-      "strong"
-    ],
-    "tokens": [
-      "bids",
-      "dollar",
-      "drag",
-      "fuel",
-      "intervention",
-      "lender",
-      "rbi",
-      "run",
-      "rupee",
-      "speculation",
-      "state",
-      "strong"
-    ]
-  },
-  {
-    "when": "2026-12-10T17:47:00.081805+05:30",
-    "title": "Quadria Capital secures partial exit in Encube Ethicals IPO amid strong investor demand",
-    "bucket": null,
-    "lead": [
-      "capital",
-      "demand",
-      "encube",
-      "ethicals",
-      "exit",
-      "investor",
-      "ipo",
-      "partial",
-      "quadria",
-      "secures",
-      "strong"
-    ],
-    "tokens": [
-      "capital",
-      "demand",
-      "encube",
-      "ethicals",
-      "exit",
-      "investor",
-      "ipo",
-      "partial",
-      "quadria",
-      "secures",
-      "strong"
-    ]
-  },
-  {
-    "when": "2026-12-10T21:07:03.387317+05:30",
-    "title": "SEBI proposes routing profits from brokers' erroneous trades to investor protection fund",
-    "bucket": null,
-    "lead": [
-      "brokers",
-      "erroneous",
-      "fund",
-      "investor",
-      "profits",
-      "proposes",
-      "protection",
-      "routing",
-      "sebi",
-      "trades"
-    ],
-    "tokens": [
-      "brokers",
-      "despite",
-      "erroneous",
-      "fund",
-      "investor",
-      "profits",
-      "proposes",
-      "protection",
-      "protest",
-      "routing",
-      "sebi",
-      "sending",
-      "trade",
-      "trades"
-    ]
-  },
-  {
-    "when": "2026-12-10T21:28:42.804013+05:30",
-    "title": "SAT rejects former IndusInd Bank CEO Khurana's plea for wider document access",
-    "bucket": null,
-    "lead": [
-      "access",
-      "bank",
-      "ceo",
-      "document",
-      "former",
-      "indusind",
-      "khurana",
-      "plea",
-      "rejects",
-      "sat",
-      "wider"
-    ],
-    "tokens": [
-      "access",
-      "bank",
-      "ceo",
-      "document",
-      "former",
-      "indusind",
-      "khurana",
-      "plea",
-      "probe",
-      "rejects",
-      "sat",
-      "wider"
-    ]
-  },
-  {
-    "when": "2026-12-10T21:33:17.246968+05:30",
-    "title": "Vedanta to invest ₹80,000 crore in Rajasthan for Hindustan Zinc expansion",
-    "bucket": null,
-    "lead": [
-      "000",
-      "crore",
-      "expansion",
-      "hindustan",
-      "invest",
-      "rajasthan",
-      "vedanta",
-      "zinc"
-    ],
-    "tokens": [
-      "000",
-      "crore",
-      "expansion",
-      "hindustan",
-      "invest",
-      "rajasthan",
-      "vedanta",
-      "zinc"
-    ]
-  },
-  {
     "when": "2026-12-11T01:46:08.359512+05:30",
     "title": "Atomberg raises ₹596.41 crore from 38 anchor investors ahead of its IPO",
     "bucket": null,
@@ -1219,6 +1031,102 @@
       "project",
       "projects",
       "thane"
+    ]
+  },
+  {
+    "when": "2026-12-13T01:31:18.720451+05:30",
+    "title": "Tata Trusts, Tata Sons seek legal assessment of RBI's proposed NBFC ownership rules: Report",
+    "bucket": "rbi_rates",
+    "lead": [
+      "assessment",
+      "legal",
+      "nbfc",
+      "ownership",
+      "proposed",
+      "rbi",
+      "report",
+      "rules",
+      "seek",
+      "sons",
+      "tata",
+      "trusts"
+    ],
+    "tokens": [
+      "advice",
+      "assessment",
+      "legal",
+      "nbfc",
+      "opinion",
+      "ownership",
+      "proposed",
+      "rbi",
+      "report",
+      "rules",
+      "seek",
+      "sons",
+      "tata",
+      "trusts"
+    ]
+  },
+  {
+    "when": "2026-12-13T01:32:16.282797+05:30",
+    "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+    "bucket": null,
+    "lead": [
+      "077",
+      "cases",
+      "complaints",
+      "disposes",
+      "investor",
+      "marginally",
+      "november",
+      "pending",
+      "rise",
+      "sebi"
+    ],
+    "tokens": [
+      "077",
+      "cases",
+      "complaints",
+      "disposes",
+      "investor",
+      "marginally",
+      "nov",
+      "november",
+      "pending",
+      "resolves",
+      "rise",
+      "sebi"
+    ]
+  },
+  {
+    "when": "2026-12-13T01:33:57.416198+05:30",
+    "title": "Kumbhat Financial Services receives SEBI comments on ₹3.72 crore open offer",
+    "bucket": null,
+    "lead": [
+      "comments",
+      "crore",
+      "financial",
+      "kumbhat",
+      "offer",
+      "open",
+      "receives",
+      "sebi",
+      "services"
+    ],
+    "tokens": [
+      "comments",
+      "crore",
+      "final",
+      "financial",
+      "gets",
+      "kumbhat",
+      "limited",
+      "offer",
+      "open",
+      "receives",
+      "sebi",
+      "services"
     ]
   }
 ]
