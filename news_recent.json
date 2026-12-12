@@ -1,109 +1,5 @@
 [
   {
-    "when": "2026-12-10T03:56:49.896063+05:30",
-    "title": "Aurionpro bags ₹150 crore order to install ticketing system for Nagpur Metro Phase 2",
-    "bucket": null,
-    "lead": [
-      "150",
-      "aurionpro",
-      "bags",
-      "crore",
-      "install",
-      "metro",
-      "nagpur",
-      "order",
-      "phase",
-      "system",
-      "ticketing"
-    ],
-    "tokens": [
-      "150",
-      "aurionpro",
-      "bags",
-      "crore",
-      "fare",
-      "install",
-      "metro",
-      "nagpur",
-      "order",
-      "phase",
-      "system",
-      "ticketing",
-      "wins"
-    ]
-  },
-  {
-    "when": "2026-12-10T03:57:05.991481+05:30",
-    "title": "Monomark Engineering makes strong debut, lists at up to 24% premium",
-    "bucket": null,
-    "lead": [
-      "debut",
-      "engineering",
-      "lists",
-      "makes",
-      "monomark",
-      "premium",
-      "strong"
-    ],
-    "tokens": [
-      "139",
-      "82x",
-      "bidding",
-      "bse",
-      "debut",
-      "during",
-      "engineering",
-      "ipo",
-      "list",
-      "listing",
-      "lists",
-      "makes",
-      "monomark",
-      "premium",
-      "strong",
-      "subscription"
-    ]
-  },
-  {
-    "when": "2026-12-10T03:57:15.813188+05:30",
-    "title": "US Fed Meeting Highlights: Fed raises rates, signals two more hikes coming in 2027 despite Trump's protests",
-    "bucket": "global",
-    "lead": [
-      "2027",
-      "coming",
-      "despite",
-      "fed",
-      "highlights",
-      "hikes",
-      "meeting",
-      "more",
-      "protests",
-      "raises",
-      "rates",
-      "signals",
-      "trump",
-      "two"
-    ],
-    "tokens": [
-      "2027",
-      "bps",
-      "coming",
-      "despite",
-      "fed",
-      "highlights",
-      "hikes",
-      "interest",
-      "meeting",
-      "more",
-      "protests",
-      "raises",
-      "rates",
-      "signals",
-      "trump",
-      "two"
-    ]
-  },
-  {
     "when": "2026-12-10T08:30:17.996029+05:30",
     "title": "RBI panel proposes quantum-readiness framework for financial sector, targets full adoption by 2029",
     "bucket": "rbi_rates",
@@ -1327,6 +1223,110 @@
       "rbi",
       "rupee",
       "steps"
+    ]
+  },
+  {
+    "when": "2026-12-12T05:56:29.292427+05:30",
+    "title": "Closing Bell, 11 December 2026: Benchmarks Recover From Early Selling Pressure; Close in Positive Territory",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "bell",
+      "benchmarks",
+      "close",
+      "closing",
+      "december",
+      "early",
+      "positive",
+      "pressure",
+      "recover",
+      "selling",
+      "territory"
+    ],
+    "tokens": [
+      "2026",
+      "also",
+      "bell",
+      "benchmarks",
+      "broader",
+      "close",
+      "closing",
+      "december",
+      "early",
+      "midday",
+      "nifty",
+      "positive",
+      "pressure",
+      "recover",
+      "red",
+      "round",
+      "selling",
+      "sensex",
+      "territory",
+      "trade",
+      "weekly"
+    ]
+  },
+  {
+    "when": "2026-12-12T06:08:39.995745+05:30",
+    "title": "SAT order gives Jane Street fresh ammunition to challenge Sebi’s manipulation case",
+    "bucket": null,
+    "lead": [
+      "ammunition",
+      "case",
+      "challenge",
+      "fresh",
+      "gives",
+      "jane",
+      "manipulation",
+      "order",
+      "sat",
+      "sebi",
+      "street"
+    ],
+    "tokens": [
+      "ammunition",
+      "case",
+      "challenge",
+      "fresh",
+      "gives",
+      "jane",
+      "manipulation",
+      "order",
+      "sat",
+      "sebi",
+      "street"
+    ]
+  },
+  {
+    "when": "2026-12-12T06:34:39.853266+05:30",
+    "title": "Crude Oil This Week: Brent cracks below $84 to 4-month low amid hawkish Fed, stronger dollar",
+    "bucket": "crude_oil",
+    "lead": [
+      "below",
+      "brent",
+      "cracks",
+      "crude",
+      "dollar",
+      "fed",
+      "hawkish",
+      "low",
+      "month",
+      "oil",
+      "stronger"
+    ],
+    "tokens": [
+      "below",
+      "brent",
+      "cracks",
+      "crude",
+      "dollar",
+      "fed",
+      "hawkish",
+      "low",
+      "month",
+      "oil",
+      "stronger"
     ]
   }
 ]

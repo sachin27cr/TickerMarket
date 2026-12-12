@@ -1,0 +1,69 @@
+{
+  "id": "12120608-61ba7",
+  "kind": "news",
+  "created": "2026-12-12T06:08:37.239437+05:30",
+  "images": [
+    "media/2026-12-12/news-060837-1549_1.jpg"
+  ],
+  "caption": "Stock market news | SAT order gives Jane Street leverage against SEBI\n\nOn 9 December, the Securities Appellate Tribunal ordered SEBI to supply Jane Street with missing trade and order log data, including counterparties' details, with personal identifiers masked.\nThe order gives Jane Street new evidence to contest SEBI's manipulation case, potentially affecting regulatory scrutiny and market confidence.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | SAT order gives Jane Street leverage against SEBI\n\nOn 9 December, the Securities Appellate Tribunal ordered SEBI to supply Jane Street with missing trade and order log data, including counterparties' details, with personal identifiers masked.\nThe order gives Jane Street new evidence to contest SEBI's manipulation case, potentially affecting regulatory scrutiny and market confidence.\n\n#StockMarketIndia #SEBI #Regulation #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzU2MVBnaVFTTy1VMmU2aDFvTnRDdlBCQ3dDWGhFOVJQVFVOOEthWm9fcFV0VkltVG9VWmVuNzNyYXJMQXR5V3JQdlQxVjkteng3YXRCSUVMbTkwd0J0U2k1djczQ082U2l0bDhwQ0kySi1KR0VoNmZMOXRxS3VtSzVhLXdCLXN0OWxmTFNlNUM3OGUtZ2hBN1lGdkt1SW9DWldxeG5jTjRsUGc5LVA5elN1QkxQOVdVRElhUm8ySFY0ZU9oLUZvUUozUlRrb3E5bWJB0gHYAUFVX3lxTE40T2FKYkR3Q1p2NVljTmdqTUhOQ1NvVFUyTTNNT29wbUQ1Tld5OTNsSEY5MDlEZFJkR193aEpvRERmQ2F4anpjTkNxT1ZNLXVTcWtQam9SVWNGU2RrbXg5di10N1hiQnpvam56RlNLc05QbDlmbEJxanZJS2I3RkdNbzZldHNvd19Uemx4R3RYeEhDVmIwZF9vdWlhZkZheFRLeXNTYW1xQmJwTXZUVGVRaDFYNENBTkhuUE8wMEg3bWpaZXNmdGM0VEFLQ2o5NUtNalZWZ1Byaw?oc=5 | https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Sat, 12 Dec 2026",
+      "theme": "market_up",
+      "seed": "ammunition case challenge fresh gives jane manipulation order",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY UPDATE",
+      "headline": "*SAT* order gives *Jane Street* leverage against *SEBI*",
+      "points": [
+        "The SAT issued an order on 9 December directing SEBI to provide missing trade data.",
+        "SEBI must give Jane Street trade and order log details with masked counterparties.",
+        "Data includes names, broker details and permanent account numbers masked."
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A close-up of a courtroom gavel beside stacks of sealed legal documents on a wooden desk."
+  },
+  "telegram_message_id": 2438,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPXzU2MVBnaVFTTy1VMmU2aDFvTnRDdlBCQ3dDWGhFOVJQVFVOOEthWm9fcFV0VkltVG9VWmVuNzNyYXJMQXR5V3JQdlQxVjkteng3YXRCSUVMbTkwd0J0U2k1djczQ082U2l0bDhwQ0kySi1KR0VoNmZMOXRxS3VtSzVhLXdCLXN0OWxmTFNlNUM3OGUtZ2hBN1lGdkt1SW9DWldxeG5jTjRsUGc5LVA5elN1QkxQOVdVRElhUm8ySFY0ZU9oLUZvUUozUlRrb3E5bWJB0gHYAUFVX3lxTE40T2FKYkR3Q1p2NVljTmdqTUhOQ1NvVFUyTTNNT29wbUQ1Tld5OTNsSEY5MDlEZFJkR193aEpvRERmQ2F4anpjTkNxT1ZNLXVTcWtQam9SVWNGU2RrbXg5di10N1hiQnpvam56RlNLc05QbDlmbEJxanZJS2I3RkdNbzZldHNvd19Uemx4R3RYeEhDVmIwZF9vdWlhZkZheFRLeXNTYW1xQmJwTXZUVGVRaDFYNENBTkhuUE8wMEg3bWpaZXNmdGM0VEFLQ2o5NUtNalZWZ1Byaw?oc=5 | https://www.livemint.com/companies/sat-order-gives-jane-street-fresh-ammunition-to-challenge-sebi-s-manipulation-case-11796980669255.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SAT order gives Jane Street leverage against SEBI",
+  "telegram_media_ids": [
+    2437
+  ]
+}

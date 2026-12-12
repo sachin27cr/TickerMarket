@@ -1,0 +1,69 @@
+{
+  "id": "12120634-b6035",
+  "kind": "news",
+  "created": "2026-12-12T06:34:37.047853+05:30",
+  "images": [
+    "media/2026-12-12/news-063437-8e77_1.jpg"
+  ],
+  "caption": "Stock market news | Brent crude oil cracks below $84 to four-month low\n\nBrent crude oil prices declined below $84 this week, touching a four-month low. The drop in crude oil prices came amid a hawkish Federal Reserve and a stronger US dollar.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CrudeOil #BrentCrude #GlobalMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Brent crude oil cracks below $84 to four-month low\n\nBrent crude oil prices declined below $84 this week, touching a four-month low. The drop in crude oil prices came amid a hawkish Federal Reserve and a stronger US dollar.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CrudeOil #BrentCrude #GlobalMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Zee Business"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUl9XSW5vdlQ4ZUN6ako4SWRjdmVqNS1jTHN5a291Wmc2bWl6dy1aQWtkTVg0ZHBnNWoxYzlfZnZ6T3BBb1haYkFTZmhkT3hzZHNRSm9HS0I5REcxaklPTDBDUl9IOVpkbloxRE1RaG4xSkpOZlg2SkFRRUF1c2lOeU9nZEZaS2pINzBXTVdyNm5QVnQ1bVZNWmptbzcxWUw3UmJ3WTJmWTJfalVEVThoVVc1WDY1OGQ1eFB2cFc0YUFUVERXbjQydEZUZk1WR2lpa19oakg1bTRxZk96?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Sat, 12 Dec 2026",
+      "theme": "oil",
+      "seed": "below brent cracks crude dollar fed hawkish low",
+      "tone": "down",
+      "quotes": [],
+      "label": "CRUDE SLUMP",
+      "headline": "*Brent* crude oil cracks below $84 to four-month low",
+      "points": [
+        "Brent crude oil prices dropped below the $84 mark.",
+        "Crude oil hit a four-month low this week.",
+        "Prices fell due to a hawkish Federal Reserve and stronger dollar."
+      ],
+      "source": "Zee Business"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "An industrial oil refinery with tall distillation towers and storage tanks during sunset."
+  },
+  "telegram_message_id": 2440,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Zee Business\n✅ fresh: newest source 5.4 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUl9XSW5vdlQ4ZUN6ako4SWRjdmVqNS1jTHN5a291Wmc2bWl6dy1aQWtkTVg0ZHBnNWoxYzlfZnZ6T3BBb1haYkFTZmhkT3hzZHNRSm9HS0I5REcxaklPTDBDUl9IOVpkbloxRE1RaG4xSkpOZlg2SkFRRUF1c2lOeU9nZEZaS2pINzBXTVdyNm5QVnQ1bVZNWmptbzcxWUw3UmJ3WTJmWTJfalVEVThoVVc1WDY1OGQ1eFB2cFc0YUFUVERXbjQydEZUZk1WR2lpa19oakg1bTRxZk96?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Brent crude oil cracks below $84 to four-month low",
+  "telegram_media_ids": [
+    2439
+  ]
+}
