@@ -1,0 +1,74 @@
+{
+  "id": "12121107-dd154",
+  "kind": "weekly_ath",
+  "created": "2026-12-12T11:07:07.718479+05:30",
+  "images": [
+    "media/2026-12-12/weekly_ath-110707-9fbe_1.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_2.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_3.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_4.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_5.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_6.jpg",
+    "media/2026-12-12/weekly_ath-110707-9fbe_7.jpg"
+  ],
+  "caption": "Stocks at all-time highs this week (7-11 Dec 2026)\n\n49 stocks across the four market-cap groups made a new all-time high in the week of 7-11 Dec 2026.\n\nLarge Cap: 10 stocks - Eternal (Zomato) (+9.84%), Bosch (+5.38%), Tech Mahindra (+4.55%)\nMid Cap: 13 stocks - Gujarat Fluorochemicals (+9.41%), Bank of Maharashtra (+7.17%), Coforge (+6.93%)\nSmall Cap: 20 stocks - Black Box (+18.26%), Sai Life Sciences (+8.01%), Navin Fluorine International (+6.61%)\nMicro Cap: 6 stocks - Pearl Global Industries (+3.71%), Sudeep Pharma (+3.08%), Tilaknagar Industries (+1.48%)\n\nWeekly % change shown in brackets. Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Stocks listed for less than 52 weeks are not included. Swipe for up to 10 stocks in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time highs this week (7-11 Dec 2026)\n\n49 stocks across the four market-cap groups made a new all-time high in the week of 7-11 Dec 2026.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (04 Dec -> 11 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks checked; 10 all-time highs, 1 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 13 all-time highs, 9 52-week lows; 1 listed < 1 year skipped"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 247 stocks checked; 20 all-time highs, 7 52-week lows; 7 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 6 all-time highs, 9 52-week lows; 12 listed < 1 year skipped, 6 dropped (Yahoo and NSE levels differ), 1 without data for this week"
+    ],
+    [
+      "ok",
+      "9 stock(s) left out - Yahoo history does not match NSE closes: TEJASNET, NIACL, BANCOINDIA, DYNAMATECH, EMBDL, KRBL, PCJEWELLER, SIGMAADV, STYLAMIND"
+    ],
+    [
+      "ok",
+      "caption: all 25 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 2452,
+  "posted": {},
+  "report_text": "✅ weekly % from NSE bhavcopy closes (04 Dec -> 11 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 10 all-time highs, 1 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 13 all-time highs, 9 52-week lows; 1 listed < 1 year skipped\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 247 stocks checked; 20 all-time highs, 7 52-week lows; 7 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 243 stocks checked; 6 all-time highs, 9 52-week lows; 12 listed < 1 year skipped, 6 dropped (Yahoo and NSE levels differ), 1 without data for this week\n✅ 9 stock(s) left out - Yahoo history does not match NSE closes: TEJASNET, NIACL, BANCOINDIA, DYNAMATECH, EMBDL, KRBL, PCJEWELLER, SIGMAADV, STYLAMIND\n✅ caption: all 25 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high this week",
+  "alt_text": "Stocks at all-time high this week: Ticker Market India carousel - Stocks at all-time highs this week (7-11 Dec 2026)",
+  "telegram_media_ids": [
+    2445,
+    2446,
+    2447,
+    2448,
+    2449,
+    2450,
+    2451
+  ]
+}
