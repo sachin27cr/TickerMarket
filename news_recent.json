@@ -1,30 +1,5 @@
 [
   {
-    "when": "2026-12-10T10:43:01.990169+05:30",
-    "title": "SEBI seeks clarification from KKR-backed Serentica over InvIT IPO",
-    "bucket": null,
-    "lead": [
-      "backed",
-      "clarification",
-      "invit",
-      "ipo",
-      "kkr",
-      "sebi",
-      "seeks",
-      "serentica"
-    ],
-    "tokens": [
-      "backed",
-      "clarification",
-      "invit",
-      "ipo",
-      "kkr",
-      "sebi",
-      "seeks",
-      "serentica"
-    ]
-  },
-  {
     "when": "2026-12-10T11:45:22.184279+05:30",
     "title": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
     "bucket": null,
@@ -1246,6 +1221,45 @@
       "surrender",
       "surrendered",
       "three"
+    ]
+  },
+  {
+    "when": "2026-12-12T11:24:51.132929+05:30",
+    "title": "Oyo parent PRISM’s IPO attracts bids worth over Rs 800 crore on Day 1; employee portion subscribed 3.06 times",
+    "bucket": null,
+    "lead": [
+      "800",
+      "attracts",
+      "bids",
+      "crore",
+      "employee",
+      "ipo",
+      "oyo",
+      "parent",
+      "portion",
+      "prism",
+      "subscribed",
+      "times",
+      "worth"
+    ],
+    "tokens": [
+      "800",
+      "attracts",
+      "bids",
+      "crore",
+      "demand",
+      "employee",
+      "gets",
+      "ipo",
+      "lead",
+      "oyo",
+      "parent",
+      "portion",
+      "prism",
+      "qibs",
+      "subscribed",
+      "times",
+      "worth"
     ]
   }
 ]
