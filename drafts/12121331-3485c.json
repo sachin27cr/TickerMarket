@@ -1,0 +1,73 @@
+{
+  "id": "12121331-3485c",
+  "kind": "news",
+  "created": "2026-12-12T13:31:17.906911+05:30",
+  "images": [
+    "media/2026-12-12/news-133117-e9eb_1.jpg"
+  ],
+  "caption": "Stock market news | Vedanta Iron and Steel approves merger of 3 subsidiaries\n\nVedanta Iron and Steel has approved a proposal to merge its subsidiaries ESL Steel, Sesa Resources, and Sesa Mining into the listed company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Vedanta #IndianStockMarket #CorporateRestructuring #TickerMarketIndia",
+  "threads_text": "Stock market news | Vedanta Iron and Steel approves merger of 3 subsidiaries\n\nVedanta Iron and Steel has approved a proposal to merge its subsidiaries ESL Steel, Sesa Resources, and Sesa Mining into the listed company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Vedanta #IndianStockMarket #CorporateRestructuring #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 1 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "VISL: NSE ₹23.31 vs Yahoo ₹23.47 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 12 Dec 2026",
+      "theme": "market_up",
+      "seed": "approves big group iron key know merger restructuring",
+      "tone": null,
+      "quotes": [],
+      "label": "SUBSIDIARY MERGER",
+      "headline": "Vedanta Iron and Steel approves *merger of 3 subsidiaries*",
+      "points": [
+        "Vedanta Iron and Steel approved merging three subsidiaries into the company.",
+        "Subsidiaries being merged are ESL Steel, Sesa Resources, and Sesa Mining.",
+        "ESL Steel shareholders will receive shares under an exchange ratio."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "Molten metal being poured in an industrial steel manufacturing plant with glowing sparks and heavy machinery."
+  },
+  "telegram_message_id": 2460,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 1 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ VISL: NSE ₹23.31 vs Yahoo ₹23.47 - no price box\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Vedanta Iron and Steel approves merger of 3 subsidiaries",
+  "telegram_media_ids": [
+    2459
+  ]
+}

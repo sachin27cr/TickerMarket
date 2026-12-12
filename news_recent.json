@@ -1,145 +1,5 @@
 [
   {
-    "when": "2026-12-10T11:45:22.184279+05:30",
-    "title": "Mphasis shares fall 4% after ₹5,545 crore worth of shares change hands",
-    "bucket": null,
-    "lead": [
-      "545",
-      "change",
-      "crore",
-      "fall",
-      "hands",
-      "mphasis",
-      "worth"
-    ],
-    "tokens": [
-      "545",
-      "change",
-      "crore",
-      "fall",
-      "hands",
-      "mphasis",
-      "worth"
-    ]
-  },
-  {
-    "when": "2026-12-10T12:38:04.186910+05:30",
-    "title": "Tablespace gets Sebi approval for IPO, plans ₹800 crore via fresh issue",
-    "bucket": null,
-    "lead": [
-      "800",
-      "approval",
-      "crore",
-      "fresh",
-      "gets",
-      "ipo",
-      "issue",
-      "plans",
-      "sebi",
-      "tablespace",
-      "via"
-    ],
-    "tokens": [
-      "800",
-      "approval",
-      "crore",
-      "fresh",
-      "gets",
-      "ipo",
-      "issue",
-      "nod",
-      "plans",
-      "sebi",
-      "space",
-      "table",
-      "tablespace",
-      "via"
-    ]
-  },
-  {
-    "when": "2026-12-10T12:44:33.348853+05:30",
-    "title": "Defence index surges 2%; HAL, BDL, Paras, Data Patterns, Zen rally up to 5%",
-    "bucket": null,
-    "lead": [
-      "bdl",
-      "data",
-      "defence",
-      "hal",
-      "index",
-      "paras",
-      "patterns",
-      "rally",
-      "surges",
-      "zen"
-    ],
-    "tokens": [
-      "bdl",
-      "data",
-      "dec",
-      "defence",
-      "focus",
-      "gains",
-      "hal",
-      "index",
-      "nifty",
-      "paras",
-      "patterns",
-      "rally",
-      "surges",
-      "tech",
-      "zen"
-    ]
-  },
-  {
-    "when": "2026-12-10T12:58:11.941139+05:30",
-    "title": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print",
-    "bucket": "gold_metals",
-    "lead": [
-      "2026",
-      "2027",
-      "dec",
-      "dips",
-      "dot",
-      "fed",
-      "gold",
-      "hawkish",
-      "mcx",
-      "meet",
-      "prices",
-      "print",
-      "rates",
-      "silver"
-    ],
-    "tokens": [
-      "10g",
-      "200",
-      "2026",
-      "2027",
-      "400",
-      "dec",
-      "dips",
-      "dot",
-      "drops",
-      "fall",
-      "fed",
-      "further",
-      "gold",
-      "hawkish",
-      "hikes",
-      "interest",
-      "mcx",
-      "meet",
-      "prices",
-      "print",
-      "raises",
-      "rate",
-      "rates",
-      "signals",
-      "silver",
-      "slips"
-    ]
-  },
-  {
     "when": "2026-12-10T17:45:59.939462+05:30",
     "title": "DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
     "bucket": null,
@@ -1260,6 +1120,105 @@
       "subscribed",
       "times",
       "worth"
+    ]
+  },
+  {
+    "when": "2026-12-12T13:31:20.528889+05:30",
+    "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
+    "bucket": null,
+    "lead": [
+      "approves",
+      "big",
+      "group",
+      "iron",
+      "key",
+      "know",
+      "merger",
+      "restructuring",
+      "steel",
+      "subsidiaries",
+      "things",
+      "vedanta"
+    ],
+    "tokens": [
+      "approves",
+      "big",
+      "group",
+      "iron",
+      "key",
+      "know",
+      "merger",
+      "restructuring",
+      "steel",
+      "subsidiaries",
+      "things",
+      "vedanta"
+    ]
+  },
+  {
+    "when": "2026-12-12T13:32:20.858236+05:30",
+    "title": "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "check",
+      "consider",
+      "date",
+      "december",
+      "dividend",
+      "gail",
+      "maharatna",
+      "months",
+      "payout",
+      "psu",
+      "record",
+      "yield"
+    ],
+    "tokens": [
+      "2026",
+      "check",
+      "consider",
+      "date",
+      "december",
+      "dividend",
+      "gail",
+      "maharatna",
+      "months",
+      "payout",
+      "psu",
+      "record",
+      "yield"
+    ]
+  },
+  {
+    "when": "2026-12-12T13:32:53.324516+05:30",
+    "title": "Prestige Estates Projects launches ₹2,500 crore first phase of ₹6,000 crore Thane project",
+    "bucket": null,
+    "lead": [
+      "000",
+      "500",
+      "crore",
+      "estates",
+      "first",
+      "launches",
+      "phase",
+      "prestige",
+      "project",
+      "projects",
+      "thane"
+    ],
+    "tokens": [
+      "000",
+      "500",
+      "crore",
+      "estates",
+      "first",
+      "launches",
+      "phase",
+      "prestige",
+      "project",
+      "projects",
+      "thane"
     ]
   }
 ]

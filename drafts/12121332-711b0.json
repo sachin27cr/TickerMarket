@@ -1,0 +1,86 @@
+{
+  "id": "12121332-711b0",
+  "kind": "news",
+  "created": "2026-12-12T13:32:18.175947+05:30",
+  "images": [
+    "media/2026-12-12/news-133218-81ed_1.jpg"
+  ],
+  "caption": "Stock market news | GAIL Board to Consider Interim Dividend on 16 December\n\nGAIL's board will meet on 16 December 2026 to consider an interim dividend for FY27. The PSU stock has gained 16% in three months.\n\nIf approved, shareholders on the register on the 22 December 2026 record date will qualify for the payout. GAIL paid 5.50 rupees per share in the past year.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GAIL #Dividend #PSUStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | GAIL Board to Consider Interim Dividend on 16 December\n\nGAIL's board will meet on 16 December 2026 to consider an interim dividend for FY27. The PSU stock has gained 16% in three months.\n\nIf approved, shareholders on the register on the 22 December 2026 record date will qualify for the payout. GAIL paid 5.50 rupees per share in the past year.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #GAIL #Dividend #PSUStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "GAIL ₹201.72 (+0.17%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/gail-dividend-2026-up-16-in-3-months-maharatna-psu-stock-to-consider-payout-on-16-december-check-record-date-yield-11797052375828.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 12 Dec 2026",
+      "theme": "solar",
+      "seed": "2026 check consider date december dividend gail maharatna",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "GAIL (India) Ltd",
+          "symbol": "GAIL",
+          "price": 201.72,
+          "chg": 0.34,
+          "pct": 0.17,
+          "time_text": "11 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND UPDATE",
+      "headline": "GAIL Board to Consider *Interim Dividend* on 16 December",
+      "points": [
+        "GAIL board meets on 16 December 2026 to consider an interim dividend.",
+        "Record date for the proposed dividend is fixed as 22 December 2026.",
+        "GAIL has paid 5.50 rupees per share over the past year."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "An industrial natural gas pipeline complex with large valves and metal pipes running under a clear sky."
+  },
+  "telegram_message_id": 2462,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ GAIL ₹201.72 (+0.17%): NSE = Yahoo\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/gail-dividend-2026-up-16-in-3-months-maharatna-psu-stock-to-consider-payout-on-16-december-check-record-date-yield-11797052375828.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - GAIL Board to Consider Interim Dividend on 16 December",
+  "telegram_media_ids": [
+    2461
+  ]
+}

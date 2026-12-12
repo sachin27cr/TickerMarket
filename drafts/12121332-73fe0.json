@@ -1,0 +1,82 @@
+{
+  "id": "12121332-73fe0",
+  "kind": "news",
+  "created": "2026-12-12T13:32:50.548317+05:30",
+  "images": [
+    "media/2026-12-12/news-133250-ffc2_1.jpg"
+  ],
+  "caption": "Stock market news | Prestige Estates Projects launches ₹2,500 crore first phase in Thane\n\nPrestige Estates Projects launched the ₹2,500 crore first phase of its ₹6,000 crore Central Thane project. Phase 1 includes 1,229 residential units across four towers.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PrestigeEstates #RealEstateIndia #ThaneRealEstate #TickerMarketIndia",
+  "threads_text": "Stock market news | Prestige Estates Projects launches ₹2,500 crore first phase in Thane\n\nPrestige Estates Projects launched the ₹2,500 crore first phase of its ₹6,000 crore Central Thane project. Phase 1 includes 1,229 residential units across four towers.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PrestigeEstates #RealEstateIndia #ThaneRealEstate #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PRESTIGE ₹1,759.00 (-0.06%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/prestige-estates-projects-share-price-launch-gdv-rs2500-crore-first-phase-rs6000-crore-thane-real-estate-residential-mumbai-20053270.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Sat, 12 Dec 2026",
+      "theme": "market_down",
+      "seed": "000 500 crore estates first launches phase prestige",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Prestige Estates Projects Ltd",
+          "symbol": "PRESTIGE",
+          "price": 1759.0,
+          "chg": -1.0,
+          "pct": -0.06,
+          "time_text": "11 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "PROJECT LAUNCH",
+      "headline": "Prestige Estates Projects launches *₹2,500 crore* first phase in Thane",
+      "points": [
+        "Phase 1 has a value of ₹2,500 crore in Thane.",
+        "The entire Thane project is valued at ₹6,000 crore.",
+        "Phase 1 offers 1,229 residences starting at ₹1.62 crore."
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "realty",
+    "photo_prompt": "Modern high-rise residential towers under construction with construction cranes against a clear blue sky in an urban city."
+  },
+  "telegram_message_id": 2464,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ PRESTIGE ₹1,759.00 (-0.06%): NSE = Yahoo\n✅ written by gemini; sources: https://www.cnbctv18.com/market/prestige-estates-projects-share-price-launch-gdv-rs2500-crore-first-phase-rs6000-crore-thane-real-estate-residential-mumbai-20053270.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Prestige Estates Projects launches ₹2,500 crore first phase in Thane",
+  "telegram_media_ids": [
+    2463
+  ]
+}
