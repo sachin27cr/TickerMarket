@@ -1,117 +1,5 @@
 [
   {
-    "when": "2026-12-10T08:30:17.996029+05:30",
-    "title": "RBI panel proposes quantum-readiness framework for financial sector, targets full adoption by 2029",
-    "bucket": "rbi_rates",
-    "lead": [
-      "2029",
-      "adoption",
-      "financial",
-      "framework",
-      "full",
-      "panel",
-      "proposes",
-      "quantum",
-      "rbi",
-      "readiness",
-      "sector",
-      "targets"
-    ],
-    "tokens": [
-      "2029",
-      "adoption",
-      "banks",
-      "committee",
-      "expert",
-      "financial",
-      "framework",
-      "full",
-      "get",
-      "institutions",
-      "lays",
-      "must",
-      "out",
-      "panel",
-      "proposes",
-      "quantum",
-      "rbi",
-      "readiness",
-      "ready",
-      "recommendatio",
-      "safe",
-      "sector",
-      "sets",
-      "systems",
-      "target",
-      "targets"
-    ]
-  },
-  {
-    "when": "2026-12-10T08:33:27.176591+05:30",
-    "title": "Market Pulse: Key triggers to watch before the December 10 trading session",
-    "bucket": null,
-    "lead": [
-      "december",
-      "key",
-      "pulse",
-      "session",
-      "trading",
-      "triggers",
-      "watch"
-    ],
-    "tokens": [
-      "2026",
-      "bell",
-      "bse",
-      "choppy",
-      "closing",
-      "december",
-      "end",
-      "green",
-      "guide",
-      "intraday",
-      "key",
-      "nifty",
-      "pulse",
-      "resistances",
-      "sensex",
-      "session",
-      "supports",
-      "trading",
-      "triggers",
-      "watch",
-      "witness"
-    ]
-  },
-  {
-    "when": "2026-12-10T08:39:47.669648+05:30",
-    "title": "Adani Enterprises' ₹1,000 crore NCD issue draws ₹1,500 crore bids on day 1",
-    "bucket": null,
-    "lead": [
-      "000",
-      "500",
-      "adani",
-      "bids",
-      "crore",
-      "draws",
-      "enterprises",
-      "issue",
-      "ncd"
-    ],
-    "tokens": [
-      "000",
-      "500",
-      "adani",
-      "attracts",
-      "bids",
-      "crore",
-      "draws",
-      "enterprises",
-      "issue",
-      "ncd"
-    ]
-  },
-  {
     "when": "2026-12-10T10:43:01.990169+05:30",
     "title": "SEBI seeks clarification from KKR-backed Serentica over InvIT IPO",
     "bucket": null,
@@ -1327,6 +1215,37 @@
       "month",
       "oil",
       "stronger"
+    ]
+  },
+  {
+    "when": "2026-12-12T10:24:50.107325+05:30",
+    "title": "RBI penalises three finance companies, cancels registrations of 36 NBFCs; 27 surrender licences",
+    "bucket": "rbi_rates",
+    "lead": [
+      "cancels",
+      "companies",
+      "finance",
+      "licences",
+      "nbfcs",
+      "penalises",
+      "rbi",
+      "registrations",
+      "surrender",
+      "three"
+    ],
+    "tokens": [
+      "cancels",
+      "companies",
+      "finance",
+      "including",
+      "licences",
+      "nbfcs",
+      "penalises",
+      "rbi",
+      "registrations",
+      "surrender",
+      "surrendered",
+      "three"
     ]
   }
 ]
