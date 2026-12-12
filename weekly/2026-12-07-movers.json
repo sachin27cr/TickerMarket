@@ -1,0 +1,322 @@
+{
+  "Large Cap": {
+    "index": "NIFTY 100",
+    "gainers": [
+      {
+        "symbol": "ETERNAL",
+        "name": "Eternal (Zomato)",
+        "start": 371.45,
+        "end": 408.0,
+        "pct": 9.839816933638447
+      },
+      {
+        "symbol": "HCLTECH",
+        "name": "HCLTech",
+        "start": 1438.8,
+        "end": 1536.1,
+        "pct": 6.76257992771754
+      },
+      {
+        "symbol": "ZYDUSLIFE",
+        "name": "Zydus",
+        "start": 1188.0,
+        "end": 1254.9,
+        "pct": 5.6313131313131395
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "name": "Bosch",
+        "start": 53995.0,
+        "end": 56900.0,
+        "pct": 5.38012778961015
+      },
+      {
+        "symbol": "PIDILITIND",
+        "name": "Pidilite",
+        "start": 1556.4,
+        "end": 1638.0,
+        "pct": 5.242868157286039
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VAML",
+        "name": "Vedanta Aluminium Metal",
+        "start": 403.55,
+        "end": 371.95,
+        "pct": -7.830504274563256
+      },
+      {
+        "symbol": "POWERINDIA",
+        "name": "Hitachi Energy India",
+        "start": 32260.0,
+        "end": 30450.0,
+        "pct": -5.610663360198388
+      },
+      {
+        "symbol": "ADANIENT",
+        "name": "Adani Enterprises",
+        "start": 2612.9,
+        "end": 2475.4,
+        "pct": -5.262352175743427
+      },
+      {
+        "symbol": "ADANIPOWER",
+        "name": "Adani Power",
+        "start": 197.0,
+        "end": 188.49,
+        "pct": -4.319796954314716
+      },
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance",
+        "start": 1341.6,
+        "end": 1284.7,
+        "pct": -4.241204531902197
+      }
+    ],
+    "count": 100,
+    "last_day": "2026-12-11",
+    "prev_day": "2026-12-04"
+  },
+  "Mid Cap": {
+    "index": "NIFTY MIDCAP 150",
+    "gainers": [
+      {
+        "symbol": "SWIGGY",
+        "name": "Swiggy",
+        "start": 177.36,
+        "end": 217.23,
+        "pct": 22.479702300405936
+      },
+      {
+        "symbol": "FLUOROCHEM",
+        "name": "Gujarat Fluorochemicals",
+        "start": 5180.3,
+        "end": 5667.6,
+        "pct": 9.406791112483837
+      },
+      {
+        "symbol": "ENDURANCE",
+        "name": "Endurance Technologies",
+        "start": 2529.9,
+        "end": 2757.8,
+        "pct": 9.008261196094711
+      },
+      {
+        "symbol": "BIOCON",
+        "name": "Biocon",
+        "start": 377.0,
+        "end": 406.8,
+        "pct": 7.904509283819632
+      },
+      {
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
+        "start": 99.99,
+        "end": 107.16,
+        "pct": 7.170717071707172
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PIIND",
+        "name": "PI Industries",
+        "start": 1616.8,
+        "end": 1348.1,
+        "pct": -16.619247897080655
+      },
+      {
+        "symbol": "PATANJALI",
+        "name": "Patanjali Foods",
+        "start": 393.0,
+        "end": 333.5,
+        "pct": -15.139949109414758
+      },
+      {
+        "symbol": "BERGEPAINT",
+        "name": "Berger Paints",
+        "start": 475.5,
+        "end": 439.35,
+        "pct": -7.602523659305989
+      },
+      {
+        "symbol": "VMM",
+        "name": "Vishal Mega Mart",
+        "start": 88.85,
+        "end": 83.03,
+        "pct": -6.5503657850309445
+      },
+      {
+        "symbol": "JSWINFRA",
+        "name": "JSW Infrastructure",
+        "start": 353.1,
+        "end": 331.85,
+        "pct": -6.018125177003681
+      }
+    ],
+    "count": 149,
+    "last_day": "2026-12-11",
+    "prev_day": "2026-12-04"
+  },
+  "Small Cap": {
+    "index": "NIFTY SMALLCAP 250",
+    "gainers": [
+      {
+        "symbol": "BBOX",
+        "name": "Black Box",
+        "start": 909.95,
+        "end": 1076.1,
+        "pct": 18.259245013462262
+      },
+      {
+        "symbol": "CGCL",
+        "name": "Capri Global Capital",
+        "start": 215.18,
+        "end": 247.25,
+        "pct": 14.903801468537964
+      },
+      {
+        "symbol": "SWANCORP",
+        "name": "SWAN CORP",
+        "start": 239.71,
+        "end": 269.01,
+        "pct": 12.223102916023521
+      },
+      {
+        "symbol": "CRAFTSMAN",
+        "name": "Craftsman Automation",
+        "start": 12164.0,
+        "end": 13606.0,
+        "pct": 11.854653074646498
+      },
+      {
+        "symbol": "TRIDENT",
+        "name": "Trident",
+        "start": 24.02,
+        "end": 26.71,
+        "pct": 11.199000832639474
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PTCIL",
+        "name": "PTC Industries",
+        "start": 27625.0,
+        "end": 24950.0,
+        "pct": -9.683257918552037
+      },
+      {
+        "symbol": "CHENNPETRO",
+        "name": "Chennai Petroleum Corporation",
+        "start": 1282.4,
+        "end": 1174.8,
+        "pct": -8.390517779164078
+      },
+      {
+        "symbol": "STLTECH",
+        "name": "Sterlite Technologies",
+        "start": 636.15,
+        "end": 584.9,
+        "pct": -8.056276035526212
+      },
+      {
+        "symbol": "KIRLOSENG",
+        "name": "Kirloskar Oil Engines",
+        "start": 1779.8,
+        "end": 1636.7,
+        "pct": -8.04022923924036
+      },
+      {
+        "symbol": "SUNTV",
+        "name": "Sun TV Network",
+        "start": 645.1,
+        "end": 600.0,
+        "pct": -6.99116416059526
+      }
+    ],
+    "count": 248,
+    "last_day": "2026-12-11",
+    "prev_day": "2026-12-04"
+  },
+  "Micro Cap": {
+    "index": "NIFTY MICROCAP 250",
+    "gainers": [
+      {
+        "symbol": "AURIONPRO",
+        "name": "Aurionpro Solutions",
+        "start": 554.85,
+        "end": 659.0,
+        "pct": 18.77083896548616
+      },
+      {
+        "symbol": "JUBLPHARMA",
+        "name": "Jubilant Pharmova",
+        "start": 952.1,
+        "end": 1113.15,
+        "pct": 16.915239995798768
+      },
+      {
+        "symbol": "GOKEX",
+        "name": "Gokaldas Exports",
+        "start": 778.0,
+        "end": 887.65,
+        "pct": 14.093830334190226
+      },
+      {
+        "symbol": "BANCOINDIA",
+        "name": "Banco Products",
+        "start": 702.7,
+        "end": 798.1,
+        "pct": 13.576206062331005
+      },
+      {
+        "symbol": "ACI",
+        "name": "Archean Chemical Industries",
+        "start": 480.15,
+        "end": 529.1,
+        "pct": 10.194730813287524
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "JSLL",
+        "name": "Jeena Sikho Lifecare",
+        "start": 350.5,
+        "end": 312.95,
+        "pct": -10.713266761768905
+      },
+      {
+        "symbol": "E2E",
+        "name": "E2E Networks",
+        "start": 507.9,
+        "end": 462.0,
+        "pct": -9.037212049616063
+      },
+      {
+        "symbol": "POWERICA",
+        "name": "Powerica",
+        "start": 491.5,
+        "end": 447.75,
+        "pct": -8.901322482197354
+      },
+      {
+        "symbol": "KITEX",
+        "name": "Kitex Garments",
+        "start": 185.11,
+        "end": 169.02,
+        "pct": -8.692129004375778
+      },
+      {
+        "symbol": "IIFLCAPS",
+        "name": "IIFL Capital Services",
+        "start": 347.05,
+        "end": 317.15,
+        "pct": -8.615473274744282
+      }
+    ],
+    "count": 250,
+    "last_day": "2026-12-11",
+    "prev_day": "2026-12-04"
+  }
+}
