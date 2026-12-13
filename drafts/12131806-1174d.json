@@ -1,0 +1,69 @@
+{
+  "id": "12131806-1174d",
+  "kind": "news",
+  "created": "2026-12-13T18:06:28.061301+05:30",
+  "images": [
+    "media/2026-12-13/news-180628-78f9_1.jpg"
+  ],
+  "caption": "Stock market news | Rupee depreciates 9.21% during two years of RBI governor Sanjay Malhotra\n\nThe rupee has depreciated around 9.21% during Sanjay Malhotra's two-year governorship at the RBI. When he took charge on 11 December 2024, the Indian rupee was trading at ₹84.84 against the US dollar.\n\nThe RBI deployed dollar swaps, market restrictions, and deposit incentives with uneven results. A June funding package brought substantial foreign-currency inflows and lifted reserves, but the currency saw limited gains against external pressures.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBI #IndianRupee #ForexMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Rupee depreciates 9.21% during two years of RBI governor Sanjay Malhotra\n\nThe rupee has depreciated around 9.21% during Sanjay Malhotra's two-year governorship at the RBI. When he took charge on 11 December 2024, the Indian rupee was trading at ₹84.84 against the US dollar.\n\nThe RBI deployed dollar swaps, market restrictions, and deposit incentives with uneven results.\n\n#StockMarketIndia #RBI #IndianRupee #ForexMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, BusinessLine, Economic Times, TradingView"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaktJenZwN1dfSUV1UHZUTThVd1BmS3BfVWx5dTZlQ05CdDN1NHQweWxrX25RUFZ2Tk52Q1V2N0syQ2pZS3dzdEdacWlzVDc4NmNSOHVHS2dCUVJsWkdMYmtaUmZGRFZSODZPZGx5QXNkOFRDMmp3WVRfMHV6MVd4X3ZOR0MxbnJlN2tHV0NaUWUwTU05em9QWmdsRUNOMy0zbVVBcGF0bENUU2Q0WWN5aDlXc3RzV3Mz?oc=5 | https://www.thehindubusinessline.com/markets/forex/rbis-rupee-measures-dominate-malhotras-2-year-governorship/article71810479.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUlZHNWZUdjBrcHBrWmVub1oyY3dEN3E4aEhXaGlhWmZuVVROS0E2bjd0U2dCYmduYnpJUm1tRmdyUG9OSDJQSEoxOUVqSGpocGlUSHJaR2xDTVA2TnE0QmNvU2F1V2xhWFhfWHR1TnVSX2dob1gteHNIVXlnOTVibmdtUVQ2UkZVWFNZQ2xZMlNWaHE5aVhKOHBSRzdPMGpxUU5MMTlkZzFxNDlWRmwxamR6OG1xY3JkbU9qZ2NMVkpDcU5zVTljNNIBzwFBVV95cUxQM3lkQ1dUOEFBaWFnai13SWNrNXpEZG81bWZRcXNram1Lc0ZjRWpDLVY1dUZSRWdubl9BTGpzc0pZSVRJZV91Y3pDN1ZqUVVLcHVVZzQ4T2ZkUG9SYTA4bnNWa3FyaWlxLWlWQ1V0Tm9MUzlTR1BoaWdCMTJIQ2tha2ZQWEt6TUdqZFQ3amFKeEl4LVZJUEFHX1h5VDlFb3N5R28tanJmaDNiVE1lLU45bFp0R2MycUw5YjV5ZElsOVA5elI3dU5vTXFzampPLUk?oc=5 | https://economictimes.indiatimes.com/news/economy/policy/rbis-rupee-measures-dominate-malhotras-2-year-governorship/articleshow/136699369.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Sun, 13 Dec 2026",
+      "theme": "market_down",
+      "seed": "dominate governorship malhotra measures rbi rupee",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY WATCH",
+      "headline": "Rupee *depreciates 9.21%* during two years of RBI governor Sanjay Malhotra",
+      "points": [
+        "The rupee fell around 9.21% since Sanjay Malhotra took charge on 11 December 2024.",
+        "On 11 December 2024, the rupee traded at ₹84.84 against the US dollar.",
+        "A June funding package brought foreign currency inflows and raised reserves."
+      ],
+      "source": "Business Standard, BusinessLine, Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A close-up view of Indian rupee currency notes alongside US dollar notes placed neatly on a polished wooden desk."
+  },
+  "telegram_message_id": 2490,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, BusinessLine, Economic Times, TradingView\n✅ fresh: newest source 1.3 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaktJenZwN1dfSUV1UHZUTThVd1BmS3BfVWx5dTZlQ05CdDN1NHQweWxrX25RUFZ2Tk52Q1V2N0syQ2pZS3dzdEdacWlzVDc4NmNSOHVHS2dCUVJsWkdMYmtaUmZGRFZSODZPZGx5QXNkOFRDMmp3WVRfMHV6MVd4X3ZOR0MxbnJlN2tHV0NaUWUwTU05em9QWmdsRUNOMy0zbVVBcGF0bENUU2Q0WWN5aDlXc3RzV3Mz?oc=5 | https://www.thehindubusinessline.com/markets/forex/rbis-rupee-measures-dominate-malhotras-2-year-governorship/article71810479.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUlZHNWZUdjBrcHBrWmVub1oyY3dEN3E4aEhXaGlhWmZuVVROS0E2bjd0U2dCYmduYnpJUm1tRmdyUG9OSDJQSEoxOUVqSGpocGlUSHJaR2xDTVA2TnE0QmNvU2F1V2xhWFhfWHR1TnVSX2dob1gteHNIVXlnOTVibmdtUVQ2UkZVWFNZQ2xZMlNWaHE5aVhKOHBSRzdPMGpxUU5MMTlkZzFxNDlWRmwxamR6OG1xY3JkbU9qZ2NMVkpDcU5zVTljNNIBzwFBVV95cUxQM3lkQ1dUOEFBaWFnai13SWNrNXpEZG81bWZRcXNram1Lc0ZjRWpDLVY1dUZSRWdubl9BTGpzc0pZSVRJZV91Y3pDN1ZqUVVLcHVVZzQ4T2ZkUG9SYTA4bnNWa3FyaWlxLWlWQ1V0Tm9MUzlTR1BoaWdCMTJIQ2tha2ZQWEt6TUdqZFQ3amFKeEl4LVZJUEFHX1h5VDlFb3N5R28tanJmaDNiVE1lLU45bFp0R2MycUw5YjV5ZElsOVA5elI3dU5vTXFzampPLUk?oc=5 | https://economictimes.indiatimes.com/news/economy/policy/rbis-rupee-measures-dominate-malhotras-2-year-governorship/articleshow/136699369.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rupee depreciates 9.21% during two years of RBI governor Sanjay Malhotra",
+  "telegram_media_ids": [
+    2489
+  ]
+}
