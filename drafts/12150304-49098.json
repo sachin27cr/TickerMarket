@@ -1,0 +1,69 @@
+{
+  "id": "12150304-49098",
+  "kind": "news",
+  "created": "2026-12-15T03:04:34.000347+05:30",
+  "images": [
+    "media/2026-12-15/news-030433-4f8d_1.jpg"
+  ],
+  "caption": "Stock market news | Lalbaba Engineering IPO subscribed 62.71 times, allotment on December 15\n\nLalbaba Engineering's ₹967-crore public issue was subscribed 62.71 times by investors. The share allotment is set for 15 December 2026, with the listing scheduled for 17 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #l #a #TickerMarketIndia",
+  "threads_text": "Stock market news | Lalbaba Engineering IPO subscribed 62.71 times, allotment on December 15\n\nLalbaba Engineering's ₹967-crore public issue was subscribed 62.71 times by investors. The share allotment is set for 15 December 2026, with the listing scheduled for 17 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #l #a #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/ipo/lalbaba-engineering-s-967-cr-ipo-has-its-allotment-on-dec-15-check-listing-date-fy26-revenue-profit-key-detai-11797270817455.html | https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdGhHSElFTUpLaGpQMDl6QnZFckgta0YwNzdFZ3A3UFd4M3JkaWVoWUdxYm1QT2Q2YzlzX3U1NUUxR0tmWlc2NHZCVlZHVkFiSnNybFVvZDdHQktsZk5MdUh0bXc4VTJ6VGl4ZmR4bWdSOHZsVmFnREo1bW5qOWtIQ2E0M2FIalN1OHFnclhZZ095M05yN3hSRU1WWENTSS1SLXpuX2VXZ2tydTRvdmN2cEJGcVg2SzdSUTQxNC1fQnhYUGlDRE9SYmlDZ0dPM3NFLW4zWXEwUS1VYy01bGlKUlR3SV8yQWpDWTZJR1p5c1N4c0NCcVNRTNIB_gFBVV95cUxQaWdoQWdTX0t4NHEzMlF5QWtFbXNDdTNSd2hpUENMNjJoTzB2OURtWjN2SzNGZUpfeEFDdTE3MkZneFVOeUhFTXFpcHFQeklnV0MzdVoyX3VyYWI4UVRyWG9uaHdIemllQUs4bVllSXRqUC10MG14Y2xLRzlzeV9xSzg2Yk9waHdLR2EyU0JoX0JyMTlVZVVROEJJYnU3NU9LclNMNnNlTXhqYXJnclJYT3FBRHp2OHREeTdpN3hYXzQ5eGFkazltVU5nYkZyM3lhZkRnb0pOTS1qRUVqd19RRXduZDJDaTdfdmxWMzFHdElDU3ktamM5ZUJvS0VXZw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "ipo",
+      "seed": "967 allotment check date dec details engineering fy26",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO ALLOTMENT",
+      "headline": "Lalbaba Engineering IPO *subscribed 62.71 times*, allotment on December 15",
+      "points": [
+        "Lalbaba Engineering ₹967-crore IPO was subscribed 62.71 times.",
+        "Share allotment is scheduled for 15 December 2026.",
+        "Shares are scheduled to list on 17 December 2026."
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "Modern heavy machinery and industrial metal components inside a clean engineering manufacturing plant."
+  },
+  "telegram_message_id": 2602,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 3.0 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.livemint.com/market/ipo/lalbaba-engineering-s-967-cr-ipo-has-its-allotment-on-dec-15-check-listing-date-fy26-revenue-profit-key-detai-11797270817455.html | https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdGhHSElFTUpLaGpQMDl6QnZFckgta0YwNzdFZ3A3UFd4M3JkaWVoWUdxYm1QT2Q2YzlzX3U1NUUxR0tmWlc2NHZCVlZHVkFiSnNybFVvZDdHQktsZk5MdUh0bXc4VTJ6VGl4ZmR4bWdSOHZsVmFnREo1bW5qOWtIQ2E0M2FIalN1OHFnclhZZ095M05yN3hSRU1WWENTSS1SLXpuX2VXZ2tydTRvdmN2cEJGcVg2SzdSUTQxNC1fQnhYUGlDRE9SYmlDZ0dPM3NFLW4zWXEwUS1VYy01bGlKUlR3SV8yQWpDWTZJR1p5c1N4c0NCcVNRTNIB_gFBVV95cUxQaWdoQWdTX0t4NHEzMlF5QWtFbXNDdTNSd2hpUENMNjJoTzB2OURtWjN2SzNGZUpfeEFDdTE3MkZneFVOeUhFTXFpcHFQeklnV0MzdVoyX3VyYWI4UVRyWG9uaHdIemllQUs4bVllSXRqUC10MG14Y2xLRzlzeV9xSzg2Yk9waHdLR2EyU0JoX0JyMTlVZVVROEJJYnU3NU9LclNMNnNlTXhqYXJnclJYT3FBRHp2OHREeTdpN3hYXzQ5eGFkazltVU5nYkZyM3lhZkRnb0pOTS1qRUVqd19RRXduZDJDaTdfdmxWMzFHdElDU3ktamM5ZUJvS0VXZw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Lalbaba Engineering IPO subscribed 62.71 times, allotment on December 15",
+  "telegram_media_ids": [
+    2601
+  ]
+}

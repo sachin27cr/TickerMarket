@@ -1,0 +1,69 @@
+{
+  "id": "12150316-9f1da",
+  "kind": "news",
+  "created": "2026-12-15T03:16:01.261826+05:30",
+  "images": [
+    "media/2026-12-15/news-031601-4caf_1.jpg"
+  ],
+  "caption": "Stock market news | Sagar Defence Engineering prepares ₹3,400 Crore IPO launch\n\nSagar Defence Engineering is preparing to launch an IPO of nearly ₹3,400 crore. The issue will consist of fresh shares and an offer for sale. The company has already completed its investor roadshows.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SagarDefence #IPO #DefenceSector #TickerMarketIndia",
+  "threads_text": "Stock market news | Sagar Defence Engineering prepares ₹3,400 Crore IPO launch\n\nSagar Defence Engineering is preparing to launch an IPO of nearly ₹3,400 crore. The issue will consist of fresh shares and an offer for sale. The company has already completed its investor roadshows.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SagarDefence #IPO #DefenceSector #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, Economic Times, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 11.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnk0eEVzNjhXRTQxSTFvU2w2UGJ4dm5ZTXc2LWU4NVNBeU5UMnZhbl9lVW5KaUdPaUZfMnNoaWtTMGdwUkV5bjRwY1lXQ1RMZ0RWZk9PUlNPMGJCbi1GWjdYTDFTLVdhZDM3dnpTVWxOQ21zMGVGMGRjUFlQSGJWQ0hCZlIxS0gyNU9YT01sQnRlSlJqVWtqZXRDeW5pcnRaeWt1ZWtoYjBqckxHcEpaTnYtc0VuXy1HcnRJbTVmd010OGc5Tnc0LUNiSTRoaFNN?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms | https://www.business-standard.com/companies/news/sagar-defence-prepares-to-launch-3-400-crore-ipo-as-early-as-next-week-126121400357_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "ipo",
+      "seed": "400 crore defence ipo launch likely nearly next",
+      "tone": null,
+      "quotes": [],
+      "label": "BIG DEFENCE IPO",
+      "headline": "Sagar Defence Engineering prepares *₹3,400 Crore IPO* launch",
+      "points": [
+        "Sagar Defence Engineering is preparing to launch a ₹3,400 crore IPO.",
+        "The IPO issue includes fresh shares and an offer for sale.",
+        "It is India's biggest defence-sector listing since HAL in 2018."
+      ],
+      "source": "Business Standard, Economic Times, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A military grade unmanned maritime vehicle sitting docked at a naval shipyard with ocean water in the background."
+  },
+  "telegram_message_id": 2606,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, Economic Times, Kotak Neo\n✅ fresh: newest source 11.8 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnk0eEVzNjhXRTQxSTFvU2w2UGJ4dm5ZTXc2LWU4NVNBeU5UMnZhbl9lVW5KaUdPaUZfMnNoaWtTMGdwUkV5bjRwY1lXQ1RMZ0RWZk9PUlNPMGJCbi1GWjdYTDFTLVdhZDM3dnpTVWxOQ21zMGVGMGRjUFlQSGJWQ0hCZlIxS0gyNU9YT01sQnRlSlJqVWtqZXRDeW5pcnRaeWt1ZWtoYjBqckxHcEpaTnYtc0VuXy1HcnRJbTVmd010OGc5Tnc0LUNiSTRoaFNN?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-likely-to-launch-nearly-rs-3400-crore-ipo-next-week/articleshow/136719168.cms | https://www.business-standard.com/companies/news/sagar-defence-prepares-to-launch-3-400-crore-ipo-as-early-as-next-week-126121400357_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sagar Defence Engineering prepares ₹3,400 Crore IPO launch",
+  "telegram_media_ids": [
+    2605
+  ]
+}

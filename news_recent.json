@@ -1,101 +1,5 @@
 [
   {
-    "when": "2026-12-13T01:31:18.720451+05:30",
-    "title": "Tata Trusts, Tata Sons seek legal assessment of RBI's proposed NBFC ownership rules: Report",
-    "bucket": "rbi_rates",
-    "lead": [
-      "assessment",
-      "legal",
-      "nbfc",
-      "ownership",
-      "proposed",
-      "rbi",
-      "report",
-      "rules",
-      "seek",
-      "sons",
-      "tata",
-      "trusts"
-    ],
-    "tokens": [
-      "advice",
-      "assessment",
-      "legal",
-      "nbfc",
-      "opinion",
-      "ownership",
-      "proposed",
-      "rbi",
-      "report",
-      "rules",
-      "seek",
-      "sons",
-      "tata",
-      "trusts"
-    ]
-  },
-  {
-    "when": "2026-12-13T01:32:16.282797+05:30",
-    "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
-    "bucket": null,
-    "lead": [
-      "077",
-      "cases",
-      "complaints",
-      "disposes",
-      "investor",
-      "marginally",
-      "november",
-      "pending",
-      "rise",
-      "sebi"
-    ],
-    "tokens": [
-      "077",
-      "cases",
-      "complaints",
-      "disposes",
-      "investor",
-      "marginally",
-      "nov",
-      "november",
-      "pending",
-      "resolves",
-      "rise",
-      "sebi"
-    ]
-  },
-  {
-    "when": "2026-12-13T01:33:57.416198+05:30",
-    "title": "Kumbhat Financial Services receives SEBI comments on ₹3.72 crore open offer",
-    "bucket": null,
-    "lead": [
-      "comments",
-      "crore",
-      "financial",
-      "kumbhat",
-      "offer",
-      "open",
-      "receives",
-      "sebi",
-      "services"
-    ],
-    "tokens": [
-      "comments",
-      "crore",
-      "final",
-      "financial",
-      "gets",
-      "kumbhat",
-      "limited",
-      "offer",
-      "open",
-      "receives",
-      "sebi",
-      "services"
-    ]
-  },
-  {
     "when": "2026-12-13T18:06:30.692991+05:30",
     "title": "RBI's rupee measures dominate Malhotra's 2-year governorship",
     "bucket": "rupee_forex",
@@ -569,6 +473,107 @@
       "seeks",
       "stake",
       "valuation"
+    ]
+  },
+  {
+    "when": "2026-12-15T03:04:36.539315+05:30",
+    "title": "Lalbaba Engineering’s ₹967-cr IPO has its allotment on Dec 15 - check listing date, FY26 revenue, profit & key details",
+    "bucket": null,
+    "lead": [
+      "967",
+      "allotment",
+      "check",
+      "date",
+      "dec",
+      "details",
+      "engineering",
+      "fy26",
+      "has",
+      "ipo",
+      "key",
+      "lalbaba",
+      "listing",
+      "profit",
+      "revenue"
+    ],
+    "tokens": [
+      "967",
+      "allotment",
+      "check",
+      "date",
+      "dec",
+      "details",
+      "engineering",
+      "fy26",
+      "has",
+      "ipo",
+      "key",
+      "lalbaba",
+      "listing",
+      "profit",
+      "revenue"
+    ]
+  },
+  {
+    "when": "2026-12-15T03:10:47.422334+05:30",
+    "title": "SEBI open to new financial product distribution models if investor interests are protected",
+    "bucket": null,
+    "lead": [
+      "distribution",
+      "financial",
+      "interests",
+      "investor",
+      "models",
+      "open",
+      "product",
+      "protected",
+      "sebi"
+    ],
+    "tokens": [
+      "accounts",
+      "cnbc",
+      "demat",
+      "dormant",
+      "proposes",
+      "safeguards",
+      "sebi",
+      "tighter",
+      "tv18"
+    ]
+  },
+  {
+    "when": "2026-12-15T03:16:03.793295+05:30",
+    "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
+    "bucket": null,
+    "lead": [
+      "400",
+      "crore",
+      "defence",
+      "ipo",
+      "launch",
+      "likely",
+      "nearly",
+      "next",
+      "sagar"
+    ],
+    "tokens": [
+      "2018",
+      "400",
+      "biggest",
+      "company",
+      "crore",
+      "defence",
+      "eyes",
+      "hal",
+      "ipo",
+      "issue",
+      "launch",
+      "likely",
+      "listing",
+      "nearly",
+      "next",
+      "sagar",
+      "since"
     ]
   }
 ]
