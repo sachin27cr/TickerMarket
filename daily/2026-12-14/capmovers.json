@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "SUNPHARMA",
+        "last": 1991.0,
+        "chg": 64.0,
+        "pct": 3.32,
+        "prev": 1927.0,
+        "year_high": 2046.9,
+        "year_low": 1583.7,
+        "day_high": 1995.8,
+        "day_low": 1949.0,
+        "name": "Sun Pharma"
+      },
+      {
+        "symbol": "HDFCAMC",
+        "last": 2758.0,
+        "chg": 75.5,
+        "pct": 2.81,
+        "prev": 2682.5,
+        "year_high": 2901.5,
+        "year_low": 2205.6,
+        "day_high": 2762.7,
+        "day_low": 2684.2,
+        "name": "HDFC AMC"
+      },
+      {
+        "symbol": "VAML",
+        "last": 379.95,
+        "chg": 8.0,
+        "pct": 2.15,
+        "prev": 371.95,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 384.75,
+        "day_low": 371.4,
+        "name": "Vedanta Aluminium Metal"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "UNIONBANK",
+        "last": 202.56,
+        "chg": -10.78,
+        "pct": -5.05,
+        "prev": 213.34,
+        "year_high": 219.72,
+        "year_low": 147.75,
+        "day_high": 209.9,
+        "day_low": 200.06,
+        "name": "Union Bank"
+      },
+      {
+        "symbol": "PNB",
+        "last": 144.89,
+        "chg": -6.06,
+        "pct": -4.01,
+        "prev": 150.95,
+        "year_high": 156.49,
+        "year_low": 98.5,
+        "day_high": 148.7,
+        "day_low": 143.71,
+        "name": "PNB"
+      },
+      {
+        "symbol": "CANBK",
+        "last": 131.13,
+        "chg": -4.87,
+        "pct": -3.58,
+        "prev": 136.0,
+        "year_high": 162.89,
+        "year_low": 114.63,
+        "day_high": 134.08,
+        "day_low": 130.2,
+        "name": "Canara Bank"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "ENDURANCE",
+        "last": 2970.0,
+        "chg": 212.2,
+        "pct": 7.69,
+        "prev": 2757.8,
+        "year_high": 3072.0,
+        "year_low": 2142.8,
+        "day_high": 3067.4,
+        "day_low": 2915.0,
+        "name": "Endurance Technologies"
+      },
+      {
+        "symbol": "TATACOMM",
+        "last": 1866.7,
+        "chg": 132.3,
+        "pct": 7.63,
+        "prev": 1734.4,
+        "year_high": 2110.0,
+        "year_low": 1322.5,
+        "day_high": 1903.0,
+        "day_low": 1741.0,
+        "name": "Tata Communications"
+      },
+      {
+        "symbol": "PATANJALI",
+        "last": 353.95,
+        "chg": 20.45,
+        "pct": 6.13,
+        "prev": 333.5,
+        "year_high": 582.35,
+        "year_low": 322.75,
+        "day_high": 362.4,
+        "day_low": 339.0,
+        "name": "Patanjali Foods"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 204.21,
+        "chg": -13.02,
+        "pct": -5.99,
+        "prev": 217.23,
+        "year_high": 421.6,
+        "year_low": 169.0,
+        "day_high": 221.23,
+        "day_low": 200.0,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "HEROMOTOCO",
+        "last": 5257.5,
+        "chg": -245.0,
+        "pct": -4.45,
+        "prev": 5502.5,
+        "year_high": 6049.0,
+        "year_low": 4671.5,
+        "day_high": 5320.0,
+        "day_low": 5125.5,
+        "name": "Hero MotoCorp"
+      },
+      {
+        "symbol": "GMRAIRPORT",
+        "last": 92.93,
+        "chg": -3.39,
+        "pct": -3.52,
+        "prev": 96.32,
+        "year_high": 115.64,
+        "year_low": 84.11,
+        "day_high": 96.28,
+        "day_low": 92.13,
+        "name": "GMR Airports"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "AVANTIFEED",
+        "last": 798.7,
+        "prev": 718.95,
+        "chg": 79.75,
+        "pct": 11.09256554697823,
+        "day_high": 825.0,
+        "day_low": 726.2999877929688,
+        "year_high": 1593.800048828125,
+        "year_low": 655.2999877929688,
+        "name": "Avanti Feeds"
+      },
+      {
+        "symbol": "MINDACORP",
+        "last": 780.6,
+        "prev": 723.8,
+        "chg": 56.8,
+        "pct": 7.8474716772589215,
+        "day_high": 798.0,
+        "day_low": 729.25,
+        "year_high": 798.0,
+        "year_low": 468.5,
+        "name": "Minda Corporation"
+      },
+      {
+        "symbol": "PARADEEP",
+        "last": 148.45,
+        "prev": 137.91,
+        "chg": 10.54,
+        "pct": 7.642665506489735,
+        "day_high": 157.6999969482422,
+        "day_low": 137.2100067138672,
+        "year_high": 170.5,
+        "year_low": 99.69999694824219,
+        "name": "Paradeep Phosphates"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "OLAELEC",
+        "last": 30.99,
+        "prev": 33.38,
+        "chg": -2.39,
+        "pct": -7.159976033553038,
+        "day_high": 33.29999923706055,
+        "day_low": 30.780000686645508,
+        "year_high": 49.04999923706055,
+        "year_low": 22.25,
+        "name": "Ola Electric Mobility"
+      },
+      {
+        "symbol": "CUPID",
+        "last": 437.75,
+        "prev": 465.2,
+        "chg": -27.45,
+        "pct": -5.9006878761822845,
+        "day_high": 467.8999938964844,
+        "day_low": 433.20001220703125,
+        "year_high": 475.0,
+        "year_low": 67.41999816894531,
+        "name": "Cupid"
+      },
+      {
+        "symbol": "EMMVEE",
+        "last": 247.0,
+        "prev": 260.8,
+        "chg": -13.8,
+        "pct": -5.291411042944789,
+        "day_high": 261.3500061035156,
+        "day_low": 245.0,
+        "year_high": 371.54998779296875,
+        "year_low": 171.50999450683594,
+        "name": "Emmvee Photovoltaic Power"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "SHILPAMED",
+        "last": 956.1,
+        "prev": 895.9,
+        "chg": 60.2,
+        "pct": 6.719499944190205,
+        "day_high": 967.7000122070312,
+        "day_low": 887.4000244140625,
+        "year_high": 1095.0,
+        "year_low": 259.5,
+        "name": "Shilpa Medicare"
+      },
+      {
+        "symbol": "GREAVESCOT",
+        "last": 358.95,
+        "prev": 342.35,
+        "chg": 16.6,
+        "pct": 4.848838907550742,
+        "day_high": 362.0,
+        "day_low": 348.0,
+        "year_high": 366.20001220703125,
+        "year_low": 119.98999786376953,
+        "name": "Greaves Cotton"
+      },
+      {
+        "symbol": "ACI",
+        "last": 554.6,
+        "prev": 529.1,
+        "chg": 25.5,
+        "pct": 4.819504819504819,
+        "day_high": 561.6500244140625,
+        "day_low": 517.9500122070312,
+        "year_high": 639.7999877929688,
+        "year_low": 413.79998779296875,
+        "name": "Archean Chemical Industries"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "EBGNG",
+        "last": 446.45,
+        "prev": 480.8,
+        "chg": -34.35,
+        "pct": -7.144342762063233,
+        "day_high": 476.0,
+        "day_low": 445.0,
+        "year_high": 775.8499755859375,
+        "year_low": 239.0,
+        "name": "GNG Electronics"
+      },
+      {
+        "symbol": "MAPMYINDIA",
+        "last": 743.75,
+        "prev": 793.8,
+        "chg": -50.05,
+        "pct": -6.305114638447966,
+        "day_high": 796.9500122070312,
+        "day_low": 740.0,
+        "year_high": 1752.5,
+        "year_low": 740.0,
+        "name": "C.E. Info Systems"
+      },
+      {
+        "symbol": "E2E",
+        "last": 438.9,
+        "prev": 462.0,
+        "chg": -23.1,
+        "pct": -5.000000000000005,
+        "day_high": 466.70001220703125,
+        "day_low": 438.8999938964844,
+        "year_high": 765.0,
+        "year_low": 183.36000061035156,
+        "name": "E2E Networks"
+      }
+    ]
+  }
+}
