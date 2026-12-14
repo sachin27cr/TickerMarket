@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2598,
-  "posted": {},
+  "posted": {
+    "instagram": "18655065517017048",
+    "facebook": "1374383985767580_122119196727544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: SVATANTRA\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Svatantra Microfin IPO opens 16 Dec",
@@ -36,5 +39,6 @@
     2595,
     2596,
     2597
-  ]
+  ],
+  "posted_at": "2026-12-15T01:42:43.178862+05:30"
 }
