@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-14/reel_morning-073813-0b60.mp4"
   },
   "telegram_message_id": 2502,
-  "posted": {},
+  "posted": {
+    "instagram": "18134195080835430",
+    "facebook": "1380952324039279"
+  },
   "video": "media/2026-12-14/reel_morning-073813-0b60.mp4",
   "script": [
     "1. Stock market today. Crude slid 1.43 percent. Your 60-second brief before the bell.",
@@ -73,5 +76,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     2501
-  ]
+  ],
+  "posted_at": "2026-12-14T07:51:57.596405+05:30"
 }
