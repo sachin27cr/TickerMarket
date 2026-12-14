@@ -1,0 +1,82 @@
+{
+  "id": "12141747-664ee",
+  "kind": "news",
+  "created": "2026-12-14T17:47:16.723902+05:30",
+  "images": [
+    "media/2026-12-14/news-174716-a720_1.jpg"
+  ],
+  "caption": "Stock market news | Quick Heal Technologies shares rally 10%\n\nQuick Heal Technologies stock opened at ₹236.03, up from the prior close of ₹232.21, and climbed to an intraday high of ₹255.43 on the NSE.\nThe rise occurred while the Nifty fell to 25,800, showing the stock's strength despite broader market weakness.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #QuickHeal #StockMarket #NSE #TickerMarketIndia",
+  "threads_text": "Stock market news | Quick Heal Technologies shares rally 10%\n\nQuick Heal Technologies stock opened at ₹236.03, up from the prior close of ₹232.21, and climbed to an intraday high of ₹255.43 on the NSE.\nThe rise occurred while the Nifty fell to 25,800, showing the stock's strength despite broader market weakness.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #QuickHeal #StockMarket #NSE #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, HDFC Sky, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "QUICKHEAL ₹255.43 (+10.00%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHh4eVFFeDZqLW5JbG9jb0U1dFlIaHFfU2dqQzlranFwVFgxTmJZNmpSZjBhOHR3dFFyZEdqRGlOTHRYaVA2c09yNFNLNEY5S0poeEdXZVJjTERZdjlYUG9SdExkSWhVVTVLbjJxMU8zOGY4ZGNiRWVKcVFKTkxSdkNlQ0U5R1FJaGVELVR3YTZhN0cxSlFBd2pzLS16c1B3dWdSdHpjQU8wMjBSNFV5eWluWnItaVNyb196U0hIQU1CWjZNV09oSlRTdTRSTHdYSGc?oc=5 | https://www.cnbctv18.com/market/stock-market-live-updates-nifty-50-sensex-today-indigo-patanjali-black-box-vedanta-oil-textiles-chemicals-share-price-liveblog-20053732.htm | https://www.livemint.com/market/stock-market-news/quick-heal-tech-shares-ai-cybersecurity-stock-rallies-10-despite-sensex-nifty-fall-buy-sell-or-hold-11797221126624.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "tech",
+      "seed": "banks end flat highlights lead losses nifty psu",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Quick Heal Technologies Ltd",
+          "symbol": "QUICKHEAL",
+          "price": 255.43,
+          "chg": 23.22,
+          "pct": 10.0,
+          "time_text": "14 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "SHARE RALLY",
+      "headline": "*Quick Heal Technologies* shares rally *10%*",
+      "points": [
+        "Opened at ₹236.03 on NSE",
+        "Previous close was ₹232.21",
+        "Intraday high reached ₹255.43"
+      ],
+      "source": "NSE prices, CNBC-TV18, HDFC Sky, Mint"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A close-up of a computer server rack with glowing lights in a data centre."
+  },
+  "telegram_message_id": 2558,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, HDFC Sky, Mint\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ QUICKHEAL ₹255.43 (+10.00%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHh4eVFFeDZqLW5JbG9jb0U1dFlIaHFfU2dqQzlranFwVFgxTmJZNmpSZjBhOHR3dFFyZEdqRGlOTHRYaVA2c09yNFNLNEY5S0poeEdXZVJjTERZdjlYUG9SdExkSWhVVTVLbjJxMU8zOGY4ZGNiRWVKcVFKTkxSdkNlQ0U5R1FJaGVELVR3YTZhN0cxSlFBd2pzLS16c1B3dWdSdHpjQU8wMjBSNFV5eWluWnItaVNyb196U0hIQU1CWjZNV09oSlRTdTRSTHdYSGc?oc=5 | https://www.cnbctv18.com/market/stock-market-live-updates-nifty-50-sensex-today-indigo-patanjali-black-box-vedanta-oil-textiles-chemicals-share-price-liveblog-20053732.htm | https://www.livemint.com/market/stock-market-news/quick-heal-tech-shares-ai-cybersecurity-stock-rallies-10-despite-sensex-nifty-fall-buy-sell-or-hold-11797221126624.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Quick Heal Technologies shares rally 10%",
+  "telegram_media_ids": [
+    2557
+  ]
+}

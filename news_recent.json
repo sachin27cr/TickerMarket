@@ -1,104 +1,5 @@
 [
   {
-    "when": "2026-12-12T13:31:20.528889+05:30",
-    "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
-    "bucket": null,
-    "lead": [
-      "approves",
-      "big",
-      "group",
-      "iron",
-      "key",
-      "know",
-      "merger",
-      "restructuring",
-      "steel",
-      "subsidiaries",
-      "things",
-      "vedanta"
-    ],
-    "tokens": [
-      "approves",
-      "big",
-      "group",
-      "iron",
-      "key",
-      "know",
-      "merger",
-      "restructuring",
-      "steel",
-      "subsidiaries",
-      "things",
-      "vedanta"
-    ]
-  },
-  {
-    "when": "2026-12-12T13:32:20.858236+05:30",
-    "title": "GAIL Dividend 2026: Up 16% in 3 months, Maharatna PSU stock to consider payout on 16 December | Check record date, yield",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "check",
-      "consider",
-      "date",
-      "december",
-      "dividend",
-      "gail",
-      "maharatna",
-      "months",
-      "payout",
-      "psu",
-      "record",
-      "yield"
-    ],
-    "tokens": [
-      "2026",
-      "check",
-      "consider",
-      "date",
-      "december",
-      "dividend",
-      "gail",
-      "maharatna",
-      "months",
-      "payout",
-      "psu",
-      "record",
-      "yield"
-    ]
-  },
-  {
-    "when": "2026-12-12T13:32:53.324516+05:30",
-    "title": "Prestige Estates Projects launches ₹2,500 crore first phase of ₹6,000 crore Thane project",
-    "bucket": null,
-    "lead": [
-      "000",
-      "500",
-      "crore",
-      "estates",
-      "first",
-      "launches",
-      "phase",
-      "prestige",
-      "project",
-      "projects",
-      "thane"
-    ],
-    "tokens": [
-      "000",
-      "500",
-      "crore",
-      "estates",
-      "first",
-      "launches",
-      "phase",
-      "prestige",
-      "project",
-      "projects",
-      "thane"
-    ]
-  },
-  {
     "when": "2026-12-13T01:31:18.720451+05:30",
     "title": "Tata Trusts, Tata Sons seek legal assessment of RBI's proposed NBFC ownership rules: Report",
     "bucket": "rbi_rates",
@@ -477,6 +378,103 @@
       "sizes",
       "subscription",
       "track"
+    ]
+  },
+  {
+    "when": "2026-12-14T17:47:19.134956+05:30",
+    "title": "Stock Market Highlights: Sensex, Nifty end flat; PSU banks lead losses",
+    "bucket": null,
+    "lead": [
+      "banks",
+      "end",
+      "flat",
+      "highlights",
+      "lead",
+      "losses",
+      "nifty",
+      "psu",
+      "sensex"
+    ],
+    "tokens": [
+      "banks",
+      "buy",
+      "cybersecurity",
+      "despite",
+      "end",
+      "fall",
+      "flat",
+      "heal",
+      "highlights",
+      "hold",
+      "lead",
+      "losses",
+      "nifty",
+      "points",
+      "psu",
+      "quick",
+      "rallies",
+      "sell",
+      "sensex",
+      "tech"
+    ]
+  },
+  {
+    "when": "2026-12-14T17:52:23.341673+05:30",
+    "title": "Sebi not to challenge SAT order on document disclosure in Jane Street case",
+    "bucket": null,
+    "lead": [
+      "case",
+      "challenge",
+      "disclosure",
+      "document",
+      "jane",
+      "not",
+      "order",
+      "sat",
+      "sebi",
+      "street"
+    ],
+    "tokens": [
+      "auditors",
+      "case",
+      "challenge",
+      "court",
+      "investigate",
+      "jane",
+      "not",
+      "order",
+      "resignation",
+      "sebi",
+      "spicejet",
+      "street"
+    ]
+  },
+  {
+    "when": "2026-12-14T18:00:12.330689+05:30",
+    "title": "Sun Pharma shares rise nearly 3% after completing $14-a-share Organon acquisition",
+    "bucket": null,
+    "lead": [
+      "acquisition",
+      "completing",
+      "nearly",
+      "organon",
+      "pharma",
+      "rise",
+      "sun"
+    ],
+    "tokens": [
+      "acquisition",
+      "completing",
+      "move",
+      "nearly",
+      "nomura",
+      "organon",
+      "pharma",
+      "positive",
+      "rise",
+      "rises",
+      "sees",
+      "sun"
     ]
   }
 ]
