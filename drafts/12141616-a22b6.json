@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-14T16:16:38.438956+05:30",
   "images": [
-    "media/2026-12-14/cap_movers-161638-2360_1.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_2.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_3.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_4.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_5.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_6.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_7.jpg",
-    "media/2026-12-14/cap_movers-161638-2360_8.jpg"
+    "media/2026-12-14/cap_movers-fii-192108-9375_1.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_2.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_3.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_4.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_5.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_6.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_7.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_8.jpg",
+    "media/2026-12-14/cap_movers-fii-192108-9375_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 14 December 2026\n\nLarge Cap: top gainer Sun Pharma (+3.32%), top loser Union Bank (-5.05%).\nMid Cap: top gainer Endurance Technologies (+7.69%), top loser Swiggy (-5.99%).\nSmall Cap: top gainer Avanti Feeds (+11.09%), top loser Ola Electric Mobility (-7.16%).\nMicro Cap: top gainer Shilpa Medicare (+6.72%), top loser GNG Electronics (-7.14%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 14 December 2026\n\nLarge Cap: top gainer Sun Pharma (+3.32%), top loser Union Bank (-5.05%).\nMid Cap: top gainer Endurance Technologies (+7.69%), top loser Swiggy (-5.99%).\nSmall Cap: top gainer Avanti Feeds (+11.09%), top loser Ola Electric Mobility (-7.16%).\nMicro Cap: top gainer Shilpa Medicare (+6.72%), top loser GNG Electronics (-7.14%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 14 December 2026\n\nLarge Cap: top gainer Sun Pharma (+3.32%), top loser Union Bank (-5.05%).\nMid Cap: top gainer Endurance Technologies (+7.69%), top loser Swiggy (-5.99%).\nSmall Cap: top gainer Avanti Feeds (+11.09%), top loser Ola Electric Mobility (-7.16%).\nMicro Cap: top gainer Shilpa Medicare (+6.72%), top loser GNG Electronics (-7.14%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 14 December 2026, foreign institutional investors (FIIs) were net buyers of ₹1,741.99 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹812.33 crore.\n\nDecember so far (9 sessions): FIIs +1,584.73 crore, DIIs +26,490.46 crore.\n\nIn derivatives, FIIs held 26.2% of their index futures positions long (net -86,149 contracts, -3,399 from the previous session). Net index calls: -1,70,309; net index puts: +2,74,956 contracts.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 14 December 2026\n\nLarge Cap: top gainer Sun Pharma (+3.32%), top loser Union Bank (-5.05%).\nMid Cap: top gainer Endurance Technologies (+7.69%), top loser Swiggy (-5.99%).\nSmall Cap: top gainer Avanti Feeds (+11.09%), top loser Ola Electric Mobility (-7.16%).\nMicro Cap: top gainer Shilpa Medicare (+6.72%), top loser GNG Electronics (-7.14%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 14 December 2026: FII +1,741.99, DII +812.33 crore"
+    ],
+    [
+      "ok",
+      "FII index futures: long 47,607 / short 133,756 contracts (long 26.2%); NSE file totals add up"
+    ],
+    [
+      "ok",
+      "month FII total: total 1,584.73 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 23 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-14",
+    "awaiting_fii": null,
     "allowed": [
       14,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 2545,
+  "telegram_message_id": 2573,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 14 December 2026: FII +1,741.99, DII +812.33 crore\n✅ FII index futures: long 47,607 / short 133,756 contracts (long 26.2%); NSE file totals add up\n✅ month FII total: total 1,584.73 = sum of rows\n✅ caption: all 23 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 14 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 14 December 2026",
   "telegram_media_ids": [
-    2537,
-    2538,
-    2539,
-    2540,
-    2541,
-    2542,
-    2543,
-    2544
+    2564,
+    2565,
+    2566,
+    2567,
+    2568,
+    2569,
+    2570,
+    2571,
+    2572
   ]
 }
