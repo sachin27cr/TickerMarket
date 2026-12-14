@@ -1,0 +1,81 @@
+{
+  "id": "12141249-41de1",
+  "kind": "news",
+  "created": "2026-12-14T12:49:05.269131+05:30",
+  "images": [
+    "media/2026-12-14/news-124905-deff_1.jpg"
+  ],
+  "caption": "Stock market news | Sillverton Industries IPO among 12 IPOs this week\n\nOn 14 December 2026, the primary market announced a busy week with twelve initial public offerings, including Sillverton Industries, Svatantra Microfin and Carlsberg India.\nInvestors can review issue sizes, price bands, subscription periods and lot sizes before deciding to subscribe, influencing market participation.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianMarkets #Investing #TickerMarketIndia",
+  "threads_text": "Stock market news | Sillverton Industries IPO among 12 IPOs this week\n\nOn 14 December 2026, the primary market announced a busy week with twelve initial public offerings, including Sillverton Industries, Svatantra Microfin and Carlsberg India.\nInvestors can review issue sizes, price bands, subscription periods and lot sizes before deciding to subscribe, influencing market participation.\n\n#StockMarketIndia #IPO #IndianMarkets #Investing #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sillverton Industries\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Svatantra Microfin\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Carlsberg India\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMikAJBVV95cUxOcGpPUGpraHFoX2w5X05OYVVxV1ZnNXJLQjJIVVZKMHotMklGZkNuSmJMbkRNVnU3bm9jQ0tZSmVkR3p3WlJGMkNORVJwY0VFYklhbnc2WXlMRERzOEphN0RMcjIwdVdRY281U245T2wxUXAyWFo5cUc2OV9DNDBsY3NrZ2NnVTdZWVF1Vm5yRHlsc0k3RTVEem9RbjJWWXlHSnlaV1FEcXZHVmhkNzcwT2gtRERjQ2ItUV9ONWZSM3NfdGNqZ2JVV3NHb0xocXlsU1kyRWw0SURtWnhtYWhEb0xZTHIyTUxEcC1VLWg0ZFNaYlowVjNZc0dTNVFzRllya1EzQ3p2cTc5M1JMMldLRw?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms | https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "ipo",
+      "seed": "bands check ipos issue price sizes subscription track",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO WEEK",
+      "headline": "*Sillverton Industries* IPO among *12* IPOs this week",
+      "points": [
+        "The primary market has 12 IPOs scheduled this week.",
+        "Sillverton Industries is one of the upcoming IPOs.",
+        "Issue sizes, price bands, subscription dates and lot sizes are listed."
+      ],
+      "source": "Economic Times, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A busy trading floor with large digital boards showing upcoming IPO listings and investors watching the screens."
+  },
+  "telegram_message_id": 2534,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, The Economic Times\n✅ fresh: newest source 1.8 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Sillverton Industries\" - no price box for it\n⚠️ no NSE listing matched \"Svatantra Microfin\" - no price box for it\n⚠️ no NSE listing matched \"Carlsberg India\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMikAJBVV95cUxOcGpPUGpraHFoX2w5X05OYVVxV1ZnNXJLQjJIVVZKMHotMklGZkNuSmJMbkRNVnU3bm9jQ0tZSmVkR3p3WlJGMkNORVJwY0VFYklhbnc2WXlMRERzOEphN0RMcjIwdVdRY281U245T2wxUXAyWFo5cUc2OV9DNDBsY3NrZ2NnVTdZWVF1Vm5yRHlsc0k3RTVEem9RbjJWWXlHSnlaV1FEcXZHVmhkNzcwT2gtRERjQ2ItUV9ONWZSM3NfdGNqZ2JVV3NHb0xocXlsU1kyRWw0SURtWnhtYWhEb0xZTHIyTUxEcC1VLWg0ZFNaYlowVjNZc0dTNVFzRllya1EzQ3p2cTc5M1JMMldLRw?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms | https://economictimes.indiatimes.com/markets/stocks/news/12-ipos-to-track-this-week-check-price-bands-issue-sizes-before-subscription/slideshow/136716531.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sillverton Industries IPO among 12 IPOs this week",
+  "telegram_media_ids": [
+    2533
+  ]
+}

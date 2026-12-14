@@ -1,75 +1,5 @@
 [
   {
-    "when": "2026-12-12T10:24:50.107325+05:30",
-    "title": "RBI penalises three finance companies, cancels registrations of 36 NBFCs; 27 surrender licences",
-    "bucket": "rbi_rates",
-    "lead": [
-      "cancels",
-      "companies",
-      "finance",
-      "licences",
-      "nbfcs",
-      "penalises",
-      "rbi",
-      "registrations",
-      "surrender",
-      "three"
-    ],
-    "tokens": [
-      "cancels",
-      "companies",
-      "finance",
-      "including",
-      "licences",
-      "nbfcs",
-      "penalises",
-      "rbi",
-      "registrations",
-      "surrender",
-      "surrendered",
-      "three"
-    ]
-  },
-  {
-    "when": "2026-12-12T11:24:51.132929+05:30",
-    "title": "Oyo parent PRISM’s IPO attracts bids worth over Rs 800 crore on Day 1; employee portion subscribed 3.06 times",
-    "bucket": null,
-    "lead": [
-      "800",
-      "attracts",
-      "bids",
-      "crore",
-      "employee",
-      "ipo",
-      "oyo",
-      "parent",
-      "portion",
-      "prism",
-      "subscribed",
-      "times",
-      "worth"
-    ],
-    "tokens": [
-      "800",
-      "attracts",
-      "bids",
-      "crore",
-      "demand",
-      "employee",
-      "gets",
-      "ipo",
-      "lead",
-      "oyo",
-      "parent",
-      "portion",
-      "prism",
-      "qibs",
-      "subscribed",
-      "times",
-      "worth"
-    ]
-  },
-  {
     "when": "2026-12-12T13:31:20.528889+05:30",
     "title": "Big Vedanta Group restructuring! Vedanta Iron and Steel approves merger of 3 subsidiaries: 10 key things to know",
     "bucket": null,
@@ -453,6 +383,100 @@
       "signal",
       "swaps",
       "traders"
+    ]
+  },
+  {
+    "when": "2026-12-14T12:36:49.407490+05:30",
+    "title": "Atomberg Technologies IPO subscribed over 7x on Day 2; NIIs lead demand",
+    "bucket": null,
+    "lead": [
+      "atomberg",
+      "demand",
+      "ipo",
+      "lead",
+      "niis",
+      "subscribed",
+      "technologies"
+    ],
+    "tokens": [
+      "19x",
+      "36x",
+      "63x",
+      "atomberg",
+      "demand",
+      "far",
+      "ipo",
+      "know",
+      "leads",
+      "muted",
+      "qib",
+      "remains",
+      "retail",
+      "rhp",
+      "social",
+      "subscribed",
+      "technologies",
+      "things",
+      "times",
+      "worth"
+    ]
+  },
+  {
+    "when": "2026-12-14T12:38:16.442341+05:30",
+    "title": "Hotel Polo Towers to launch ₹418 cr IPO on Dec 17, valuation at ₹1,800 cr",
+    "bucket": null,
+    "lead": [
+      "418",
+      "800",
+      "dec",
+      "hotel",
+      "ipo",
+      "launch",
+      "polo",
+      "towers",
+      "valuation"
+    ],
+    "tokens": [
+      "418",
+      "800",
+      "crore",
+      "dec17",
+      "december",
+      "hotel",
+      "ipo",
+      "launch",
+      "pegged",
+      "polo",
+      "towers",
+      "valuation"
+    ]
+  },
+  {
+    "when": "2026-12-14T12:49:07.845571+05:30",
+    "title": "12 IPOs to track this week. Check price bands, issue sizes before subscription",
+    "bucket": null,
+    "lead": [
+      "bands",
+      "check",
+      "ipos",
+      "issue",
+      "price",
+      "sizes",
+      "subscription",
+      "track"
+    ],
+    "tokens": [
+      "bands",
+      "check",
+      "industries",
+      "ipo",
+      "ipos",
+      "issue",
+      "price",
+      "sillverton",
+      "sizes",
+      "subscription",
+      "track"
     ]
   }
 ]
