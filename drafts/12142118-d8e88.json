@@ -1,0 +1,69 @@
+{
+  "id": "12142118-d8e88",
+  "kind": "news",
+  "created": "2026-12-14T21:18:09.499935+05:30",
+  "images": [
+    "media/2026-12-14/news-211809-88ed_1.jpg"
+  ],
+  "caption": "Stock market news | Carlsberg India sets $2.65 billion valuation, price band ₹404-₹425\n\nCarlsberg India announced an offer of ₹3,673 crore, valuing the company at up to $2.65 billion. The IPO will be conducted through an Offer for Sale with a price band of ₹404-₹425 per share.\n\nThe sale helps Carlsberg's global parent lower debt while tapping India's fast-growing beer market and premiumisation trend, offering retail investors exposure to the sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Carlsberg India sets $2.65 billion valuation, price band ₹404-₹425\n\nCarlsberg India announced an offer of ₹3,673 crore, valuing the company at up to $2.65 billion. The IPO will be conducted through an Offer for Sale with a price band of ₹404-₹425 per share.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, Mint, Reuters, WSJ"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/ipo/carlsberg-seeks-2-6-billion-valuation-promoter-to-offload-15-stake-11797239809782.html | https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0EyRmJ2Tjhub3dDXzVxRFJGd3JMeVlDeG92d004TXdFYnR3UUgwMFNuTmtpNDh2XzlpVzUzUWp6OU00ZHdoZUFWbzYtWlhBNDBQd3NYdUI1NW1NSGdsLVlUY3V1YzJELTJYc2pGRmlsZTE4Z1ZONFhYaG9iSkVwMVMxR1R6NmJfSTA1aA?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5 | https://www.business-standard.com/companies/news/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-126121400092_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "ipo",
+      "seed": "billion carlsberg offloads parent seeks stake valuation",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO VALUATION",
+      "headline": "Carlsberg India sets *$2.65 billion* valuation, price band ₹404-₹425",
+      "points": [
+        "Carlsberg India seeks up to $2.65 billion valuation in its IPO.",
+        "The offer totals ₹3,673 crore through an OFS to reduce parent debt.",
+        "IPO price band set at ₹404-₹425 per share."
+      ],
+      "source": "Business Standard, Mint, Reuters"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A display of assorted beer bottles on a wooden shelf, with subtle Indian flag colors in the backdrop."
+  },
+  "telegram_message_id": 2580,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, Mint, Reuters, WSJ\n✅ fresh: newest source 3.8 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/market/ipo/carlsberg-seeks-2-6-billion-valuation-promoter-to-offload-15-stake-11797239809782.html | https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0EyRmJ2Tjhub3dDXzVxRFJGd3JMeVlDeG92d004TXdFYnR3UUgwMFNuTmtpNDh2XzlpVzUzUWp6OU00ZHdoZUFWbzYtWlhBNDBQd3NYdUI1NW1NSGdsLVlUY3V1YzJELTJYc2pGRmlsZTE4Z1ZONFhYaG9iSkVwMVMxR1R6NmJfSTA1aA?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlViYzB4RmMyUHZOaDhKcnVWMmJ1M24tM2RoUEFSMjhRUnF2NXVHTm5Fa3ZMYWtJakkxT0R0bGhEWkpjRmg0UVpHQTNjakhuQlRtVGFWeG1JbGJQT29TQU5XaTBwLU41MUh4VGRQMVJ0UHoxOE1wdkhQSGJ3QXhCbHNfaC1ZckRXWDVMVkIxT3psNXZWTTFSaU1sRXBnRVoxRUFLM3cxU1hqWlkx?oc=5 | https://www.business-standard.com/companies/news/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-126121400092_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Carlsberg India sets $2.65 billion valuation, price band ₹404-₹425",
+  "telegram_media_ids": [
+    2579
+  ]
+}

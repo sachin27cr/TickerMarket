@@ -1,0 +1,69 @@
+{
+  "id": "12142117-2d973",
+  "kind": "news",
+  "created": "2026-12-14T21:17:57.762394+05:30",
+  "images": [
+    "media/2026-12-14/news-211757-5fd9_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI says longer equity market hours not priority, cash liquidity focus\n\nOn 14 December 2026 SEBI said extending equity-market trading sessions is not a priority. The regulator highlighted ecosystem costs and operational demands for participants as reasons to keep current hours.\n\nSEBI's immediate focus is deepening cash-market liquidity, noting activity has doubled over three years. Officials warn longer sessions could dilute liquidity, weaken price discovery and raise manipulation risks, affecting market stability.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #IndianMarkets #Liquidity #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI says longer equity market hours not priority, cash liquidity focus\n\nOn 14 December 2026 SEBI said extending equity-market trading sessions is not a priority. The regulator highlighted ecosystem costs and operational demands for participants as reasons to keep current hours.\n\nSEBI's immediate focus is deepening cash-market liquidity, noting activity has doubled over three years.\n\n#StockMarketIndia #SEBI #IndianMarkets #Liquidity #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: BusinessLine, Economic Times, Livemint, Mint, Moneycontrol.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQXE2T3JsOGlUTUYyT0FmMERxMG44WWhDTGc5Q214NzZYQV95SXFTVVJuTUFNNmFWZUdNcVBxQzRVc0hGOWRsRWVPLURRMmIyaDVOOGNzbjVKREFwYjFVQUZIYW1NU096Wm9sT1RLc1dmS01JS0N5aWNTUmhFZFBxektJMl80NjlWaGE2MEpxbFlmX0ZEZGsycV9BTmZWZmdqWUhyT0JuS1A3a3QxcVVJYXpyV1VVRlg1UmczaVAwaW9XNFlkd2N1WnFOTEc0SUhaenZVTUxSbzVlNXdHMFNyN08wSE9FZEZUUW93YjYtanrSAfYBQVVfeXFMTV9DVHI4ZEN0MlkwM0VGdGVMZDNIUkFodnVITnFNVTJ0QTl3d3RWd2Ftd28yLWZNeldEXzVYcVBldldIUi1QMXptUHRQV2k2NkozQWJWNEdDdEllOFp4TzFaQkdDNjAxZUx5TENtM3QtMXhHQ0ZZaWNzUU4tOHY4bkREY3V6emRrUndLeGlmNVlXakd3dTl1endxTURLb3VDWjV3ZGpEX1BkLVg4b1p5Wi14Y2tOUldfem9sREp4b0FRSHc4VkZGdnlTRTRRemxYcHRRYVk5MWZMUXE1Nm8wTVF4VUNzVExxcHVnOXVTQThaY3lCSzRR?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms | https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms | https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Mon, 14 Dec 2026",
+      "theme": "market_up",
+      "seed": "equity extending focus hours improving liquidity not priority",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY UPDATE",
+      "headline": "SEBI says *longer* equity market hours not priority, *cash* liquidity focus",
+      "points": [
+        "SEBI is not prioritising extending equity-market trading hours.",
+        "Regulator cites ecosystem costs, operational demands, and liquidity dilution risks.",
+        "Improving cash-market liquidity remains immediate priority; activity has doubled in three years."
+      ],
+      "source": "BusinessLine, Economic Times, Livemint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A quiet trading floor with empty desks and computer screens displaying market data."
+  },
+  "telegram_message_id": 2578,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: BusinessLine, Economic Times, Livemint, Mint, Moneycontrol.com\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQXE2T3JsOGlUTUYyT0FmMERxMG44WWhDTGc5Q214NzZYQV95SXFTVVJuTUFNNmFWZUdNcVBxQzRVc0hGOWRsRWVPLURRMmIyaDVOOGNzbjVKREFwYjFVQUZIYW1NU096Wm9sT1RLc1dmS01JS0N5aWNTUmhFZFBxektJMl80NjlWaGE2MEpxbFlmX0ZEZGsycV9BTmZWZmdqWUhyT0JuS1A3a3QxcVVJYXpyV1VVRlg1UmczaVAwaW9XNFlkd2N1WnFOTEc0SUhaenZVTUxSbzVlNXdHMFNyN08wSE9FZEZUUW93YjYtanrSAfYBQVVfeXFMTV9DVHI4ZEN0MlkwM0VGdGVMZDNIUkFodnVITnFNVTJ0QTl3d3RWd2Ftd28yLWZNeldEXzVYcVBldldIUi1QMXptUHRQV2k2NkozQWJWNEdDdEllOFp4TzFaQkdDNjAxZUx5TENtM3QtMXhHQ0ZZaWNzUU4tOHY4bkREY3V6emRrUndLeGlmNVlXakd3dTl1endxTURLb3VDWjV3ZGpEX1BkLVg4b1p5Wi14Y2tOUldfem9sREp4b0FRSHc4VkZGdnlTRTRRemxYcHRRYVk5MWZMUXE1Nm8wTVF4VUNzVExxcHVnOXVTQThaY3lCSzRR?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms | https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms | https://www.livemint.com/market/stock-market-news/sebi-not-keen-on-extending-indian-stock-market-trading-hours-like-nasdaq-cash-liquidity-remains-priority-report-11797246800480.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI says longer equity market hours not priority, cash liquidity focus",
+  "telegram_media_ids": [
+    2577
+  ]
+}

@@ -476,5 +476,99 @@
       "sees",
       "sun"
     ]
+  },
+  {
+    "when": "2026-12-14T21:16:17.159605+05:30",
+    "title": "Oyo parent PRISM's IPO retail portion oversubscribed on Day 2; employee quota sees over 7.5x demand",
+    "bucket": null,
+    "lead": [
+      "demand",
+      "employee",
+      "ipo",
+      "oversubscribed",
+      "oyo",
+      "parent",
+      "portion",
+      "prism",
+      "quota",
+      "retail",
+      "sees"
+    ],
+    "tokens": [
+      "demand",
+      "employee",
+      "far",
+      "ipo",
+      "issue",
+      "oversubscribed",
+      "oyo",
+      "parent",
+      "portion",
+      "prism",
+      "quota",
+      "retail",
+      "sees",
+      "subscribed"
+    ]
+  },
+  {
+    "when": "2026-12-14T21:18:00.220330+05:30",
+    "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
+    "bucket": null,
+    "lead": [
+      "equity",
+      "extending",
+      "focus",
+      "hours",
+      "improving",
+      "liquidity",
+      "not",
+      "priority",
+      "sebi",
+      "sources"
+    ],
+    "tokens": [
+      "cash",
+      "deepening",
+      "equity",
+      "extending",
+      "focus",
+      "hours",
+      "improving",
+      "liquidity",
+      "longer",
+      "not",
+      "priority",
+      "sebi",
+      "sources"
+    ]
+  },
+  {
+    "when": "2026-12-14T21:18:11.857566+05:30",
+    "title": "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake",
+    "bucket": null,
+    "lead": [
+      "billion",
+      "carlsberg",
+      "offloads",
+      "parent",
+      "seeks",
+      "stake",
+      "valuation"
+    ],
+    "tokens": [
+      "beer",
+      "billion",
+      "business",
+      "carlsberg",
+      "fast",
+      "growing",
+      "ipo",
+      "offloads",
+      "parent",
+      "seeks",
+      "stake",
+      "valuation"
+    ]
   }
 ]
