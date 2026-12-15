@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-15T16:16:51.302286+05:30",
   "images": [
-    "media/2026-12-15/cap_movers-161651-af3c_1.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_2.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_3.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_4.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_5.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_6.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_7.jpg",
-    "media/2026-12-15/cap_movers-161651-af3c_8.jpg"
+    "media/2026-12-15/cap_movers-fii-202118-88ea_1.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_2.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_3.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_4.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_5.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_6.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_7.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_8.jpg",
+    "media/2026-12-15/cap_movers-fii-202118-88ea_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 15 December 2026\n\nLarge Cap: top gainer Sun Pharma (+2.59%), top loser GAIL (-7.08%).\nMid Cap: top gainer Swiggy (+5.78%), top loser Patanjali Foods (-6.91%).\nSmall Cap: top gainer CMPDI (+8.35%), top loser Nuvoco Vistas Corporation (-5.62%).\nMicro Cap: top gainer Raymond Lifestyle (+11.72%), top loser Medplus Health Services (-6.86%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 15 December 2026\n\nLarge Cap: top gainer Sun Pharma (+2.59%), top loser GAIL (-7.08%).\nMid Cap: top gainer Swiggy (+5.78%), top loser Patanjali Foods (-6.91%).\nSmall Cap: top gainer CMPDI (+8.35%), top loser Nuvoco Vistas Corporation (-5.62%).\nMicro Cap: top gainer Raymond Lifestyle (+11.72%), top loser Medplus Health Services (-6.86%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 15 December 2026\n\nLarge Cap: top gainer Sun Pharma (+2.59%), top loser GAIL (-7.08%).\nMid Cap: top gainer Swiggy (+5.78%), top loser Patanjali Foods (-6.91%).\nSmall Cap: top gainer CMPDI (+8.35%), top loser Nuvoco Vistas Corporation (-5.62%).\nMicro Cap: top gainer Raymond Lifestyle (+11.72%), top loser Medplus Health Services (-6.86%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 15 December 2026, foreign institutional investors (FIIs) were net buyers of ₹1,068.20 crore in the cash market, while domestic institutional investors (DIIs) were net sellers of ₹2,475.95 crore.\n\nDecember so far (10 sessions): FIIs +2,652.93 crore, DIIs +24,014.51 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 15 December 2026\n\nLarge Cap: top gainer Sun Pharma (+2.59%), top loser GAIL (-7.08%).\nMid Cap: top gainer Swiggy (+5.78%), top loser Patanjali Foods (-6.91%).\nSmall Cap: top gainer CMPDI (+8.35%), top loser Nuvoco Vistas Corporation (-5.62%).\nMicro Cap: top gainer Raymond Lifestyle (+11.72%), top loser Medplus Health Services (-6.86%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 15 December 2026: FII +1,068.20, DII -2,475.95 crore"
+    ],
+    [
+      "warn",
+      "F&O file does not add up (opt_idx_call_long: 3748317 vs 3748318) - section left out"
+    ],
+    [
+      "ok",
+      "month FII total: total 2,652.93 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-15",
+    "awaiting_fii": null,
     "allowed": [
       15,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 2662,
+  "telegram_message_id": 2693,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 15 December 2026: FII +1,068.20, DII -2,475.95 crore\n⚠️ F&O file does not add up (opt_idx_call_long: 3748317 vs 3748318) - section left out\n✅ month FII total: total 2,652.93 = sum of rows\n✅ caption: all 18 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 15 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 15 December 2026",
   "telegram_media_ids": [
-    2654,
-    2655,
-    2656,
-    2657,
-    2658,
-    2659,
-    2660,
-    2661
+    2684,
+    2685,
+    2686,
+    2687,
+    2688,
+    2689,
+    2690,
+    2691,
+    2692
   ]
 }
