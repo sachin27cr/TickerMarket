@@ -1,0 +1,124 @@
+{
+  "id": "12151551-956c5",
+  "kind": "market_close",
+  "created": "2026-12-15T15:51:43.628672+05:30",
+  "images": [
+    "media/2026-12-15/market_close-155143-5840_1.jpg",
+    "media/2026-12-15/market_close-155143-5840_2.jpg",
+    "media/2026-12-15/market_close-155143-5840_3.jpg",
+    "media/2026-12-15/market_close-155143-5840_4.jpg",
+    "media/2026-12-15/market_close-155143-5840_5.jpg",
+    "media/2026-12-15/market_close-155143-5840_6.jpg"
+  ],
+  "caption": "Stock market today | Nifty falls 31 points; Sensex ends at 84,460\n\nOn 15 December 2026, the Nifty 50 closed at 25,900.60, down 30.90 points (0.12%). The Sensex ended at 84,459.91, down 142.64 points (0.17%), and Nifty Bank closed at 64,081.75, down 309.90 points (0.48%).\n\nBest sector: Nifty Pharma (+1.22%). Weakest sector: Nifty Energy (-0.84%).\n\nSwipe for all indices, sectors, top movers, the rupee and commodities.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Sensex #ShareMarket #TickerMarketIndia",
+  "threads_text": "Stock market today | Nifty falls 31 points; Sensex ends at 84,460\n\nOn 15 December 2026, the Nifty 50 closed at 25,900.60, down 30.90 points (0.12%). The Sensex ended at 84,459.91, down 142.64 points (0.17%), and Nifty Bank closed at 64,081.75, down 309.90 points (0.48%).\n\nBest sector: Nifty Pharma (+1.22%). Weakest sector: Nifty Energy (-0.84%).\n\nSwipe for all indices, sectors, top movers, the rupee and commodities.\n\n#StockMarketIndia #Nifty50 #Sensex #ShareMarket #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "NIFTY 50 25,900.60: Yahoo only, single source - check before approving"
+    ],
+    [
+      "ok",
+      "SENSEX 84,459.91: BSE = Yahoo (gap 0.021%)"
+    ],
+    [
+      "warn",
+      "NIFTY BANK 64,081.75: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "NIFTY MIDCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "NIFTY SMALLCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "INDIA VIX: no source available - left out"
+    ],
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "IT 33,867.05: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "BANK 64,081.75: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "AUTO 28,906.65: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "PHARMA 30,997.65: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "FMCG 48,576.30: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "METAL 11,640.10: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "REALTY 954.30: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "ENERGY 36,348.45: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "PSU BANK 9,591.45: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "MEDIA: no source available - sector left out"
+    ],
+    [
+      "warn",
+      "FIN SERVICE: no source available - sector left out"
+    ],
+    [
+      "warn",
+      "OIL & GAS: no source available - sector left out"
+    ],
+    [
+      "warn",
+      "movers unavailable (NIFTY 50: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY 50: member list file unavailable) - slide left out"
+    ],
+    [
+      "ok",
+      "caption: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 2653,
+  "posted": {},
+  "report_text": "⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ NIFTY 50 25,900.60: Yahoo only, single source - check before approving\n✅ SENSEX 84,459.91: BSE = Yahoo (gap 0.021%)\n⚠️ NIFTY BANK 64,081.75: Yahoo only, single source - check before approving\n⚠️ NIFTY MIDCAP 100: no source available - left out\n⚠️ NIFTY SMALLCAP 100: no source available - left out\n⚠️ INDIA VIX: no source available - left out\n⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ IT 33,867.05: Yahoo only, single source - check before approving\n⚠️ BANK 64,081.75: Yahoo only, single source - check before approving\n⚠️ AUTO 28,906.65: Yahoo only, single source - check before approving\n⚠️ PHARMA 30,997.65: Yahoo only, single source - check before approving\n⚠️ FMCG 48,576.30: Yahoo only, single source - check before approving\n⚠️ METAL 11,640.10: Yahoo only, single source - check before approving\n⚠️ REALTY 954.30: Yahoo only, single source - check before approving\n⚠️ ENERGY 36,348.45: Yahoo only, single source - check before approving\n⚠️ PSU BANK 9,591.45: Yahoo only, single source - check before approving\n⚠️ MEDIA: no source available - sector left out\n⚠️ FIN SERVICE: no source available - sector left out\n⚠️ OIL & GAS: no source available - sector left out\n⚠️ movers unavailable (NIFTY 50: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY 50: member list file unavailable) - slide left out\n✅ caption: all 15 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "alt_text": "Stock market today: Ticker Market India carousel - Nifty falls 31 points; Sensex ends at 84,460",
+  "telegram_media_ids": [
+    2647,
+    2648,
+    2649,
+    2650,
+    2651,
+    2652
+  ]
+}
