@@ -1,97 +1,5 @@
 [
   {
-    "when": "2026-12-13T18:06:30.692991+05:30",
-    "title": "RBI's rupee measures dominate Malhotra's 2-year governorship",
-    "bucket": "rupee_forex",
-    "lead": [
-      "dominate",
-      "governorship",
-      "malhotra",
-      "measures",
-      "rbi",
-      "rupee"
-    ],
-    "tokens": [
-      "dominate",
-      "governorship",
-      "malhotra",
-      "measures",
-      "rbi",
-      "rupee"
-    ]
-  },
-  {
-    "when": "2026-12-13T18:09:22.457275+05:30",
-    "title": "Carlsberg India IPO Opens on 17 December With 8.64 Crore Shares in Pure OFS as Promoter Sells Its Stake",
-    "bucket": null,
-    "lead": [
-      "carlsberg",
-      "crore",
-      "december",
-      "ipo",
-      "ofs",
-      "opens",
-      "promoter",
-      "pure",
-      "sells",
-      "stake"
-    ],
-    "tokens": [
-      "carlsberg",
-      "crore",
-      "dalal",
-      "dec",
-      "december",
-      "hit",
-      "ipo",
-      "ofs",
-      "open",
-      "opens",
-      "promoter",
-      "pure",
-      "sell",
-      "sells",
-      "stake",
-      "street",
-      "through"
-    ]
-  },
-  {
-    "when": "2026-12-13T18:11:06.012202+05:30",
-    "title": "Why ₹3,000 crore IPO-bound Muthoot FinCorp is focusing on customer acquisition; DHRP already filed",
-    "bucket": null,
-    "lead": [
-      "000",
-      "acquisition",
-      "already",
-      "bound",
-      "crore",
-      "customer",
-      "dhrp",
-      "filed",
-      "fincorp",
-      "focusing",
-      "ipo",
-      "muthoot",
-      "why"
-    ],
-    "tokens": [
-      "000",
-      "acquisition",
-      "already",
-      "bound",
-      "crore",
-      "customer",
-      "dhrp",
-      "filed",
-      "fincorp",
-      "focusing",
-      "ipo",
-      "muthoot",
-      "why"
-    ]
-  },
-  {
     "when": "2026-12-14T09:39:56.287502+05:30",
     "title": "Carlsberg India fixes price band for Rs 3,673 crore IPO. Check key dates, financials, other details",
     "bucket": null,
@@ -1081,6 +989,104 @@
       "ipo",
       "kauvery",
       "million"
+    ]
+  },
+  {
+    "when": "2026-12-15T21:18:08.341660+05:30",
+    "title": "SEBI rationalises remuneration disclosure norms for mutual funds' executives",
+    "bucket": null,
+    "lead": [
+      "disclosure",
+      "executives",
+      "funds",
+      "mutual",
+      "norms",
+      "rationalises",
+      "remuneration",
+      "sebi"
+    ],
+    "tokens": [
+      "disclosure",
+      "executives",
+      "funds",
+      "mutual",
+      "norms",
+      "rationalises",
+      "remuneration",
+      "sebi"
+    ]
+  },
+  {
+    "when": "2026-12-15T21:18:28.394753+05:30",
+    "title": "Market Midday, 15 December 2026: Sensex and Nifty 50 Trade in Negative; Broader Markets Too Under Pressure",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "broader",
+      "december",
+      "midday",
+      "negative",
+      "nifty",
+      "pressure",
+      "sensex",
+      "too",
+      "trade"
+    ],
+    "tokens": [
+      "000",
+      "200",
+      "2026",
+      "26k",
+      "above",
+      "broader",
+      "dalal",
+      "deal",
+      "december",
+      "early",
+      "gains",
+      "hopes",
+      "midday",
+      "negative",
+      "nifty",
+      "opens",
+      "pins",
+      "points",
+      "pressure",
+      "pts",
+      "sensex",
+      "street",
+      "too",
+      "trade",
+      "trading"
+    ]
+  },
+  {
+    "when": "2026-12-15T21:18:34.481096+05:30",
+    "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+    "bucket": null,
+    "lead": [
+      "115",
+      "crore",
+      "december",
+      "ipo",
+      "key",
+      "know",
+      "microfin",
+      "opens",
+      "svatantra",
+      "things"
+    ],
+    "tokens": [
+      "115",
+      "crore",
+      "december",
+      "ipo",
+      "key",
+      "know",
+      "microfin",
+      "opens",
+      "svatantra",
+      "things"
     ]
   }
 ]

@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Maruti Suzuki announced prices hike of up to ₹30,000 from January",
+  "report": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ MARUTI ₹13,653.00 (-0.01%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/maruti-suzuki-hikes-prices-up-to-30000-effective-january-2027/article71818672.ece | https://www.livemint.com/companies/maruti-suzuki-cars-to-get-costlier-fifth-price-hike-in-8-months-select-models-to-cost-up-to-30-000-more-from-jan-2027-11797341421550.html | https://www.cnbctv18.com/market/maruti-suzuki-to-raise-car-prices-by-up-to-rs-30000-in-january-as-input-costs-bite-20055048.htm\n❌ advice/prediction/rumour language: will (rise|fall|rally|crash|surge|jump|double)"
+}

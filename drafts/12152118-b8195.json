@@ -1,0 +1,69 @@
+{
+  "id": "12152118-b8195",
+  "kind": "news",
+  "created": "2026-12-15T21:18:25.849781+05:30",
+  "images": [
+    "media/2026-12-15/news-211825-f942_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex 200 Points Up on US-India Trade Deal Hopes\n\nOn 15 December 2026 the Sensex opened roughly 200 points higher and the Nifty 50 stayed above 26,000, as investors welcomed optimism around a US-India trade agreement.\n\nLater that day the market turned negative, with both indices slipping and broader stocks under pressure, highlighting the volatility that can follow early-session optimism.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty50 #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex 200 Points Up on US-India Trade Deal Hopes\n\nOn 15 December 2026 the Sensex opened roughly 200 points higher and the Nifty 50 stayed above 26,000, as investors welcomed optimism around a US-India trade agreement.\n\nLater that day the market turned negative, with both indices slipping and broader stocks under pressure, highlighting the volatility that can follow early-session optimism.\n\n#StockMarketIndia #Sensex #Nifty50 #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: ABP Live English, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 8.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVFNqTXJGUG5uWjlSV09hQjM5X25mRHdVUXJ3OTNkMTN5ZkNfbERSOFR1ZUQyVEtkaVdpdmZaMlM3U09VVklrcFVzX1pjU1NKc19TTWtVajh2Wjl4ODVVVkNxSkFTYkZ6cHlSc2x2UzZjUVZKbks5TUtLbkVtWXRMR0l6a21QU3BmdDdRSkRxeFNKcHhjd0FkT1ppSFJTbGFvWjZBU3JSX1NITHRtdERfbG5lcTMwYmVmS3N6d0Vpal9UUzZncldrZFVsaEtTQTRYS1FrUEM1ZWhKUTg4MFFJ?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU3lSd1Q5NTZ0bWNwVU5mVmxqM18yNHlPeHY2b01DZXAwdDhRUHQxd1Z3S0R0XzRLMjRiTDJlVkZTaTZDelhQMEp5RE04V01DTld1SVliWUpRVktWVGJQclNSRzRSVU1TRTlTZW02QWVVelRxa3JJaVM4clJRRUZ4MFhsQmplVzlKTWxWa0x2RXYzYm9rSlRDY1hVc0tQNGFTci1IeHJHbTliM2VaRkxqQUJwYWRnREJyY2NpZjJscng0dDA5cXR6SVJJWFozLVVCY280VDg5cnlmVzA?oc=5 | https://news.google.com/rss/articles/CBMiugFBVV95cUxNWHBtc0x0V24zYWxaNURrV1lvRmlVbm16ak1kM2tYTWppWWs0R2tuU2VjemRzYUdIcEwweXZvZVRtQ2tNZzlvN1RyTUNpcXJ6V3VYakJMT0tERnZRM3JJdmVrdFZNVVBXMWhpT0JhTmN2YWw4UEN3TDkySFFDVFhkZXFNNWV6cEkxaXlmSTQ0a3VueG5ZZjhobzdYWGptYkwtMTFndHZrUlFKOUtQNWpTX1M0ZDB5eVowTnfSAb8BQVVfeXFMTXQtUlFKNFVxT0VDM3M5X1FFV05ld253Mmg3NTE5eF9CRDk4T2psMTZQSG1VR0U4a3JCcTlXUW5wR1NITkxOQmZ6T2tPT251czRmdHJyd0xXMHFoMHljMlVKMXFaYXd3Yllud3pDaDR6RU5wbWhTaDUzNTQtQk1UZ0NTTDZvNklxVWNHbFBva1MxdFZMNm9YZHBLWVl6SzItbmF0OXBBRnRVQnNQWVRmcUh4Y2d6d19TUjJ3R0E3eEE?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "market_up",
+      "seed": "2026 broader december midday negative nifty pressure sensex",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET MOVEMENT",
+      "headline": "Sensex *200* Points Up on *US-India* Trade Deal Hopes",
+      "points": [
+        "Sensex opened about 200 points higher in early trade.",
+        "Nifty 50 traded above the 26,000 level at market open.",
+        "By midday, both indices moved into negative territory, pressuring broader markets."
+      ],
+      "source": "ABP Live English, Kotak Neo"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with screens showing rising and falling graphs, empty chairs and coffee cups."
+  },
+  "telegram_message_id": 2701,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: ABP Live English, Kotak Neo\n✅ fresh: newest source 8.6 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVFNqTXJGUG5uWjlSV09hQjM5X25mRHdVUXJ3OTNkMTN5ZkNfbERSOFR1ZUQyVEtkaVdpdmZaMlM3U09VVklrcFVzX1pjU1NKc19TTWtVajh2Wjl4ODVVVkNxSkFTYkZ6cHlSc2x2UzZjUVZKbks5TUtLbkVtWXRMR0l6a21QU3BmdDdRSkRxeFNKcHhjd0FkT1ppSFJTbGFvWjZBU3JSX1NITHRtdERfbG5lcTMwYmVmS3N6d0Vpal9UUzZncldrZFVsaEtTQTRYS1FrUEM1ZWhKUTg4MFFJ?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU3lSd1Q5NTZ0bWNwVU5mVmxqM18yNHlPeHY2b01DZXAwdDhRUHQxd1Z3S0R0XzRLMjRiTDJlVkZTaTZDelhQMEp5RE04V01DTld1SVliWUpRVktWVGJQclNSRzRSVU1TRTlTZW02QWVVelRxa3JJaVM4clJRRUZ4MFhsQmplVzlKTWxWa0x2RXYzYm9rSlRDY1hVc0tQNGFTci1IeHJHbTliM2VaRkxqQUJwYWRnREJyY2NpZjJscng0dDA5cXR6SVJJWFozLVVCY280VDg5cnlmVzA?oc=5 | https://news.google.com/rss/articles/CBMiugFBVV95cUxNWHBtc0x0V24zYWxaNURrV1lvRmlVbm16ak1kM2tYTWppWWs0R2tuU2VjemRzYUdIcEwweXZvZVRtQ2tNZzlvN1RyTUNpcXJ6V3VYakJMT0tERnZRM3JJdmVrdFZNVVBXMWhpT0JhTmN2YWw4UEN3TDkySFFDVFhkZXFNNWV6cEkxaXlmSTQ0a3VueG5ZZjhobzdYWGptYkwtMTFndHZrUlFKOUtQNWpTX1M0ZDB5eVowTnfSAb8BQVVfeXFMTXQtUlFKNFVxT0VDM3M5X1FFV05ld253Mmg3NTE5eF9CRDk4T2psMTZQSG1VR0U4a3JCcTlXUW5wR1NITkxOQmZ6T2tPT251czRmdHJyd0xXMHFoMHljMlVKMXFaYXd3Yllud3pDaDR6RU5wbWhTaDUzNTQtQk1UZ0NTTDZvNklxVWNHbFBva1MxdFZMNm9YZHBLWVl6SzItbmF0OXBBRnRVQnNQWVRmcUh4Y2d6d19TUjJ3R0E3eEE?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex 200 Points Up on US-India Trade Deal Hopes",
+  "telegram_media_ids": [
+    2700
+  ]
+}
