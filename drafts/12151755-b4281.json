@@ -1,0 +1,73 @@
+{
+  "id": "12151755-b4281",
+  "kind": "news",
+  "created": "2026-12-15T17:55:39.457291+05:30",
+  "images": [
+    "media/2026-12-15/news-175539-a9da_1.jpg"
+  ],
+  "caption": "Stock market news | OYO IPO 1.74x subscribed, retail demand 2.6x\n\nOn 15 December 2026 OYO's IPO closed with a 1.74-times overall subscription and retail investors bidding more than 2.6 times the allotted shares.\n\nStrong demand signals confidence and will provide the company with ₹3,350 crore to repay debt and support corporate growth.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #OYOIPO #IndianIPO #RetailDemand #TickerMarketIndia",
+  "threads_text": "Stock market news | OYO IPO 1.74x subscribed, retail demand 2.6x\n\nOn 15 December 2026 OYO's IPO closed with a 1.74-times overall subscription and retail investors bidding more than 2.6 times the allotted shares.\n\nStrong demand signals confidence and will provide the company with ₹3,350 crore to repay debt and support corporate growth.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #OYOIPO #IndianIPO #RetailDemand #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Economic Times, Inc42, Moneycontrol.com, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"OYO\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckNCZlFtOVNRblBXVTFSQ1plbUJTMlpRRUZTRHlFZDZiMDN1SEEwSXpFRDVzZm5UYWQ3SEhodUFNNDZnZFpMSThVRS1BendSLW1pekRIVVBpRE1vRFNJcFh6X2h0QWRXOUhTbGRiSl80aE1GUVFWbUNOaUdEejJQa2VMYWU4R0l4cWF1RkZ3QmJXUFJ5Z3owX0kwdHB6aXh0R3BUMXRRaFVSaVFWZXg2SHB4bG1WWTQ2LXhmcVJvTFZDRnIwMjlfT3JrR1oteDY3T08tUmJwOG1FaFpvdklaR2dnSG5SZFlw0gHuAUFVX3lxTE5iTmJjTU50YUhuUUxDc2JsUjZIV1p5YnBEYlhzTFBSY1RERjVfcGRwbFlVTklZWFpiSTdCYkNsNDNZcU5YczI1MTJKU1UyRHBYX1VUQmt2SHhvQlBUUFIzbmVKR19vVjR3VE1RQlhIbG1DWnVtQkNBNV9Od2FtTjBtWnBQWk5kR1h1YmdkSTZOTjlielI3T1VBQ0xPOWpta01VYVRnMHR1TS1OeXdoeHp4cTVsT2g2dlh5VmtXNU5vRmMwUzZTZ0wwQnowTzlCRDVMSDQxOFVYbWRaWEtOVFlYRkFnSVgzZlBUY3h4U3c?oc=5 | https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY25ITlJaSTF6QVo0VXlzNkR2blJGZC1XU3ZCOWJtaTZ1SzBhWENkYmlzVFpVZmFSV1lYX3NRSEJGSEluUzJVR0hYc3NHRk9JUG4telpoZnJxQXlZRkFjYVIxQkdNU3ozaTR0OVRFVmJDVnpqMnZfT2JoTWszSlpqMFp0MTl6N204?oc=5 | https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlhON0ZyNHhRalJZZVRwNmpnMkVJSGR6endkbDk4c3VWd3hTcDNWS0MzVG5ycTN0emtnOGpCTUo5Q2tVc1JHXzdtNlZQb0lmbmhfMTRPVEVGbktWN3YxQl9UaWhsTWVQVGRjOHNJYzNYS1RnXzFIeHcxNDJsa3NJSUU3WWJNZ1d5dV9oSEVjVDV2NUZEeVhBeUZvQ2dsNlNkZTFjNkpRTTNKQk5IYkdXYzBhSWtLNXB0cmJHZllvTkNzTXp4OTNRYU45N1RKNjd5UUR1TTB0bGU1cldmMG5NbXE3ZnNfc3RsanZ1TkJkbVFZVWZkZlFV0gH8AUFVX3lxTFB6RXRVV05VWC1aNW4zYVFSVmdXYzdlX3JIbWxLNkdGbWR1UTZXZk5oMUpxNFhlYlZSeGtWOFlGZmxHNU4zY2V1NUFNamd3WmV5WDF4dmJFLVc0eTBuT0hGOWNQY3JJUm42V3ItZE5VOU80NVgyQ0JwT3NiLXJUaGwwY2ZiZ0M3WmVaZXBMS2d3TUVHTmxycjZVUS0wanptaW1pWG5FNUUxMTZyRmQ4RFVjWXJRN2JGc2lLQ3NMNUJCWC1uRW5JcjV2VldSeWl4TDlmQ0xyR2NSVjZnQkxHaXE1QmlJUDBsZXhqRURzcmhIYkVvdnpXYWVsc1ZpMw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/premium-fan-maker-atomberg-technologies-ipo-booked-nearly-33-times-by-day-3-niis-lead-demand/articleshow/136750561.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "ipo",
+      "seed": "74x booked ends investor ipo oyo portion retail",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO SUBSCRIPTION",
+      "headline": "OYO IPO *1.74x* subscribed, retail demand *2.6x*",
+      "points": [
+        "IPO subscribed 1.74 times on final bidding day",
+        "Retail investor portion booked over 2.6 times",
+        "Issue size ₹3,350 crore to fund debt repayment and corporate purposes"
+      ],
+      "source": "Economic Times, Inc42, Moneycontrol.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office building with trading screens and a large banner indicating an IPO, showing bustling financial activity"
+  },
+  "telegram_message_id": 2680,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Economic Times, Inc42, Moneycontrol.com, The Economic Times\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"OYO\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckNCZlFtOVNRblBXVTFSQ1plbUJTMlpRRUZTRHlFZDZiMDN1SEEwSXpFRDVzZm5UYWQ3SEhodUFNNDZnZFpMSThVRS1BendSLW1pekRIVVBpRE1vRFNJcFh6X2h0QWRXOUhTbGRiSl80aE1GUVFWbUNOaUdEejJQa2VMYWU4R0l4cWF1RkZ3QmJXUFJ5Z3owX0kwdHB6aXh0R3BUMXRRaFVSaVFWZXg2SHB4bG1WWTQ2LXhmcVJvTFZDRnIwMjlfT3JrR1oteDY3T08tUmJwOG1FaFpvdklaR2dnSG5SZFlw0gHuAUFVX3lxTE5iTmJjTU50YUhuUUxDc2JsUjZIV1p5YnBEYlhzTFBSY1RERjVfcGRwbFlVTklZWFpiSTdCYkNsNDNZcU5YczI1MTJKU1UyRHBYX1VUQmt2SHhvQlBUUFIzbmVKR19vVjR3VE1RQlhIbG1DWnVtQkNBNV9Od2FtTjBtWnBQWk5kR1h1YmdkSTZOTjlielI3T1VBQ0xPOWpta01VYVRnMHR1TS1OeXdoeHp4cTVsT2g2dlh5VmtXNU5vRmMwUzZTZ0wwQnowTzlCRDVMSDQxOFVYbWRaWEtOVFlYRkFnSVgzZlBUY3h4U3c?oc=5 | https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY25ITlJaSTF6QVo0VXlzNkR2blJGZC1XU3ZCOWJtaTZ1SzBhWENkYmlzVFpVZmFSV1lYX3NRSEJGSEluUzJVR0hYc3NHRk9JUG4telpoZnJxQXlZRkFjYVIxQkdNU3ozaTR0OVRFVmJDVnpqMnZfT2JoTWszSlpqMFp0MTl6N204?oc=5 | https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdlhON0ZyNHhRalJZZVRwNmpnMkVJSGR6endkbDk4c3VWd3hTcDNWS0MzVG5ycTN0emtnOGpCTUo5Q2tVc1JHXzdtNlZQb0lmbmhfMTRPVEVGbktWN3YxQl9UaWhsTWVQVGRjOHNJYzNYS1RnXzFIeHcxNDJsa3NJSUU3WWJNZ1d5dV9oSEVjVDV2NUZEeVhBeUZvQ2dsNlNkZTFjNkpRTTNKQk5IYkdXYzBhSWtLNXB0cmJHZllvTkNzTXp4OTNRYU45N1RKNjd5UUR1TTB0bGU1cldmMG5NbXE3ZnNfc3RsanZ1TkJkbVFZVWZkZlFV0gH8AUFVX3lxTFB6RXRVV05VWC1aNW4zYVFSVmdXYzdlX3JIbWxLNkdGbWR1UTZXZk5oMUpxNFhlYlZSeGtWOFlGZmxHNU4zY2V1NUFNamd3WmV5WDF4dmJFLVc0eTBuT0hGOWNQY3JJUm42V3ItZE5VOU80NVgyQ0JwT3NiLXJUaGwwY2ZiZ0M3WmVaZXBMS2d3TUVHTmxycjZVUS0wanptaW1pWG5FNUUxMTZyRmQ4RFVjWXJRN2JGc2lLQ3NMNUJCWC1uRW5JcjV2VldSeWl4TDlmQ0xyR2NSVjZnQkxHaXE1QmlJUDBsZXhqRURzcmhIYkVvdnpXYWVsc1ZpMw?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/premium-fan-maker-atomberg-technologies-ipo-booked-nearly-33-times-by-day-3-niis-lead-demand/articleshow/136750561.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - OYO IPO 1.74x subscribed, retail demand 2.6x",
+  "telegram_media_ids": [
+    2679
+  ]
+}
