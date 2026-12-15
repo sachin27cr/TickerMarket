@@ -1,0 +1,94 @@
+{
+  "id": "12151534-bf430",
+  "kind": "news",
+  "created": "2026-12-15T15:34:42.255878+05:30",
+  "images": [
+    "media/2026-12-15/news-153442-0ac4_1.jpg"
+  ],
+  "caption": "Stock market news | Ramkrishna Forgings reaches 52-week high ₹914.50\n\nRamkrishna Forgings shares opened higher at ₹857.80 and climbed to a new 52-week high of ₹914.50, marking a strong rally. The stock has risen for five straight sessions, reflecting investor optimism.\nThe company's managing director said the firm aims to improve margins by 30-40 basis points each quarter, supporting the ongoing price momentum.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RamkrishnaForgings #StockMarket #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Ramkrishna Forgings reaches 52-week high ₹914.50\n\nRamkrishna Forgings shares opened higher at ₹857.80 and climbed to a new 52-week high of ₹914.50, marking a strong rally. The stock has risen for five straight sessions, reflecting investor optimism.\nThe company's managing director said the firm aims to improve margins by 30-40 basis points each quarter, supporting the ongoing price momentum.\n\n#StockMarketIndia #RamkrishnaForgings #StockMarket #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "RKFORGE ₹910.55 (+6.56%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "TECHM ₹964.50 (+1.63%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/75-returns-in-2026-ramkrishna-forgings-shares-hit-52-week-high-with-7-intraday-jump-will-rally-continue-explained-11797325721953.html | https://www.cnbctv18.com/market/ramkrishna-forgings-share-price-fifth-consecutive-day-of-gains-52-week-high-india-us-interim-bta-auto-ancillaries-impact-20054907.htm | https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "market_up",
+      "seed": "consecutive extend fifth forgings gains high ramkrishna session",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Ramkrishna Forgings Ltd",
+          "symbol": "RKFORGE",
+          "price": 910.55,
+          "chg": 56.05,
+          "pct": 6.56,
+          "time_text": "15 Dec, 3:34 PM IST"
+        },
+        {
+          "name": "Tech Mahindra Ltd",
+          "symbol": "TECHM",
+          "price": 964.5,
+          "chg": 15.5,
+          "pct": 1.63,
+          "time_text": "15 Dec, 3:33 PM IST"
+        }
+      ],
+      "label": "SHARE PRICE SURGE",
+      "headline": "*Ramkrishna Forgings* reaches *52-week* high *₹914.50*",
+      "points": [
+        "Opened at *₹857.80* with upside gap, intraday high *₹914.50*",
+        "Shares extended gains for fifth consecutive session",
+        "MD Naresh Jalan expects *30-40 basis points* margin improvement each quarter"
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18, Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A large industrial forging press in operation, molten metal glowing as it is shaped, with heavy machinery and sparks flying in the background."
+  },
+  "telegram_message_id": 2643,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint\n✅ fresh: newest source 0.1 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ RKFORGE ₹910.55 (+6.56%): NSE = Yahoo\n✅ TECHM ₹964.50 (+1.63%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/75-returns-in-2026-ramkrishna-forgings-shares-hit-52-week-high-with-7-intraday-jump-will-rally-continue-explained-11797325721953.html | https://www.cnbctv18.com/market/ramkrishna-forgings-share-price-fifth-consecutive-day-of-gains-52-week-high-india-us-interim-bta-auto-ancillaries-impact-20054907.htm | https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Ramkrishna Forgings reaches 52-week high ₹914.50",
+  "telegram_media_ids": [
+    2642
+  ]
+}

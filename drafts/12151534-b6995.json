@@ -1,0 +1,69 @@
+{
+  "id": "12151534-b6995",
+  "kind": "news",
+  "created": "2026-12-15T15:34:27.455055+05:30",
+  "images": [
+    "media/2026-12-15/news-153427-f03d_1.jpg"
+  ],
+  "caption": "Stock market news | Pernod Ricard India $1 billion IPO filing this month\n\nPernod Ricard India is set to confidentially file draft IPO documents this month, targeting a *$1 billion* listing. The sale will be an offer for sale by its French parent, Pernod Ricard SA.\n\nAdvisors include Kotak Mahindra Capital, Goldman Sachs and other banks. The IPO will involve only existing shares, meaning no new capital is raised, but it could increase market visibility for the company.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianMarkets #PernodRicard #TickerMarketIndia",
+  "threads_text": "Stock market news | Pernod Ricard India $1 billion IPO filing this month\n\nPernod Ricard India is set to confidentially file draft IPO documents this month, targeting a *$1 billion* listing. The sale will be an offer for sale by its French parent, Pernod Ricard SA.\n\nAdvisors include Kotak Mahindra Capital, Goldman Sachs and other banks.\n\n#StockMarketIndia #IPO #IndianMarkets #PernodRicard #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Bloomberg.com, Business Standard, Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms | https://news.google.com/rss/articles/CBMixAJBVV95cUxNc1ZzcjhKTW5COXdqNG41ZEdxQURyaEU0YVJXeHFNckxTZjdjUWRVU0VmQl9mWkh1WF9menVIYXRMM0Z3eS1xUkVHQlp6X1d1WHFFbW5IM1VtVmNOQzZsbngxZHVpZUR4V1NQUVltb0Z3b3l5OC1rYndaZ1pTb0lkRzg3aGtMb1FpYWJyNTU3TmlNWGNpbzZwdFUtRDFWTmtLQy10aVhrMXhBY2xrSE91akRROXZDbWNpRk5GYUdZWUtEYUMxYktKeWRtTlNSV2Z0ajR6Y09rRnVGUERoNERGOWxLdW5weEpJNXRrQUJFanVnLUp0ajJCMnZuVnUwZjJFX1dqSFNJY0xNbUtNVVpnZ3BZWHVlOUw2amtTQ1J5LWJzczZING04cG5OUUJpSHB2cVlIM1J1S1NPMXlFQ0R5MXhsZVnSAeABQVVfeXFMT3EwOWU0ZGlza0YwblF5dDc3Yzlnelh5QTJrVE8xSHFYX1htbVpma21Gc0J5azhWVGliVV9aREt1Q3F4Z29qWDNiMUQwTWZmVENIc2JWUGRfZW9kNUQ4UjBzcVhpSHM5eEJPV2pHWVFnZEl3NlNfd3g5Z2c3MUUtMHoyNXhKQ2gta19BcjZMY0RkUXhvUWptemMzY3lEVmplblFfRE52aUtGYjdkRGxhRDY3ZFJpWjhaTHRBMUJHTDB4eHNBUnlPcmRUaWJFSmQ4WXZ2SXlENDNubTZ2VWZlUXQ?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms | https://www.business-standard.com/markets/ipo/pernod-ricard-india-plans-up-to-1-billion-ipo-may-file-papers-this-month-126121500472_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "ipo",
+      "seed": "billion file ipo month papers pernod plans ricard",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO UPDATE",
+      "headline": "Pernod Ricard India *$1 billion* *IPO* filing this month",
+      "points": [
+        "Preparing to confidentially file draft IPO papers this month.",
+        "Potential listing valued at *$1 billion*.",
+        "Offer comprises only shares from French parent, advised by Kotak Mahindra and Goldman Sachs."
+      ],
+      "source": "Bloomberg.com, Business Standard, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern glass office building with a backdrop of digital stock ticker screens displaying market data."
+  },
+  "telegram_message_id": 2641,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Bloomberg.com, Business Standard, Economic Times, The Economic Times\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms | https://news.google.com/rss/articles/CBMixAJBVV95cUxNc1ZzcjhKTW5COXdqNG41ZEdxQURyaEU0YVJXeHFNckxTZjdjUWRVU0VmQl9mWkh1WF9menVIYXRMM0Z3eS1xUkVHQlp6X1d1WHFFbW5IM1VtVmNOQzZsbngxZHVpZUR4V1NQUVltb0Z3b3l5OC1rYndaZ1pTb0lkRzg3aGtMb1FpYWJyNTU3TmlNWGNpbzZwdFUtRDFWTmtLQy10aVhrMXhBY2xrSE91akRROXZDbWNpRk5GYUdZWUtEYUMxYktKeWRtTlNSV2Z0ajR6Y09rRnVGUERoNERGOWxLdW5weEpJNXRrQUJFanVnLUp0ajJCMnZuVnUwZjJFX1dqSFNJY0xNbUtNVVpnZ3BZWHVlOUw2amtTQ1J5LWJzczZING04cG5OUUJpSHB2cVlIM1J1S1NPMXlFQ0R5MXhsZVnSAeABQVVfeXFMT3EwOWU0ZGlza0YwblF5dDc3Yzlnelh5QTJrVE8xSHFYX1htbVpma21Gc0J5azhWVGliVV9aREt1Q3F4Z29qWDNiMUQwTWZmVENIc2JWUGRfZW9kNUQ4UjBzcVhpSHM5eEJPV2pHWVFnZEl3NlNfd3g5Z2c3MUUtMHoyNXhKQ2gta19BcjZMY0RkUXhvUWptemMzY3lEVmplblFfRE52aUtGYjdkRGxhRDY3ZFJpWjhaTHRBMUJHTDB4eHNBUnlPcmRUaWJFSmQ4WXZ2SXlENDNubTZ2VWZlUXQ?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricard-india-likely-to-file-papers-for-1-billion-ipo-in-december/articleshow/136752356.cms | https://www.business-standard.com/markets/ipo/pernod-ricard-india-plans-up-to-1-billion-ipo-may-file-papers-this-month-126121500472_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Pernod Ricard India $1 billion IPO filing this month",
+  "telegram_media_ids": [
+    2640
+  ]
+}

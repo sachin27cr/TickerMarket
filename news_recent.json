@@ -890,5 +890,101 @@
       "settled",
       "violations"
     ]
+  },
+  {
+    "when": "2026-12-15T15:34:30.828477+05:30",
+    "title": "Pernod Ricard India plans up to $1 billion IPO, may file papers this month",
+    "bucket": null,
+    "lead": [
+      "billion",
+      "file",
+      "ipo",
+      "month",
+      "papers",
+      "pernod",
+      "plans",
+      "ricard"
+    ],
+    "tokens": [
+      "billion",
+      "december",
+      "file",
+      "ipo",
+      "likely",
+      "papers",
+      "pernod",
+      "ricard"
+    ]
+  },
+  {
+    "when": "2026-12-15T15:34:48.619778+05:30",
+    "title": "Ramkrishna Forgings shares extend gains for fifth consecutive session, surge to 52-week high",
+    "bucket": null,
+    "lead": [
+      "consecutive",
+      "extend",
+      "fifth",
+      "forgings",
+      "gains",
+      "high",
+      "ramkrishna",
+      "session",
+      "surge"
+    ],
+    "tokens": [
+      "2026",
+      "consecutive",
+      "continue",
+      "explained",
+      "extend",
+      "extends",
+      "fifth",
+      "forgings",
+      "gains",
+      "high",
+      "hit",
+      "intraday",
+      "jump",
+      "mahindra",
+      "rally",
+      "ramkrishna",
+      "returns",
+      "session",
+      "surge",
+      "tech"
+    ]
+  },
+  {
+    "when": "2026-12-15T15:36:43.762563+05:30",
+    "title": "Rupee rises 0.18% to 92.01 per dollar, hits two-week high as US-India trade deal lifts sentiment",
+    "bucket": "rupee_forex",
+    "lead": [
+      "deal",
+      "dollar",
+      "high",
+      "hits",
+      "lifts",
+      "per",
+      "rises",
+      "rupee",
+      "sentiment",
+      "trade",
+      "two"
+    ],
+    "tokens": [
+      "boost",
+      "climbs",
+      "deal",
+      "dollar",
+      "high",
+      "hits",
+      "lifts",
+      "per",
+      "rises",
+      "rupee",
+      "sentiment",
+      "trade",
+      "two"
+    ]
   }
 ]
