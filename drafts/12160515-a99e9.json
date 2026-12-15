@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2725,
-  "posted": {},
+  "posted": {
+    "instagram": "18080926253775595",
+    "facebook": "1374383985767580_122119490565544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: APPLCONTNR\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - APPL Containers IPO opens 17 Dec",
@@ -36,5 +39,6 @@
     2722,
     2723,
     2724
-  ]
+  ],
+  "posted_at": "2026-12-16T05:26:33.661035+05:30"
 }
