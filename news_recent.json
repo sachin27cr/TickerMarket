@@ -986,5 +986,100 @@
       "trade",
       "two"
     ]
+  },
+  {
+    "when": "2026-12-15T17:45:15.323856+05:30",
+    "title": "Sensex, Nifty end lower on weekly expiry: Trade deal boosts auto, textile and jewellery stocks",
+    "bucket": null,
+    "lead": [
+      "auto",
+      "boosts",
+      "deal",
+      "end",
+      "expiry",
+      "jewellery",
+      "lower",
+      "nifty",
+      "sensex",
+      "textile",
+      "trade",
+      "weekly"
+    ],
+    "tokens": [
+      "auto",
+      "boosts",
+      "cnbc",
+      "deal",
+      "end",
+      "expiry",
+      "jewellery",
+      "lower",
+      "nifty",
+      "sensex",
+      "textile",
+      "trade",
+      "tv18",
+      "weekly"
+    ]
+  },
+  {
+    "when": "2026-12-15T17:45:33.713177+05:30",
+    "title": "PSU dividend king: ONGC, BPCL, Indian Oil or Chennai Petro- Which oil & gas PSU pays most, keeps raising dividend?",
+    "bucket": null,
+    "lead": [
+      "bpcl",
+      "chennai",
+      "dividend",
+      "gas",
+      "keeps",
+      "king",
+      "most",
+      "oil",
+      "ongc",
+      "pays",
+      "petro",
+      "psu",
+      "raising",
+      "which"
+    ],
+    "tokens": [
+      "bpcl",
+      "chennai",
+      "dividend",
+      "gas",
+      "keeps",
+      "king",
+      "most",
+      "oil",
+      "ongc",
+      "pays",
+      "petro",
+      "psu",
+      "raising",
+      "which"
+    ]
+  },
+  {
+    "when": "2026-12-15T17:46:03.763503+05:30",
+    "title": "Kauvery Hospitals engages bankers for $200 million IPO",
+    "bucket": null,
+    "lead": [
+      "200",
+      "bankers",
+      "engages",
+      "hospitals",
+      "ipo",
+      "kauvery",
+      "million"
+    ],
+    "tokens": [
+      "200",
+      "bankers",
+      "engages",
+      "hospitals",
+      "ipo",
+      "kauvery",
+      "million"
+    ]
   }
 ]

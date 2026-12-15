@@ -1,0 +1,98 @@
+{
+  "id": "12151745-1a5ec",
+  "kind": "news",
+  "created": "2026-12-15T17:45:12.745615+05:30",
+  "images": [
+    "media/2026-12-15/news-174512-c450_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex down 143 points, Nifty slips\n\nOn 15 December 2026 the Sensex slipped 143 points to 84,460 and the Nifty fell 31 points to 25,901, staying just above the 25,900 level. Losses in Infosys, RIL and ICICI Bank weighed on the market.\n\nMeanwhile, auto, textile and jewellery shares gained on optimism from the new India-US trade deal, and the rupee rose to a nine-month high, staying below the 92 mark.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex down 143 points, Nifty slips\n\nOn 15 December 2026 the Sensex slipped 143 points to 84,460 and the Nifty fell 31 points to 25,901, staying just above the 25,900 level. Losses in Infosys, RIL and ICICI Bank weighed on the market.\n\nMeanwhile, auto, textile and jewellery shares gained on optimism from the new India-US trade deal, and the rupee rose to a nine-month high, staying below the 92 mark.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "INFY ₹1,164.10 (-2.11%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"RIL\" - no price box for it"
+    ],
+    [
+      "ok",
+      "ICICIBANK ₹1,667.50 (-0.65%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/sensex-nifty-end-lower-on-weekly-expiry-trade-deal-boosts-auto-textile-and-jewellery-stocks-20054926.htm | https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTd6WV9DdlhGX0J6dUo3OElEMVVnczMxcEhZUE5IdmNwVUQ3TFZxZ251NF9jZmpET2JSRlJKMjByTGVRXzZzZERhTUdaZkdSU1p6ZGdBX242b09vOTFQZnJTeDBJcEpPd2FaZXNsTDJtbVRCeFZOSlk1emRuV0ZVZHdwMnZqaU5DZ0FYNC1nd0F4LWI5MVdzckZ4N2dxY1d0SFhJd0RRMGlxYy1WWGJjNlNYYXY?oc=5 | https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUliNzRnZllCUFp2M2s4cVdZVmlKMFBDR1gtVmNlLWlhbkhhRGdzRU5zNlJEWFZjdjB1Nk5WU2pCNV96eDNiTDNaSTFYUGxnaHNVY1NLSGpSc2VkMm9EY0lIS1RfVUZxZnlYUGU4cHcyTWFOYTA4U3RqT0Rib25sLTBvQ2VKRjV6MHRIZzVRUUl2blB0bVBXYnVKUDJRX3hEZ0k1LXNod2lkRExXTTlwMFg0SHFjWUtqeEFRc1Nha0ZMbVcxS2owYV9jbzZDUzJYdFHSAdcBQVVfeXFMT09zVGx6NWwxckJqeEx5MjJYTk0wUmtfQUU3SW4yU0N5ODR5WTJiaDFRbXoyell2NXM1cDRTMERiSjFyS3dCTDY3NmpQaHJPSFNLaEV2NFdUS21pcGR1T0ZZSkxZa0RXdHRsQzVrQkxvUGFYT0gtYnlaRl9IcXdSRkYwb0piX3NIYUthR2ZEOVFaT3N2alZpR2tITmNyTktpcjh6SWlpQ3k3d3RuSERXSnlxemVJelBLMzlQOGZoZW5sSGl3c0tKdVBFWmRXOHg3ZTh3RUg0X1k?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212e716b74491f859bd8fbed043cd6&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-end-lower-on-weekly-expiry-trade-deal-boosts-auto-textile-and-jewellery-stocks-20054926.htm&c=1275280182691875238&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "market_down",
+      "seed": "auto boosts deal end expiry jewellery lower nifty",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Infosys Ltd",
+          "symbol": "INFY",
+          "price": 1164.1,
+          "chg": -25.1,
+          "pct": -2.11,
+          "time_text": "15 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "ICICI Bank Ltd",
+          "symbol": "ICICIBANK",
+          "price": 1667.5,
+          "chg": -10.9,
+          "pct": -0.65,
+          "time_text": "15 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MARKET SLIP",
+      "headline": "*Sensex* down *143* points, *Nifty* slips",
+      "points": [
+        "Sensex fell 143 points to close at 84,460.",
+        "Nifty dropped 31 points to 25,901, staying above 25,900.",
+        "Auto, textile and jewellery stocks rose after the India-US trade agreement."
+      ],
+      "source": "NSE prices, CNBC TV18, CNBC-TV18, CNBCTV18"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A dimly lit trading floor with empty desks and monitors showing red downward graphs"
+  },
+  "telegram_message_id": 2671,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn\n✅ fresh: newest source 1.8 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ INFY ₹1,164.10 (-2.11%): NSE = Yahoo\n⚠️ no NSE listing matched \"RIL\" - no price box for it\n✅ ICICIBANK ₹1,667.50 (-0.65%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/sensex-nifty-end-lower-on-weekly-expiry-trade-deal-boosts-auto-textile-and-jewellery-stocks-20054926.htm | https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTd6WV9DdlhGX0J6dUo3OElEMVVnczMxcEhZUE5IdmNwVUQ3TFZxZ251NF9jZmpET2JSRlJKMjByTGVRXzZzZERhTUdaZkdSU1p6ZGdBX242b09vOTFQZnJTeDBJcEpPd2FaZXNsTDJtbVRCeFZOSlk1emRuV0ZVZHdwMnZqaU5DZ0FYNC1nd0F4LWI5MVdzckZ4N2dxY1d0SFhJd0RRMGlxYy1WWGJjNlNYYXY?oc=5 | https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUliNzRnZllCUFp2M2s4cVdZVmlKMFBDR1gtVmNlLWlhbkhhRGdzRU5zNlJEWFZjdjB1Nk5WU2pCNV96eDNiTDNaSTFYUGxnaHNVY1NLSGpSc2VkMm9EY0lIS1RfVUZxZnlYUGU4cHcyTWFOYTA4U3RqT0Rib25sLTBvQ2VKRjV6MHRIZzVRUUl2blB0bVBXYnVKUDJRX3hEZ0k1LXNod2lkRExXTTlwMFg0SHFjWUtqeEFRc1Nha0ZMbVcxS2owYV9jbzZDUzJYdFHSAdcBQVVfeXFMT09zVGx6NWwxckJqeEx5MjJYTk0wUmtfQUU3SW4yU0N5ODR5WTJiaDFRbXoyell2NXM1cDRTMERiSjFyS3dCTDY3NmpQaHJPSFNLaEV2NFdUS21pcGR1T0ZZSkxZa0RXdHRsQzVrQkxvUGFYT0gtYnlaRl9IcXdSRkYwb0piX3NIYUthR2ZEOVFaT3N2alZpR2tITmNyTktpcjh6SWlpQ3k3d3RuSERXSnlxemVJelBLMzlQOGZoZW5sSGl3c0tKdVBFWmRXOHg3ZTh3RUg0X1k?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b212e716b74491f859bd8fbed043cd6&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-end-lower-on-weekly-expiry-trade-deal-boosts-auto-textile-and-jewellery-stocks-20054926.htm&c=1275280182691875238&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex down 143 points, Nifty slips",
+  "telegram_media_ids": [
+    2670
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "12151745-8f4e4",
+  "kind": "news",
+  "created": "2026-12-15T17:45:31.199833+05:30",
+  "images": [
+    "media/2026-12-15/news-174531-6658_1.jpg"
+  ],
+  "caption": "Stock market news | ONGC ₹13.30 dividend lower than peers\n\nFY26 dividend payouts varied widely among oil and gas PSUs: Chennai Petroleum paid ₹62 per share, BPCL ₹17.50, ONGC ₹13.30 and Indian Oil ₹8.30. These differences affect the income that retail investors receive from each stock.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #ONGC #Dividends #PSU #TickerMarketIndia",
+  "threads_text": "Stock market news | ONGC ₹13.30 dividend lower than peers\n\nFY26 dividend payouts varied widely among oil and gas PSUs: Chennai Petroleum paid ₹62 per share, BPCL ₹17.50, ONGC ₹13.30 and Indian Oil ₹8.30. These differences affect the income that retail investors receive from each stock.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #ONGC #Dividends #PSU #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ONGC ₹218.00 (-0.91%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "BPCL ₹301.00 (+0.13%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "CHENNPETRO ₹1,144.00 (+1.61%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/psu-dividend-king-ongc-bpcl-indian-oil-or-chennai-petro-which-oil-gas-psu-pays-most-keeps-raising-dividend-11797335261081.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "oil",
+      "seed": "bpcl chennai dividend gas keeps king most oil",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Oil & Natural Gas Corporation Ltd",
+          "symbol": "ONGC",
+          "price": 218.0,
+          "chg": -2.0,
+          "pct": -0.91,
+          "time_text": "15 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Bharat Petroleum Corporation Ltd",
+          "symbol": "BPCL",
+          "price": 301.0,
+          "chg": 0.4,
+          "pct": 0.13,
+          "time_text": "15 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Chennai Petroleum Corporation Ltd",
+          "symbol": "CHENNPETRO",
+          "price": 1144.0,
+          "chg": 18.1,
+          "pct": 1.61,
+          "time_text": "15 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND SHOWDOWN",
+      "headline": "ONGC *₹13.30* dividend lower than peers",
+      "points": [
+        "Chennai Petroleum paid *₹62* per share FY26 dividend",
+        "BPCL dividend was *₹17.50* per share FY26",
+        "ONGC dividend was *₹13.30* per share FY26"
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A large refinery with towering distillation columns and storage tanks under a clear sky."
+  },
+  "telegram_message_id": 2673,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ ONGC ₹218.00 (-0.91%): NSE = Yahoo\n✅ BPCL ₹301.00 (+0.13%): NSE = Yahoo\n✅ CHENNPETRO ₹1,144.00 (+1.61%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/psu-dividend-king-ongc-bpcl-indian-oil-or-chennai-petro-which-oil-gas-psu-pays-most-keeps-raising-dividend-11797335261081.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - ONGC ₹13.30 dividend lower than peers",
+  "telegram_media_ids": [
+    2672
+  ]
+}
