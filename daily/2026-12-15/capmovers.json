@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "SUNPHARMA",
+        "last": 2042.6,
+        "chg": 51.6,
+        "pct": 2.59,
+        "prev": 1991.0,
+        "year_high": 2047.9,
+        "year_low": 1583.7,
+        "day_high": 2047.9,
+        "day_low": 1977.5,
+        "name": "Sun Pharma"
+      },
+      {
+        "symbol": "SBILIFE",
+        "last": 1813.0,
+        "chg": 39.0,
+        "pct": 2.2,
+        "prev": 1774.0,
+        "year_high": 2132.0,
+        "year_low": 1607.7,
+        "day_high": 1820.9,
+        "day_low": 1775.2,
+        "name": "SBI Life"
+      },
+      {
+        "symbol": "LT",
+        "last": 4261.0,
+        "chg": 85.5,
+        "pct": 2.05,
+        "prev": 4175.5,
+        "year_high": 4440.0,
+        "year_low": 3288.1,
+        "day_high": 4270.0,
+        "day_low": 4161.7,
+        "name": "L&T"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "GAIL",
+        "last": 186.65,
+        "chg": -14.23,
+        "pct": -7.08,
+        "prev": 200.88,
+        "year_high": 203.0,
+        "year_low": 134.36,
+        "day_high": 197.3,
+        "day_low": 186.65,
+        "name": "GAIL"
+      },
+      {
+        "symbol": "INFY",
+        "last": 1164.1,
+        "chg": -25.1,
+        "pct": -2.11,
+        "prev": 1189.2,
+        "year_high": 1728.0,
+        "year_low": 980.4,
+        "day_high": 1187.0,
+        "day_low": 1164.1,
+        "name": "Infosys"
+      },
+      {
+        "symbol": "VBL",
+        "last": 413.7,
+        "chg": -7.85,
+        "pct": -1.86,
+        "prev": 421.55,
+        "year_high": 555.8,
+        "year_low": 381.0,
+        "day_high": 423.85,
+        "day_low": 412.8,
+        "name": "Varun Beverages"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 216.02,
+        "chg": 11.81,
+        "pct": 5.78,
+        "prev": 204.21,
+        "year_high": 420.0,
+        "year_low": 169.0,
+        "day_high": 218.72,
+        "day_low": 202.27,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "JUBLFOOD",
+        "last": 429.3,
+        "chg": 19.75,
+        "pct": 4.82,
+        "prev": 409.55,
+        "year_high": 581.95,
+        "year_low": 397.3,
+        "day_high": 435.5,
+        "day_low": 408.15,
+        "name": "Jubilant FoodWorks"
+      },
+      {
+        "symbol": "GLENMARK",
+        "last": 3083.1,
+        "chg": 129.2,
+        "pct": 4.37,
+        "prev": 2953.9,
+        "year_high": 3103.0,
+        "year_low": 1842.0,
+        "day_high": 3103.0,
+        "day_low": 2950.1,
+        "name": "Glenmark Pharmaceuticals"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PATANJALI",
+        "last": 329.5,
+        "chg": -24.45,
+        "pct": -6.91,
+        "prev": 353.95,
+        "year_high": 582.35,
+        "year_low": 318.6,
+        "day_high": 356.7,
+        "day_low": 318.6,
+        "name": "Patanjali Foods"
+      },
+      {
+        "symbol": "PETRONET",
+        "last": 330.9,
+        "chg": -17.05,
+        "pct": -4.9,
+        "prev": 347.95,
+        "year_high": 353.4,
+        "year_low": 235.35,
+        "day_high": 338.55,
+        "day_low": 330.05,
+        "name": "Petronet LNG"
+      },
+      {
+        "symbol": "VMM",
+        "last": 79.25,
+        "chg": -3.93,
+        "pct": -4.72,
+        "prev": 83.18,
+        "year_high": 139.5,
+        "year_low": 78.85,
+        "day_high": 83.75,
+        "day_low": 78.85,
+        "name": "Vishal Mega Mart"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "CMPDI",
+        "last": 208.23,
+        "prev": 192.19,
+        "chg": 16.04,
+        "pct": 8.345907695509649,
+        "day_high": 210.6999969482422,
+        "day_low": 193.1699981689453,
+        "year_high": 283.69000244140625,
+        "year_low": 150.16000366210938,
+        "name": "CMPDI"
+      },
+      {
+        "symbol": "SHRIPISTON",
+        "last": 4737.9,
+        "prev": 4381.4,
+        "chg": 356.5,
+        "pct": 8.13666864472543,
+        "day_high": 4828.0,
+        "day_low": 4381.39990234375,
+        "year_high": 4843.0,
+        "year_low": 2570.699951171875,
+        "name": "SPR Auto Technologies"
+      },
+      {
+        "symbol": "RKFORGE",
+        "last": 913.7,
+        "prev": 854.5,
+        "chg": 59.2,
+        "pct": 6.928028086600356,
+        "day_high": 921.9500122070312,
+        "day_low": 845.0,
+        "year_high": 921.9500122070312,
+        "year_low": 460.1499938964844,
+        "name": "Ramkrishna Forgings"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "NUVOCO",
+        "last": 332.5,
+        "prev": 352.3,
+        "chg": -19.8,
+        "pct": -5.620210048254331,
+        "day_high": 355.54998779296875,
+        "day_low": 330.1000061035156,
+        "year_high": 398.0,
+        "year_low": 276.25,
+        "name": "Nuvoco Vistas Corporation"
+      },
+      {
+        "symbol": "GESHIP",
+        "last": 1553.0,
+        "prev": 1640.0,
+        "chg": -87.0,
+        "pct": -5.304878048780488,
+        "day_high": 1643.4000244140625,
+        "day_low": 1548.0,
+        "year_high": 1798.0,
+        "year_low": 1065.0,
+        "name": "Great Eastern Shipping Company"
+      },
+      {
+        "symbol": "BALRAMCHIN",
+        "last": 661.15,
+        "prev": 694.8,
+        "chg": -33.65,
+        "pct": -4.843120322394931,
+        "day_high": 701.8499755859375,
+        "day_low": 658.5499877929688,
+        "year_high": 780.9500122070312,
+        "year_low": 393.54998779296875,
+        "name": "Balrampur Chini Mills"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "RAYMONDLSL",
+        "last": 595.0,
+        "prev": 532.6,
+        "chg": 62.4,
+        "pct": 11.716109650769804,
+        "day_high": 607.5499877929688,
+        "day_low": 543.6500244140625,
+        "year_high": 1137.0,
+        "year_low": 472.5,
+        "name": "Raymond Lifestyle"
+      },
+      {
+        "symbol": "IXIGO",
+        "last": 171.6,
+        "prev": 155.6,
+        "chg": 16.0,
+        "pct": 10.282776349614396,
+        "day_high": 174.60000610351562,
+        "day_low": 155.25,
+        "year_high": 274.1000061035156,
+        "year_low": 136.35000610351562,
+        "name": "Le Travenues Technology"
+      },
+      {
+        "symbol": "GOLDIAM",
+        "last": 305.95,
+        "prev": 280.45,
+        "chg": 25.5,
+        "pct": 9.092529862720628,
+        "day_high": 315.8999938964844,
+        "day_low": 288.1000061035156,
+        "year_high": 398.20001220703125,
+        "year_low": 198.75,
+        "name": "Goldiam International"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "MEDPLUS",
+        "last": 627.8,
+        "prev": 674.05,
+        "chg": -46.25,
+        "pct": -6.8615087901491,
+        "day_high": 676.8499755859375,
+        "day_low": 619.5999755859375,
+        "year_high": 1022.2000122070312,
+        "year_low": 565.5999755859375,
+        "name": "Medplus Health Services"
+      },
+      {
+        "symbol": "EBGNG",
+        "last": 422.3,
+        "prev": 446.45,
+        "chg": -24.15,
+        "pct": -5.409340351663115,
+        "day_high": 451.20001220703125,
+        "day_low": 418.0,
+        "year_high": 775.8499755859375,
+        "year_low": 239.0,
+        "name": "GNG Electronics"
+      },
+      {
+        "symbol": "TMB",
+        "last": 702.9,
+        "prev": 738.65,
+        "chg": -35.75,
+        "pct": -4.839910647803426,
+        "day_high": 747.5999755859375,
+        "day_low": 700.0,
+        "year_high": 954.2000122070312,
+        "year_low": 499.04998779296875,
+        "name": "Tamilnad Mercantile Bank"
+      }
+    ]
+  }
+}
