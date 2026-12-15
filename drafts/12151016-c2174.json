@@ -1,0 +1,86 @@
+{
+  "id": "12151016-c2174",
+  "kind": "news",
+  "created": "2026-12-15T10:16:55.073566+05:30",
+  "images": [
+    "media/2026-12-15/news-101655-81c0_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty crosses 26,000 as Sensex gains 200 points\n\nOn 15 December 2026 the Indian equity market opened higher. The Nifty moved above the 26,000 level and the Sensex rose roughly 200 points, reaching 84,811, following optimism around a new India-US trade agreement.\nThe rise reflects investor confidence in the trade deal, lifting sentiment across sectors. Tech Mahindra and SBI Life were among the top gainers, indicating strength in technology and insurance stocks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #Sensex #IndiaUSDeal #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty crosses 26,000 as Sensex gains 200 points\n\nOn 15 December 2026 the Indian equity market opened higher. The Nifty moved above the 26,000 level and the Sensex rose roughly 200 points, reaching 84,811, following optimism around a new India-US trade agreement. The rise reflects investor confidence in the trade deal, lifting sentiment across sectors.\n\n#StockMarketIndia #Nifty #Sensex #IndiaUSDeal #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: Business Today on MSN, ChiniMandi, India Today, Upstox, bfsi.economictimes.indiatimes.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TECHM ₹959.15 (+1.07%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SBI Life\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGxLVWhMaHF6ZnZGRWJybUtOWGVQU3RySHlScWRGUU4yVE1PTkFQZXVJbkdUUmtNLTRmU0dfS2lDTFlEZ3ZnSnNDMFhHY0FRdjRwOVVwQ2hsZF9rQnJQTWZIOHZ3cGRtVkdDNnZQNWduMmtNeWo4Tmg1SDZNQnVOQVd1UU15X25lakVFQXRhNDA2XzBEYVVmRFM2RHFFeFpoQmdlVTRXcnBNMjA1TWc?oc=5 | https://news.google.com/rss/articles/CBMilwJBVV95cUxOTHNTUFYxcjBJc2Rzc1lXdFFnUEo3QzRCZ2JMN0ZvSUlja1JhZ1lWS1JPMnF0cFV4VFBfOHE2YUtpN0g4M3NGb0VoRUZ4T3JpLVFnMk1xcmJMNllVUUducDh5R1RveDFrd1Uyd2FUazZSbHo0NGhEZkQ5UHhGeWxiemY1U3Fqem03Q2I5aEJSbHVCRE5uV1UxcWZremxJNUdCWmJKMkQ4S2t3MXRMYVh2NjdHaW9USHduNVhnX0I2VlFhUFlYQ2FnRm8zZ0phRTRCREVMZFEyVndtcGc3aExuSVRtSzI5VHEwUkRJcHdkZ3dfMTJWX1hQZEVBNFhqTzctd2pIVWtBdy1rWUJ6ZVpQREhhTVNiaWvSAd8BQVVfeXFMTWlZRHA1YmpZZkRWZEFyaFFqOE5iYU5URTh5WExGWUhjclRKVVNfTmt6TGZhNVZTQzEwNUM3RDFrWERyMElwWnVKUE9UZzRMOTdvMVU4SWxhM3dZcWpza2Q2b2F3RGN4M3FxUWpEVlk2RktCR2hMSDhUX2JWUWd4dGtZUTVXVEU0Y3hzZ1JLWDdCSzV3RVpsR0JHYWlSNkFiWmM3SGFqMGFlejktMnFSWjNiRFhrV3g4alJ5YWd4RnQzaU5CU0pHYzh6SExWMktaXy0wb3ZDOVVrMXFmd05ibw?oc=5 | https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUUxuQWJlZnpWOGQzdjF4UjVQZE01b3lYTXUyb2ZpN181aXBreEdacExrWXlRd05wd0hkQmV2N3JsMVFiblU3MmFQNXdWMGNjRWROUXFtblJMNjRPT0JDYThXRm82N3NMdUNFUF9mcXZRWmlVT08yWGVvQnM2M1gydkI2T2laZEtrVF9tZE1wZkVBMHRwV2NuUDJoVElyWjJoZ0RLQUU4b3BWbmpqOXkxUTVDVUZVR1diNWRNXzFyZ1JacjJMWG9WMnlhdTFnT080NHBQMzl5T2dmdlRJTHdNeExFRFJrYW5Rc250Mlp0MW5OZzA1?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxPODgxLUV2QnRJWDBUM3ZFVVdmUTlZV2RIZlFOMVowakVrNG9oMHo4ZTJ3ZU5HcjdPX3p6aWVPenM0a3NFY1pBd2JBWERsaE82eGVpV2xfVEJkS0hDLTdEZW5uUHp2Q0gzUXpUZ0lES0thSERLa09fUlNxQ0RsdkpfdGMzNDVVbE5qSDQ5aVJ2MHQ3b2ZJbWp5OWwxLW1FNkZ4Sld2UTNRc0JJLVNQaFk2NTJpSnEzdkk4NG4wSVZfT2Q1bGgzWEJ3azFXVHB0Tm00cFljQkhvUnhwczlUdFpPTGYxOXVOb0x0Z0pPN0Q4ZjA5Y3PSAfgBQVVfeXFMUERtTmJrLWNtUGhZLTVhejVVX2F5Mzg1MXVSVGtseC1HTjd1eTVLQjNFOXM0ZHR4eUVqLWVkSUhZNllGVTZyaUdaWENLb2JmUWdpT3I5b1NLYnFLcWtabVllaHpNYnhCSTd6R0xWYlF5cHZTSTRvQk5LQWZGSmR1Zm91bTJ5cnNxOTNRemo0OWlyVWMwd196SVR2MnM3bldMZFBmOVBZMWFjU3hwdmppUEQwUURxZFgyX1Q0aF9QWTJoWEhmZmJJOW5MRi0xSEQtSTR3QUZFakxZNW9DNHhPZUEtUmpFbWhmSTJ5eWM1azFZbTNFU1NEaTQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "market_up",
+      "seed": "000 crosses deal higher nifty open optimism trade",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tech Mahindra Ltd",
+          "symbol": "TECHM",
+          "price": 959.15,
+          "chg": 10.15,
+          "pct": 1.07,
+          "time_text": "15 Dec, 10:16 AM IST"
+        }
+      ],
+      "label": "MARKET RALLY",
+      "headline": "*Nifty* crosses *26,000* as *Sensex* gains *200* points",
+      "points": [
+        "Nifty rose above 26,000 on India-US trade deal optimism.",
+        "Sensex opened about 200 points higher, reaching 84,811.",
+        "Tech Mahindra and SBI Life led gains."
+      ],
+      "source": "NSE prices, Business Today on MSN, ChiniMandi, India Today"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A panoramic view of a modern stock exchange trading hall with large LED boards displaying green arrows."
+  },
+  "telegram_message_id": 2624,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: Business Today on MSN, ChiniMandi, India Today, Upstox, bfsi.economictimes.indiatimes.com\n✅ fresh: newest source 0.1 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ TECHM ₹959.15 (+1.07%): NSE = Yahoo\n⚠️ no NSE listing matched \"SBI Life\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGxLVWhMaHF6ZnZGRWJybUtOWGVQU3RySHlScWRGUU4yVE1PTkFQZXVJbkdUUmtNLTRmU0dfS2lDTFlEZ3ZnSnNDMFhHY0FRdjRwOVVwQ2hsZF9rQnJQTWZIOHZ3cGRtVkdDNnZQNWduMmtNeWo4Tmg1SDZNQnVOQVd1UU15X25lakVFQXRhNDA2XzBEYVVmRFM2RHFFeFpoQmdlVTRXcnBNMjA1TWc?oc=5 | https://news.google.com/rss/articles/CBMilwJBVV95cUxOTHNTUFYxcjBJc2Rzc1lXdFFnUEo3QzRCZ2JMN0ZvSUlja1JhZ1lWS1JPMnF0cFV4VFBfOHE2YUtpN0g4M3NGb0VoRUZ4T3JpLVFnMk1xcmJMNllVUUducDh5R1RveDFrd1Uyd2FUazZSbHo0NGhEZkQ5UHhGeWxiemY1U3Fqem03Q2I5aEJSbHVCRE5uV1UxcWZremxJNUdCWmJKMkQ4S2t3MXRMYVh2NjdHaW9USHduNVhnX0I2VlFhUFlYQ2FnRm8zZ0phRTRCREVMZFEyVndtcGc3aExuSVRtSzI5VHEwUkRJcHdkZ3dfMTJWX1hQZEVBNFhqTzctd2pIVWtBdy1rWUJ6ZVpQREhhTVNiaWvSAd8BQVVfeXFMTWlZRHA1YmpZZkRWZEFyaFFqOE5iYU5URTh5WExGWUhjclRKVVNfTmt6TGZhNVZTQzEwNUM3RDFrWERyMElwWnVKUE9UZzRMOTdvMVU4SWxhM3dZcWpza2Q2b2F3RGN4M3FxUWpEVlk2RktCR2hMSDhUX2JWUWd4dGtZUTVXVEU0Y3hzZ1JLWDdCSzV3RVpsR0JHYWlSNkFiWmM3SGFqMGFlejktMnFSWjNiRFhrV3g4alJ5YWd4RnQzaU5CU0pHYzh6SExWMktaXy0wb3ZDOVVrMXFmd05ibw?oc=5 | https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUUxuQWJlZnpWOGQzdjF4UjVQZE01b3lYTXUyb2ZpN181aXBreEdacExrWXlRd05wd0hkQmV2N3JsMVFiblU3MmFQNXdWMGNjRWROUXFtblJMNjRPT0JDYThXRm82N3NMdUNFUF9mcXZRWmlVT08yWGVvQnM2M1gydkI2T2laZEtrVF9tZE1wZkVBMHRwV2NuUDJoVElyWjJoZ0RLQUU4b3BWbmpqOXkxUTVDVUZVR1diNWRNXzFyZ1JacjJMWG9WMnlhdTFnT080NHBQMzl5T2dmdlRJTHdNeExFRFJrYW5Rc250Mlp0MW5OZzA1?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxPODgxLUV2QnRJWDBUM3ZFVVdmUTlZV2RIZlFOMVowakVrNG9oMHo4ZTJ3ZU5HcjdPX3p6aWVPenM0a3NFY1pBd2JBWERsaE82eGVpV2xfVEJkS0hDLTdEZW5uUHp2Q0gzUXpUZ0lES0thSERLa09fUlNxQ0RsdkpfdGMzNDVVbE5qSDQ5aVJ2MHQ3b2ZJbWp5OWwxLW1FNkZ4Sld2UTNRc0JJLVNQaFk2NTJpSnEzdkk4NG4wSVZfT2Q1bGgzWEJ3azFXVHB0Tm00cFljQkhvUnhwczlUdFpPTGYxOXVOb0x0Z0pPN0Q4ZjA5Y3PSAfgBQVVfeXFMUERtTmJrLWNtUGhZLTVhejVVX2F5Mzg1MXVSVGtseC1HTjd1eTVLQjNFOXM0ZHR4eUVqLWVkSUhZNllGVTZyaUdaWENLb2JmUWdpT3I5b1NLYnFLcWtabVllaHpNYnhCSTd6R0xWYlF5cHZTSTRvQk5LQWZGSmR1Zm91bTJ5cnNxOTNRemo0OWlyVWMwd196SVR2MnM3bldMZFBmOVBZMWFjU3hwdmppUEQwUURxZFgyX1Q0aF9QWTJoWEhmZmJJOW5MRi0xSEQtSTR3QUZFakxZNW9DNHhPZUEtUmpFbWhmSTJ5eWM1azFZbTNFU1NEaTQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty crosses 26,000 as Sensex gains 200 points",
+  "telegram_media_ids": [
+    2623
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "12151030-8c653",
+  "kind": "news",
+  "created": "2026-12-15T10:30:10.361388+05:30",
+  "images": [
+    "media/2026-12-15/news-103010-9175_1.jpg"
+  ],
+  "caption": "Stock market news | Anjali LabTech ₹1,100-crore IPO opens ₹512-539 price band\n\nAnjali LabTech will open a ₹1,100-crore IPO on 18 December 2026, with a price band of ₹512-539 per share. The issue comprises a ₹925-crore fresh issue and a ₹175-crore offer for sale, and proceeds will fund MPCVD machine capacity expansion, a corporate facility in Surat and repayment of borrowings.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #AnjaliLabTech #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Anjali LabTech ₹1,100-crore IPO opens ₹512-539 price band\n\nAnjali LabTech will open a ₹1,100-crore IPO on 18 December 2026, with a price band of ₹512-539 per share. The issue comprises a ₹925-crore fresh issue and a ₹175-crore offer for sale, and proceeds will fund MPCVD machine capacity expansion, a corporate facility in Surat and repayment of borrowings.\n\n#StockMarketIndia #IPO #AnjaliLabTech #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Moneycontrol.com, Rediff MoneyWiz"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Anjali LabTech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGVRa1AzZ0NfYnBRa1ZQcV96V0w0UUVhVVZXMHB1UjBISWFRUnNUdHFVal9YeFRaRmxhUkRUU3VURktaRXp3TVlWdFFpRTJwZnNIMko1VDhoMDV1QUFlOTFzanVuYWhJS2MyMGJDNF9hdENaTjA5WDM1MzdPVHZqLUlUeXVQcEJYYzZLTE9nU2Q1bzRGckpta1A1eUFVdUNLZFNoZE9tcmFnZkpZck14VlR5d2pQUU4yajVpadIBwgFBVV95cUxPNld0N1Z1R0J5dUQ1cVh0eVI4UmtQQTQ0MEVOUXBxQkY0UEEya203V0haWERNOUgwb0dTdmxvZE1KNnRXN3gxQ3lYYVk0NEMwM2xoNk9reDl6bmc4NlU5aWh1eGttZkdqTndIcFFSa0FBT0NfVjlnNXZXanRSM3hlQVFqNkZqQ0w2Y3poOEdPLURscUM5VGNEcVlVMFcwZVpRcWpoRFJIOE1RVHg3cWtHTFJwNU40ZzR2Ni1sVV9xVWRtUQ?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdlVILXFtYWVEVTVfa2o3NGZFdkxVWmprLWNnZUR5TXNWRUFYOHpSaTdDWFY0MXVsRXBCNUlvWVZ1SGhXblZ3ZmQwLTA2WElsNlJzVGwxZm5yeHBBVW85cWlqWEtsWWFmeGU0RUxzbE95NFJyTHRyOUdKYmdJUFJWcUxab00wSVAybUN6MDh1dURfaGxkeHdjcGZmYTdwX3o3OVF0dXlRcHZiTzQzTzJoUFM2WXUwLUk5T3FzRW92NzcxMWV5Z2pzb21mRElzN0gxMnVuaE5jbVk0ZDBHQ3RDZDJWV2hvbGFhY3Fkb2ZFaHhrdjjSAfMBQVVfeXFMT3ZVSC1xbWFlRFU1X2tqNzRmRXZMVVpqay1jZ2VEeU1zVkVBWDh6Umk3Q1hWNDF1bEVwQjVJb1lWdUhoV25Wd2ZkMC0wNlhJbDZSc1RsMWZucnhwQVVvOXFpalhLbFlhZnhlNEVMc2xPeTRSckx0cjlHSmJnSVBSVnFMWm9NMElQMm1DejA4dXVEX2hsZHh3Y3BmZmE3cF96NzlRdHV5UXB2Yk80M08yaFBTNll1MC1JOU9xc0Vvdjc3MTFleWdqc29tZkRJczdIMTJ1bmhOY21ZNGQwR0N0Q2QyVldob2xhYWNxZG9mRWh4a3Y4?oc=5 | https://www.cnbctv18.com/market/anjali-labtech-announces-ipo-price-band-subscription-to-open-on-december-18-20054542.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "ipo",
+      "seed": "anjali announces band december ipo issue labtech open",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Anjali LabTech *₹1,100-crore* IPO opens *₹512-539* price band",
+      "points": [
+        "IPO size is ₹1,100 crore.",
+        "Price band set between ₹512 and ₹539 per share.",
+        "Issue includes ₹925 crore fresh issue and ₹175 crore offer for sale."
+      ],
+      "source": "CNBC-TV18, Moneycontrol.com, Rediff MoneyWiz"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A spacious manufacturing floor with advanced medical device machinery and empty assembly stations, highlighting expansion potential."
+  },
+  "telegram_message_id": 2626,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Moneycontrol.com, Rediff MoneyWiz\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Anjali LabTech\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMivAFBVV95cUxQZGVRa1AzZ0NfYnBRa1ZQcV96V0w0UUVhVVZXMHB1UjBISWFRUnNUdHFVal9YeFRaRmxhUkRUU3VURktaRXp3TVlWdFFpRTJwZnNIMko1VDhoMDV1QUFlOTFzanVuYWhJS2MyMGJDNF9hdENaTjA5WDM1MzdPVHZqLUlUeXVQcEJYYzZLTE9nU2Q1bzRGckpta1A1eUFVdUNLZFNoZE9tcmFnZkpZck14VlR5d2pQUU4yajVpadIBwgFBVV95cUxPNld0N1Z1R0J5dUQ1cVh0eVI4UmtQQTQ0MEVOUXBxQkY0UEEya203V0haWERNOUgwb0dTdmxvZE1KNnRXN3gxQ3lYYVk0NEMwM2xoNk9reDl6bmc4NlU5aWh1eGttZkdqTndIcFFSa0FBT0NfVjlnNXZXanRSM3hlQVFqNkZqQ0w2Y3poOEdPLURscUM5VGNEcVlVMFcwZVpRcWpoRFJIOE1RVHg3cWtHTFJwNU40ZzR2Ni1sVV9xVWRtUQ?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdlVILXFtYWVEVTVfa2o3NGZFdkxVWmprLWNnZUR5TXNWRUFYOHpSaTdDWFY0MXVsRXBCNUlvWVZ1SGhXblZ3ZmQwLTA2WElsNlJzVGwxZm5yeHBBVW85cWlqWEtsWWFmeGU0RUxzbE95NFJyTHRyOUdKYmdJUFJWcUxab00wSVAybUN6MDh1dURfaGxkeHdjcGZmYTdwX3o3OVF0dXlRcHZiTzQzTzJoUFM2WXUwLUk5T3FzRW92NzcxMWV5Z2pzb21mRElzN0gxMnVuaE5jbVk0ZDBHQ3RDZDJWV2hvbGFhY3Fkb2ZFaHhrdjjSAfMBQVVfeXFMT3ZVSC1xbWFlRFU1X2tqNzRmRXZMVVpqay1jZ2VEeU1zVkVBWDh6Umk3Q1hWNDF1bEVwQjVJb1lWdUhoV25Wd2ZkMC0wNlhJbDZSc1RsMWZucnhwQVVvOXFpalhLbFlhZnhlNEVMc2xPeTRSckx0cjlHSmJnSVBSVnFMWm9NMElQMm1DejA4dXVEX2hsZHh3Y3BmZmE3cF96NzlRdHV5UXB2Yk80M08yaFBTNll1MC1JOU9xc0Vvdjc3MTFleWdqc29tZkRJczdIMTJ1bmhOY21ZNGQwR0N0Q2QyVldob2xhYWNxZG9mRWh4a3Y4?oc=5 | https://www.cnbctv18.com/market/anjali-labtech-announces-ipo-price-band-subscription-to-open-on-december-18-20054542.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Anjali LabTech ₹1,100-crore IPO opens ₹512-539 price band",
+  "telegram_media_ids": [
+    2625
+  ]
+}

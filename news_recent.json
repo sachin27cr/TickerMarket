@@ -682,5 +682,115 @@
       "spacex",
       "which"
     ]
+  },
+  {
+    "when": "2026-12-15T10:16:57.667470+05:30",
+    "title": "Indian markets open higher as Nifty crosses 26,000 on India-US trade deal optimism",
+    "bucket": null,
+    "lead": [
+      "000",
+      "crosses",
+      "deal",
+      "higher",
+      "nifty",
+      "open",
+      "optimism",
+      "trade"
+    ],
+    "tokens": [
+      "000",
+      "crosses",
+      "deal",
+      "gainers",
+      "higher",
+      "lead",
+      "life",
+      "mahindra",
+      "near",
+      "nifty",
+      "nifty50",
+      "open",
+      "optimism",
+      "points",
+      "sbi",
+      "sensex",
+      "tech",
+      "trade"
+    ]
+  },
+  {
+    "when": "2026-12-15T10:30:12.865187+05:30",
+    "title": "Anjali LabTech announces IPO price band; issue to open on December 18",
+    "bucket": null,
+    "lead": [
+      "anjali",
+      "announces",
+      "band",
+      "december",
+      "ipo",
+      "issue",
+      "labtech",
+      "open",
+      "price"
+    ],
+    "tokens": [
+      "000",
+      "100",
+      "512",
+      "539",
+      "anjali",
+      "announces",
+      "band",
+      "crore",
+      "dec",
+      "december",
+      "ipo",
+      "issue",
+      "labtech",
+      "launches",
+      "open",
+      "per",
+      "price",
+      "sets",
+      "val"
+    ]
+  },
+  {
+    "when": "2026-12-15T10:36:48.764020+05:30",
+    "title": "UltraTech Cement shares gain after announcing ₹13,779 crore Phase V expansion plan",
+    "bucket": null,
+    "lead": [
+      "779",
+      "announcing",
+      "cement",
+      "crore",
+      "expansion",
+      "gain",
+      "phase",
+      "plan",
+      "ultratech"
+    ],
+    "tokens": [
+      "13779",
+      "779",
+      "adani",
+      "aditya",
+      "announcing",
+      "birla",
+      "capacity",
+      "cement",
+      "competition",
+      "crore",
+      "expansion",
+      "gain",
+      "group",
+      "increasing",
+      "invest",
+      "mtpa",
+      "phase",
+      "plan",
+      "spend",
+      "ultratech"
+    ]
   }
 ]
