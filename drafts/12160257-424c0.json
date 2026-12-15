@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-16/reel_morning-025759-4530.mp4"
   },
   "telegram_message_id": 2712,
-  "posted": {},
+  "posted": {
+    "instagram": "18130257836318617",
+    "facebook": "1851378876014326"
+  },
   "video": "media/2026-12-16/reel_morning-025759-4530.mp4",
   "script": [
     "1. Stock market today. Wall Street slipped. crude slid 3.62 percent. Your 60-second brief before the bell.",
@@ -75,5 +78,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     2711
-  ]
+  ],
+  "posted_at": "2026-12-16T03:13:01.806342+05:30"
 }
