@@ -792,5 +792,103 @@
       "spend",
       "ultratech"
     ]
+  },
+  {
+    "when": "2026-12-15T12:43:02.784648+05:30",
+    "title": "Setback for SpiceJet: SAT dismisses plea seeking reversal of BSE trading suspension",
+    "bucket": null,
+    "lead": [
+      "bse",
+      "dismisses",
+      "plea",
+      "reversal",
+      "sat",
+      "seeking",
+      "setback",
+      "spicejet",
+      "suspension",
+      "trading"
+    ],
+    "tokens": [
+      "against",
+      "appeal",
+      "appellate",
+      "bse",
+      "dismisses",
+      "plea",
+      "rejects",
+      "reversal",
+      "sat",
+      "securities",
+      "seeking",
+      "setback",
+      "spicejet",
+      "suffers",
+      "suspension",
+      "trading",
+      "tribunal"
+    ]
+  },
+  {
+    "when": "2026-12-15T12:56:14.600396+05:30",
+    "title": "SoftBank-backed Indian hotel chain Oyo's $360 million IPO fully booked on final day",
+    "bucket": null,
+    "lead": [
+      "360",
+      "backed",
+      "booked",
+      "chain",
+      "final",
+      "fully",
+      "hotel",
+      "ipo",
+      "million",
+      "oyo",
+      "softbank"
+    ],
+    "tokens": [
+      "360",
+      "backed",
+      "booked",
+      "chain",
+      "final",
+      "fully",
+      "hotel",
+      "ipo",
+      "million",
+      "oyo",
+      "softbank"
+    ]
+  },
+  {
+    "when": "2026-12-15T13:05:30.616165+05:30",
+    "title": "Axis Securities Pays ₹2.51 Crore to Settle SEBI Proceedings over Multiple Regulatory Violations",
+    "bucket": null,
+    "lead": [
+      "axis",
+      "crore",
+      "multiple",
+      "pays",
+      "proceedings",
+      "regulatory",
+      "sebi",
+      "securities",
+      "settle",
+      "violations"
+    ],
+    "tokens": [
+      "against",
+      "axis",
+      "crore",
+      "multiple",
+      "pays",
+      "proceedings",
+      "regulatory",
+      "sebi",
+      "securities",
+      "settle",
+      "settled",
+      "violations"
+    ]
   }
 ]
