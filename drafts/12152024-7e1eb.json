@@ -101,12 +101,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-15/reel_evening-202435-bc9b.mp4"
   },
   "telegram_message_id": 2695,
-  "posted": {},
+  "posted": {
+    "instagram": "18137639212667318",
+    "facebook": "1514678003867390"
+  },
   "video": "media/2026-12-15/reel_evening-202435-bc9b.mp4",
   "script": [
     "1. Stock market today. The Nifty lost 31 points today, and Nifty Oil & Gas dragged the most. Here is how the day played out.",
@@ -119,5 +122,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     2694
-  ]
+  ],
+  "posted_at": "2026-12-15T20:27:02.301816+05:30"
 }
