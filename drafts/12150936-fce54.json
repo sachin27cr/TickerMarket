@@ -1,0 +1,69 @@
+{
+  "id": "12150936-fce54",
+  "kind": "news",
+  "created": "2026-12-15T09:36:28.035675+05:30",
+  "images": [
+    "media/2026-12-15/news-093628-1798_1.jpg"
+  ],
+  "caption": "Stock market news | India Inc eyes ₹5.5 lakh crore IPO in 2027\n\nIndian companies are targeting more than ₹5.5 lakh crore of capital through IPOs and QIPs in 2027. SEBI has already cleared 116 IPOs worth ₹1.45 lakh crore and 104 more await approval.\\nThe large fundraising pool could deepen market liquidity and attract institutional investors, supporting growth across Indian equities.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndiaIPO #MarketNews #SEBI #TickerMarketIndia",
+  "threads_text": "Stock market news | India Inc eyes ₹5.5 lakh crore IPO in 2027\n\nIndian companies are targeting more than ₹5.5 lakh crore of capital through IPOs and QIPs in 2027. SEBI has already cleared 116 IPOs worth ₹1.45 lakh crore and 104 more await approval.\\nThe large fundraising pool could deepen market liquidity and attract institutional investors, supporting growth across Indian equities.\n\n#StockMarketIndia #IndiaIPO #MarketNews #SEBI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Economic Times, Finextra Research, Nasdaq, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmxWWHZQRVRHZE5vaVBFNDBmZWpRU2JEMGQ1bEFJWHJrN2dpXzZfd294bEQ1ZDlXWGFQeDlFZzY2QjdqZEFGNGJLMlRaRGQzQllVdk9UdGFNVjNvNXNKaUlhUjVpMzNrYnQ2dDFRbS1NUW45aHR1M09fM2FMTkxqNG9mT2dDWnZVUnJJRDBn?oc=5 | https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWVrb3FKa3B5TXlyZEkzNlZvR3hrZjVScy1ab3M0VDVSQXdxWXI5eEI3LVJNWXo0dERVcmhOaGdabngxajBxYlA5MlotVG5vNlBJY0NaQk5kRG0wXzNsTC01bFNvTDE1Y2lRVHl2NnVseTExRkMzc1dPRUZhVnFCQzdQem56ZW1JTkw3cnFYcTBEQWJjT2RVZGpELVVjS1kxaVo0eGdCRlhXbHFjdENsTFBBN1oyOUxadjluZzF0NVFDdXZiRF9TQXJlTTHSAdIBQVVfeXFMT0YxMlB1VWRXV3EzQ0UyZnFfenZnWXVRbDNHTFljMTR5Qldvdk5pS1dGRGR1N0hPVU5KLWo1dEtaN0lZanlyU0ozLTFEekR0VHllcVNFVk02TmdPak5NYjFOTHN1Z2ZXekI1ZV81dHF5cmxPX21ybW1VX081VVR6WlNKbmY3ektFQm1OeWVEbUY1dlhFcThYZElLd0hqak11OS1RWVFqV3ZqeUZhdmRJLWFmNU16RERlWkNoZmk0YWFuX2dzamxVTm0tMHN6aGRLUlNB?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/india-inc-eyes-rs-5-5-lakh-crore-ipo-qip-fundraising-in-2027/articleshow/136743054.cms | https://news.google.com/rss/articles/CBMif0FVX3lxTE9FV092VzFPUlBVMHB0eVVRUU5WZlRmWG8zSHVTdXd5RXZidG1sVVVOeER1MHY0LUJuTDJvdE9PemxzelNHZklFSmdRM0Y5b0pLdWJsYk43bEJaZzJkWnlLR2NpOHlkaTNJcjVjS0wxQmEtVERZbnY5SVZrRVE0TTA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "ipo",
+      "seed": "2027 crore eyes fundraising inc ipo lakh qip",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO BOOM",
+      "headline": "*India Inc* eyes *₹5.5 lakh crore* IPO in *2027*",
+      "points": [
+        "Indian firms could raise over *₹5.5 lakh crore* via IPOs and QIPs in *2027*",
+        "SEBI has cleared *116 IPOs* worth *₹1.45 lakh crore*; *104* await approval",
+        "*295* companies hold QIP approvals, with *128* targeting *₹2.73 lakh crore*"
+      ],
+      "source": "Economic Times, Finextra Research, Nasdaq"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A busy trading floor with glowing monitors displaying market charts and an Indian flag hanging overhead"
+  },
+  "telegram_message_id": 2622,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Economic Times, Finextra Research, Nasdaq, The Economic Times\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmxWWHZQRVRHZE5vaVBFNDBmZWpRU2JEMGQ1bEFJWHJrN2dpXzZfd294bEQ1ZDlXWGFQeDlFZzY2QjdqZEFGNGJLMlRaRGQzQllVdk9UdGFNVjNvNXNKaUlhUjVpMzNrYnQ2dDFRbS1NUW45aHR1M09fM2FMTkxqNG9mT2dDWnZVUnJJRDBn?oc=5 | https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWVrb3FKa3B5TXlyZEkzNlZvR3hrZjVScy1ab3M0VDVSQXdxWXI5eEI3LVJNWXo0dERVcmhOaGdabngxajBxYlA5MlotVG5vNlBJY0NaQk5kRG0wXzNsTC01bFNvTDE1Y2lRVHl2NnVseTExRkMzc1dPRUZhVnFCQzdQem56ZW1JTkw3cnFYcTBEQWJjT2RVZGpELVVjS1kxaVo0eGdCRlhXbHFjdENsTFBBN1oyOUxadjluZzF0NVFDdXZiRF9TQXJlTTHSAdIBQVVfeXFMT0YxMlB1VWRXV3EzQ0UyZnFfenZnWXVRbDNHTFljMTR5Qldvdk5pS1dGRGR1N0hPVU5KLWo1dEtaN0lZanlyU0ozLTFEekR0VHllcVNFVk02TmdPak5NYjFOTHN1Z2ZXekI1ZV81dHF5cmxPX21ybW1VX081VVR6WlNKbmY3ektFQm1OeWVEbUY1dlhFcThYZElLd0hqak11OS1RWVFqV3ZqeUZhdmRJLWFmNU16RERlWkNoZmk0YWFuX2dzamxVTm0tMHN6aGRLUlNB?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/india-inc-eyes-rs-5-5-lakh-crore-ipo-qip-fundraising-in-2027/articleshow/136743054.cms | https://news.google.com/rss/articles/CBMif0FVX3lxTE9FV092VzFPUlBVMHB0eVVRUU5WZlRmWG8zSHVTdXd5RXZidG1sVVVOeER1MHY0LUJuTDJvdE9PemxzelNHZklFSmdRM0Y5b0pLdWJsYk43bEJaZzJkWnlLR2NpOHlkaTNJcjVjS0wxQmEtVERZbnY5SVZrRVE0TTA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - India Inc eyes ₹5.5 lakh crore IPO in 2027",
+  "telegram_media_ids": [
+    2621
+  ]
+}
