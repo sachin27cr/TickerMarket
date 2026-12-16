@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2823,
-  "posted": {},
+  "posted": {
+    "instagram": "18045633902844906",
+    "facebook": "1374383985767580_122119637589544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: HARITIND\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Harit Industries IPO opens 17 Dec",
@@ -36,5 +39,6 @@
     2820,
     2821,
     2822
-  ]
+  ],
+  "posted_at": "2026-12-16T20:31:37.749276+05:30"
 }
