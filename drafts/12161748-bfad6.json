@@ -1,0 +1,77 @@
+{
+  "id": "12161748-bfad6",
+  "kind": "news",
+  "created": "2026-12-16T17:48:50.648835+05:30",
+  "images": [
+    "media/2026-12-16/news-174850-f3ce_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex drops 922 pts as Nifty slips below 25,700\n\nOn 16 Dec 2026 Indian benchmarks opened weak, with GIFT Nifty on the NSE IX trading lower and both Sensex and Nifty closing sharply down.\n\nThe decline highlights investor caution, with banking and auto shares leading the sell-off and market sentiment turning negative.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex drops 922 pts as Nifty slips below 25,700\n\nOn 16 Dec 2026 Indian benchmarks opened weak, with GIFT Nifty on the NSE IX trading lower and both Sensex and Nifty closing sharply down.\n\nThe decline highlights investor caution, with banking and auto shares leading the sell-off and market sentiment turning negative.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #Sensex #Nifty #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: Economic Times, The Economic Times, The Hindu BusinessLine, The Times of India, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Samvardhana Motherson\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"BoM\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTFpaWmo0SHRDQWJtN3FwR3FwWTAyYktCeGltWmRfTzU4LXEzMUNsdG5hVGc5RVgzdWlPOE40VTJ1YzBJRXU4UW02VElydU9QeTA0OVhqanNFX2xoZDdnOE9ocWRsanRiSGtHTGVRbld0aU9oU1ItVkphMzkzdnUyVHI1VEE2SlZyNjR2SXVzQ0FrTjk3LXBNTnlaUW1wUWZGOXN4RjB1QnVmZml5ZzhZZk1EX1dYZEdQQllqNnMwMlZReFV0V0k2UGZlWkZzSFVtQlRzSEw3ODZLcm1kSTI2TzNYaF90N2NYSWc?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b228109acdf4a9d95eeefe980eed540&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fbusiness%2findia-business%2fsensex-stock-market-today-16-decembember-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news%2fliveblog%2f136776109.cms&c=6934248645483113404&mkt=en-in | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b228109acdf4a9d95eeefe980eed540&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026%2fliveblog%2f136775058.cms&c=2174686312199198205&mkt=en-in | https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_down",
+      "seed": "700 923 below highlights nifty plunges points sensex",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET SLUMP",
+      "headline": "*Sensex* drops *922 pts* as Nifty slips below *25,700*",
+      "points": [
+        "Sensex fell about 922 points on 16 Dec 2026.",
+        "Nifty settled below 25,700, trading at 25,666.",
+        "Bank and auto stocks were among the top drags."
+      ],
+      "source": "Economic Times, The Economic Times, The Hindu BusinessLine"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling stock exchange floor with large display boards showing red arrows, empty chairs and traders' desks."
+  },
+  "telegram_message_id": 2813,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: Economic Times, The Economic Times, The Hindu BusinessLine, The Times of India, Upstox\n✅ fresh: newest source 4.8 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Samvardhana Motherson\" - no price box for it\n⚠️ no NSE listing matched \"BoM\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTFpaWmo0SHRDQWJtN3FwR3FwWTAyYktCeGltWmRfTzU4LXEzMUNsdG5hVGc5RVgzdWlPOE40VTJ1YzBJRXU4UW02VElydU9QeTA0OVhqanNFX2xoZDdnOE9ocWRsanRiSGtHTGVRbld0aU9oU1ItVkphMzkzdnUyVHI1VEE2SlZyNjR2SXVzQ0FrTjk3LXBNTnlaUW1wUWZGOXN4RjB1QnVmZml5ZzhZZk1EX1dYZEdQQllqNnMwMlZReFV0V0k2UGZlWkZzSFVtQlRzSEw3ODZLcm1kSTI2TzNYaF90N2NYSWc?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b228109acdf4a9d95eeefe980eed540&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fbusiness%2findia-business%2fsensex-stock-market-today-16-decembember-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news%2fliveblog%2f136776109.cms&c=6934248645483113404&mkt=en-in | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b228109acdf4a9d95eeefe980eed540&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026%2fliveblog%2f136775058.cms&c=2174686312199198205&mkt=en-in | https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex drops 922 pts as Nifty slips below 25,700",
+  "telegram_media_ids": [
+    2812
+  ]
+}

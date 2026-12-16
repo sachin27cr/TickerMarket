@@ -1,0 +1,86 @@
+{
+  "id": "12161749-2923a",
+  "kind": "news",
+  "created": "2026-12-16T17:49:58.962573+05:30",
+  "images": [
+    "media/2026-12-16/news-174958-d42a_1.jpg"
+  ],
+  "caption": "Stock market news | GAIL declares ₹5 interim dividend\n\nGAIL announced an interim dividend of ₹5 per share for FY27, with the record date fixed on December 22, 2026.\nThe payout follows a downgrade to Neutral by JPMorgan over expected margin pressure in gas trading, petrochemicals and LPG, signaling caution for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GAIL #Dividend #PSU #TickerMarketIndia",
+  "threads_text": "Stock market news | GAIL declares ₹5 interim dividend\n\nGAIL announced an interim dividend of ₹5 per share for FY27, with the record date fixed on December 22, 2026.\nThe payout follows a downgrade to Neutral by JPMorgan over expected margin pressure in gas trading, petrochemicals and LPG, signaling caution for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GAIL #Dividend #PSU #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "GAIL ₹187.26 (+0.33%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html | https://www.cnbctv18.com/market/dividend-stock-maharatna-psu-gail-share-price-rs-5-payout-record-date-20055587.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "solar",
+      "seed": "2026 amount check date declares dividend fy27 gail",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "GAIL (India) Ltd",
+          "symbol": "GAIL",
+          "price": 187.26,
+          "chg": 0.61,
+          "pct": 0.33,
+          "time_text": "16 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND DECLARED",
+      "headline": "*GAIL* declares *₹5* interim dividend",
+      "points": [
+        "GAIL approved an interim dividend of ₹5 per share for FY27.",
+        "Record date set for December 22, 2026.",
+        "JPMorgan downgraded GAIL to Neutral, citing margin pressure in gas trading, petrochemicals and LPG."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "A gas pipeline stretching across a desert landscape under a clear sky."
+  },
+  "telegram_message_id": 2815,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 2.4 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ GAIL ₹187.26 (+0.33%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html | https://www.cnbctv18.com/market/dividend-stock-maharatna-psu-gail-share-price-rs-5-payout-record-date-20055587.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - GAIL declares ₹5 interim dividend",
+  "telegram_media_ids": [
+    2814
+  ]
+}

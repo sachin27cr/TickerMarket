@@ -1,0 +1,98 @@
+{
+  "id": "12161751-15f58",
+  "kind": "news",
+  "created": "2026-12-16T17:51:33.275849+05:30",
+  "images": [
+    "media/2026-12-16/news-175133-d930_1.jpg"
+  ],
+  "caption": "Stock market news | HDFC Bank leads mutual fund gains in November\n\nIn November 2026, banking stocks lifted mutual-fund portfolio values, with HDFC Bank, ICICI Bank and SBI among the biggest contributors. APL Apollo Tubes and Bajaj Auto recorded the steepest declines.\nIndustry AUM rose 6.6% to ₹88.9 lakh crore, yet net equity inflows dropped to a 42-month low, indicating mixed sentiment among investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #HDFCBank #MutualFunds #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | HDFC Bank leads mutual fund gains in November\n\nIn November 2026, banking stocks lifted mutual-fund portfolio values, with HDFC Bank, ICICI Bank and SBI among the biggest contributors. APL Apollo Tubes and Bajaj Auto recorded the steepest declines.\nIndustry AUM rose 6.6% to ₹88.9 lakh crore, yet net equity inflows dropped to a 42-month low, indicating mixed sentiment among investors.\n\n#StockMarketIndia #HDFCBank #MutualFunds #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "HDFCBANK ₹879.00 (+0.55%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "ICICIBANK ₹1,633.30 (-2.05%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SBI\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "bank",
+      "seed": "auto bajaj bank check emerge full fund gainers",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "HDFC Bank Ltd",
+          "symbol": "HDFCBANK",
+          "price": 879.0,
+          "chg": 4.8,
+          "pct": 0.55,
+          "time_text": "16 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "ICICI Bank Ltd",
+          "symbol": "ICICIBANK",
+          "price": 1633.3,
+          "chg": -34.2,
+          "pct": -2.05,
+          "time_text": "16 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BANKING GAIN",
+      "headline": "*HDFC Bank* leads mutual fund gains in *November*",
+      "points": [
+        "HDFC Bank was among top mutual fund value gainers in November 2026.",
+        "Industry AUM grew 6.6% to ₹88.9 lakh crore.",
+        "Net equity inflows fell to a 42-month low."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A bustling trading floor with screens showing bank stock tickers and charts."
+  },
+  "telegram_message_id": 2817,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 1.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ HDFCBANK ₹879.00 (+0.55%): NSE = Yahoo\n✅ ICICIBANK ₹1,633.30 (-2.05%): NSE = Yahoo\n⚠️ no NSE listing matched \"SBI\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - HDFC Bank leads mutual fund gains in November",
+  "telegram_media_ids": [
+    2816
+  ]
+}
