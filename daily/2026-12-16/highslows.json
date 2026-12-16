@@ -1,0 +1,203 @@
+{
+  "ath": 14,
+  "hi52": 19,
+  "lo52": 30,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Sun Pharma",
+          "pct": 2.04
+        },
+        {
+          "name": "Torrent Pharma",
+          "pct": 1.53
+        },
+        {
+          "name": "Apollo Hospitals",
+          "pct": -0.11
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": -0.4
+        },
+        {
+          "name": "Divi's Labs",
+          "pct": -2.46
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Eicher Motors",
+          "pct": -0.35
+        }
+      ],
+      "lo52": [
+        {
+          "name": "ONGC",
+          "pct": -1.6
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 6,
+      "lo52_count": 1
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 1.37
+        },
+        {
+          "name": "Laurus Labs",
+          "pct": -5.82
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Mankind Pharma",
+          "pct": -0.57
+        }
+      ],
+      "lo52": [
+        {
+          "name": "PI Industries",
+          "pct": -3.78
+        },
+        {
+          "name": "NLC India",
+          "pct": -1.51
+        },
+        {
+          "name": "REC",
+          "pct": -0.97
+        },
+        {
+          "name": "Vishal Mega Mart",
+          "pct": -0.91
+        },
+        {
+          "name": "Supreme Industries",
+          "pct": -0.54
+        },
+        {
+          "name": "Torrent Power",
+          "pct": -0.26
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 6
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Data Patterns",
+          "pct": 8.697524219590957
+        },
+        {
+          "name": "Rubicon Research",
+          "pct": 3.880655226209066
+        },
+        {
+          "name": "Minda Corporation",
+          "pct": 1.2413014858002747
+        },
+        {
+          "name": "INOX India",
+          "pct": -0.29272780495964534
+        },
+        {
+          "name": "Ather Energy",
+          "pct": -0.5288694808345508
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": -0.7715880485936377
+        },
+        {
+          "name": "Piramal Pharma",
+          "pct": -1.4811555946619606
+        }
+      ],
+      "lo52": [
+        {
+          "name": "JBM Auto",
+          "pct": -3.582056651603659
+        },
+        {
+          "name": "ACC",
+          "pct": -3.4757735979890905
+        },
+        {
+          "name": "India Cements",
+          "pct": -3.2521802325581355
+        },
+        {
+          "name": "Clean Science and Technology",
+          "pct": -2.0045415394252535
+        },
+        {
+          "name": "Aadhar Housing Finance",
+          "pct": -1.8534429851479102
+        },
+        {
+          "name": "CHAMBLFERT",
+          "pct": -1.4549121290694356
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 7,
+      "lo52_count": 13
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 1.572306269406088
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": -2.337082461990613
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Diamond Power Infrastructure",
+          "pct": -0.14473525509589258
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Arvind Fashions",
+          "pct": -2.5499052892321146
+        },
+        {
+          "name": "Ujjivan Small Finance Bank",
+          "pct": -2.086124401913882
+        },
+        {
+          "name": "PTC India",
+          "pct": -1.5284333558102885
+        },
+        {
+          "name": "CSB Bank",
+          "pct": -1.4941302027748293
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -1.422614667647783
+        },
+        {
+          "name": "ABFRL",
+          "pct": -1.3909011880614224
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 10
+    }
+  }
+}
