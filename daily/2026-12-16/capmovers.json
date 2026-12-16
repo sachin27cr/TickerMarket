@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "SUNPHARMA",
+        "last": 2084.3,
+        "chg": 41.7,
+        "pct": 2.04,
+        "prev": 2042.6,
+        "year_high": 2084.3,
+        "year_low": 1583.7,
+        "day_high": 2084.3,
+        "day_low": 2021.3,
+        "name": "Sun Pharma"
+      },
+      {
+        "symbol": "NESTLEIND",
+        "last": 1315.0,
+        "chg": 26.2,
+        "pct": 2.03,
+        "prev": 1288.8,
+        "year_high": 1553.0,
+        "year_low": 1147.4,
+        "day_high": 1323.5,
+        "day_low": 1280.0,
+        "name": "Nestle India"
+      },
+      {
+        "symbol": "DMART",
+        "last": 3538.0,
+        "chg": 60.6,
+        "pct": 1.74,
+        "prev": 3477.4,
+        "year_high": 4644.0,
+        "year_low": 3102.3,
+        "day_high": 3554.2,
+        "day_low": 3471.0,
+        "name": "DMart"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "UNIONBANK",
+        "last": 195.65,
+        "chg": -9.95,
+        "pct": -4.84,
+        "prev": 205.6,
+        "year_high": 219.72,
+        "year_low": 148.12,
+        "day_high": 204.13,
+        "day_low": 194.55,
+        "name": "Union Bank"
+      },
+      {
+        "symbol": "HCLTECH",
+        "last": 1462.0,
+        "chg": -66.8,
+        "pct": -4.37,
+        "prev": 1528.8,
+        "year_high": 1780.1,
+        "year_low": 1030.0,
+        "day_high": 1514.0,
+        "day_low": 1460.0,
+        "name": "HCLTech"
+      },
+      {
+        "symbol": "SBIN",
+        "last": 1074.0,
+        "chg": -45.4,
+        "pct": -4.06,
+        "prev": 1119.4,
+        "year_high": 1234.7,
+        "year_low": 933.9,
+        "day_high": 1121.6,
+        "day_low": 1073.0,
+        "name": "SBI"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "BERGEPAINT",
+        "last": 455.9,
+        "chg": 18.85,
+        "pct": 4.31,
+        "prev": 437.05,
+        "year_high": 569.15,
+        "year_low": 391.1,
+        "day_high": 459.5,
+        "day_low": 434.05,
+        "name": "Berger Paints"
+      },
+      {
+        "symbol": "BHEL",
+        "last": 447.05,
+        "chg": 13.25,
+        "pct": 3.05,
+        "prev": 433.8,
+        "year_high": 464.0,
+        "year_low": 239.17,
+        "day_high": 448.9,
+        "day_low": 432.25,
+        "name": "BHEL"
+      },
+      {
+        "symbol": "MFSL",
+        "last": 1447.7,
+        "chg": 35.3,
+        "pct": 2.5,
+        "prev": 1412.4,
+        "year_high": 1892.5,
+        "year_low": 1172.6,
+        "day_high": 1455.0,
+        "day_low": 1400.6,
+        "name": "Max Financial Services"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "MAHABANK",
+        "last": 94.85,
+        "chg": -9.41,
+        "pct": -9.03,
+        "prev": 104.26,
+        "year_high": 107.56,
+        "year_low": 56.0,
+        "day_high": 102.84,
+        "day_low": 91.3,
+        "name": "Bank of Maharashtra"
+      },
+      {
+        "symbol": "BANKINDIA",
+        "last": 163.3,
+        "chg": -11.09,
+        "pct": -6.36,
+        "prev": 174.39,
+        "year_high": 184.0,
+        "year_low": 123.64,
+        "day_high": 174.0,
+        "day_low": 162.7,
+        "name": "Bank of India"
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "last": 2662.0,
+        "chg": -164.5,
+        "pct": -5.82,
+        "prev": 2826.5,
+        "year_high": 2846.0,
+        "year_low": 917.95,
+        "day_high": 2846.0,
+        "day_low": 2656.3,
+        "name": "Laurus Labs"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "DATAPATTNS",
+        "last": 5049.0,
+        "prev": 4645.0,
+        "chg": 404.0,
+        "pct": 8.697524219590957,
+        "day_high": 5078.7001953125,
+        "day_low": 4620.0,
+        "year_high": 5078.7001953125,
+        "year_low": 2131.0,
+        "name": "Data Patterns"
+      },
+      {
+        "symbol": "KIRLOSENG",
+        "last": 1678.4,
+        "prev": 1552.6,
+        "chg": 125.8,
+        "pct": 8.10253767873246,
+        "day_high": 1696.0,
+        "day_low": 1550.0,
+        "year_high": 2720.0,
+        "year_low": 1058.5,
+        "name": "Kirloskar Oil Engines"
+      },
+      {
+        "symbol": "BLS",
+        "last": 248.37,
+        "prev": 236.07,
+        "chg": 12.3,
+        "pct": 5.210318973185924,
+        "day_high": 258.8999938964844,
+        "day_low": 234.0,
+        "year_high": 340.0,
+        "year_low": 203.14999389648438,
+        "name": "BLS International Services"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SYNGENE",
+        "last": 416.9,
+        "prev": 453.6,
+        "chg": -36.7,
+        "pct": -8.090828924162267,
+        "day_high": 444.25,
+        "day_low": 413.6000061035156,
+        "year_high": 678.9500122070312,
+        "year_low": 344.45001220703125,
+        "name": "Syngene International"
+      },
+      {
+        "symbol": "SCI",
+        "last": 220.53,
+        "prev": 235.75,
+        "chg": -15.22,
+        "pct": -6.455991516436903,
+        "day_high": 235.0,
+        "day_low": 218.27999877929688,
+        "year_high": 368.75,
+        "year_low": 195.5500030517578,
+        "name": "Shipping Corporation Of India"
+      },
+      {
+        "symbol": "AVANTIFEED",
+        "last": 803.9,
+        "prev": 843.25,
+        "chg": -39.35,
+        "pct": -4.666469018677737,
+        "day_high": 848.0,
+        "day_low": 795.0499877929688,
+        "year_high": 1593.800048828125,
+        "year_low": 655.2999877929688,
+        "name": "Avanti Feeds"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "JAIBALAJI",
+        "last": 68.02,
+        "prev": 56.69,
+        "chg": 11.33,
+        "pct": 19.9858881636973,
+        "day_high": 68.0199966430664,
+        "day_low": 59.0,
+        "year_high": 88.5,
+        "year_low": 53.650001525878906,
+        "name": "Jai Balaji Industries"
+      },
+      {
+        "symbol": "WAKEFIT",
+        "last": 152.67,
+        "prev": 130.0,
+        "chg": 22.67,
+        "pct": 17.438461538461528,
+        "day_high": 156.0,
+        "day_low": 129.50999450683594,
+        "year_high": 224.0,
+        "year_low": 111.4000015258789,
+        "name": "Wakefit Innovations"
+      },
+      {
+        "symbol": "MAPMYINDIA",
+        "last": 780.9,
+        "prev": 715.55,
+        "chg": 65.35,
+        "pct": 9.132834882258406,
+        "day_high": 794.4000244140625,
+        "day_low": 715.0999755859375,
+        "year_high": 1752.5,
+        "year_low": 711.4500122070312,
+        "name": "C.E. Info Systems"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "IXIGO",
+        "last": 162.05,
+        "prev": 171.6,
+        "chg": -9.55,
+        "pct": -5.5652680652680555,
+        "day_high": 170.7899932861328,
+        "day_low": 161.13999938964844,
+        "year_high": 274.1000061035156,
+        "year_low": 136.35000610351562,
+        "name": "Le Travenues Technology"
+      },
+      {
+        "symbol": "AURIONPRO",
+        "last": 605.85,
+        "prev": 636.55,
+        "chg": -30.7,
+        "pct": -4.822873301390296,
+        "day_high": 636.0499877929688,
+        "day_low": 602.2000122070312,
+        "year_high": 1184.9000244140625,
+        "year_low": 514.25,
+        "name": "Aurionpro Solutions"
+      },
+      {
+        "symbol": "DCBBANK",
+        "last": 204.53,
+        "prev": 214.51,
+        "chg": -9.98,
+        "pct": -4.65246375460351,
+        "day_high": 213.9499969482422,
+        "day_low": 203.36000061035156,
+        "year_high": 242.99000549316406,
+        "year_low": 157.9499969482422,
+        "name": "DCB Bank"
+      }
+    ]
+  }
+}
