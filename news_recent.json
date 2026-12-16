@@ -1508,5 +1508,48 @@
       "years",
       "your"
     ]
+  },
+  {
+    "when": "2026-12-17T02:31:52.887658+05:30",
+    "title": "Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee",
+    "bucket": "rupee_forex",
+    "lead": [
+      "asia",
+      "crude",
+      "despite",
+      "economy",
+      "falling",
+      "hits",
+      "inflation",
+      "low",
+      "mean",
+      "month",
+      "oil",
+      "prices",
+      "rupee",
+      "tensions",
+      "west",
+      "what"
+    ],
+    "tokens": [
+      "asia",
+      "crude",
+      "despite",
+      "economy",
+      "falling",
+      "hits",
+      "inflation",
+      "low",
+      "mean",
+      "means",
+      "month",
+      "oil",
+      "petrol",
+      "prices",
+      "rupee",
+      "tensions",
+      "west",
+      "what"
+    ]
   }
 ]
