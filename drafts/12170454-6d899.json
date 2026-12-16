@@ -1,0 +1,82 @@
+{
+  "id": "12170454-6d899",
+  "kind": "news",
+  "created": "2026-12-17T04:54:05.665235+05:30",
+  "images": [
+    "media/2026-12-17/news-045405-efcb_1.jpg"
+  ],
+  "caption": "Stock market news | Kwality Wall's India acquires Go Zero for ₹430 crore\n\nKwality Wall's India, the ice-cream business spun off from HUL last December, announced it will acquire a 63.67% stake in SKKY Desserts, the parent of the Go Zero brand. The transaction values Go Zero at ₹600 crore and is expected to close by the March 2027 quarter, expanding Kwality Wall's product portfolio in the wellness ice-cream segment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #KwalityWalls #GoZero #IceCream #TickerMarketIndia",
+  "threads_text": "Stock market news | Kwality Wall's India acquires Go Zero for ₹430 crore\n\nKwality Wall's India, the ice-cream business spun off from HUL last December, announced it will acquire a 63.67% stake in SKKY Desserts, the parent of the Go Zero brand. The transaction values Go Zero at ₹600 crore and is expected to close by the March 2027 quarter, expanding Kwality Wall's product portfolio in the wellness ice-cream segment.\n\n#StockMarketIndia #KwalityWalls #GoZero #IceCream #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "KWIL ₹41.60 (-0.14%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_down",
+      "seed": "430 acquire brand cream crore ice kwality wall",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Kwality Wall's (India) Ltd",
+          "symbol": "KWIL",
+          "price": 41.6,
+          "chg": -0.06,
+          "pct": -0.14,
+          "time_text": "16 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "ACQUISITION MOVE",
+      "headline": "Kwality Wall's India *acquires* Go Zero for *₹430 crore*",
+      "points": [
+        "Kwality Wall's India will buy 63.67% of SKKY Desserts.",
+        "The deal values Go Zero at ₹600 crore.",
+        "Acquisition to be completed by March 2027 quarter."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A close‑up of colorful ice‑cream tubs displayed on a supermarket shelf."
+  },
+  "telegram_message_id": 2866,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 3.9 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ KWIL ₹41.60 (-0.14%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Kwality Wall's India acquires Go Zero for ₹430 crore",
+  "telegram_media_ids": [
+    2865
+  ]
+}

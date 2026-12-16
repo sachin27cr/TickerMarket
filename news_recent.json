@@ -1,106 +1,5 @@
 [
   {
-    "when": "2026-12-15T03:04:36.539315+05:30",
-    "title": "Lalbaba Engineering’s ₹967-cr IPO has its allotment on Dec 15 - check listing date, FY26 revenue, profit & key details",
-    "bucket": null,
-    "lead": [
-      "967",
-      "allotment",
-      "check",
-      "date",
-      "dec",
-      "details",
-      "engineering",
-      "fy26",
-      "has",
-      "ipo",
-      "key",
-      "lalbaba",
-      "listing",
-      "profit",
-      "revenue"
-    ],
-    "tokens": [
-      "967",
-      "allotment",
-      "check",
-      "date",
-      "dec",
-      "details",
-      "engineering",
-      "fy26",
-      "has",
-      "ipo",
-      "key",
-      "lalbaba",
-      "listing",
-      "profit",
-      "revenue"
-    ]
-  },
-  {
-    "when": "2026-12-15T03:10:47.422334+05:30",
-    "title": "SEBI open to new financial product distribution models if investor interests are protected",
-    "bucket": null,
-    "lead": [
-      "distribution",
-      "financial",
-      "interests",
-      "investor",
-      "models",
-      "open",
-      "product",
-      "protected",
-      "sebi"
-    ],
-    "tokens": [
-      "accounts",
-      "cnbc",
-      "demat",
-      "dormant",
-      "proposes",
-      "safeguards",
-      "sebi",
-      "tighter",
-      "tv18"
-    ]
-  },
-  {
-    "when": "2026-12-15T03:16:03.793295+05:30",
-    "title": "Sagar Defence likely to launch nearly Rs 3,400 crore IPO next week",
-    "bucket": null,
-    "lead": [
-      "400",
-      "crore",
-      "defence",
-      "ipo",
-      "launch",
-      "likely",
-      "nearly",
-      "next",
-      "sagar"
-    ],
-    "tokens": [
-      "2018",
-      "400",
-      "biggest",
-      "company",
-      "crore",
-      "defence",
-      "eyes",
-      "hal",
-      "ipo",
-      "issue",
-      "launch",
-      "likely",
-      "listing",
-      "nearly",
-      "next",
-      "sagar",
-      "since"
-    ]
-  },
-  {
     "when": "2026-12-15T09:12:07.389232+05:30",
     "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15",
     "bucket": "rbi_rates",
@@ -1550,6 +1449,89 @@
       "tensions",
       "west",
       "what"
+    ]
+  },
+  {
+    "when": "2026-12-17T04:21:10.755081+05:30",
+    "title": "Dollar scales new highs on hawkish Fed projections, fresh US data",
+    "bucket": "global",
+    "lead": [
+      "data",
+      "dollar",
+      "fed",
+      "fresh",
+      "hawkish",
+      "highs",
+      "projections",
+      "scales"
+    ],
+    "tokens": [
+      "data",
+      "dollar",
+      "fed",
+      "fresh",
+      "hawkish",
+      "highs",
+      "projections",
+      "scales"
+    ]
+  },
+  {
+    "when": "2026-12-17T04:30:11.841591+05:30",
+    "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+    "bucket": "crude_oil",
+    "lead": [
+      "attacks",
+      "crude",
+      "draw",
+      "east",
+      "higher",
+      "middle",
+      "oil",
+      "settles",
+      "surprise",
+      "tanker"
+    ],
+    "tokens": [
+      "attacks",
+      "crude",
+      "draw",
+      "east",
+      "higher",
+      "middle",
+      "oil",
+      "settles",
+      "surprise",
+      "tanker"
+    ]
+  },
+  {
+    "when": "2026-12-17T04:54:07.901275+05:30",
+    "title": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for ₹430 crore",
+    "bucket": null,
+    "lead": [
+      "430",
+      "acquire",
+      "brand",
+      "cream",
+      "crore",
+      "ice",
+      "kwality",
+      "wall",
+      "wellness",
+      "zero"
+    ],
+    "tokens": [
+      "430",
+      "acquire",
+      "brand",
+      "cream",
+      "crore",
+      "ice",
+      "kwality",
+      "wall",
+      "wellness",
+      "zero"
     ]
   }
 ]

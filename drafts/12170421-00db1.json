@@ -1,0 +1,69 @@
+{
+  "id": "12170421-00db1",
+  "kind": "news",
+  "created": "2026-12-17T04:21:08.609548+05:30",
+  "images": [
+    "media/2026-12-17/news-042108-a5cf_1.jpg"
+  ],
+  "caption": "Stock market news | US Dollar Scales New Highs on Hawkish Fed Projections\n\nThe US dollar scaled new highs in global foreign exchange markets. The move follows hawkish projections from the US Federal Reserve alongside fresh economic data from the United States.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #US #Forex #Fed #TickerMarketIndia",
+  "threads_text": "Stock market news | US Dollar Scales New Highs on Hawkish Fed Projections\n\nThe US dollar scaled new highs in global foreign exchange markets. The move follows hawkish projections from the US Federal Reserve alongside fresh economic data from the United States.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #US #Forex #Fed #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_up",
+      "seed": "data dollar fed fresh hawkish highs projections scales",
+      "tone": "up",
+      "quotes": [],
+      "label": "GLOBAL FOREX MOVE",
+      "headline": "*US Dollar* Scales New Highs on Hawkish Fed Projections",
+      "points": [
+        "The US dollar reached new highs following hawkish Federal Reserve projections.",
+        "Fresh US economic data supported the recent rise in the dollar.",
+        "Global foreign exchange markets reacted to the updated Federal Reserve outlook."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "global",
+    "photo_prompt": "A close-up view of US dollar banknotes arranged neatly on a dark wooden surface."
+  },
+  "telegram_message_id": 2862,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.livemint.com/market/dollar-scales-new-highs-on-hawkish-fed-projections-fresh-us-data-11797453458839.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - US Dollar Scales New Highs on Hawkish Fed Projections",
+  "telegram_media_ids": [
+    2861
+  ]
+}
