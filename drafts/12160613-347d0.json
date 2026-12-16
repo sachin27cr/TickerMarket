@@ -1,0 +1,69 @@
+{
+  "id": "12160613-347d0",
+  "kind": "news",
+  "created": "2026-12-16T06:13:03.688127+05:30",
+  "images": [
+    "media/2026-12-16/news-061303-5c2c_1.jpg"
+  ],
+  "caption": "Stock market news | Sebi demands ₹10.3 crore from Avadhut Sathe and academy\n\nOn 15 December 2026, Sebi issued recovery notices demanding ₹10.3 crore from Avadhut Sathe Trading Academy and founder Avadhut Sathe. This follows their failure to pay penalties imposed in October for providing unregistered advisory and research analyst services.\n\nFailure to clear the dues within 15 days can lead to the attachment and sale of properties, bank account attachment, and arrest. Separately, a Mumbai special court noted non-compliance regarding ₹546.17 crore in refunds and a market ban.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sebi #RegulatoryUpdate #TradingAcademy #TickerMarketIndia",
+  "threads_text": "Stock market news | Sebi demands ₹10.3 crore from Avadhut Sathe and academy\n\nOn 15 December 2026, Sebi issued recovery notices demanding ₹10.3 crore from Avadhut Sathe Trading Academy and founder Avadhut Sathe. This follows their failure to pay penalties imposed in October for providing unregistered advisory and research analyst services.\n\n#StockMarketIndia #Sebi #RegulatoryUpdate #TradingAcademy #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, CNBC-TV18, Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services-20055195.htm | https://www.business-standard.com/markets/news/sebi-seeks-10-3-crore-from-avadhut-sathe-academy-over-advisory-violations-126121501362_1.html | https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 15 Dec 2026",
+      "theme": "market_up",
+      "seed": "academy advisory avadhut crore sathe sebi seeks violations",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY ACTION",
+      "headline": "Sebi demands *₹10.3 crore* from Avadhut Sathe and academy",
+      "points": [
+        "Sebi issued recovery notices demanding ₹10.3 crore in penalties and interest.",
+        "Dues relate to unregistered investment advisory and research analyst services.",
+        "Entities face property attachment, frozen bank accounts, or arrest within 15 days."
+      ],
+      "source": "Business Standard, CNBC-TV18, Economic Times"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A wooden gavel and official legal documents resting on a polished wooden desk in a law office."
+  },
+  "telegram_message_id": 2748,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, CNBC-TV18, Economic Times, The Economic Times\n✅ fresh: newest source 7.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.cnbctv18.com/market/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services-20055195.htm | https://www.business-standard.com/markets/news/sebi-seeks-10-3-crore-from-avadhut-sathe-academy-over-advisory-violations-126121501362_1.html | https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-demands-rs-10-3-cr-from-avadhut-sathe-academy-over-unregistered-advisory-services/articleshow/136763214.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sebi demands ₹10.3 crore from Avadhut Sathe and academy",
+  "telegram_media_ids": [
+    2747
+  ]
+}

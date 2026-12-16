@@ -1,0 +1,73 @@
+{
+  "id": "12160619-bdd88",
+  "kind": "news",
+  "created": "2026-12-16T06:19:21.647716+05:30",
+  "images": [
+    "media/2026-12-16/news-061921-03e0_1.jpg"
+  ],
+  "caption": "Stock market news | Nykaa buys majority stake in skincare brand 82°E for ₹40.4 crore\n\nFSN E-Commerce Ventures, the parent company of Nykaa, has acquired a 55% majority stake in Deepika Padukone's skincare brand 82°E for ₹40.4 crore. The deal adds the skincare label to Nykaa's premium homegrown beauty brand portfolio.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nykaa #IndianStockMarket #CorporateNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Nykaa buys majority stake in skincare brand 82°E for ₹40.4 crore\n\nFSN E-Commerce Ventures, the parent company of Nykaa, has acquired a 55% majority stake in Deepika Padukone's skincare brand 82°E for ₹40.4 crore. The deal adds the skincare label to Nykaa's premium homegrown beauty brand portfolio.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nykaa #IndianStockMarket #CorporateNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "NYKAA: NSE ₹376.80 vs Yahoo ₹369.90 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/companies/nykaa-to-acquire-55-stake-in-deepika-padukones-skincare-brand-82e-for-404-crore/article71820046.ece | https://www.cnbctv18.com/business/companies/nykaa-acquires-majority-stake-in-deepika-padukone-skincare-brand-82e-for-rs-40-crore-20055209.htm | https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_up",
+      "seed": "acquires brand crore deepika majority nykaa padukone skincare",
+      "tone": null,
+      "quotes": [],
+      "label": "ACQUISITION DEAL",
+      "headline": "*Nykaa* buys majority stake in skincare brand 82°E for ₹40.4 crore",
+      "points": [
+        "FSN E-Commerce Ventures is the parent company of Nykaa.",
+        "Nykaa acquired a 55% majority stake in 82°E for ₹40.4 crore.",
+        "The skincare brand 82°E will be rebranded as 82 East."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A clean shelf displaying various minimalist skincare bottles and jars in a bright modern beauty store."
+  },
+  "telegram_message_id": 2750,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ NYKAA: NSE ₹376.80 vs Yahoo ₹369.90 - no price box\n✅ written by gemini; sources: https://www.thehindubusinessline.com/companies/nykaa-to-acquire-55-stake-in-deepika-padukones-skincare-brand-82e-for-404-crore/article71820046.ece | https://www.cnbctv18.com/business/companies/nykaa-acquires-majority-stake-in-deepika-padukone-skincare-brand-82e-for-rs-40-crore-20055209.htm | https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nykaa buys majority stake in skincare brand 82°E for ₹40.4 crore",
+  "telegram_media_ids": [
+    2749
+  ]
+}
