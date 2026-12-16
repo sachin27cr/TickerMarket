@@ -1392,5 +1392,33 @@
       "sebi",
       "stressed"
     ]
+  },
+  {
+    "when": "2026-12-16T13:09:08.138947+05:30",
+    "title": "SEBI Proposes 24-Month Demat Dormancy Rule and Enhanced Safeguards",
+    "bucket": null,
+    "lead": [
+      "demat",
+      "dormancy",
+      "enhanced",
+      "month",
+      "proposes",
+      "rule",
+      "safeguards",
+      "sebi"
+    ],
+    "tokens": [
+      "debit",
+      "demat",
+      "dormancy",
+      "enhanced",
+      "freeze",
+      "limit",
+      "month",
+      "proposes",
+      "rule",
+      "safeguards",
+      "sebi"
+    ]
   }
 ]

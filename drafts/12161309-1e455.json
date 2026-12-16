@@ -1,0 +1,69 @@
+{
+  "id": "12161309-1e455",
+  "kind": "news",
+  "created": "2026-12-16T13:09:05.618088+05:30",
+  "images": [
+    "media/2026-12-16/news-130905-ac6b_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI 24-Month Demat Dormancy Rule 5-Year Freeze\n\nOn 16 December 2026 SEBI announced a new demat dormancy rule that sets a 24-month inactivity limit and allows a debit freeze for up to five years. The proposal aims to strengthen safeguards for investors.\nThe rule means inactive demat accounts will be frozen, reducing risk of unauthorized transactions. Investors must monitor activity to avoid restrictions on their holdings.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Demat #Regulation #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI 24-Month Demat Dormancy Rule 5-Year Freeze\n\nOn 16 December 2026 SEBI announced a new demat dormancy rule that sets a 24-month inactivity limit and allows a debit freeze for up to five years. The proposal aims to strengthen safeguards for investors. The rule means inactive demat accounts will be frozen, reducing risk of unauthorized transactions.\n\n#StockMarketIndia #SEBI #Demat #Regulation #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Elets BFSI, TaxGuru"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rN2lyYVdJTXdiMllMRlJlRjljdV9xTmdXM0hwWno1NGF4MGc3RE1QZnM3NDExTXBTRnVrbWZkYU5nM2RmOTUtM21HUDllLW4tOGRydEZiMmtCOTYwTGNsRHF1S0s?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2d4ZkF0TTMtV1RNU0dBLVdhbTd0TzgyTG43TFV5a1pqTXVkcjA3cnpDYW5sWHJGVC1sZGhpT1dMaFZVV21zSlBiYlh0bXh3OVVpRlFJQ0RuN0NEN1hiZENPakNRZWlxRW5scGR5UTIwU3AxYmM3cE9WZktkTG9Jb0txdF9ORmphZlQ5R2t3THJxSFo4VXc?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_up",
+      "seed": "demat dormancy enhanced month proposes rule safeguards sebi",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION UPDATE",
+      "headline": "SEBI *24-Month* Demat Dormancy Rule *5-Year* Freeze",
+      "points": [
+        "SEBI proposes a 24-month limit for demat account inactivity.",
+        "Accounts inactive for 24 months will be classified as dormant.",
+        "A debit freeze can extend up to five years for dormant accounts."
+      ],
+      "source": "Elets BFSI, TaxGuru"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A sealed file cabinet with locked drawers next to a stack of blank financial forms."
+  },
+  "telegram_message_id": 2776,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Elets BFSI, TaxGuru\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rN2lyYVdJTXdiMllMRlJlRjljdV9xTmdXM0hwWno1NGF4MGc3RE1QZnM3NDExTXBTRnVrbWZkYU5nM2RmOTUtM21HUDllLW4tOGRydEZiMmtCOTYwTGNsRHF1S0s?oc=5 | https://news.google.com/rss/articles/CBMilgFBVV95cUxNM2d4ZkF0TTMtV1RNU0dBLVdhbTd0TzgyTG43TFV5a1pqTXVkcjA3cnpDYW5sWHJGVC1sZGhpT1dMaFZVV21zSlBiYlh0bXh3OVVpRlFJQ0RuN0NEN1hiZENPakNRZWlxRW5scGR5UTIwU3AxYmM3cE9WZktkTG9Jb0txdF9ORmphZlQ5R2t3THJxSFo4VXc?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI 24-Month Demat Dormancy Rule 5-Year Freeze",
+  "telegram_media_ids": [
+    2775
+  ]
+}
