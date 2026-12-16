@@ -1,0 +1,73 @@
+{
+  "id": "12162113-b1f0c",
+  "kind": "news",
+  "created": "2026-12-16T21:13:22.603686+05:30",
+  "images": [
+    "media/2026-12-16/news-211322-32c0_1.jpg"
+  ],
+  "caption": "Stock market news | IPO on December 22 by Krishna Buildspace\n\nKrishna Buildspace announced it will launch an initial public offering on December 22, 2026. The offering will consist of a fresh issue of shares and an Offer for Sale (OFS) component.\nThe IPO gives investors a chance to buy shares directly from the company and from existing shareholders, potentially increasing the company's capital and market visibility.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStocks #MarketNews #TickerMarketIndia",
+  "threads_text": "Stock market news | IPO on December 22 by Krishna Buildspace\n\nKrishna Buildspace announced it will launch an initial public offering on December 22, 2026. The offering will consist of a fresh issue of shares and an Offer for Sale (OFS) component.\nThe IPO gives investors a chance to buy shares directly from the company and from existing shareholders, potentially increasing the company's capital and market visibility.\n\n#StockMarketIndia #IPO #IndianStocks #MarketNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Moneycontrol.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Krishna Buildspace\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGFnMmxnem8xcGdHODZnXzBkMWFtcF9ObGx1d3gzQ3BuSElwMnlHNjh2dXRCeFhLMlQyb085M2xiNjhPbV9nS3cwb1pPUjBRSGtQNHJtTjBVdTNObzJCbWg5d3E0UUdENTEtOGRsZ0lPYUZ6M015LXRDX2tTb3diUUdVU0NIWVBsQ2tTMUVVLTVuYnlmSktuNUFoQ1VEVkdpNlk0TlRtQ2pacG9FeTMyNDY1SEQ0bVgzME9YQXJ5akVTWlFFMkZVUGlTNEs1TC0wOEhmQ2s0QjJmNEHSAdsBQVVfeXFMUGRhZzJsZ3pvMXBnRzg2Z18wZDFhbXBfTmxsdXd4M0NwbkhJcDJ5RzY4dnV0QnhYSzJUMm9POTNsYjY4T21fZ0t3MG9aT1IwUUhrUDRybU4wVXUzTm8yQm1oOXdxNFFHRDUxLThkbGdJT2FGejNNeS10Q19rU293YlFHVVNDSFlQbENrUzFFVS01bmJ5ZkpLbjVBaENVRFZHaTZZNE5UbUNqWnBvRXkzMjQ2NUhENG1YMzBPWEFyeWpFU1pRRTJGVVBpUzRLNUwtMDhIZkNrNEIyZjRB?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "ipo",
+      "seed": "buildspace component december fresh ipo issue krishna launch",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "*IPO* on *December 22* by *Krishna Buildspace*",
+      "points": [
+        "Krishna Buildspace plans to launch an IPO.",
+        "The IPO is scheduled for December 22, 2026.",
+        "The issue includes a fresh issue and an OFS component."
+      ],
+      "source": "Moneycontrol.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A sleek high‑rise office tower under a clear sky, with a blurred financial district skyline in the background."
+  },
+  "telegram_message_id": 2844,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Moneycontrol.com\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Krishna Buildspace\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZGFnMmxnem8xcGdHODZnXzBkMWFtcF9ObGx1d3gzQ3BuSElwMnlHNjh2dXRCeFhLMlQyb085M2xiNjhPbV9nS3cwb1pPUjBRSGtQNHJtTjBVdTNObzJCbWg5d3E0UUdENTEtOGRsZ0lPYUZ6M015LXRDX2tTb3diUUdVU0NIWVBsQ2tTMUVVLTVuYnlmSktuNUFoQ1VEVkdpNlk0TlRtQ2pacG9FeTMyNDY1SEQ0bVgzME9YQXJ5akVTWlFFMkZVUGlTNEs1TC0wOEhmQ2s0QjJmNEHSAdsBQVVfeXFMUGRhZzJsZ3pvMXBnRzg2Z18wZDFhbXBfTmxsdXd4M0NwbkhJcDJ5RzY4dnV0QnhYSzJUMm9POTNsYjY4T21fZ0t3MG9aT1IwUUhrUDRybU4wVXUzTm8yQm1oOXdxNFFHRDUxLThkbGdJT2FGejNNeS10Q19rU293YlFHVVNDSFlQbENrUzFFVS01bmJ5ZkpLbjVBaENVRFZHaTZZNE5UbUNqWnBvRXkzMjQ2NUhENG1YMzBPWEFyeWpFU1pRRTJGVVBpUzRLNUwtMDhIZkNrNEIyZjRB?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IPO on December 22 by Krishna Buildspace",
+  "telegram_media_ids": [
+    2843
+  ]
+}

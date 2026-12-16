@@ -1,102 +1,5 @@
 [
   {
-    "when": "2026-12-14T17:47:19.134956+05:30",
-    "title": "Stock Market Highlights: Sensex, Nifty end flat; PSU banks lead losses",
-    "bucket": null,
-    "lead": [
-      "banks",
-      "end",
-      "flat",
-      "highlights",
-      "lead",
-      "losses",
-      "nifty",
-      "psu",
-      "sensex"
-    ],
-    "tokens": [
-      "banks",
-      "buy",
-      "cybersecurity",
-      "despite",
-      "end",
-      "fall",
-      "flat",
-      "heal",
-      "highlights",
-      "hold",
-      "lead",
-      "losses",
-      "nifty",
-      "points",
-      "psu",
-      "quick",
-      "rallies",
-      "sell",
-      "sensex",
-      "tech"
-    ]
-  },
-  {
-    "when": "2026-12-14T17:52:23.341673+05:30",
-    "title": "Sebi not to challenge SAT order on document disclosure in Jane Street case",
-    "bucket": null,
-    "lead": [
-      "case",
-      "challenge",
-      "disclosure",
-      "document",
-      "jane",
-      "not",
-      "order",
-      "sat",
-      "sebi",
-      "street"
-    ],
-    "tokens": [
-      "auditors",
-      "case",
-      "challenge",
-      "court",
-      "investigate",
-      "jane",
-      "not",
-      "order",
-      "resignation",
-      "sebi",
-      "spicejet",
-      "street"
-    ]
-  },
-  {
-    "when": "2026-12-14T18:00:12.330689+05:30",
-    "title": "Sun Pharma shares rise nearly 3% after completing $14-a-share Organon acquisition",
-    "bucket": null,
-    "lead": [
-      "acquisition",
-      "completing",
-      "nearly",
-      "organon",
-      "pharma",
-      "rise",
-      "sun"
-    ],
-    "tokens": [
-      "acquisition",
-      "completing",
-      "move",
-      "nearly",
-      "nomura",
-      "organon",
-      "pharma",
-      "positive",
-      "rise",
-      "rises",
-      "sees",
-      "sun"
-    ]
-  },
-  {
     "when": "2026-12-14T21:16:17.159605+05:30",
     "title": "Oyo parent PRISM's IPO retail portion oversubscribed on Day 2; employee quota sees over 7.5x demand",
     "bucket": null,
@@ -1528,6 +1431,88 @@
       "sbi",
       "top",
       "value"
+    ]
+  },
+  {
+    "when": "2026-12-16T21:11:18.230504+05:30",
+    "title": "Motherson bets on brakes, electronics with $533 million acquisitions",
+    "bucket": null,
+    "lead": [
+      "533",
+      "acquisitions",
+      "bets",
+      "brakes",
+      "electronics",
+      "million",
+      "motherson"
+    ],
+    "tokens": [
+      "533",
+      "acquire",
+      "acquisitions",
+      "akebono",
+      "bets",
+      "brakes",
+      "deals",
+      "electronics",
+      "imi",
+      "million",
+      "motherson",
+      "valued"
+    ]
+  },
+  {
+    "when": "2026-12-16T21:12:46.177127+05:30",
+    "title": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
+    "bucket": null,
+    "lead": [
+      "boss",
+      "chairman",
+      "dies",
+      "emeritus",
+      "l&t",
+      "longest",
+      "naik",
+      "serving"
+    ],
+    "tokens": [
+      "away",
+      "boss",
+      "chairman",
+      "dies",
+      "emeritus",
+      "l&t",
+      "longest",
+      "naik",
+      "passes",
+      "serving"
+    ]
+  },
+  {
+    "when": "2026-12-16T21:13:25.583663+05:30",
+    "title": "Krishna Buildspace to launch IPO on December 22 with fresh issue, OFS component",
+    "bucket": null,
+    "lead": [
+      "buildspace",
+      "component",
+      "december",
+      "fresh",
+      "ipo",
+      "issue",
+      "krishna",
+      "launch",
+      "ofs"
+    ],
+    "tokens": [
+      "buildspace",
+      "component",
+      "december",
+      "fresh",
+      "ipo",
+      "issue",
+      "krishna",
+      "launch",
+      "ofs"
     ]
   }
 ]
