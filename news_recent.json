@@ -1,99 +1,5 @@
 [
   {
-    "when": "2026-12-14T21:16:17.159605+05:30",
-    "title": "Oyo parent PRISM's IPO retail portion oversubscribed on Day 2; employee quota sees over 7.5x demand",
-    "bucket": null,
-    "lead": [
-      "demand",
-      "employee",
-      "ipo",
-      "oversubscribed",
-      "oyo",
-      "parent",
-      "portion",
-      "prism",
-      "quota",
-      "retail",
-      "sees"
-    ],
-    "tokens": [
-      "demand",
-      "employee",
-      "far",
-      "ipo",
-      "issue",
-      "oversubscribed",
-      "oyo",
-      "parent",
-      "portion",
-      "prism",
-      "quota",
-      "retail",
-      "sees",
-      "subscribed"
-    ]
-  },
-  {
-    "when": "2026-12-14T21:18:00.220330+05:30",
-    "title": "Extending equity market hours not a priority for Sebi, focus on improving liquidity:Sources",
-    "bucket": null,
-    "lead": [
-      "equity",
-      "extending",
-      "focus",
-      "hours",
-      "improving",
-      "liquidity",
-      "not",
-      "priority",
-      "sebi",
-      "sources"
-    ],
-    "tokens": [
-      "cash",
-      "deepening",
-      "equity",
-      "extending",
-      "focus",
-      "hours",
-      "improving",
-      "liquidity",
-      "longer",
-      "not",
-      "priority",
-      "sebi",
-      "sources"
-    ]
-  },
-  {
-    "when": "2026-12-14T21:18:11.857566+05:30",
-    "title": "Carlsberg India seeks $2.6 billion valuation as parent offloads 15% stake",
-    "bucket": null,
-    "lead": [
-      "billion",
-      "carlsberg",
-      "offloads",
-      "parent",
-      "seeks",
-      "stake",
-      "valuation"
-    ],
-    "tokens": [
-      "beer",
-      "billion",
-      "business",
-      "carlsberg",
-      "fast",
-      "growing",
-      "ipo",
-      "offloads",
-      "parent",
-      "seeks",
-      "stake",
-      "valuation"
-    ]
-  },
-  {
     "when": "2026-12-15T03:04:36.539315+05:30",
     "title": "Lalbaba Engineering’s ₹967-cr IPO has its allotment on Dec 15 - check listing date, FY26 revenue, profit & key details",
     "bucket": null,
@@ -1488,6 +1394,119 @@
       "million",
       "motherson",
       "valued"
+    ]
+  },
+  {
+    "when": "2026-12-16T23:32:44.595587+05:30",
+    "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
+    "bucket": null,
+    "lead": [
+      "102",
+      "673",
+      "all",
+      "anchor",
+      "carlsberg",
+      "crore",
+      "investors",
+      "ipo",
+      "open",
+      "secures",
+      "set"
+    ],
+    "tokens": [
+      "102",
+      "673",
+      "all",
+      "anchor",
+      "carlsberg",
+      "crore",
+      "dec",
+      "funds",
+      "global",
+      "invest",
+      "investors",
+      "ipo",
+      "mutual",
+      "open",
+      "opens",
+      "raises",
+      "round",
+      "secures",
+      "set"
+    ]
+  },
+  {
+    "when": "2026-12-16T23:39:07.274432+05:30",
+    "title": "Patanjali Foods announces ₹965 crore share buyback at maximum price of ₹400 per share",
+    "bucket": null,
+    "lead": [
+      "400",
+      "965",
+      "announces",
+      "buyback",
+      "crore",
+      "foods",
+      "maximum",
+      "patanjali",
+      "per",
+      "price"
+    ],
+    "tokens": [
+      "400",
+      "965",
+      "announces",
+      "approves",
+      "buyback",
+      "crore",
+      "foods",
+      "maximum",
+      "patanjali",
+      "per",
+      "premium",
+      "price"
+    ]
+  },
+  {
+    "when": "2026-12-16T23:46:11.587501+05:30",
+    "title": "Extending Dormancy Window, Debit Freezes After 5 Years: SEBI’s Proposed Rules Impact How Your Demat Account Operates",
+    "bucket": null,
+    "lead": [
+      "account",
+      "debit",
+      "demat",
+      "dormancy",
+      "extending",
+      "freezes",
+      "how",
+      "impact",
+      "operates",
+      "proposed",
+      "rules",
+      "sebi",
+      "window",
+      "years",
+      "your"
+    ],
+    "tokens": [
+      "account",
+      "debit",
+      "demat",
+      "dormancy",
+      "extending",
+      "freeze",
+      "freezes",
+      "how",
+      "impact",
+      "limit",
+      "month",
+      "operates",
+      "proposed",
+      "rule",
+      "rules",
+      "sebi",
+      "window",
+      "years",
+      "your"
     ]
   }
 ]

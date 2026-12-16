@@ -1,0 +1,69 @@
+{
+  "id": "12162346-32bde",
+  "kind": "news",
+  "created": "2026-12-16T23:46:08.345413+05:30",
+  "images": [
+    "media/2026-12-16/news-234608-7995_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI proposes extending demat account dormancy window to 24 months\n\nSEBI has proposed new rules that impact demat account operations. Under the proposed framework, the dormancy window for demat accounts will be extended to 24 months. Additionally, debit freezes will occur after 5 years of inactivity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #DematAccount #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI proposes extending demat account dormancy window to 24 months\n\nSEBI has proposed new rules that impact demat account operations. Under the proposed framework, the dormancy window for demat accounts will be extended to 24 months. Additionally, debit freezes will occur after 5 years of inactivity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #SEBI #DematAccount #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Elets BFSI, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcC13dHROQkVFVldNY3FRbW41MmpmNlFiMngxYmFTaHpmVzAtVWluVkp1RHlQT2JOZzdhYUxpdk95UnRLZ1BhQ0RaRHBnNW9IZ3RfMnVNamxhWWllQnU3V05LbDFBZDF5Y1c3Vmg1UmhTc0UzMjYwQktnVHdMMW5iMTFmcTZaTUktOEZQYVlCbF9hWS1vdkYzUmtXaklDSVBfSU5LV01Id0ltNEFsQl93dXhKRGJaTWZpQ0M2cWtxWXAyWlJucGxhUm1MalRqcTBiN2xVRnJ2T3AwQWptMm41WldWMkdYQkpuTVJzc0tpcnhtdVM5YnZXbHBjTdIBgwJBVV95cUxONXNjX0lRaGFCNzFoQWRteEZOQUVRRnBHeWQ0a0w0dXp1clNLb1FrdG83MzdFTG0wQ20tSnhqUzZzOVVjMHUwM3pZMjB4VkVlMW00aV84dlJ5dGI5ci1KTkk3QUVkVW9ubzJyM0o0OXlTQkJhelpHeHlIQTFWM0ZvdGJtLV9TX096YVJYUHlHeTlFMkpNWE5HeXFJSXd5cEc5cFJ4Wk5DaGtRUktNX1NvaTJWbmtncXpBMFVyc0dKVGItYjg4cXM1OXVzbjRLU2stYUtlcmF5S0FBbEVqY0ZxbmJPaGUyblA0WEFicmRMTnRlOVVFNnhueXB2Q0FZcDQzZm8w?oc=5 | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rN2lyYVdJTXdiMllMRlJlRjljdV9xTmdXM0hwWno1NGF4MGc3RE1QZnM3NDExTXBTRnVrbWZkYU5nM2RmOTUtM21HUDllLW4tOGRydEZiMmtCOTYwTGNsRHF1S0s?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_up",
+      "seed": "account debit demat dormancy extending freezes how impact",
+      "tone": null,
+      "quotes": [],
+      "label": "NEW SEBI RULES",
+      "headline": "*SEBI* proposes extending demat account dormancy window to 24 months",
+      "points": [
+        "SEBI proposed extending the demat account dormancy window to 24 months.",
+        "Under the proposed rules debit freezes will happen after 5 years.",
+        "The proposed rules impact how demat accounts operate."
+      ],
+      "source": "Elets BFSI, NDTV Profit"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern desk with a digital tablet displaying security graphs next to computer monitors showing financial charts."
+  },
+  "telegram_message_id": 2853,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Elets BFSI, NDTV Profit\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcC13dHROQkVFVldNY3FRbW41MmpmNlFiMngxYmFTaHpmVzAtVWluVkp1RHlQT2JOZzdhYUxpdk95UnRLZ1BhQ0RaRHBnNW9IZ3RfMnVNamxhWWllQnU3V05LbDFBZDF5Y1c3Vmg1UmhTc0UzMjYwQktnVHdMMW5iMTFmcTZaTUktOEZQYVlCbF9hWS1vdkYzUmtXaklDSVBfSU5LV01Id0ltNEFsQl93dXhKRGJaTWZpQ0M2cWtxWXAyWlJucGxhUm1MalRqcTBiN2xVRnJ2T3AwQWptMm41WldWMkdYQkpuTVJzc0tpcnhtdVM5YnZXbHBjTdIBgwJBVV95cUxONXNjX0lRaGFCNzFoQWRteEZOQUVRRnBHeWQ0a0w0dXp1clNLb1FrdG83MzdFTG0wQ20tSnhqUzZzOVVjMHUwM3pZMjB4VkVlMW00aV84dlJ5dGI5ci1KTkk3QUVkVW9ubzJyM0o0OXlTQkJhelpHeHlIQTFWM0ZvdGJtLV9TX096YVJYUHlHeTlFMkpNWE5HeXFJSXd5cEc5cFJ4Wk5DaGtRUktNX1NvaTJWbmtncXpBMFVyc0dKVGItYjg4cXM1OXVzbjRLU2stYUtlcmF5S0FBbEVqY0ZxbmJPaGUyblA0WEFicmRMTnRlOVVFNnhueXB2Q0FZcDQzZm8w?oc=5 | https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rN2lyYVdJTXdiMllMRlJlRjljdV9xTmdXM0hwWno1NGF4MGc3RE1QZnM3NDExTXBTRnVrbWZkYU5nM2RmOTUtM21HUDllLW4tOGRydEZiMmtCOTYwTGNsRHF1S0s?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI proposes extending demat account dormancy window to 24 months",
+  "telegram_media_ids": [
+    2852
+  ]
+}

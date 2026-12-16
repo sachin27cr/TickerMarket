@@ -1,0 +1,69 @@
+{
+  "id": "12162332-d6017",
+  "kind": "news",
+  "created": "2026-12-16T23:32:04.867475+05:30",
+  "images": [
+    "media/2026-12-16/news-233204-1f27_1.jpg"
+  ],
+  "caption": "Stock market news | Carlsberg India Raises ₹1,102 Crore Ahead of Its IPO\n\nCarlsberg India secured ₹1,102 crore from 98 anchor investors ahead of its public issue opening on 17 December 2026. Institutional investors including BlackRock, Goldman Sachs, and Morgan Stanley participated in the anchor allocation round.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IPOWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | Carlsberg India Raises ₹1,102 Crore Ahead of Its IPO\n\nCarlsberg India secured ₹1,102 crore from 98 anchor investors ahead of its public issue opening on 17 December 2026. Institutional investors including BlackRock, Goldman Sachs, and Morgan Stanley participated in the anchor allocation round.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IPOWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Economic Times, Rediff MoneyWiz"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece | https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSFlXR21SSUR5TlFJTGVwc3pYNUhUQ01TaGpVSWlCOTI0U24tZmdzb3l3MHNnSFVvNVhSaVR2SW5EUjl0aVhOU3RNU3RkUW56dngwdktRUVlndkdoR2JiVW5GRTRManFlbm8yN1JCU29ONFN2VUZtUVM5YkNvWUhyTk5BNDA2dlZDNEtRWjAyV1o0N2Jzb1NiZjdHRmlXSzNBaGxaUWJibEN2RWwzTmZWckZDbUhldTJzMF9qLThpamFWQUE0Q1BLZ2lmWl82OUMzRDlKRlhKOW5TRUpBbGfSAeQBQVVfeXFMT2ZNNjFoak9Ib1RYS0J3eFJLZFJabGRRSVdrSkJlUXJIY1Q3ZHJHZFk5M180eG1XYjZKejIyNWZoRENLQ25mR0JGNlpnUUlzNnZPVUtEM1ZNRngtMGhJcWd3YU84UFN5UHd3bThwUHFTX1FRZ0xiQk54YXNuZU40dXdyb2JkOXc3b2xpNmRHb1dNTkJtcHJtM2gzdHdEY0NzSWZnUUpYNUs1RDd1ejlZRVo5UnNZb2hWeVlrdzlFQ1J4ajUtemdJdjJ6b1E4bXpJM3RyU1hUY0dHbDZZNGVha090a0kz?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZU1kcWhBT20teXdkTnFVVlVZNktjQ3NNNDF5X2FjeEp5MnZaM3pueExkWFFmbVl0T1kySURwcWt6YzlEc3dqS2Z2M1B6LTZvWEJINHBpZnptM3BKOVB0UVo1QXotVDRWMHBvcmhZOWswbk5waEdrOE55QmUyQ3FlaVRMRjdTRXVETEJ3TkM4OHdObG5ZWm1iY0RUdVNGRnp6WnIydHc3clfSAa4BQVVfeXFMTVNhWHZvRjdWYVZINTVyS1g0Sy1saEpiSFdtWmdjeHdLYkc4SlFOSVFmcTFYdV8xMGRWYlNFeDVITDNlUkREb2F3OWxDNXBQWGpoZVlSSU5JeWpjcHpycFowR3BNdTdvdDY5QmdsV1hkZkZDZ2pWRVctdFFFX3dlcVk3N2pCbEdkZUpBNXdMT0VnRVNGWExoNmJnX0d1V0hKZ3ZXMjlSa2RlWTNIblZn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "ipo",
+      "seed": "102 673 all anchor carlsberg crore investors ipo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO ANCHOR ROUND",
+      "headline": "Carlsberg India Raises *₹1,102 Crore* Ahead of Its IPO",
+      "points": [
+        "Carlsberg India raised ₹1,102 crore from 98 anchor investors.",
+        "The ₹3,673-crore IPO opens on 17 December 2026.",
+        "The issue is entirely an offer for sale with no fresh issue."
+      ],
+      "source": "BusinessLine, Economic Times, Rediff MoneyWiz"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "Green glass beverage bottles moving along an automated modern brewery conveyor line in a clean industrial factory."
+  },
+  "telegram_message_id": 2849,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Economic Times, Rediff MoneyWiz\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/carlsberg-india-raises-1102-cr-from-anchor-investors-3673-cr-ipo-opens-on-dec-17/article71824386.ece | https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSFlXR21SSUR5TlFJTGVwc3pYNUhUQ01TaGpVSWlCOTI0U24tZmdzb3l3MHNnSFVvNVhSaVR2SW5EUjl0aVhOU3RNU3RkUW56dngwdktRUVlndkdoR2JiVW5GRTRManFlbm8yN1JCU29ONFN2VUZtUVM5YkNvWUhyTk5BNDA2dlZDNEtRWjAyV1o0N2Jzb1NiZjdHRmlXSzNBaGxaUWJibEN2RWwzTmZWckZDbUhldTJzMF9qLThpamFWQUE0Q1BLZ2lmWl82OUMzRDlKRlhKOW5TRUpBbGfSAeQBQVVfeXFMT2ZNNjFoak9Ib1RYS0J3eFJLZFJabGRRSVdrSkJlUXJIY1Q3ZHJHZFk5M180eG1XYjZKejIyNWZoRENLQ25mR0JGNlpnUUlzNnZPVUtEM1ZNRngtMGhJcWd3YU84UFN5UHd3bThwUHFTX1FRZ0xiQk54YXNuZU40dXdyb2JkOXc3b2xpNmRHb1dNTkJtcHJtM2gzdHdEY0NzSWZnUUpYNUs1RDd1ejlZRVo5UnNZb2hWeVlrdzlFQ1J4ajUtemdJdjJ6b1E4bXpJM3RyU1hUY0dHbDZZNGVha090a0kz?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-secures-rs-1102-crore-from-anchor-investors-rs-3673-crore-ipo-all-set-to-open/articleshow/136799413.cms | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZU1kcWhBT20teXdkTnFVVlVZNktjQ3NNNDF5X2FjeEp5MnZaM3pueExkWFFmbVl0T1kySURwcWt6YzlEc3dqS2Z2M1B6LTZvWEJINHBpZnptM3BKOVB0UVo1QXotVDRWMHBvcmhZOWswbk5waEdrOE55QmUyQ3FlaVRMRjdTRXVETEJ3TkM4OHdObG5ZWm1iY0RUdVNGRnp6WnIydHc3clfSAa4BQVVfeXFMTVNhWHZvRjdWYVZINTVyS1g0Sy1saEpiSFdtWmdjeHdLYkc4SlFOSVFmcTFYdV8xMGRWYlNFeDVITDNlUkREb2F3OWxDNXBQWGpoZVlSSU5JeWpjcHpycFowR3BNdTdvdDY5QmdsV1hkZkZDZ2pWRVctdFFFX3dlcVk3N2pCbEdkZUpBNXdMT0VnRVNGWExoNmJnX0d1V0hKZ3ZXMjlSa2RlWTNIblZn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Carlsberg India Raises ₹1,102 Crore Ahead of Its IPO",
+  "telegram_media_ids": [
+    2848
+  ]
+}

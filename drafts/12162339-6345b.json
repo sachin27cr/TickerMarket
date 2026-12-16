@@ -1,0 +1,82 @@
+{
+  "id": "12162339-6345b",
+  "kind": "news",
+  "created": "2026-12-16T23:39:03.876212+05:30",
+  "images": [
+    "media/2026-12-16/news-233903-60af_1.jpg"
+  ],
+  "caption": "Stock market news | Patanjali Foods approves ₹965 crore open market share buyback\n\nPatanjali Foods approved a ₹965 crore share buyback on 16 December 2026. This marks the company's first share buyback and its second corporate action, following a bonus share issue in 2025. Promoters and promoter group members are excluded from this offer.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PatanjaliFoods #ShareBuyback #CorporateAction #TickerMarketIndia",
+  "threads_text": "Stock market news | Patanjali Foods approves ₹965 crore open market share buyback\n\nPatanjali Foods approved a ₹965 crore share buyback on 16 December 2026. This marks the company's first share buyback and its second corporate action, following a bonus share issue in 2025. Promoters and promoter group members are excluded from this offer.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #PatanjaliFoods #ShareBuyback #CorporateAction #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PATANJALI ₹330.00 (+0.15%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/companies/news/patanjali-foods-baba-ramdev-share-buyback-bonus-issue-11797436289851.html | https://www.cnbctv18.com/market/stocks/patanjali-foods-share-price-announces-rs-965-crore-share-buyback-at-maximum-price-of-rs-400-per-share-20055929.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_up",
+      "seed": "400 965 announces buyback crore foods maximum patanjali",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Patanjali Foods Ltd",
+          "symbol": "PATANJALI",
+          "price": 330.0,
+          "chg": 0.5,
+          "pct": 0.15,
+          "time_text": "16 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "SHARE BUYBACK",
+      "headline": "Patanjali Foods approves *₹965 crore* open market *share buyback*",
+      "points": [
+        "Patanjali Foods approved its first share buyback worth ₹965 crore on 16 December 2026.",
+        "The buyback maximum price is set at ₹400 per share, a 21% premium.",
+        "The company will repurchase up to 2.41 crore shares via open market route."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "Bottles of edible cooking oil and packaged food products neatly arranged on supermarket shelves under warm retail lighting."
+  },
+  "telegram_message_id": 2851,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ PATANJALI ₹330.00 (+0.15%): NSE = Yahoo\n✅ written by gemini; sources: https://www.livemint.com/companies/news/patanjali-foods-baba-ramdev-share-buyback-bonus-issue-11797436289851.html | https://www.cnbctv18.com/market/stocks/patanjali-foods-share-price-announces-rs-965-crore-share-buyback-at-maximum-price-of-rs-400-per-share-20055929.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Patanjali Foods approves ₹965 crore open market share buyback",
+  "telegram_media_ids": [
+    2850
+  ]
+}
