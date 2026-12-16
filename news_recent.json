@@ -1181,5 +1181,98 @@
       "skincare",
       "stake"
     ]
+  },
+  {
+    "when": "2026-12-16T08:37:42.675152+05:30",
+    "title": "Sovereign gold bond premature redemption today: RBI announces ₹12,624 per unit for SGB 2020-21 Series III; check investor gains",
+    "bucket": "gold_metals",
+    "lead": [
+      "2020",
+      "624",
+      "announces",
+      "bond",
+      "check",
+      "gains",
+      "gold",
+      "iii",
+      "investor",
+      "per",
+      "premature",
+      "rbi",
+      "redemption",
+      "series",
+      "sgb",
+      "sovereign",
+      "unit"
+    ],
+    "tokens": [
+      "173",
+      "2020",
+      "624",
+      "announces",
+      "bond",
+      "check",
+      "gain",
+      "gains",
+      "gold",
+      "iii",
+      "investor",
+      "investors",
+      "per",
+      "premature",
+      "rbi",
+      "redemption",
+      "series",
+      "sgb",
+      "sovereign",
+      "unit"
+    ]
+  },
+  {
+    "when": "2026-12-16T08:54:09.227657+05:30",
+    "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+    "bucket": "global",
+    "lead": [
+      "asian",
+      "concerns",
+      "decline",
+      "fed",
+      "global",
+      "trade"
+    ],
+    "tokens": [
+      "asian",
+      "concerns",
+      "decline",
+      "fed",
+      "global",
+      "trade",
+      "wrap"
+    ]
+  },
+  {
+    "when": "2026-12-16T09:07:07.794516+05:30",
+    "title": "Asian markets slide as US inflation fuels Fed rate hike bets",
+    "bucket": "rbi_rates",
+    "lead": [
+      "asian",
+      "bets",
+      "fed",
+      "fuels",
+      "hike",
+      "inflation",
+      "rate",
+      "slide"
+    ],
+    "tokens": [
+      "asian",
+      "bets",
+      "fed",
+      "fuels",
+      "hike",
+      "inflation",
+      "rate",
+      "slide"
+    ]
   }
 ]

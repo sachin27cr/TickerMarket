@@ -1,0 +1,69 @@
+{
+  "id": "12160854-acd51",
+  "kind": "news",
+  "created": "2026-12-16T08:54:06.259066+05:30",
+  "images": [
+    "media/2026-12-16/news-085406-c57e_1.jpg"
+  ],
+  "caption": "Stock market news | Asian Stocks Decline Over US Fed Inflation and Tech Concerns\n\nAsian shares fell as US inflation revived expectations of US Fed rate hikes. Tech investors were rattled, with chipmakers tracking overnight declines in US tech shares. The Nasdaq 100 has tumbled about 17% from its October peak.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GlobalMarkets #AsianMarkets #USFed #TickerMarketIndia",
+  "threads_text": "Stock market news | Asian Stocks Decline Over US Fed Inflation and Tech Concerns\n\nAsian shares fell as US inflation revived expectations of US Fed rate hikes. Tech investors were rattled, with chipmakers tracking overnight declines in US tech shares. The Nasdaq 100 has tumbled about 17% from its October peak.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GlobalMarkets #AsianMarkets #USFed #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/asian-stocks-decline-on-fed-ai-trade-concerns-markets-wrap/article71820741.ece | https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Wed, 16 Dec 2026",
+      "theme": "market_down",
+      "seed": "asian concerns decline fed global trade",
+      "tone": "down",
+      "quotes": [],
+      "label": "GLOBAL MARKET SELLOFF",
+      "headline": "*Asian Stocks* Decline Over US Fed Inflation and Tech Concerns",
+      "points": [
+        "Asian shares fell as US inflation revived expectations of Fed rate hikes.",
+        "South Korean and Japanese stocks led the market losses in the region.",
+        "The S&P 500 is 0.7% away from erasing all its year gains."
+      ],
+      "source": "BusinessLine, Economic Times"
+    },
+    "news_sector": "global",
+    "photo_prompt": "A glowing financial data display showing downward market trends in a dark modern office setting."
+  },
+  "telegram_message_id": 2754,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Economic Times\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/asian-stocks-decline-on-fed-ai-trade-concerns-markets-wrap/article71820741.ece | https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-decline-on-fed-ai-trade-concerns/articleshow/136774454.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Asian Stocks Decline Over US Fed Inflation and Tech Concerns",
+  "telegram_media_ids": [
+    2753
+  ]
+}
