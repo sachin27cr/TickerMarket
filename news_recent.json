@@ -1434,7 +1434,36 @@
     ]
   },
   {
-    "when": "2026-12-16T21:11:18.230504+05:30",
+    "when": "2026-12-16T21:06:48.851988+05:30",
+    "title": "Sillverton Industries IPO: Here's what analysts recommend on ₹425-cr offer",
+    "bucket": null,
+    "lead": [
+      "425",
+      "analysts",
+      "here",
+      "industries",
+      "ipo",
+      "offer",
+      "recommend",
+      "sillverton",
+      "what"
+    ],
+    "tokens": [
+      "fully",
+      "industries",
+      "ipo",
+      "microfin",
+      "mid",
+      "only",
+      "receives",
+      "sillverton",
+      "subscribed",
+      "subscription",
+      "svatantra"
+    ]
+  },
+  {
+    "when": "2026-12-16T21:33:05.123401+05:30",
     "title": "Motherson bets on brakes, electronics with $533 million acquisitions",
     "bucket": null,
     "lead": [
@@ -1459,60 +1488,6 @@
       "million",
       "motherson",
       "valued"
-    ]
-  },
-  {
-    "when": "2026-12-16T21:12:46.177127+05:30",
-    "title": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
-    "bucket": null,
-    "lead": [
-      "boss",
-      "chairman",
-      "dies",
-      "emeritus",
-      "l&t",
-      "longest",
-      "naik",
-      "serving"
-    ],
-    "tokens": [
-      "away",
-      "boss",
-      "chairman",
-      "dies",
-      "emeritus",
-      "l&t",
-      "longest",
-      "naik",
-      "passes",
-      "serving"
-    ]
-  },
-  {
-    "when": "2026-12-16T21:13:25.583663+05:30",
-    "title": "Krishna Buildspace to launch IPO on December 22 with fresh issue, OFS component",
-    "bucket": null,
-    "lead": [
-      "buildspace",
-      "component",
-      "december",
-      "fresh",
-      "ipo",
-      "issue",
-      "krishna",
-      "launch",
-      "ofs"
-    ],
-    "tokens": [
-      "buildspace",
-      "component",
-      "december",
-      "fresh",
-      "ipo",
-      "issue",
-      "krishna",
-      "launch",
-      "ofs"
     ]
   }
 ]
