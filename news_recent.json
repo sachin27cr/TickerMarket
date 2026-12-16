@@ -1298,5 +1298,99 @@
       "trading",
       "vice"
     ]
+  },
+  {
+    "when": "2026-12-16T11:32:52.467789+05:30",
+    "title": "InCred Holdings shares make stock market debut at discount to IPO price",
+    "bucket": null,
+    "lead": [
+      "debut",
+      "discount",
+      "holdings",
+      "incred",
+      "ipo",
+      "make",
+      "price"
+    ],
+    "tokens": [
+      "debut",
+      "debuts",
+      "discount",
+      "exchanges",
+      "holdings",
+      "incred",
+      "ipo",
+      "list",
+      "lists",
+      "make",
+      "note",
+      "price",
+      "tepid",
+      "weak"
+    ]
+  },
+  {
+    "when": "2026-12-16T11:41:16.199442+05:30",
+    "title": "16 December, 2026 Stock Market Updates: Sensex, Nifty open in red amid weak global cues, IT drags",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "cues",
+      "december",
+      "drags",
+      "global",
+      "nifty",
+      "open",
+      "red",
+      "sensex",
+      "weak"
+    ],
+    "tokens": [
+      "2026",
+      "crude",
+      "cues",
+      "december",
+      "drags",
+      "focus",
+      "fta",
+      "gift",
+      "global",
+      "nifty",
+      "oil",
+      "open",
+      "points",
+      "pre",
+      "red",
+      "remain",
+      "sensex",
+      "start",
+      "weak"
+    ]
+  },
+  {
+    "when": "2026-12-16T11:54:39.502850+05:30",
+    "title": "Prasaditya ARC files papers with SEBI for ₹500-cr IPO",
+    "bucket": null,
+    "lead": [
+      "500",
+      "arc",
+      "files",
+      "ipo",
+      "papers",
+      "prasaditya",
+      "sebi"
+    ],
+    "tokens": [
+      "500",
+      "acquire",
+      "arc",
+      "assets",
+      "files",
+      "ipo",
+      "papers",
+      "prasaditya",
+      "sebi",
+      "stressed"
+    ]
   }
 ]
