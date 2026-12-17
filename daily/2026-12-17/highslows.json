@@ -1,0 +1,201 @@
+{
+  "ath": 17,
+  "hi52": 21,
+  "lo52": 42,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Zydus",
+          "pct": 6.41
+        },
+        {
+          "name": "Apollo Hospitals",
+          "pct": 0.1
+        },
+        {
+          "name": "Sun Pharma",
+          "pct": -0.45
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "PFC",
+          "pct": -0.61
+        },
+        {
+          "name": "ONGC",
+          "pct": 0.46
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 3,
+      "lo52_count": 2
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 5.31
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Patanjali Foods",
+          "pct": -5.15
+        },
+        {
+          "name": "NLC India",
+          "pct": -1.82
+        },
+        {
+          "name": "Supreme Industries",
+          "pct": -1.28
+        },
+        {
+          "name": "Torrent Power",
+          "pct": -1.21
+        },
+        {
+          "name": "IRCTC",
+          "pct": -0.46
+        },
+        {
+          "name": "REC",
+          "pct": -0.39
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 1,
+      "lo52_count": 8
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "INOX India",
+          "pct": 12.670385438074064
+        },
+        {
+          "name": "Ather Energy",
+          "pct": 6.092385737281113
+        },
+        {
+          "name": "Honasa Consumer",
+          "pct": 5.872880553187458
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": 4.263341067285373
+        },
+        {
+          "name": "Anand Rathi Wealth",
+          "pct": 4.028239202657807
+        },
+        {
+          "name": "Aether Industries",
+          "pct": 3.730100926022269
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Poonawalla Fincorp",
+          "pct": 2.9770479208681455
+        },
+        {
+          "name": "PVR INOX",
+          "pct": 1.0569719495905578
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jaiprakash Power Ventures",
+          "pct": -3.9036544850498247
+        },
+        {
+          "name": "TTML",
+          "pct": -2.188392007611802
+        },
+        {
+          "name": "JBM Auto",
+          "pct": -2.080475537265653
+        },
+        {
+          "name": "IRB Infrastructure Developers",
+          "pct": -1.6260162601626005
+        },
+        {
+          "name": "CHAMBLFERT",
+          "pct": -1.3594503727525316
+        },
+        {
+          "name": "India Cements",
+          "pct": -1.1267605633802817
+        }
+      ],
+      "ath_count": 9,
+      "hi52_count": 11,
+      "lo52_count": 19
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Greaves Cotton",
+          "pct": 7.2234762979684035
+        },
+        {
+          "name": "Centum Electronics",
+          "pct": 3.296123572981087
+        },
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 1.8211382113821137
+        },
+        {
+          "name": "Sudeep Pharma",
+          "pct": 0.965692503176623
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": 3.5678109172763137
+        },
+        {
+          "name": "Jubilant Pharmova",
+          "pct": 3.521978760586117
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Arvind Fashions",
+          "pct": -2.078349282296647
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -2.0403085344613063
+        },
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": -1.9128831528001737
+        },
+        {
+          "name": "Sandur Manganese & Iron Ores",
+          "pct": -1.6565398145187105
+        },
+        {
+          "name": "CSB Bank",
+          "pct": -1.3181654026724368
+        },
+        {
+          "name": "Equitas Small Finance Bank",
+          "pct": -1.2940930912126853
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 6,
+      "lo52_count": 13
+    }
+  }
+}

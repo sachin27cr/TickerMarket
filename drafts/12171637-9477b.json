@@ -1,0 +1,108 @@
+{
+  "id": "12171637-9477b",
+  "kind": "daily_overview",
+  "created": "2026-12-17T16:37:08.102093+05:30",
+  "images": [
+    "media/2026-12-17/daily_overview-163708-267d_1.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_2.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_3.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_4.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_5.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_6.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_7.jpg",
+    "media/2026-12-17/daily_overview-163708-267d_8.jpg"
+  ],
+  "caption": "17 stocks hit all-time highs; 42 at 52-week lows\n\nNew highs and lows on 17 December 2026: 17 stocks across the four market-cap groups touched an all-time high, 21 a 52-week high and 42 a 52-week low.\n\nLarge Cap: 3 at 52-week highs (3 all-time highs), 2 at 52-week lows. Highs include Zydus, Apollo Hospitals, Sun Pharma.\nMid Cap: 1 at 52-week highs (1 all-time highs), 8 at 52-week lows. Highs include Glenmark Pharmaceuticals.\nSmall Cap: 11 at 52-week highs (9 all-time highs), 19 at 52-week lows. Highs include INOX India, Ather Energy, Honasa Consumer.\nMicro Cap: 6 at 52-week highs (4 all-time highs), 13 at 52-week lows. Highs include Greaves Cotton, Centum Electronics, Leela Palaces Hotels & Resorts.\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the index scorecard and each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekHigh #Nifty50 #TickerMarketIndia",
+  "threads_text": "17 stocks hit all-time highs; 42 at 52-week lows\n\nNew highs and lows on 17 December 2026: 17 stocks across the four market-cap groups touched an all-time high, 21 a 52-week high and 42 a 52-week low.\n\nLarge Cap: 3 at 52-week highs (3 all-time highs), 2 at 52-week lows. Highs include Zydus, Apollo Hospitals, Sun Pharma. Mid Cap: 1 at 52-week highs (1 all-time highs), 8 at 52-week lows. Highs include Glenmark Pharmaceuticals.\n\n#StockMarketIndia #AllTimeHigh #52WeekHigh #Nifty50 #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "NIFTY 50 25,660.25: NSE (official)"
+    ],
+    [
+      "warn",
+      "SENSEX: BSE 83,586.55 vs Yahoo 83,527.41 differ 0.071% - left out"
+    ],
+    [
+      "ok",
+      "NIFTY NEXT 50 72,793.85: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY 100 26,516.85: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY MIDCAP 150 22,724.00: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY SMALLCAP 250 18,045.75: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY MICROCAP 250 24,938.95: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY 500 24,029.60: NSE (official)"
+    ],
+    [
+      "ok",
+      "NIFTY BANK 63,579.75: NSE (official)"
+    ],
+    [
+      "ok",
+      "INDIA VIX 14.16: NSE (official)"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 3 at 52-week high (3 all-time high), 2 at 52-week low (all checked against Yahoo history)"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 1 at 52-week high (1 all-time high), 8 at 52-week low (all checked against Yahoo history)"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - prices and 52-week levels from Yahoo"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 11 at 52-week high (9 all-time high), 19 at 52-week low (all checked against Yahoo history); 1 dropped (Yahoo/NSE differ)"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - prices and 52-week levels from Yahoo"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 6 at 52-week high (4 all-time high), 13 at 52-week low (all checked against Yahoo history); 1 dropped (Yahoo/NSE differ)"
+    ],
+    [
+      "ok",
+      "caption: all 30 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 2924,
+  "posted": {},
+  "report_text": "✅ NIFTY 50 25,660.25: NSE (official)\n⚠️ SENSEX: BSE 83,586.55 vs Yahoo 83,527.41 differ 0.071% - left out\n✅ NIFTY NEXT 50 72,793.85: NSE (official)\n✅ NIFTY 100 26,516.85: NSE (official)\n✅ NIFTY MIDCAP 150 22,724.00: NSE (official)\n✅ NIFTY SMALLCAP 250 18,045.75: NSE (official)\n✅ NIFTY MICROCAP 250 24,938.95: NSE (official)\n✅ NIFTY 500 24,029.60: NSE (official)\n✅ NIFTY BANK 63,579.75: NSE (official)\n✅ INDIA VIX 14.16: NSE (official)\n✅ Large Cap (NIFTY 100): 3 at 52-week high (3 all-time high), 2 at 52-week low (all checked against Yahoo history)\n✅ Mid Cap (NIFTY MIDCAP 150): 1 at 52-week high (1 all-time high), 8 at 52-week low (all checked against Yahoo history)\n⚠️ Small Cap: NSE stock API unavailable - prices and 52-week levels from Yahoo\n✅ Small Cap (NIFTY SMALLCAP 250): 11 at 52-week high (9 all-time high), 19 at 52-week low (all checked against Yahoo history); 1 dropped (Yahoo/NSE differ)\n⚠️ Micro Cap: NSE stock API unavailable - prices and 52-week levels from Yahoo\n✅ Micro Cap (NIFTY MICROCAP 250): 6 at 52-week high (4 all-time high), 13 at 52-week low (all checked against Yahoo history); 1 dropped (Yahoo/NSE differ)\n✅ caption: all 30 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high today",
+  "alt_text": "Stocks at all-time high today: Ticker Market India carousel - 17 stocks hit all-time highs; 42 at 52-week lows",
+  "telegram_media_ids": [
+    2916,
+    2917,
+    2918,
+    2919,
+    2920,
+    2921,
+    2922,
+    2923
+  ]
+}
