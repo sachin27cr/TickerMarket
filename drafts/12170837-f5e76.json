@@ -1,0 +1,50 @@
+{
+  "id": "12170837-f5e76",
+  "kind": "day_ahead",
+  "created": "2026-12-17T08:37:29.431989+05:30",
+  "images": [
+    "media/2026-12-17/day_ahead-083729-3113_1.jpg",
+    "media/2026-12-17/day_ahead-083729-3113_2.jpg",
+    "media/2026-12-17/day_ahead-083729-3113_3.jpg"
+  ],
+  "caption": "Stock market today | What is on for the market on 17 Dec\n\nGlobal & India events today (IST): 5:30 PM  UK: Monetary Policy Summary, 5:30 PM  UK: MPC Official Bank Rate Votes, 5:30 PM  UK: Official Bank Rate, 6:45 PM  Eurozone: Main Refinancing Rate, 6:45 PM  Eurozone: Monetary Policy Statement, 7:15 PM  Eurozone: ECB Press Conference.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "threads_text": "Stock market today | What is on for the market on 17 Dec\n\nGlobal & India events today (IST): 5:30 PM  UK: Monetary Policy Summary, 5:30 PM  UK: MPC Official Bank Rate Votes, 5:30 PM  UK: Official Bank Rate, 6:45 PM  Eurozone: Main Refinancing Rate, 6:45 PM  Eurozone: Monetary Policy Statement, 7:15 PM  Eurozone: ECB Press Conference.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "holiday list unavailable (NSE /api/holiday-master: HTTP 403)"
+    ],
+    [
+      "warn",
+      "event calendar unavailable (NSE /api/event-calendar: HTTP 403)"
+    ],
+    [
+      "warn",
+      "corporate actions unavailable (NSE /api/corporates-corporateActions: HTTP 403)"
+    ],
+    [
+      "warn",
+      "IPO list unavailable (NSE /api/ipo-current-issue: HTTP 403)"
+    ],
+    [
+      "ok",
+      "6 high-impact events today (global calendar + RBI schedule)"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 2880,
+  "posted": {},
+  "report_text": "⚠️ holiday list unavailable (NSE /api/holiday-master: HTTP 403)\n⚠️ event calendar unavailable (NSE /api/event-calendar: HTTP 403)\n⚠️ corporate actions unavailable (NSE /api/corporates-corporateActions: HTTP 403)\n⚠️ IPO list unavailable (NSE /api/ipo-current-issue: HTTP 403)\n✅ 6 high-impact events today (global calendar + RBI schedule)\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "alt_text": "Stock market today: Ticker Market India carousel - What is on for the market on 17 Dec",
+  "telegram_media_ids": [
+    2877,
+    2878,
+    2879
+  ]
+}
