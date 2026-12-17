@@ -1,0 +1,73 @@
+{
+  "id": "12180131-604f0",
+  "kind": "news",
+  "created": "2026-12-18T01:31:08.410852+05:30",
+  "images": [
+    "media/2026-12-18/news-013108-8451_1.jpg"
+  ],
+  "caption": "Stock market news | Paytm ₹704 crore GST demand stay by Allahabad HC\n\nThe Allahabad High Court has stayed a GST demand of about ₹703.66 crore against Paytm's joint-venture First Games Technology, covering the period from April 2018 to March 2023, including penalties and interest.\nPaytm said the stay does not create any incremental financial impact, providing relief to the company and its shareholders while the case proceeds.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Paytm #GST #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Paytm ₹704 crore GST demand stay by Allahabad HC\n\nThe Allahabad High Court has stayed a GST demand of about ₹703.66 crore against Paytm's joint-venture First Games Technology, covering the period from April 2018 to March 2023, including penalties and interest.\nPaytm said the stay does not create any incremental financial impact, providing relief to the company and its shareholders while the case proceeds.\n\n#StockMarketIndia #Paytm #GST #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "PAYTM: NSE ₹1,660.80 vs Yahoo ₹1,650.40 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html | https://www.cnbctv18.com/market/stocks/allahabad-high-court-stays-rs704-crore-gst-demand-order-against-paytm-subsidiary-first-games-20056673.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "tech",
+      "seed": "704 against allahabad crore demand focus gst here",
+      "tone": null,
+      "quotes": [],
+      "label": "GST STAY",
+      "headline": "Paytm *₹704 crore* GST demand *stay* by Allahabad HC",
+      "points": [
+        "Allahabad High Court stayed a ₹703.66 crore GST demand on First Games Technology.",
+        "Demand covered April 2018 to March 2023, including penalty and interest.",
+        "Paytm said there is no incremental financial impact on the company."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "it",
+    "photo_prompt": "An empty courtroom with wooden benches, a judge’s gavel and legal papers spread on a table."
+  },
+  "telegram_message_id": 2977,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ PAYTM: NSE ₹1,660.80 vs Yahoo ₹1,650.40 - no price box\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html | https://www.cnbctv18.com/market/stocks/allahabad-high-court-stays-rs704-crore-gst-demand-order-against-paytm-subsidiary-first-games-20056673.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Paytm ₹704 crore GST demand stay by Allahabad HC",
+  "telegram_media_ids": [
+    2976
+  ]
+}
