@@ -1,0 +1,73 @@
+{
+  "id": "12172329-0cfbf",
+  "kind": "news",
+  "created": "2026-12-17T23:29:25.878226+05:30",
+  "images": [
+    "media/2026-12-17/news-232925-581f_1.jpg"
+  ],
+  "caption": "Stock market news | Sagar Defence Engineering IPO set for launch, price band disclosed\n\nSagar Defence Engineering announced an upcoming public issue, releasing details such as launch date, price band and expected listing date.\n\nThe fresh issue aims to fund expansion of its manufacturing and technological capabilities, signalling growth potential for the Indian defence sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #SagarDefence #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sagar Defence Engineering IPO set for launch, price band disclosed\n\nSagar Defence Engineering announced an upcoming public issue, releasing details such as launch date, price band and expected listing date.\n\nThe fresh issue aims to fund expansion of its manufacturing and technological capabilities, signalling growth potential for the Indian defence sector.\n\n#StockMarketIndia #IPO #SagarDefence #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sagar Defence Engineering\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/ipo/upcoming-ipo-sagar-defence-engineering-set-for-public-issue-launch-date-price-band-listing-date-and-other-details-11797525060750.html | https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNnFwTkRvVFJTdk9zV1NQR3Q0R2NlQ3k2YzlvNTc3dzhoLTRabFJkZUtObHB2WE1JZkYwblFvYTBBQXRsS0FySXBZWXp0TXExWWc1VE1uMWlOVGxqWWgxWFdOZTU2YkxHUlJKTmtlM0htUW5CNWx4a2o1TXdiSHdSaUtpSndibVA1NzdDTUFXRFYzQ21ha1hHYmdZMzFXWEJHU1NXZDFyRG5WQ0ZkMldKaUxHTFY3X0JXN2ViMC1iU0JhUGN6dVp4YWZEczJYb3BleS1YNTdMcHh5V0haMk9kVFhvczJMbVhOWkJLSERlRE5rdEZFUTBVanp6TU14UdIBgwJBVV95cUxOdnpVdmpjUm9NVlZHbHNDWXFqREdaTVFnRExWNE9ZNHR2WUFsSlZjeXlQU0lOd1pNYkJFY25IX0pScndVb1pBSFdXZDNEaWY5akIyLWE5NXpwZks2QVpCVmhELWM3NUhHZFpVeHZWMU5iOVY5Wjc4VXhPWnpfdG1GWmg4Ui1vVTZsSEU1UDRQR0NzOVg0UURaQzdkLWU5dlJ1QUM1TFlaSDIxTzhfbmVPUUlLcnZPaGp4SXNIYkdtcnQtcUlsSVEyX3VFeERuYk1aVnVKeDBFMGh2dmhqZm56U2l0RFJMTU5kM0dXWFVaWUU1eDBUdGdPU0owQ1NNMzdFbGZn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "band date defence details engineering ipo issue launch",
+      "tone": null,
+      "quotes": [],
+      "label": "DEFENCE IPO",
+      "headline": "Sagar Defence Engineering *IPO* set for launch, price band disclosed",
+      "points": [
+        "Company plans to use IPO proceeds to expand manufacturing and technology infrastructure",
+        "The IPO is being offered as a fresh issue to the public",
+        "Launch date, price band and listing date have been announced"
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A sprawling defence manufacturing facility with assembly lines, heavy machinery and metal components under bright lights."
+  },
+  "telegram_message_id": 2970,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Sagar Defence Engineering\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/ipo/upcoming-ipo-sagar-defence-engineering-set-for-public-issue-launch-date-price-band-listing-date-and-other-details-11797525060750.html | https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNnFwTkRvVFJTdk9zV1NQR3Q0R2NlQ3k2YzlvNTc3dzhoLTRabFJkZUtObHB2WE1JZkYwblFvYTBBQXRsS0FySXBZWXp0TXExWWc1VE1uMWlOVGxqWWgxWFdOZTU2YkxHUlJKTmtlM0htUW5CNWx4a2o1TXdiSHdSaUtpSndibVA1NzdDTUFXRFYzQ21ha1hHYmdZMzFXWEJHU1NXZDFyRG5WQ0ZkMldKaUxHTFY3X0JXN2ViMC1iU0JhUGN6dVp4YWZEczJYb3BleS1YNTdMcHh5V0haMk9kVFhvczJMbVhOWkJLSERlRE5rdEZFUTBVanp6TU14UdIBgwJBVV95cUxOdnpVdmpjUm9NVlZHbHNDWXFqREdaTVFnRExWNE9ZNHR2WUFsSlZjeXlQU0lOd1pNYkJFY25IX0pScndVb1pBSFdXZDNEaWY5akIyLWE5NXpwZks2QVpCVmhELWM3NUhHZFpVeHZWMU5iOVY5Wjc4VXhPWnpfdG1GWmg4Ui1vVTZsSEU1UDRQR0NzOVg0UURaQzdkLWU5dlJ1QUM1TFlaSDIxTzhfbmVPUUlLcnZPaGp4SXNIYkdtcnQtcUlsSVEyX3VFeERuYk1aVnVKeDBFMGh2dmhqZm56U2l0RFJMTU5kM0dXWFVaWUU1eDBUdGdPU0owQ1NNMzdFbGZn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sagar Defence Engineering IPO set for launch, price band disclosed",
+  "telegram_media_ids": [
+    2969
+  ]
+}

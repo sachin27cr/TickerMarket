@@ -1,103 +1,5 @@
 [
   {
-    "when": "2026-12-15T21:18:08.341660+05:30",
-    "title": "SEBI rationalises remuneration disclosure norms for mutual funds' executives",
-    "bucket": null,
-    "lead": [
-      "disclosure",
-      "executives",
-      "funds",
-      "mutual",
-      "norms",
-      "rationalises",
-      "remuneration",
-      "sebi"
-    ],
-    "tokens": [
-      "disclosure",
-      "executives",
-      "funds",
-      "mutual",
-      "norms",
-      "rationalises",
-      "remuneration",
-      "sebi"
-    ]
-  },
-  {
-    "when": "2026-12-15T21:18:28.394753+05:30",
-    "title": "Market Midday, 15 December 2026: Sensex and Nifty 50 Trade in Negative; Broader Markets Too Under Pressure",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "broader",
-      "december",
-      "midday",
-      "negative",
-      "nifty",
-      "pressure",
-      "sensex",
-      "too",
-      "trade"
-    ],
-    "tokens": [
-      "000",
-      "200",
-      "2026",
-      "26k",
-      "above",
-      "broader",
-      "dalal",
-      "deal",
-      "december",
-      "early",
-      "gains",
-      "hopes",
-      "midday",
-      "negative",
-      "nifty",
-      "opens",
-      "pins",
-      "points",
-      "pressure",
-      "pts",
-      "sensex",
-      "street",
-      "too",
-      "trade",
-      "trading"
-    ]
-  },
-  {
-    "when": "2026-12-15T21:18:34.481096+05:30",
-    "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
-    "bucket": null,
-    "lead": [
-      "115",
-      "crore",
-      "december",
-      "ipo",
-      "key",
-      "know",
-      "microfin",
-      "opens",
-      "svatantra",
-      "things"
-    ],
-    "tokens": [
-      "115",
-      "crore",
-      "december",
-      "ipo",
-      "key",
-      "know",
-      "microfin",
-      "opens",
-      "svatantra",
-      "things"
-    ]
-  },
-  {
     "when": "2026-12-16T06:11:45.477480+05:30",
     "title": "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
     "bucket": null,
@@ -1534,6 +1436,107 @@
       "unimech",
       "upside",
       "what"
+    ]
+  },
+  {
+    "when": "2026-12-17T23:29:30.964330+05:30",
+    "title": "Upcoming IPO: Sagar Defence Engineering set for public issue - launch date, price band, listing date, and other details",
+    "bucket": null,
+    "lead": [
+      "band",
+      "date",
+      "defence",
+      "details",
+      "engineering",
+      "ipo",
+      "issue",
+      "launch",
+      "listing",
+      "other",
+      "price",
+      "public",
+      "sagar",
+      "set",
+      "upcoming"
+    ],
+    "tokens": [
+      "band",
+      "date",
+      "defence",
+      "details",
+      "engineering",
+      "ipo",
+      "issue",
+      "launch",
+      "listing",
+      "other",
+      "price",
+      "public",
+      "sagar",
+      "set",
+      "upcoming"
+    ]
+  },
+  {
+    "when": "2026-12-17T23:30:42.083197+05:30",
+    "title": "Honasa Consumer soars 8% on block deal buzz; hits new high, up 100% YTD",
+    "bucket": null,
+    "lead": [
+      "100",
+      "block",
+      "buzz",
+      "consumer",
+      "deal",
+      "high",
+      "hits",
+      "honasa",
+      "soars",
+      "ytd"
+    ],
+    "tokens": [
+      "100",
+      "636",
+      "block",
+      "buzz",
+      "consumer",
+      "crore",
+      "deal",
+      "high",
+      "hits",
+      "honasa",
+      "jump",
+      "nearly",
+      "open",
+      "pre",
+      "soars",
+      "window",
+      "ytd"
+    ]
+  },
+  {
+    "when": "2026-12-17T23:30:48.240362+05:30",
+    "title": "Exchanges to suspend trading in firms with unverifiable existence",
+    "bucket": null,
+    "lead": [
+      "exchanges",
+      "existence",
+      "firms",
+      "suspend",
+      "trading",
+      "unverifiable"
+    ],
+    "tokens": [
+      "exchanges",
+      "existence",
+      "firms",
+      "listed",
+      "noose",
+      "questionable",
+      "sebi",
+      "suspend",
+      "tightens",
+      "trading",
+      "unverifiable"
     ]
   }
 ]

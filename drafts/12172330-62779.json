@@ -1,0 +1,69 @@
+{
+  "id": "12172330-62779",
+  "kind": "news",
+  "created": "2026-12-17T23:30:45.543097+05:30",
+  "images": [
+    "media/2026-12-17/news-233045-d1b0_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI tightens rules, can suspend trading of unverifiable firms\n\nOn 17 December 2026 SEBI announced that stock exchanges may suspend trading of listed companies whose existence, assets or ownership cannot be verified.\n\nThe move aims to protect investors by freezing promoters' shareholdings and removing doubtful firms from the market, strengthening market integrity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #StockMarket #Regulation #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI tightens rules, can suspend trading of unverifiable firms\n\nOn 17 December 2026 SEBI announced that stock exchanges may suspend trading of listed companies whose existence, assets or ownership cannot be verified.\n\nThe move aims to protect investors by freezing promoters' shareholdings and removing doubtful firms from the market, strengthening market integrity.\n\n#StockMarketIndia #SEBI #StockMarket #Regulation #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Daily Excelsior"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMitwFBVV95cUxQMDVUU2Zybk5MUzRuaC1SUnl2YThpVWJlU2R5UzR6WjhlZWd2X3NHS2xHYzc2dWRzQTB1WXNEZVJpUkd0VzV5eWsxajBCenlDLXBGU0N1bFctMFZWaEVHdGU1NW1RNm9LSHhvTnEzLThSVW5Bajg3S2dBT0ROdUgxNmdoT3JwV0hzaDZEdFp2V1V5RWVkckdOLTRqT3RrRzZha0hVOXJweTA4aDQ1Q2s2cV9haFBWa1nSAbsBQVVfeXFMUEZNbGtUcFlUcGVxZkFMNTg0ZnZ2S2E5UXdHdEtKcEZBV1lFUWNOdnVYQ0tOTHNlWmZOVlFPUVd4SG40cHRqUEVPWVN1WWJISHVFM1p2c2c0OFNKWkQ1NjgxMWF6ZkVtUVNnS3NJelp3NHBGaFFiZXNBc0VnWXMxckhmRHh1NTl3WEVaSHlpSk5DakczeW1haHJrSG90bS1CcmhUcUhrUVZMMm1LT0dEaTA4TmNfVVhGekVMQQ?oc=5 | https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_up",
+      "seed": "exchanges existence firms suspend trading unverifiable",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY CLAMPDOWN",
+      "headline": "SEBI *tightens* rules, can *suspend* trading of *unverifiable* firms",
+      "points": [
+        "SEBI will allow exchanges to suspend trading of listed firms with questionable existence.",
+        "Firms lacking verifiable operations, assets or ownership may face suspension.",
+        "Promoters' entire shareholding can be frozen for such firms."
+      ],
+      "source": "Business Standard, Daily Excelsior"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A trading floor with empty screens showing halted stock tickers and a gavel beside regulatory documents."
+  },
+  "telegram_message_id": 2974,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Daily Excelsior\n✅ fresh: newest source 7.4 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMitwFBVV95cUxQMDVUU2Zybk5MUzRuaC1SUnl2YThpVWJlU2R5UzR6WjhlZWd2X3NHS2xHYzc2dWRzQTB1WXNEZVJpUkd0VzV5eWsxajBCenlDLXBGU0N1bFctMFZWaEVHdGU1NW1RNm9LSHhvTnEzLThSVW5Bajg3S2dBT0ROdUgxNmdoT3JwV0hzaDZEdFp2V1V5RWVkckdOLTRqT3RrRzZha0hVOXJweTA4aDQ1Q2s2cV9haFBWa1nSAbsBQVVfeXFMUEZNbGtUcFlUcGVxZkFMNTg0ZnZ2S2E5UXdHdEtKcEZBV1lFUWNOdnVYQ0tOTHNlWmZOVlFPUVd4SG40cHRqUEVPWVN1WWJISHVFM1p2c2c0OFNKWkQ1NjgxMWF6ZkVtUVNnS3NJelp3NHBGaFFiZXNBc0VnWXMxckhmRHh1NTl3WEVaSHlpSk5DakczeW1haHJrSG90bS1CcmhUcUhrUVZMMm1LT0dEaTA4TmNfVVhGekVMQQ?oc=5 | https://www.business-standard.com/markets/news/sebi-exchanges-revise-trading-suspension-norms-listed-firms-126121700545_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI tightens rules, can suspend trading of unverifiable firms",
+  "telegram_media_ids": [
+    2973
+  ]
+}
