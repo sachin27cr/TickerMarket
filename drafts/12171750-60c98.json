@@ -1,0 +1,73 @@
+{
+  "id": "12171750-60c98",
+  "kind": "news",
+  "created": "2026-12-17T17:50:51.838464+05:30",
+  "images": [
+    "media/2026-12-17/news-175051-6f70_1.jpg"
+  ],
+  "caption": "Stock market news | Accenture Revenue up 4%, EPS guidance cut\n\nAccenture posted a 4% rise in Q1 revenue and stronger-than-expected earnings, but cut its FY27 EPS guidance and forecast Q2 revenue below estimates.\nShares rose nearly 5% after the results, and the data is seen as a key indicator of global technology spending that affects Indian IT companies.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Accenture #Earnings #ITStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Accenture Revenue up 4%, EPS guidance cut\n\nAccenture posted a 4% rise in Q1 revenue and stronger-than-expected earnings, but cut its FY27 EPS guidance and forecast Q2 revenue below estimates.\nShares rose nearly 5% after the results, and the data is seen as a key indicator of global technology spending that affects Indian IT companies.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Accenture #Earnings #ITStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/earnings/accenture-shares-gain-q1-results-revenue-grows-4-pc-eps-guidance-cut-for-fy27-20056539.htm | https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_up",
+      "seed": "2027 accenture ahead earnings expectations fell results revenue",
+      "tone": "up",
+      "quotes": [],
+      "label": "EARNINGS UPDATE",
+      "headline": "Accenture *Revenue* up *4%*, *EPS* guidance cut",
+      "points": [
+        "Accenture reported a 4% rise in Q1 revenue.",
+        "Accenture cut its FY27 EPS guidance.",
+        "Shares rose nearly 5% after the results."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "results",
+    "photo_prompt": "A modern office building with glass façade and rows of computer servers in a data centre."
+  },
+  "telegram_message_id": 2938,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.cnbctv18.com/market/earnings/accenture-shares-gain-q1-results-revenue-grows-4-pc-eps-guidance-cut-for-fy27-20056539.htm | https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Accenture Revenue up 4%, EPS guidance cut",
+  "telegram_media_ids": [
+    2937
+  ]
+}

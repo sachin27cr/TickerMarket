@@ -1339,5 +1339,112 @@
       "should",
       "you"
     ]
+  },
+  {
+    "when": "2026-12-17T17:50:38.220200+05:30",
+    "title": "Sensex today | Stock Market Highlights: Sensex, Nifty end flat after trimming losses on banking support; FMCG, Pharma end in green",
+    "bucket": null,
+    "lead": [
+      "banking",
+      "end",
+      "flat",
+      "fmcg",
+      "green",
+      "highlights",
+      "losses",
+      "nifty",
+      "pharma",
+      "sensex",
+      "support",
+      "trimming"
+    ],
+    "tokens": [
+      "banking",
+      "end",
+      "flat",
+      "fmcg",
+      "green",
+      "highlights",
+      "losses",
+      "morning",
+      "nifty",
+      "pharma",
+      "rebound",
+      "sensex",
+      "support",
+      "trimming"
+    ]
+  },
+  {
+    "when": "2026-12-17T17:50:54.471041+05:30",
+    "title": "Accenture Q1 results FY 2027 expectations: Why shares fell 3% ahead of earnings; revenue and things to watch",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "accenture",
+      "ahead",
+      "earnings",
+      "expectations",
+      "fell",
+      "results",
+      "revenue",
+      "things",
+      "watch",
+      "why"
+    ],
+    "tokens": [
+      "2027",
+      "accenture",
+      "ahead",
+      "cut",
+      "earnings",
+      "eps",
+      "expectations",
+      "fell",
+      "fy27",
+      "grows",
+      "guidance",
+      "results",
+      "revenue",
+      "things",
+      "watch",
+      "why"
+    ]
+  },
+  {
+    "when": "2026-12-17T17:51:00.575591+05:30",
+    "title": "Ujin Pharma IPO raises ₹88 crore from anchor investors ahead of issue opening; should you bid?",
+    "bucket": null,
+    "lead": [
+      "ahead",
+      "anchor",
+      "bid",
+      "crore",
+      "investors",
+      "ipo",
+      "issue",
+      "opening",
+      "pharma",
+      "raises",
+      "should",
+      "ujin",
+      "you"
+    ],
+    "tokens": [
+      "ahead",
+      "anchor",
+      "bid",
+      "crore",
+      "garners",
+      "investors",
+      "ipo",
+      "issue",
+      "opening",
+      "pharma",
+      "raises",
+      "should",
+      "ujin",
+      "you"
+    ]
   }
 ]

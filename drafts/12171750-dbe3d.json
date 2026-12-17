@@ -1,0 +1,69 @@
+{
+  "id": "12171750-dbe3d",
+  "kind": "news",
+  "created": "2026-12-17T17:50:57.529443+05:30",
+  "images": [
+    "media/2026-12-17/news-175057-bf09_1.jpg"
+  ],
+  "caption": "Stock market news | Ujin Pharma secures ₹88 crore anchor funding for ₹293 crore IPO\n\nUjin Pharma secured anchor funding of *₹88* crore ahead of its planned *₹293* crore IPO. The funding came from anchor investors as reported on 17 December 2026.\nThe neutral rating from SBI Securities highlights modest operating margins and a need for clearer capacity-expansion plans, signalling cautious investor sentiment despite the strong anchor commitment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #UjinPharma #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Ujin Pharma secures ₹88 crore anchor funding for ₹293 crore IPO\n\nUjin Pharma secured anchor funding of *₹88* crore ahead of its planned *₹293* crore IPO. The funding came from anchor investors as reported on 17 December 2026.\n\n#StockMarketIndia #UjinPharma #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, cfo.economictimes.indiatimes.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLW13YTRXZV9NLXNrUHdLMlRCN3ZueXEzZWJ2TkJibFhvcGtOYjZlOHhfNHFUeDJjUUNLYU92TUh3SW1UNER0TU1tREZSZ0lZUEF2WnpueFFhVkVjY2RxX1pJWjAzQkF5cVlQREhBX09zLVF3VEpaMVRPMEo5d3A2VENYd2I0UENTcWJaUW9VamhtRnBCRVpkakVMOGhMSFNJcVNOZlR3aUJoanBUQ0Z1dGRVdWF2VjQ3bk5MMVlfVnRHVmZIeDBPSnBCVXI1eERUTWJB0gHYAUFVX3lxTFBwN3VZdHI3NGJxUWQ1VnB6RU1KYWFGMXNmci1yaXJjcGlTaGEtMlRybTJLa0RhdzBlbWhoTG5oQUpqRG1pcldnclMyNXNrSldXNjc0cGlTRlZ2LWVhaGRRQW14aFM0bk15alVnYUNrZ0VxNUxJM0Frd0pJVDVmMmoxOWQza0g5VFRnYUtCRXpQRUotRVQ4NEdOSzNkZ2l4UGNfX1hVWm5CaXlORERpUy0xbFdjRzRvUmVHbGNMNnFGTmZJcHh0RVlsM1laLTVnOE1EZFhKWmdzbw?oc=5 | https://www.cnbctv18.com/market/ujin-pharma-ipo-subscription-opens-raises-88-crore-from-anchor-investors-should-you-bid-20056078.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "ahead anchor bid crore investors ipo issue opening",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO FUNDING",
+      "headline": "Ujin Pharma secures *₹88* crore anchor funding for *₹293* crore IPO",
+      "points": [
+        "Ujin Pharma raised *₹88* crore from anchor investors",
+        "IPO size is *₹293* crore",
+        "SBI Securities gave a Neutral rating, citing modest margins and capacity expansion clarity needed"
+      ],
+      "source": "CNBC-TV18, cfo.economictimes.indiatimes.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern pharmaceutical manufacturing plant with rows of reactors and storage tanks under bright lighting."
+  },
+  "telegram_message_id": 2940,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, cfo.economictimes.indiatimes.com\n✅ fresh: newest source 7.7 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLW13YTRXZV9NLXNrUHdLMlRCN3ZueXEzZWJ2TkJibFhvcGtOYjZlOHhfNHFUeDJjUUNLYU92TUh3SW1UNER0TU1tREZSZ0lZUEF2WnpueFFhVkVjY2RxX1pJWjAzQkF5cVlQREhBX09zLVF3VEpaMVRPMEo5d3A2VENYd2I0UENTcWJaUW9VamhtRnBCRVpkakVMOGhMSFNJcVNOZlR3aUJoanBUQ0Z1dGRVdWF2VjQ3bk5MMVlfVnRHVmZIeDBPSnBCVXI1eERUTWJB0gHYAUFVX3lxTFBwN3VZdHI3NGJxUWQ1VnB6RU1KYWFGMXNmci1yaXJjcGlTaGEtMlRybTJLa0RhdzBlbWhoTG5oQUpqRG1pcldnclMyNXNrSldXNjc0cGlTRlZ2LWVhaGRRQW14aFM0bk15alVnYUNrZ0VxNUxJM0Frd0pJVDVmMmoxOWQza0g5VFRnYUtCRXpQRUotRVQ4NEdOSzNkZ2l4UGNfX1hVWm5CaXlORERpUy0xbFdjRzRvUmVHbGNMNnFGTmZJcHh0RVlsM1laLTVnOE1EZFhKWmdzbw?oc=5 | https://www.cnbctv18.com/market/ujin-pharma-ipo-subscription-opens-raises-88-crore-from-anchor-investors-should-you-bid-20056078.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Ujin Pharma secures ₹88 crore anchor funding for ₹293 crore IPO",
+  "telegram_media_ids": [
+    2939
+  ]
+}
