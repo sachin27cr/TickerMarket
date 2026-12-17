@@ -1,0 +1,73 @@
+{
+  "id": "12171645-964c4",
+  "kind": "news",
+  "created": "2026-12-17T16:45:32.688857+05:30",
+  "images": [
+    "media/2026-12-17/news-164532-ffff_1.jpg"
+  ],
+  "caption": "Stock market news | Atomberg Technologies 132 Times Subscribed, Allotment Status Online\n\nAtomberg Technologies' IPO allotment has been finalised after the issue attracted over 132 times subscription, indicating strong investor interest.\n\nInvestors can now verify their allotment online via NSE, BSE or MUFG Intime portals using their PAN, providing quick and transparent access.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AtombergIPO #IndianStocks #IPOUpdate #TickerMarketIndia",
+  "threads_text": "Stock market news | Atomberg Technologies 132 Times Subscribed, Allotment Status Online\n\nAtomberg Technologies' IPO allotment has been finalised after the issue attracted over 132 times subscription, indicating strong investor interest.\n\nInvestors can now verify their allotment online via NSE, BSE or MUFG Intime portals using their PAN, providing quick and transparent access.\n\n#StockMarketIndia #AtombergIPO #IndianStocks #IPOUpdate #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Atomberg Technologies\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html | https://news.google.com/rss/articles/CBMiggJBVV95cUxPNVRIaGZrd3RmU3dLbmdwRDVtSDdNN3FjNHBpcHVKYWJIdnE1SnA0S3l1eFA0S3dYZEFaY1FvUFhaNlRsanFJMTJ2RDNuSm5neWg3RVJ0WUdwN0ljT2hoVW1OeTl0T0ZtSEp4YzI1NGVVRWRKWmZXYzFFQXFiZTZaOVhSa0x4bzRFeGhjSVZ2emV3Q1RFX21PRzlzS2dVQndRbHBCN1gzemREakNZMnBuUWt1YV81S2pGMlJ4aEw3X0xsSzJqekZ1a0pIVERBdy1hVWdjQ0RLMURWVHMxa2NjdXRBd0dRbDVxSzctQ1IzU2dmNVRIaWQzVEtsazZoS2dIcWfSAYcCQVVfeXFMUGw3YW1XdlRhRTNJVVVTbVhQU1A5Z2xWVmNjMDRFbnczSHVEcElKVENIU1FON1RRdm13N1hzdW9zQ0szbEt4bVZPUGxJNjN6SF9mUVFDNEdwQUJhTGQ0YWNWUklaQ1ZjWFNqVGR3RjI4S2xvbXNkZGluTC1Idll4X21rR05ObUxUWWNTbFprN3M4RmZyU1lRMVFLelhQcEVOU3ZaeUV1U082VkhkeWRWRnh1aERkUXVpVm5feGNNODRobmluMHFJY0ptdnZyR2ZoZko4ZFpGbWd4RE5RempzYUJLVU04QWJDUU16MnhRYTVMYkJZdko5NkNGbmc4SUJhdEdQUloxTnM?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "132 allotment atomberg bse check intime ipo massive",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO ALLOTMENT",
+      "headline": "Atomberg Technologies *132* Times Subscribed, *Allotment* Status Online",
+      "points": [
+        "Atomberg IPO was subscribed more than 132 times.",
+        "Allotment has been finalised and can be checked online.",
+        "Check status on NSE, BSE or MUFG Intime with PAN."
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A sleek electric fan displayed on a retail shelf, with a blurred stock market ticker screen in the background."
+  },
+  "telegram_message_id": 2926,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Atomberg Technologies\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html | https://news.google.com/rss/articles/CBMiggJBVV95cUxPNVRIaGZrd3RmU3dLbmdwRDVtSDdNN3FjNHBpcHVKYWJIdnE1SnA0S3l1eFA0S3dYZEFaY1FvUFhaNlRsanFJMTJ2RDNuSm5neWg3RVJ0WUdwN0ljT2hoVW1OeTl0T0ZtSEp4YzI1NGVVRWRKWmZXYzFFQXFiZTZaOVhSa0x4bzRFeGhjSVZ2emV3Q1RFX21PRzlzS2dVQndRbHBCN1gzemREakNZMnBuUWt1YV81S2pGMlJ4aEw3X0xsSzJqekZ1a0pIVERBdy1hVWdjQ0RLMURWVHMxa2NjdXRBd0dRbDVxSzctQ1IzU2dmNVRIaWQzVEtsazZoS2dIcWfSAYcCQVVfeXFMUGw3YW1XdlRhRTNJVVVTbVhQU1A5Z2xWVmNjMDRFbnczSHVEcElKVENIU1FON1RRdm13N1hzdW9zQ0szbEt4bVZPUGxJNjN6SF9mUVFDNEdwQUJhTGQ0YWNWUklaQ1ZjWFNqVGR3RjI4S2xvbXNkZGluTC1Idll4X21rR05ObUxUWWNTbFprN3M4RmZyU1lRMVFLelhQcEVOU3ZaeUV1U082VkhkeWRWRnh1aERkUXVpVm5feGNNODRobmluMHFJY0ptdnZyR2ZoZko4ZFpGbWd4RE5RempzYUJLVU04QWJDUU16MnhRYTVMYkJZdko5NkNGbmc4SUJhdEdQUloxTnM?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Atomberg Technologies 132 Times Subscribed, Allotment Status Online",
+  "telegram_media_ids": [
+    2925
+  ]
+}

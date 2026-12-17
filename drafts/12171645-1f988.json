@@ -1,0 +1,73 @@
+{
+  "id": "12171645-1f988",
+  "kind": "news",
+  "created": "2026-12-17T16:45:58.128302+05:30",
+  "images": [
+    "media/2026-12-17/news-164558-7dee_1.jpg"
+  ],
+  "caption": "Stock market news | Anjali LabTech IPO: Machine business drives profits\n\nAnjali LabTech is launching an IPO. Its diamond-growing machines make up one-third of revenue and nearly two-thirds of segment profit.\n\nThe company is expanding diamond production despite falling realizations and rising competition, raising questions about sustaining profitability after the IPO.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #AnjaliLabTech #DiamondMachines #TickerMarketIndia",
+  "threads_text": "Stock market news | Anjali LabTech IPO: Machine business drives profits\n\nAnjali LabTech is launching an IPO. Its diamond-growing machines make up one-third of revenue and nearly two-thirds of segment profit.\n\nThe company is expanding diamond production despite falling realizations and rising competition, raising questions about sustaining profitability after the IPO.\n\n#StockMarketIndia #IPO #AnjaliLabTech #DiamondMachines #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Anjali LabTech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGZMS2drWnZ0RE9KUFhPVnNvaHFnWjhua1Nla0tOWVphY0FMdk9yLTNnLVBNQkRDN2Vwbkh4Q2NZek44ZXdCLW40YURpRUlIXzFjWGNWdWhuY3liajRmWElmTWhBRmw3UmFGcFZKZFdOZ0YweExuWm00eGJMZEhYQkpnTU1lRVQ0OVZvQkllYTJ6YXMzWTBEaE43RzliMHc1Skp0OUlxaHdDN1RkdHY4VmJuNTFIbEotSl85aEZ5aDVQZ9IBxwFBVV95cUxNYnA1UnlXckZ3UnJ0TXNKeWJ0VVNwaHZraFBpd2I2Q3ZBNGVOcElPd3daeXhPY0t3dUJmZU90Q3JucW9UZk1vZEF0RF9URFBPY3AxZnpMMk5PbENCem9IR0ZZQ2lmMlo2TWlnNW84QUZGaDhDOUk0MkhqTHZ6UFBWYzlmZHBKSHpRU3Z5WUIwenh5SEZES3JrU3QwWHBFVnRrdktFQ2tsQ3pvUVExYUR2M2g3MDc2ODVpZXd5T3Q0YUdFeDRTRHVV?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "anjali business diamonds ipo labtech lucrative machine making",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Anjali LabTech *IPO*: Machine business drives *profits*",
+      "points": [
+        "Diamond-growing machines generate one-third of Anjali LabTech's revenue.",
+        "The same machines contribute nearly two-thirds of the company's segment profit.",
+        "Company is expanding diamond production despite falling realizations and rising competition."
+      ],
+      "source": "Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close‑up of high‑precision diamond‑growing machines on a factory floor with glowing crystals."
+  },
+  "telegram_message_id": 2928,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 2.2 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Anjali LabTech\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/anjali-labtech-ipo-lgd-machinery-business-growth-risks-11797479611319.html | https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOGZMS2drWnZ0RE9KUFhPVnNvaHFnWjhua1Nla0tOWVphY0FMdk9yLTNnLVBNQkRDN2Vwbkh4Q2NZek44ZXdCLW40YURpRUlIXzFjWGNWdWhuY3liajRmWElmTWhBRmw3UmFGcFZKZFdOZ0YweExuWm00eGJMZEhYQkpnTU1lRVQ0OVZvQkllYTJ6YXMzWTBEaE43RzliMHc1Skp0OUlxaHdDN1RkdHY4VmJuNTFIbEotSl85aEZ5aDVQZ9IBxwFBVV95cUxNYnA1UnlXckZ3UnJ0TXNKeWJ0VVNwaHZraFBpd2I2Q3ZBNGVOcElPd3daeXhPY0t3dUJmZU90Q3JucW9UZk1vZEF0RF9URFBPY3AxZnpMMk5PbENCem9IR0ZZQ2lmMlo2TWlnNW84QUZGaDhDOUk0MkhqTHZ6UFBWYzlmZHBKSHpRU3Z5WUIwenh5SEZES3JrU3QwWHBFVnRrdktFQ2tsQ3pvUVExYUR2M2g3MDc2ODVpZXd5T3Q0YUdFeDRTRHVV?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Anjali LabTech IPO: Machine business drives profits",
+  "telegram_media_ids": [
+    2927
+  ]
+}
