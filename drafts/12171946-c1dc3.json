@@ -1,0 +1,82 @@
+{
+  "id": "12171946-c1dc3",
+  "kind": "news",
+  "created": "2026-12-17T19:46:45.835016+05:30",
+  "images": [
+    "media/2026-12-17/news-194645-c0a9_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Motors price hike up to ₹35,000 from Jan 2027\n\nTata Motors announced a price increase for its cars and SUVs, raising costs by up to ₹35,000. The hike covers internal-combustion and electric variants and starts in January 2027.\nThis marks the company's fifth price increase, reflecting broader cost pressures in the auto sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataMotors #AutoNews #PriceHike #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Motors price hike up to ₹35,000 from Jan 2027\n\nTata Motors announced a price increase for its cars and SUVs, raising costs by up to ₹35,000. The hike covers internal-combustion and electric variants and starts in January 2027.\nThis marks the company's fifth price increase, reflecting broader cost pressures in the auto sector.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #TataMotors #AutoNews #PriceHike #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TMCV ₹419.00 (+1.26%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece | https://www.thehindubusinessline.com/companies/tata-motors-pv-raises-prices-of-its-vehicles-by-up-to-35000/article71827008.ece | https://www.cnbctv18.com/market/stocks/tata-motors-cars-suvs-to-get-costlier-by-up-to-%25e2%2582%25b935000-from-january-2027-20056470.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_up",
+      "seed": "000 2027 cars costlier get january motors suvs",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tata Motors Ltd",
+          "symbol": "TMCV",
+          "price": 419.0,
+          "chg": 5.2,
+          "pct": 1.26,
+          "time_text": "17 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "PRICE HIKE",
+      "headline": "Tata Motors *price* hike up to *₹35,000* from Jan 2027",
+      "points": [
+        "Tata Motors will raise passenger vehicle prices by up to ₹35,000.",
+        "The increase applies to both ICE and electric models.",
+        "Price hike effective from January 2027."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A car showroom with several compact and SUV models displayed, price tags attached, bright lighting."
+  },
+  "telegram_message_id": 2956,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ TMCV ₹419.00 (+1.26%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/tata-cars-to-get-dearer-by-up-to-35000-its-fifth-price-hike/article71827245.ece | https://www.thehindubusinessline.com/companies/tata-motors-pv-raises-prices-of-its-vehicles-by-up-to-35000/article71827008.ece | https://www.cnbctv18.com/market/stocks/tata-motors-cars-suvs-to-get-costlier-by-up-to-%25e2%2582%25b935000-from-january-2027-20056470.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Motors price hike up to ₹35,000 from Jan 2027",
+  "telegram_media_ids": [
+    2955
+  ]
+}

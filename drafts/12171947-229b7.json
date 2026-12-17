@@ -1,0 +1,86 @@
+{
+  "id": "12171947-229b7",
+  "kind": "news",
+  "created": "2026-12-17T19:47:43.288530+05:30",
+  "images": [
+    "media/2026-12-17/news-194743-987e_1.jpg"
+  ],
+  "caption": "Stock market news | KPIT Tech shares outperform after Connected Vehicle Security Act\n\nThe US Senate cleared the Connected Vehicle Security Act of 2026, which bans Chinese automakers from operating in the United States until 2042.\n\nIndian IT firms such as KPIT Tech are seeing their shares outperform fellow IT peers, reflecting market optimism from the new regulation.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #KPITTech #TataElxsi #IndianIT #TickerMarketIndia",
+  "threads_text": "Stock market news | KPIT Tech shares outperform after Connected Vehicle Security Act\n\nThe US Senate cleared the Connected Vehicle Security Act of 2026, which bans Chinese automakers from operating in the United States until 2042.\n\nIndian IT firms such as KPIT Tech are seeing their shares outperform fellow IT peers, reflecting market optimism from the new regulation.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #KPITTech #TataElxsi #IndianIT #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"KPIT Tech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "TATAELXSI ₹3,798.30 (+3.82%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/explained-why-kpit-tech-and-tata-elxsi-shares-are-outperforming-their-fellow-it-peers-20056325.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "tech",
+      "seed": "elxsi explained fellow kpit outperforming peers tata tech",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tata Elxsi Ltd",
+          "symbol": "TATAELXSI",
+          "price": 3798.3,
+          "chg": 139.7,
+          "pct": 3.82,
+          "time_text": "17 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "IT BOOST",
+      "headline": "KPIT Tech shares *outperform* after *Connected* *Vehicle* Security Act",
+      "points": [
+        "US Senate cleared the Connected Vehicle Security Act of 2026",
+        "Bill bans Chinese automakers in the US until 2042",
+        "KPIT Tech shares are outperforming fellow IT peers"
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern office with computer screens showing stock charts and a US flag."
+  },
+  "telegram_message_id": 2958,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 6.6 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"KPIT Tech\" - no price box for it\n✅ TATAELXSI ₹3,798.30 (+3.82%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/explained-why-kpit-tech-and-tata-elxsi-shares-are-outperforming-their-fellow-it-peers-20056325.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - KPIT Tech shares outperform after Connected Vehicle Security Act",
+  "telegram_media_ids": [
+    2957
+  ]
+}

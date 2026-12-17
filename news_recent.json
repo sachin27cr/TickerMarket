@@ -1,101 +1,5 @@
 [
   {
-    "when": "2026-12-15T17:55:17.272711+05:30",
-    "title": "Sensex, Nifty end lower on weekly expiry: Trade deal boosts auto, textile and jewellery stocks",
-    "bucket": null,
-    "lead": [
-      "auto",
-      "boosts",
-      "deal",
-      "end",
-      "expiry",
-      "jewellery",
-      "lower",
-      "nifty",
-      "sensex",
-      "textile",
-      "trade",
-      "weekly"
-    ],
-    "tokens": [
-      "auto",
-      "boosts",
-      "cnbc",
-      "deal",
-      "end",
-      "expiry",
-      "jewellery",
-      "lower",
-      "nifty",
-      "sensex",
-      "textile",
-      "trade",
-      "tv18",
-      "weekly"
-    ]
-  },
-  {
-    "when": "2026-12-15T17:55:42.402928+05:30",
-    "title": "OYO IPO ends Day 3 with 1.74x subscription; retail investor portion booked over 2.6 times",
-    "bucket": null,
-    "lead": [
-      "74x",
-      "booked",
-      "ends",
-      "investor",
-      "ipo",
-      "oyo",
-      "portion",
-      "retail",
-      "subscription",
-      "times"
-    ],
-    "tokens": [
-      "126",
-      "80x",
-      "atomberg",
-      "bids",
-      "booked",
-      "demand",
-      "fan",
-      "investors",
-      "ipo",
-      "lead",
-      "maker",
-      "nearly",
-      "niis",
-      "oyo",
-      "premium",
-      "retail",
-      "subscribed",
-      "technologies",
-      "times"
-    ]
-  },
-  {
-    "when": "2026-12-15T17:56:27.616753+05:30",
-    "title": "Kauvery Hospitals engages bankers for $200 million IPO",
-    "bucket": null,
-    "lead": [
-      "200",
-      "bankers",
-      "engages",
-      "hospitals",
-      "ipo",
-      "kauvery",
-      "million"
-    ],
-    "tokens": [
-      "200",
-      "bankers",
-      "engages",
-      "hospitals",
-      "ipo",
-      "kauvery",
-      "million"
-    ]
-  },
-  {
     "when": "2026-12-15T21:18:08.341660+05:30",
     "title": "SEBI rationalises remuneration disclosure norms for mutual funds' executives",
     "bucket": null,
@@ -1445,6 +1349,104 @@
       "should",
       "ujin",
       "you"
+    ]
+  },
+  {
+    "when": "2026-12-17T19:44:03.520675+05:30",
+    "title": "RBI imposes Rs 6.62 crore penalties on 14 banks; KYC, customer service lapses among violations",
+    "bucket": "rbi_rates",
+    "lead": [
+      "among",
+      "banks",
+      "crore",
+      "customer",
+      "imposes",
+      "kyc",
+      "lapses",
+      "penalties",
+      "rbi",
+      "service",
+      "violations"
+    ],
+    "tokens": [
+      "among",
+      "bank",
+      "banks",
+      "crore",
+      "customer",
+      "fines",
+      "imposes",
+      "kyc",
+      "lapses",
+      "list",
+      "penalties",
+      "rbi",
+      "service",
+      "violations",
+      "your"
+    ]
+  },
+  {
+    "when": "2026-12-17T19:46:49.159767+05:30",
+    "title": "Tata Motors cars, SUVs to get costlier by up to ₹35,000 from January 2027",
+    "bucket": null,
+    "lead": [
+      "000",
+      "2027",
+      "cars",
+      "costlier",
+      "get",
+      "january",
+      "motors",
+      "suvs",
+      "tata"
+    ],
+    "tokens": [
+      "000",
+      "2027",
+      "cars",
+      "costlier",
+      "dearer",
+      "fifth",
+      "get",
+      "hike",
+      "january",
+      "motors",
+      "price",
+      "prices",
+      "raises",
+      "suvs",
+      "tata",
+      "vehicles"
+    ]
+  },
+  {
+    "when": "2026-12-17T19:47:46.355493+05:30",
+    "title": "Explained - Why KPIT Tech and Tata Elxsi shares are outperforming their fellow IT Peers",
+    "bucket": null,
+    "lead": [
+      "elxsi",
+      "explained",
+      "fellow",
+      "kpit",
+      "outperforming",
+      "peers",
+      "tata",
+      "tech",
+      "their",
+      "why"
+    ],
+    "tokens": [
+      "elxsi",
+      "explained",
+      "fellow",
+      "kpit",
+      "outperforming",
+      "peers",
+      "tata",
+      "tech",
+      "their",
+      "why"
     ]
   }
 ]
