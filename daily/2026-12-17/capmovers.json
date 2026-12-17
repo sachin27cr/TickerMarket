@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "ZYDUSLIFE",
+        "last": 1333.5,
+        "chg": 80.3,
+        "pct": 6.41,
+        "prev": 1253.2,
+        "year_high": 1357.1,
+        "year_low": 835.5,
+        "day_high": 1357.1,
+        "day_low": 1238.1,
+        "name": "Zydus"
+      },
+      {
+        "symbol": "VBL",
+        "last": 433.0,
+        "chg": 16.2,
+        "pct": 3.89,
+        "prev": 416.8,
+        "year_high": 555.8,
+        "year_low": 381.0,
+        "day_high": 441.75,
+        "day_low": 408.4,
+        "name": "Varun Beverages"
+      },
+      {
+        "symbol": "POWERINDIA",
+        "last": 32020.0,
+        "chg": 910.0,
+        "pct": 2.93,
+        "prev": 31110.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 32550.0,
+        "day_low": 31535.0,
+        "name": "Hitachi Energy India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VAML",
+        "last": 365.0,
+        "chg": -19.6,
+        "pct": -5.1,
+        "prev": 384.6,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 387.95,
+        "day_low": 363.1,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "LTM",
+        "last": 4195.0,
+        "chg": -129.8,
+        "pct": -3.0,
+        "prev": 4324.8,
+        "year_high": 6429.5,
+        "year_low": 3528.0,
+        "day_high": 4343.0,
+        "day_low": 4195.0,
+        "name": "LTM"
+      },
+      {
+        "symbol": "INFY",
+        "last": 1095.2,
+        "chg": -32.6,
+        "pct": -2.89,
+        "prev": 1127.8,
+        "year_high": 1728.0,
+        "year_low": 980.4,
+        "day_high": 1117.5,
+        "day_low": 1093.4,
+        "name": "Infosys"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "VMM",
+        "last": 83.3,
+        "chg": 4.77,
+        "pct": 6.07,
+        "prev": 78.53,
+        "year_high": 139.5,
+        "year_low": 76.1,
+        "day_high": 84.94,
+        "day_low": 76.1,
+        "name": "Vishal Mega Mart"
+      },
+      {
+        "symbol": "APARINDS",
+        "last": 15492.0,
+        "chg": 823.0,
+        "pct": 5.61,
+        "prev": 14669.0,
+        "year_high": 19265.0,
+        "year_low": 6801.0,
+        "day_high": 15684.0,
+        "day_low": 14733.0,
+        "name": "Apar Industries"
+      },
+      {
+        "symbol": "GLENMARK",
+        "last": 3291.0,
+        "chg": 165.8,
+        "pct": 5.31,
+        "prev": 3125.2,
+        "year_high": 3309.0,
+        "year_low": 1842.0,
+        "day_high": 3309.0,
+        "day_low": 3105.1,
+        "name": "Glenmark Pharmaceuticals"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PATANJALI",
+        "last": 313.0,
+        "chg": -17.0,
+        "pct": -5.15,
+        "prev": 330.0,
+        "year_high": 582.35,
+        "year_low": 299.2,
+        "day_high": 339.9,
+        "day_low": 299.2,
+        "name": "Patanjali Foods"
+      },
+      {
+        "symbol": "SWIGGY",
+        "last": 209.04,
+        "chg": -10.24,
+        "pct": -4.67,
+        "prev": 219.28,
+        "year_high": 420.0,
+        "year_low": 169.0,
+        "day_high": 220.18,
+        "day_low": 204.62,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "BERGEPAINT",
+        "last": 439.0,
+        "chg": -16.35,
+        "pct": -3.59,
+        "prev": 455.35,
+        "year_high": 569.15,
+        "year_low": 391.1,
+        "day_high": 453.9,
+        "day_low": 438.15,
+        "name": "Berger Paints"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "BLS",
+        "last": 280.5,
+        "prev": 248.37,
+        "chg": 32.13,
+        "pct": 12.936344969199176,
+        "day_high": 289.0,
+        "day_low": 253.3699951171875,
+        "year_high": 340.0,
+        "year_low": 203.14999389648438,
+        "name": "BLS International Services"
+      },
+      {
+        "symbol": "INOXINDIA",
+        "last": 2686.4,
+        "prev": 2384.3,
+        "chg": 302.1,
+        "pct": 12.670385438074064,
+        "day_high": 2725.0,
+        "day_low": 2370.199951171875,
+        "year_high": 2725.0,
+        "year_low": 1068.199951171875,
+        "name": "INOX India"
+      },
+      {
+        "symbol": "KIRLOSBROS",
+        "last": 1706.7,
+        "prev": 1590.1,
+        "chg": 116.6,
+        "pct": 7.3328721464058955,
+        "day_high": 1733.300048828125,
+        "day_low": 1561.699951171875,
+        "year_high": 2189.199951171875,
+        "year_low": 1335.0,
+        "name": "Kirloskar Brothers"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SCI",
+        "last": 210.9,
+        "prev": 220.53,
+        "chg": -9.63,
+        "pct": -4.366752822745203,
+        "day_high": 223.3000030517578,
+        "day_low": 209.5399932861328,
+        "year_high": 368.75,
+        "year_low": 195.5500030517578,
+        "name": "Shipping Corporation Of India"
+      },
+      {
+        "symbol": "AVANTIFEED",
+        "last": 770.8,
+        "prev": 803.9,
+        "chg": -33.1,
+        "pct": -4.117427540738901,
+        "day_high": 801.7000122070312,
+        "day_low": 764.1500244140625,
+        "year_high": 1593.800048828125,
+        "year_low": 655.2999877929688,
+        "name": "Avanti Feeds"
+      },
+      {
+        "symbol": "SWANCORP",
+        "last": 267.3,
+        "prev": 278.59,
+        "chg": -11.29,
+        "pct": -4.052550342797647,
+        "day_high": 277.0,
+        "day_low": 265.1499938964844,
+        "year_high": 493.6000061035156,
+        "year_low": 221.85000610351562,
+        "name": "SWAN CORP"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "RAYMONDLSL",
+        "last": 649.85,
+        "prev": 578.45,
+        "chg": 71.4,
+        "pct": 12.343331316449127,
+        "day_high": 666.5,
+        "day_low": 565.4000244140625,
+        "year_high": 1094.5,
+        "year_low": 472.5,
+        "name": "Raymond Lifestyle"
+      },
+      {
+        "symbol": "UNIMECH",
+        "last": 1970.4,
+        "prev": 1792.6,
+        "chg": 177.8,
+        "pct": 9.918554055561765,
+        "day_high": 1971.800048828125,
+        "day_low": 1815.0,
+        "year_high": 2025.5999755859375,
+        "year_low": 695.0,
+        "name": "UNIMECH"
+      },
+      {
+        "symbol": "EMIL",
+        "last": 142.83,
+        "prev": 131.29,
+        "chg": 11.54,
+        "pct": 8.789702186000472,
+        "day_high": 151.32000732421875,
+        "day_low": 131.1999969482422,
+        "year_high": 212.63999938964844,
+        "year_low": 84.9000015258789,
+        "name": "Electronics Mart India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "WESTLIFE",
+        "last": 592.1,
+        "prev": 626.4,
+        "chg": -34.3,
+        "pct": -5.475734355044693,
+        "day_high": 621.0499877929688,
+        "day_low": 588.0,
+        "year_high": 723.5999755859375,
+        "year_low": 398.3999938964844,
+        "name": "Westlife Foodworld"
+      },
+      {
+        "symbol": "RATEGAIN",
+        "last": 595.55,
+        "prev": 629.4,
+        "chg": -33.85,
+        "pct": -5.3781379091198005,
+        "day_high": 629.0,
+        "day_low": 591.7000122070312,
+        "year_high": 1050.0,
+        "year_low": 437.0,
+        "name": "Rategain Travel Technologies"
+      },
+      {
+        "symbol": "IXIGO",
+        "last": 153.95,
+        "prev": 162.05,
+        "chg": -8.1,
+        "pct": -4.998457266275855,
+        "day_high": 162.0500030517578,
+        "day_low": 149.0,
+        "year_high": 274.1000061035156,
+        "year_low": 136.35000610351562,
+        "name": "Le Travenues Technology"
+      }
+    ]
+  }
+}
