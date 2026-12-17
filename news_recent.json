@@ -1448,5 +1448,92 @@
       "their",
       "why"
     ]
+  },
+  {
+    "when": "2026-12-17T21:09:23.587992+05:30",
+    "title": "Unimech Aerospace shares jump 9% on ₹320-crore semiconductor facility",
+    "bucket": null,
+    "lead": [
+      "320",
+      "aerospace",
+      "crore",
+      "facility",
+      "jump",
+      "semiconductor",
+      "unimech"
+    ],
+    "tokens": [
+      "320",
+      "aerospace",
+      "bets",
+      "chain",
+      "crore",
+      "eyes",
+      "facility",
+      "fy29",
+      "jump",
+      "revenue",
+      "semiconductor",
+      "supply",
+      "unimech"
+    ]
+  },
+  {
+    "when": "2026-12-17T21:10:44.200947+05:30",
+    "title": "Gold holds steady as markets assess Fed rate outlook",
+    "bucket": "gold_metals",
+    "lead": [
+      "assess",
+      "fed",
+      "gold",
+      "holds",
+      "outlook",
+      "rate",
+      "steady"
+    ],
+    "tokens": [
+      "assess",
+      "fed",
+      "gold",
+      "holds",
+      "low",
+      "outlook",
+      "rate",
+      "rebounds",
+      "steady",
+      "two"
+    ]
+  },
+  {
+    "when": "2026-12-17T21:11:38.989278+05:30",
+    "title": "Unimech shares jump over 12% as Nuvama initiates coverage with Buy, sees 24% upside",
+    "bucket": null,
+    "lead": [
+      "buy",
+      "coverage",
+      "initiates",
+      "jump",
+      "nuvama",
+      "sees",
+      "unimech",
+      "upside"
+    ],
+    "tokens": [
+      "aerospace",
+      "ahead",
+      "buy",
+      "coverage",
+      "initiates",
+      "jump",
+      "jumps",
+      "lies",
+      "nuvama",
+      "price",
+      "sees",
+      "targets",
+      "unimech",
+      "upside",
+      "what"
+    ]
   }
 ]

@@ -1,0 +1,77 @@
+{
+  "id": "12172109-f432d",
+  "kind": "news",
+  "created": "2026-12-17T21:09:21.120383+05:30",
+  "images": [
+    "media/2026-12-17/news-210921-7c89_1.jpg"
+  ],
+  "caption": "Stock market news | Unimech Aerospace ₹320-crore semiconductor centre sparks 9% share rise\n\nUnimech Aerospace announced a *₹320-crore* investment in a Semiconductor Centre of Excellence and held the groundbreaking ceremony in the KIADB Devanahalli General Industrial Area, Bengaluru. The news sent its shares up 9%.\nThe company expects the semiconductor business to contribute 15-25% of overall revenue by FY29, signalling a strategic shift toward high-growth technology manufacturing.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #UnimechAerospace #Semiconductors #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Unimech Aerospace ₹320-crore semiconductor centre sparks 9% share rise\n\nUnimech Aerospace announced a *₹320-crore* investment in a Semiconductor Centre of Excellence and held the groundbreaking ceremony in the KIADB Devanahalli General Industrial Area, Bengaluru. The news sent its shares up 9%.\n\n#StockMarketIndia #UnimechAerospace #Semiconductors #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Unimech Aerospace\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/unimech-aerospace-bets-320-crore-on-semiconductor-supply-chain-eyes-25-revenue-by-fy29/article71826950.ece | https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "tech",
+      "seed": "320 aerospace crore facility jump semiconductor unimech",
+      "tone": "up",
+      "quotes": [],
+      "label": "SEMICONDUCTOR PUSH",
+      "headline": "Unimech Aerospace *₹320-crore* semiconductor centre sparks *9%* share rise",
+      "points": [
+        "Unimech Aerospace plans a *₹320-crore* semiconductor supply-chain investment.",
+        "Groundbreaking ceremony held for Semiconductor Centre of Excellence in Bengaluru.",
+        "New business could contribute 15-25% of total revenue by FY29."
+      ],
+      "source": "Business Standard, BusinessLine"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern semiconductor fabrication plant with rows of equipment and glowing circuit boards."
+  },
+  "telegram_message_id": 2961,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, BusinessLine\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Unimech Aerospace\" - no price box for it\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/unimech-aerospace-bets-320-crore-on-semiconductor-supply-chain-eyes-25-revenue-by-fy29/article71826950.ece | https://www.business-standard.com/markets/news/unimech-aerospace-shares-jump-9-on-320-crore-semiconductor-facility-126121700278_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Unimech Aerospace ₹320-crore semiconductor centre sparks 9% share rise",
+  "telegram_media_ids": [
+    2960
+  ]
+}

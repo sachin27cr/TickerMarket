@@ -1,0 +1,73 @@
+{
+  "id": "12172111-a3986",
+  "kind": "news",
+  "created": "2026-12-17T21:11:36.656701+05:30",
+  "images": [
+    "media/2026-12-17/news-211136-005c_1.jpg"
+  ],
+  "caption": "Stock market news | Unimech Aerospace shares jump 10% after Nuvama coverage\n\nOn 17 December 2026, Unimech Aerospace shares rose about 10% after Nuvama Securities initiated coverage with a Buy rating, valuing the company at ₹2,282 per share.\n\nThe brokerage sees roughly 24% upside, citing long-term contracts, a growing order book and a shift to precision components, while warning of customer concentration and higher working capital needs.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #UnimechAerospace #StockMarket #Nuvama #TickerMarketIndia",
+  "threads_text": "Stock market news | Unimech Aerospace shares jump 10% after Nuvama coverage\n\nOn 17 December 2026, Unimech Aerospace shares rose about 10% after Nuvama Securities initiated coverage with a Buy rating, valuing the company at ₹2,282 per share.\n\n#StockMarketIndia #UnimechAerospace #StockMarket #Nuvama #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Unimech Aerospace\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html | https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "market_up",
+      "seed": "buy coverage initiates jump nuvama sees unimech upside",
+      "tone": "up",
+      "quotes": [],
+      "label": "COVERAGE BOOST",
+      "headline": "Unimech Aerospace shares *jump* *10%* after Nuvama coverage",
+      "points": [
+        "Shares rose about 10% after Nuvama initiated coverage with a Buy rating.",
+        "Nuvama set a target price of ₹2,282, implying roughly 24% upside.",
+        "Risks flagged include customer concentration and working capital requirements."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A spacious aerospace factory floor showing CNC machines and aircraft components in production."
+  },
+  "telegram_message_id": 2965,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 5.2 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Unimech Aerospace\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/unimech-aerospace-share-price-jumps-10-as-nuvama-initiates-coverage-with-buy-sees-24-upside-what-lies-ahead-targets-11797499660139.html | https://www.cnbctv18.com/market/unimech-aerospace-share-price-nuvama-initiates-buy-rating-target-upside-consensus-buy-returns-in-2026-risk-factors-20056239.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Unimech Aerospace shares jump 10% after Nuvama coverage",
+  "telegram_media_ids": [
+    2964
+  ]
+}
