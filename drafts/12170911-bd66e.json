@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2885,
-  "posted": {},
+  "posted": {
+    "instagram": "18141735559638064",
+    "facebook": "1374383985767580_122119936725544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: ANJALILAB\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Anjali Labtech IPO opens 18 Dec",
@@ -36,5 +39,6 @@
     2882,
     2883,
     2884
-  ]
+  ],
+  "posted_at": "2026-12-17T09:22:20.043104+05:30"
 }
