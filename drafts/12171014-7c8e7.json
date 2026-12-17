@@ -1,0 +1,73 @@
+{
+  "id": "12171014-7c8e7",
+  "kind": "news",
+  "created": "2026-12-17T10:14:35.088006+05:30",
+  "images": [
+    "media/2026-12-17/news-101435-000a_1.jpg"
+  ],
+  "caption": "Stock market news | Carlsberg India IPO opens after raising ₹1,101.8 crore from anchors\n\nCarlsberg India opened its ₹3,672.8 crore initial public offering for subscription on 17 December 2026. Ahead of the issue opening, the company raised ₹1,101.8 crore from 98 anchor investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #C #a #TickerMarketIndia",
+  "threads_text": "Stock market news | Carlsberg India IPO opens after raising ₹1,101.8 crore from anchors\n\nCarlsberg India opened its ₹3,672.8 crore initial public offering for subscription on 17 December 2026. Ahead of the issue opening, the company raised ₹1,101.8 crore from 98 anchor investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #C #a #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: CNBC-TV18, Economic Times, Kotak Neo, The Economic Times, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Carlsberg India\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/appl-containers-ipo-subscription-opens-today-december-17-check-price-band-lot-size-gmp-key-dates-20056095.htm | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGNDc2tneThLYzZLRmhhSTZ6TkZsZWQyV1RibzNKbG00dHh1bVV3VTlyN0M3Q2pZTlNtSFh1QTJzM250QjQ4UVA0YVF0bnB5MUdKcVNrcDkwYTRRNVBqcFNEYnoyX0lheDFzVkQxN0NMakw5bWxpVzhEZF9KV0h0Tk1GY1hkdHYza3F4QXM0ZnF3WS05TzEta3hlT0VqVE5uLU1SSVliT1dpeHJKUXZCc0FETVFFSkk2X3R4VVF3MXY?oc=5 | https://news.google.com/rss/articles/CBMigAJBVV95cUxQWkliRUE4Rl9IeG0xMkNtWHBuUTVNSFlhSXdOZGxPbk5FUkZmUGNvQW1aVVZxWFg5bmNNOTJuTllQVFlabHlFdmdraWg2bFFodldMS21GVzZ1WC1QT29QS0k5STR1eko5cWlvZnBCeG1JbW9lSWgyS2wwLXBTeVRQMUZfbkREWExsZUw3X0RWX2xRQmFweWRGWmM1ZHlWWHZDV3VqRHlyNmE3MDRycWFiR0FRM3pXQlI5YmFpbWxmWWp1Sng1aWh3d2ZHQXVGWWtYcG9xQV9CUGFkdklINzFYNjdLWFlBVnpfSV8yLWJPcVppMlJZaWxFY29CUmRBZkVi0gGGAkFVX3lxTE1ua09Od3NGNFpaMkdVTVd5VmhvQTliWDloZFplbTJqTGpCVjFZM1owY0EtMkUtREtPcmxSN0lDaVB4S0xHd0NWTVVfbmsxNlVfUWx6Q1VZM3NqUHFTV1E5ZlJyX2syM0pGSXpUcmJUTE1DREhzRmlUT3o5ZW8zNzdCejRHQXh6WElraWphVzFrSkhXTXNyRlZYYThZSUtvNEtFbEg3SmRhRVNtRkY0NUxsZzgwekNOcDBjSXdQRFZHYVhDdVZERXBTUEc4bmxPRENyY0VJUnRxU2xjbU9FcDY4LU1nczVfTDdGVUZuRzllLUpUeXFTTV9rLUJUdzdkcVMzV2RwM3c?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/harit-industries-ipo-opens-today-check-price-band-lot-size-minimum-investment-and-other-key-details/articleshow/136807089.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "band check details harit industries investment ipo key",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO OPENS TODAY",
+      "headline": "Carlsberg India IPO opens after raising *₹1,101.8 crore* from anchors",
+      "points": [
+        "Carlsberg India opened its ₹3,672.8 crore IPO on 17 December 2026.",
+        "The company raised ₹1,101.8 crore from 98 anchor investors before the IPO.",
+        "The subscription period for the issue began on 17 December 2026."
+      ],
+      "source": "CNBC-TV18, Economic Times, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "Glass bottles of beverage moving along a modern industrial conveyor belt inside a clean bottling facility."
+  },
+  "telegram_message_id": 2894,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: CNBC-TV18, Economic Times, Kotak Neo, The Economic Times, Upstox\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Carlsberg India\" - no price box for it\n✅ written by gemini; sources: https://www.cnbctv18.com/market/appl-containers-ipo-subscription-opens-today-december-17-check-price-band-lot-size-gmp-key-dates-20056095.htm | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGNDc2tneThLYzZLRmhhSTZ6TkZsZWQyV1RibzNKbG00dHh1bVV3VTlyN0M3Q2pZTlNtSFh1QTJzM250QjQ4UVA0YVF0bnB5MUdKcVNrcDkwYTRRNVBqcFNEYnoyX0lheDFzVkQxN0NMakw5bWxpVzhEZF9KV0h0Tk1GY1hkdHYza3F4QXM0ZnF3WS05TzEta3hlT0VqVE5uLU1SSVliT1dpeHJKUXZCc0FETVFFSkk2X3R4VVF3MXY?oc=5 | https://news.google.com/rss/articles/CBMigAJBVV95cUxQWkliRUE4Rl9IeG0xMkNtWHBuUTVNSFlhSXdOZGxPbk5FUkZmUGNvQW1aVVZxWFg5bmNNOTJuTllQVFlabHlFdmdraWg2bFFodldMS21GVzZ1WC1QT29QS0k5STR1eko5cWlvZnBCeG1JbW9lSWgyS2wwLXBTeVRQMUZfbkREWExsZUw3X0RWX2xRQmFweWRGWmM1ZHlWWHZDV3VqRHlyNmE3MDRycWFiR0FRM3pXQlI5YmFpbWxmWWp1Sng1aWh3d2ZHQXVGWWtYcG9xQV9CUGFkdklINzFYNjdLWFlBVnpfSV8yLWJPcVppMlJZaWxFY29CUmRBZkVi0gGGAkFVX3lxTE1ua09Od3NGNFpaMkdVTVd5VmhvQTliWDloZFplbTJqTGpCVjFZM1owY0EtMkUtREtPcmxSN0lDaVB4S0xHd0NWTVVfbmsxNlVfUWx6Q1VZM3NqUHFTV1E5ZlJyX2syM0pGSXpUcmJUTE1DREhzRmlUT3o5ZW8zNzdCejRHQXh6WElraWphVzFrSkhXTXNyRlZYYThZSUtvNEtFbEg3SmRhRVNtRkY0NUxsZzgwekNOcDBjSXdQRFZHYVhDdVZERXBTUEc4bmxPRENyY0VJUnRxU2xjbU9FcDY4LU1nczVfTDdGVUZuRzllLUpUeXFTTV9rLUJUdzdkcVMzV2RwM3c?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/harit-industries-ipo-opens-today-check-price-band-lot-size-minimum-investment-and-other-key-details/articleshow/136807089.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Carlsberg India IPO opens after raising ₹1,101.8 crore from anchors",
+  "telegram_media_ids": [
+    2893
+  ]
+}

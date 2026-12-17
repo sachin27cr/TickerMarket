@@ -1,112 +1,5 @@
 [
   {
-    "when": "2026-12-15T09:12:07.389232+05:30",
-    "title": "Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15",
-    "bucket": "rbi_rates",
-    "lead": [
-      "cpi",
-      "deal",
-      "dec",
-      "drive",
-      "factors",
-      "five",
-      "gift",
-      "inflation",
-      "key",
-      "nifty",
-      "sensex",
-      "trade"
-    ],
-    "tokens": [
-      "bell",
-      "cpi",
-      "deal",
-      "dec",
-      "decembe",
-      "drive",
-      "factors",
-      "five",
-      "futures",
-      "gap",
-      "gift",
-      "hint",
-      "inflation",
-      "investors",
-      "key",
-      "know",
-      "move",
-      "nifty",
-      "opening",
-      "rally",
-      "sensex",
-      "should",
-      "surges",
-      "things",
-      "trade",
-      "which"
-    ]
-  },
-  {
-    "when": "2026-12-15T09:24:16.782268+05:30",
-    "title": "India-US trade deal: 17% tariff on Indian exports — Big boost for Sensex, Nifty? Experts decode",
-    "bucket": null,
-    "lead": [
-      "big",
-      "boost",
-      "deal",
-      "decode",
-      "experts",
-      "exports",
-      "nifty",
-      "sensex",
-      "tariff",
-      "trade"
-    ],
-    "tokens": [
-      "big",
-      "boost",
-      "deal",
-      "decode",
-      "experts",
-      "exports",
-      "nifty",
-      "sensex",
-      "tariff",
-      "trade"
-    ]
-  },
-  {
-    "when": "2026-12-15T09:36:30.438510+05:30",
-    "title": "India Inc eyes Rs 5.5 lakh crore IPO, QIP fundraising in 2027",
-    "bucket": null,
-    "lead": [
-      "2027",
-      "crore",
-      "eyes",
-      "fundraising",
-      "inc",
-      "ipo",
-      "lakh",
-      "qip"
-    ],
-    "tokens": [
-      "2027",
-      "anthropic",
-      "beyond",
-      "crore",
-      "eyes",
-      "fundraising",
-      "inc",
-      "ipo",
-      "lakh",
-      "one",
-      "own",
-      "qip",
-      "spacex",
-      "which"
-    ]
-  },
-  {
     "when": "2026-12-15T10:16:57.667470+05:30",
     "title": "Indian markets open higher as Nifty crosses 26,000 on India-US trade deal optimism",
     "bucket": null,
@@ -1532,6 +1425,49 @@
       "wall",
       "wellness",
       "zero"
+    ]
+  },
+  {
+    "when": "2026-12-17T10:14:38.197163+05:30",
+    "title": "Harit Industries IPO opens today: Check price band, lot size, minimum investment and other key details",
+    "bucket": null,
+    "lead": [
+      "band",
+      "check",
+      "details",
+      "harit",
+      "industries",
+      "investment",
+      "ipo",
+      "key",
+      "lot",
+      "minimum",
+      "opens",
+      "other",
+      "price",
+      "size"
+    ],
+    "tokens": [
+      "appl",
+      "band",
+      "carlsberg",
+      "check",
+      "containers",
+      "dates",
+      "december",
+      "details",
+      "harit",
+      "industries",
+      "investment",
+      "ipo",
+      "issue",
+      "key",
+      "lot",
+      "minimum",
+      "opens",
+      "other",
+      "price",
+      "size"
     ]
   }
 ]
