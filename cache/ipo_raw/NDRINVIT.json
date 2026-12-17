@@ -1,0 +1,232 @@
+{
+  "companyName": "NDR INVIT Trust",
+  "metaInfo": {
+    "symbol": "NDRINVIT",
+    "companyName": "NDR INVIT Trust",
+    "industry": "Diversified Commercial Services",
+    "activeSeries": [
+      "IV"
+    ],
+    "debtSeries": [],
+    "isFNOSec": false,
+    "isCASec": false,
+    "isSLBSec": false,
+    "isDebtSec": true,
+    "isSuspended": false,
+    "tempSuspendedSeries": [],
+    "isETFSec": false,
+    "isDelisted": false,
+    "isin": "INE0Q7Q23015",
+    "listingDate": "2024-02-14",
+    "isMunicipalBond": false,
+    "isHybridSymbol": true,
+    "segment": "EQUITY"
+  },
+  "bidDetails": [
+    {
+      "category": "Total",
+      "noOfSharesOffered": "0.0",
+      "noOfTime": "0.00",
+      "noOfsharesBid": "0.0",
+      "srNo": null
+    }
+  ],
+  "issueInfo": {
+    "dataList": [
+      {
+        "title": "NDR InvIT Trust(conversion from a privately listed infrastructure investment trust to a public InvIT through Public offer)",
+        "value": ""
+      },
+      {
+        "title": null,
+        "value": "\"As per SEBI circular no SEBI/HO/DDHS/DDHS_Div3/P/CIR/2022/086 dated June 24, 2022. All Syndicate Members / Registered Stock Brokers / DPs / RTAs shall use Unified Payments Interface (UPI) as a additional payment mechanism for bid amounting to Rs. 5 Lakhs and below for applications in public issues by individual investors for all issues opening from 01 August, 2022 onwards. \""
+      },
+      {
+        "title": "Symbol",
+        "value": "NDRINVIT"
+      },
+      {
+        "title": "Issue Period",
+        "value": "18-Dec-2026 to 22-Dec-2026"
+      },
+      {
+        "title": "Post issue Modification Period",
+        "value": "23-Dec-2026 (10.00 A.M. to 11.00 AM)"
+      },
+      {
+        "title": "Cut-off time for UPI Mandate Confirmation",
+        "value": "23-Dec-2026 (upto 12.00 PM)"
+      },
+      {
+        "title": "Issue Size",
+        "value": "\"Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,500 million and an Offer for sale of up to Rs. 3,000 million\""
+      },
+      {
+        "title": "Security Type",
+        "value": "Infrastructure Investment Trusts (InvITs) "
+      },
+      {
+        "title": "Price Range",
+        "value": "Rs. 144/- to Rs. 145/-"
+      },
+      {
+        "title": "Tick Size",
+        "value": "Re.1"
+      },
+      {
+        "title": "Bid Lot",
+        "value": "103 units and in multiples thereof"
+      },
+      {
+        "title": "Minimum Order Quantity",
+        "value": "103 units"
+      },
+      {
+        "title": "IPO Market Timings",
+        "value": "10.00 a.m. to 5.00 p.m."
+      },
+      {
+        "title": "Book Running Lead Managers",
+        "value": "\"ICICI Securities Limited, Ambit Private Limited and Axis Capital Limited\""
+      },
+      {
+        "title": "Syndicate Members",
+        "value": "Ambit Capital Private Limited"
+      },
+      {
+        "title": "Sponsor Bank",
+        "value": "Axis Bank Limited and Kotak Mahindra Bank Limited"
+      },
+      {
+        "title": "Categories",
+        "value": "\"FI, IC, MF, FII, OTH, CO, IND and NOH\""
+      },
+      {
+        "title": "Sub-Categories applicable for UPI",
+        "value": "IND (upto 5 Lakhs)"
+      },
+      {
+        "title": "Name of the Registrar",
+        "value": "MUFG Intime India Private Limited"
+      },
+      {
+        "title": "Address of the Registrar",
+        "value": "\"C-101, Embassy 247  L.B.S. Marg, Vikhroli (West) Mumbai 400 083 Maharashtra, India\""
+      },
+      {
+        "title": "Contact person name number and Email id",
+        "value": "\"Shanti Gopalkrishnan ,+91 810 811 4949 , ndr.invit@in.mpms.mufg.com\""
+      },
+      {
+        "title": "e-form link",
+        "value": "https://bidcollection.nseindia.com/asba "
+      },
+      {
+        "title": "Branches of Self Certified Syndicate Banks (SCSBs) where syndicate / sub syndicate member to submit ASBA form",
+        "value": "<a href=http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35 target=new>SCSB List</a>"
+      },
+      {
+        "title": "Ratios / Basis of Issue Price",
+        "value": "https://nsearchives.nseindia.com/content/ipo/RATIOS_NDRINVIT.zip"
+      },
+      {
+        "title": "Offer Documents",
+        "value": "https://nsearchives.nseindia.com/content/ipo/RHP_NDRINVIT.zip"
+      },
+      {
+        "title": "Bidding Centers",
+        "value": "https://nsearchives.nseindia.com/content/ipo/BIDDING_CENTERS_NDRINVIT.zip"
+      },
+      {
+        "title": "Sample Application Forms",
+        "value": "https://nsearchives.nseindia.com/content/ipo/FORMS_NDRINVIT.zip"
+      },
+      {
+        "title": "Security Parameters (Pre Anchor)",
+        "value": "https://nsearchives.nseindia.com/content/ipo/PREANCHOR_PARAMETERS_NDRINVIT.zip"
+      },
+      {
+        "title": "Processing of ASBA Applications",
+        "value": "<a href=https://archives.nseindia.com/content/circulars/IPO53197.pdf target=new>NSE Circular on ASBA Application Processing</a>"
+      },
+      {
+        "title": "Remark",
+        "value": "\"The dedicated window provided for bid modification (modification of selected fields viz. DP ID/Client ID or Pan ID, Bank code and Location code) on T+1 day (T being last day of bidding) shall not be available now. The bid modification of selected fields shall be allowed during bidding period of IPO only.\""
+      },
+      {
+        "title": "List of mobile applications accepting UPI as Payment Option",
+        "value": "<a href=https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43 target=new>Mobile APP for UPI</a>"
+      },
+      {
+        "title": "Video link  for UPI based ASBA process",
+        "value": "<a href=https://youtu.be/UJ394m2Q3rg target=new>UPI Based ASBA Process</a>"
+      },
+      {
+        "title": "Video link  for BHIM UPI Registration",
+        "value": "<a href=https://youtu.be/cIUJOIH0x4c target=new>BHIM UPI Registration</a>"
+      }
+    ],
+    "symbol": "NDRINVIT"
+  },
+  "activeCat": {
+    "dataList": [
+      {
+        "category": "Category",
+        "noOfShareOffered": "No.of shares offered/reserved",
+        "noOfSharesBid": "No. of shares bid for",
+        "noOfTotalMeant": "No. of times of total meant for the category",
+        "srNo": "Sr.No."
+      },
+      {
+        "category": "Total",
+        "noOfShareOffered": "0.0",
+        "noOfSharesBid": "0.0",
+        "noOfTotalMeant": "0.00",
+        "srNo": null
+      }
+    ],
+    "heading": null,
+    "symbol": null,
+    "updateTime": "Updated as on null"
+  },
+  "demandGraph": {
+    "noOfShare": "Cumulative Demand(no. of shares in lakhs)",
+    "totalIssueSize": "0",
+    "note": "Cumulative (NSE) bid quantity at each price point includes the quantity (NSE) bidded at that relevant price point and all valid bids above that price point.",
+    "heading1": "- Graphical display of bids received *",
+    "heading2": "(* indicates bids position and not necessarily the subscription to the issue)",
+    "plotData": {
+      "-": "-"
+    },
+    "graphData": []
+  },
+  "demandDataNSE": [
+    {
+      "company": "NDR InvIT Trust",
+      "cumQty": "-",
+      "price": "-",
+      "symbol": "NDRINVIT",
+      "timestamp": "-"
+    }
+  ],
+  "demandDataBSE": [
+    {
+      "company": "NDR InvIT Trust",
+      "cumQty": "-",
+      "price": "-",
+      "symbol": "NDRINVIT",
+      "timestamp": "-"
+    }
+  ],
+  "demandGraphALL": {
+    "noOfShare": "Cumulative Demand(no. of shares in lakhs)",
+    "totalIssueSize": "0",
+    "note": " Cumulative bid quantity at each price point includes the quantity bid at that relevant price point and all valid bids at the next higher price point as specified. The graph is updated every hour.",
+    "heading1": "- Graphical display of bids received *",
+    "heading2": "(* indicates bids position and not necessarily the subscription to the issue)",
+    "plotData": {
+      "-": "-"
+    },
+    "graphData": []
+  }
+}
