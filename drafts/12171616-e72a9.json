@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-17T16:16:37.762992+05:30",
   "images": [
-    "media/2026-12-17/cap_movers-161637-30f8_1.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_2.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_3.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_4.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_5.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_6.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_7.jpg",
-    "media/2026-12-17/cap_movers-161637-30f8_8.jpg"
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_1.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_2.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_3.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_4.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_5.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_6.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_7.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_8.jpg",
+    "media/2026-12-17/cap_movers-fii-192117-c3f2_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 17 December 2026\n\nLarge Cap: top gainer Zydus (+6.41%), top loser Vedanta Aluminium Metal (-5.10%).\nMid Cap: top gainer Vishal Mega Mart (+6.07%), top loser Patanjali Foods (-5.15%).\nSmall Cap: top gainer BLS International Services (+12.94%), top loser Shipping Corporation Of India (-4.37%).\nMicro Cap: top gainer Raymond Lifestyle (+12.34%), top loser Westlife Foodworld (-5.48%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 17 December 2026\n\nLarge Cap: top gainer Zydus (+6.41%), top loser Vedanta Aluminium Metal (-5.10%).\nMid Cap: top gainer Vishal Mega Mart (+6.07%), top loser Patanjali Foods (-5.15%).\nSmall Cap: top gainer BLS International Services (+12.94%), top loser Shipping Corporation Of India (-4.37%).\nMicro Cap: top gainer Raymond Lifestyle (+12.34%), top loser Westlife Foodworld (-5.48%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 17 December 2026\n\nLarge Cap: top gainer Zydus (+6.41%), top loser Vedanta Aluminium Metal (-5.10%).\nMid Cap: top gainer Vishal Mega Mart (+6.07%), top loser Patanjali Foods (-5.15%).\nSmall Cap: top gainer BLS International Services (+12.94%), top loser Shipping Corporation Of India (-4.37%).\nMicro Cap: top gainer Raymond Lifestyle (+12.34%), top loser Westlife Foodworld (-5.48%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 17 December 2026, foreign institutional investors (FIIs) were net buyers of ₹1,472.66 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹1,350.49 crore.\n\nDecember so far (12 sessions): FIIs +6,110.00 crore, DIIs +24,938.64 crore.\n\nIn derivatives, FIIs held 23.7% of their index futures positions long (net -98,193 contracts, -2,440 from the previous session). Net index calls: -1,64,622; net index puts: +2,83,575 contracts.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 17 December 2026\n\nLarge Cap: top gainer Zydus (+6.41%), top loser Vedanta Aluminium Metal (-5.10%). Mid Cap: top gainer Vishal Mega Mart (+6.07%), top loser Patanjali Foods (-5.15%). Small Cap: top gainer BLS International Services (+12.94%), top loser Shipping Corporation Of India (-4.37%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 17 December 2026: FII +1,472.66, DII +1,350.49 crore"
+    ],
+    [
+      "ok",
+      "FII index futures: long 44,412 / short 142,605 contracts (long 23.7%); NSE file totals add up"
+    ],
+    [
+      "ok",
+      "month FII total: total 6,110.00 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 23 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-17",
+    "awaiting_fii": null,
     "allowed": [
       17,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 2915,
+  "telegram_message_id": 2951,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 17 December 2026: FII +1,472.66, DII +1,350.49 crore\n✅ FII index futures: long 44,412 / short 142,605 contracts (long 23.7%); NSE file totals add up\n✅ month FII total: total 6,110.00 = sum of rows\n✅ caption: all 23 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 17 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 17 December 2026",
   "telegram_media_ids": [
-    2907,
-    2908,
-    2909,
-    2910,
-    2911,
-    2912,
-    2913,
-    2914
+    2942,
+    2943,
+    2944,
+    2945,
+    2946,
+    2947,
+    2948,
+    2949,
+    2950
   ]
 }
