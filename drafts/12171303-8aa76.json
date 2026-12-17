@@ -1,0 +1,73 @@
+{
+  "id": "12171303-8aa76",
+  "kind": "news",
+  "created": "2026-12-17T13:03:23.318311+05:30",
+  "images": [
+    "media/2026-12-17/news-130323-4d65_1.jpg"
+  ],
+  "caption": "Stock market news | Supreet Chemicals fixes price band for ₹400-crore IPO\n\nSupreet Chemicals has fixed the price band for its ₹400-crore IPO at ₹134-142 per share. The company's total valuation is pegged at ₹1,400 crore. Prior to the issue, it raised ₹99 crore through a pre-IPO placement.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SupreetChemicals #IPO #IPOWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | Supreet Chemicals fixes price band for ₹400-crore IPO\n\nSupreet Chemicals has fixed the price band for its ₹400-crore IPO at ₹134-142 per share. The company's total valuation is pegged at ₹1,400 crore. Prior to the issue, it raised ₹99 crore through a pre-IPO placement.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SupreetChemicals #IPO #IPOWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: BusinessLine, CNBC TV18, CNBC-TV18, Rediff MoneyWiz"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Supreet Chemicals\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-fixes-price-band-at-134-142-share-valuation-pegged-at-1400-cr/article71825858.ece | https://news.google.com/rss/articles/CBMirwFBVV95cUxQU1dxbUVLV0FRQllSQW8wa3d0bk1KcDVGSm9HY0tPZm9iLTdINHFTenpsV0NnbUwxZThtQ0F2X3BkZXB0a3pmNU9Vd21BNjlXX2VMejdqYWRiVllpcUNCMXZfTm0zNnVLRi1vVERzNnFUd1Z2MXVGSXhWZGQwaERzRS1DYVZsRTlhcllrMHI2clpvTGVZenBaU1BjTEJONkNYZ3Z2TUI2alJNcnJobDZj0gG0AUFVX3lxTE9KQVNYQlNFVk1xYUUzQU9sSlNZZlVyQmQ3ejFWU1BYY1BCVkJIZ01BMEFHY3V1NlRiUk1HUXdpWUprQThQejV2OW5VUGJuRUQ1SG9uVEoxa1NsZy0xQzZsRHpKWkc3eXdmU190cVgyUkpKbU9ibEtKWlBjZkpVcnpxdWpkSDZHU25ZV2tvak41b1FjVHUzRXZwNG9GbUx1YWN0Tm1VMGJjVnZfaXdpeW1oLXJaWg?oc=5 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbW9WUHYtNHZkWFUzVmI2aWl1bWVEUjBFTjB2ekVRZUN6SE00MWJRSWpKR0daNWJXalpfS242d1Z1bHZnRGd0cFVqcnZ3VHk5elVSMDhGQTY1MFBHdzljQXRTa2lPZ0E2NEg4a3R2UjFOU0xsbkFkQlkwdUV0Q2syQjhKcFpfcFN4OGRtNVg2X2pYTk45Q1JQWTZjVVloNVJOaC1nZXg1QmJFc3h5Qk5OcExhRk93SmdvSWFBaXFkNElZcTFiX0VaVtIBzgFBVV95cUxPRkw3ay15QTBpeW5JUi1fNFJtU01LY2dCLVQtekpfN2hBLWE3VFFhRWd4bmc4bWtOSFhib1JucFJXWHp3bi1uQk1LcG92ckNIYm1OWlg0Vk9ZZDFnZlgwV1BQa3h0amctb05QQ0I4eFdTTS1EdGM1ZTZVQmVfajdiOV9IMkZ6anM3RTlYdEpTTTBCQXh1dkVHWXNfNzZHQVNCa3BMQkJwY2ZINU84eVFiZElGUWotN184RF85cWpoeTBHVHVxdllVWjR1cFRhZw?oc=5 | https://www.cnbctv18.com/market/supreet-chemicals-ipo-subscription-opens-december-22-price-band-fixed-check-lot-size-20056194.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 17 Dec 2026",
+      "theme": "ipo",
+      "seed": "134 142 band chemicals december fixed ipo opens",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PRICE BAND",
+      "headline": "Supreet Chemicals fixes price band for *₹400-crore IPO*",
+      "points": [
+        "The IPO opens for subscription on 22 December 2026.",
+        "The issue closes on 24 December 2026.",
+        "The price band is fixed at ₹134 to ₹142 per share."
+      ],
+      "source": "BusinessLine, CNBC TV18, CNBC-TV18"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A large industrial chemical processing plant featuring intricate steel piping and storage tanks outdoors during daylight."
+  },
+  "telegram_message_id": 2898,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: BusinessLine, CNBC TV18, CNBC-TV18, Rediff MoneyWiz\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Supreet Chemicals\" - no price box for it\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/stock-markets/supreet-chemicals-fixes-price-band-at-134-142-share-valuation-pegged-at-1400-cr/article71825858.ece | https://news.google.com/rss/articles/CBMirwFBVV95cUxQU1dxbUVLV0FRQllSQW8wa3d0bk1KcDVGSm9HY0tPZm9iLTdINHFTenpsV0NnbUwxZThtQ0F2X3BkZXB0a3pmNU9Vd21BNjlXX2VMejdqYWRiVllpcUNCMXZfTm0zNnVLRi1vVERzNnFUd1Z2MXVGSXhWZGQwaERzRS1DYVZsRTlhcllrMHI2clpvTGVZenBaU1BjTEJONkNYZ3Z2TUI2alJNcnJobDZj0gG0AUFVX3lxTE9KQVNYQlNFVk1xYUUzQU9sSlNZZlVyQmQ3ejFWU1BYY1BCVkJIZ01BMEFHY3V1NlRiUk1HUXdpWUprQThQejV2OW5VUGJuRUQ1SG9uVEoxa1NsZy0xQzZsRHpKWkc3eXdmU190cVgyUkpKbU9ibEtKWlBjZkpVcnpxdWpkSDZHU25ZV2tvak41b1FjVHUzRXZwNG9GbUx1YWN0Tm1VMGJjVnZfaXdpeW1oLXJaWg?oc=5 | https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbW9WUHYtNHZkWFUzVmI2aWl1bWVEUjBFTjB2ekVRZUN6SE00MWJRSWpKR0daNWJXalpfS242d1Z1bHZnRGd0cFVqcnZ3VHk5elVSMDhGQTY1MFBHdzljQXRTa2lPZ0E2NEg4a3R2UjFOU0xsbkFkQlkwdUV0Q2syQjhKcFpfcFN4OGRtNVg2X2pYTk45Q1JQWTZjVVloNVJOaC1nZXg1QmJFc3h5Qk5OcExhRk93SmdvSWFBaXFkNElZcTFiX0VaVtIBzgFBVV95cUxPRkw3ay15QTBpeW5JUi1fNFJtU01LY2dCLVQtekpfN2hBLWE3VFFhRWd4bmc4bWtOSFhib1JucFJXWHp3bi1uQk1LcG92ckNIYm1OWlg0Vk9ZZDFnZlgwV1BQa3h0amctb05QQ0I4eFdTTS1EdGM1ZTZVQmVfajdiOV9IMkZ6anM3RTlYdEpTTTBCQXh1dkVHWXNfNzZHQVNCa3BMQkJwY2ZINU84eVFiZElGUWotN184RF85cWpoeTBHVHVxdllVWjR1cFRhZw?oc=5 | https://www.cnbctv18.com/market/supreet-chemicals-ipo-subscription-opens-december-22-price-band-fixed-check-lot-size-20056194.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Supreet Chemicals fixes price band for ₹400-crore IPO",
+  "telegram_media_ids": [
+    2897
+  ]
+}
