@@ -52,10 +52,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2872,
-  "posted": {},
+  "posted": {
+    "instagram": "18365355169221916",
+    "facebook": "1374383985767580_122119902051544503"
+  },
   "report_text": "✅ Dow Jones 47,916.42 (+0.43%) as of 2026-12-16\n✅ S&P 500 6,974.08 (+1.17%) as of 2026-12-16\n✅ Nasdaq 23,448.50 (+1.48%) as of 2026-12-16\n✅ Nikkei 225 59,239.07 (+1.79%) as of 2026-12-17\n✅ Hang Seng 21,790.34 (-1.52%) as of 2026-12-17\n✅ Brent Crude $85.39 (+2.67%) as of 2026-12-16\n✅ Gold $3,688.40 (-1.33%) as of 2026-12-16\n✅ USD / INR 92.08 (+0.08%) as of 2026-12-17\n✅ caption: all 19 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Global market cues today",
   "alt_text": "Global market cues today: Ticker Market India carousel - Wall Street ends higher; crude up 2.7%",
@@ -64,5 +67,6 @@
     2869,
     2870,
     2871
-  ]
+  ],
+  "posted_at": "2026-12-17T07:41:27.517502+05:30"
 }
