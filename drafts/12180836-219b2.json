@@ -37,10 +37,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 2993,
-  "posted": {},
+  "posted": {
+    "instagram": "18028976945948055",
+    "facebook": "1374383985767580_122120335689544503"
+  },
   "report_text": "✅ NSE holiday list checked: market open today\n✅ 0 result announcements on NSE event calendar\n✅ 3 corporate actions with ex-date today\n✅ 3 high-impact events today (global calendar + RBI schedule)\n✅ results calendar: 3 companies in the next 6 days\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market today",
   "alt_text": "Stock market today: Ticker Market India carousel - What is on for the market on 18 Dec",
@@ -50,5 +53,6 @@
     2990,
     2991,
     2992
-  ]
+  ],
+  "posted_at": "2026-12-18T08:51:41.129295+05:30"
 }
