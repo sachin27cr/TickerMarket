@@ -1,62 +1,5 @@
 [
   {
-    "when": "2026-12-16T21:06:48.851988+05:30",
-    "title": "Sillverton Industries IPO: Here's what analysts recommend on ₹425-cr offer",
-    "bucket": null,
-    "lead": [
-      "425",
-      "analysts",
-      "here",
-      "industries",
-      "ipo",
-      "offer",
-      "recommend",
-      "sillverton",
-      "what"
-    ],
-    "tokens": [
-      "fully",
-      "industries",
-      "ipo",
-      "microfin",
-      "mid",
-      "only",
-      "receives",
-      "sillverton",
-      "subscribed",
-      "subscription",
-      "svatantra"
-    ]
-  },
-  {
-    "when": "2026-12-16T21:33:05.123401+05:30",
-    "title": "Motherson bets on brakes, electronics with $533 million acquisitions",
-    "bucket": null,
-    "lead": [
-      "533",
-      "acquisitions",
-      "bets",
-      "brakes",
-      "electronics",
-      "million",
-      "motherson"
-    ],
-    "tokens": [
-      "533",
-      "acquire",
-      "acquisitions",
-      "akebono",
-      "bets",
-      "brakes",
-      "deals",
-      "electronics",
-      "imi",
-      "million",
-      "motherson",
-      "valued"
-    ]
-  },
-  {
     "when": "2026-12-16T23:32:44.595587+05:30",
     "title": "Carlsberg India secures Rs 1,102 crore from anchor investors; Rs 3,673-crore IPO all set to open",
     "bucket": null,
@@ -1496,6 +1439,52 @@
       "residential",
       "sector",
       "shipra"
+    ]
+  },
+  {
+    "when": "2026-12-18T23:22:48.589523+05:30",
+    "title": "Rupee falls 8 paise to close at 92.35 against US dollar",
+    "bucket": "rupee_forex",
+    "lead": [
+      "against",
+      "close",
+      "dollar",
+      "falls",
+      "paise",
+      "rupee"
+    ],
+    "tokens": [
+      "against",
+      "close",
+      "currency",
+      "dollar",
+      "falls",
+      "paise",
+      "rupee",
+      "volatility"
+    ]
+  },
+  {
+    "when": "2026-12-18T23:24:37.460045+05:30",
+    "title": "India bonds end week flat as oil spike spooks bulls",
+    "bucket": null,
+    "lead": [
+      "bonds",
+      "bulls",
+      "end",
+      "flat",
+      "oil",
+      "spike",
+      "spooks"
+    ],
+    "tokens": [
+      "bonds",
+      "bulls",
+      "end",
+      "flat",
+      "oil",
+      "spike",
+      "spooks"
     ]
   }
 ]

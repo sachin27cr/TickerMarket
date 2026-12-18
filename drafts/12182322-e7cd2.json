@@ -1,0 +1,69 @@
+{
+  "id": "12182322-e7cd2",
+  "kind": "news",
+  "created": "2026-12-18T23:22:46.440832+05:30",
+  "images": [
+    "media/2026-12-18/news-232246-6a63_1.jpg"
+  ],
+  "caption": "Stock market news | Rupee falls 8 paise to 92.35\n\nThe Indian rupee opened at 92.23 per US dollar, touched a low of 92.49 and a high of 92.15, and closed at 92.35, falling 8 paise on 18 December 2026.\n\nForex traders said a more hawkish U.S. Fed kept the dollar firm, while dip-buying and year-end rebalancing flows cushioned the slide, highlighting currency market volatility.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Rupee falls 8 paise to 92.35\n\nThe Indian rupee opened at 92.23 per US dollar, touched a low of 92.49 and a high of 92.15, and closed at 92.35, falling 8 paise on 18 December 2026.\n\nForex traders said a more hawkish U.S. Fed kept the dollar firm, while dip-buying and year-end rebalancing flows cushioned the slide, highlighting currency market volatility.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 6 outlets: BusinessLine, CNBC-TV18, Rediff MoneyWiz, The Economic Times, The Hindu, theopenpress.in"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar-20057266.htm | https://news.google.com/rss/articles/CBMihgFBVV95cUxPdFZudmp5MHY4RndERzlQWV9nRUJGM2xMUDFNVU5fekRfcUhoUlhjcjFGYXdCMGZpMGRvZUhleUh1b3c4TzBWbWtDc3hFQUNsZHRCaXd3OEZNZTFKa2RxRnFyVTVzT2I5OUZCMzJEdzhLVEJ6SzdqakN1cHVSMzQ2RlY3aDdrdw?oc=5 | https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece | https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "market_down",
+      "seed": "against close dollar falls paise rupee",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY MOVE",
+      "headline": "*Rupee* falls *8* paise to *92.35*",
+      "points": [
+        "Rupee opened at *92.23* per US dollar and closed at *92.35*.",
+        "Session low was *92.49* and high *92.15*.",
+        "Traders cited hawkish Fed signals and year-end rebalancing flows."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Rediff MoneyWiz"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A large electronic ticker board on a trading floor with scrolling currency symbols."
+  },
+  "telegram_message_id": 3074,
+  "posted": {},
+  "report_text": "✅ confirmed by 6 outlets: BusinessLine, CNBC-TV18, Rediff MoneyWiz, The Economic Times, The Hindu, theopenpress.in\n✅ fresh: newest source 3.8 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.cnbctv18.com/market/rupee-falls-8-paise-to-close-at-92-35-against-us-dollar-20057266.htm | https://news.google.com/rss/articles/CBMihgFBVV95cUxPdFZudmp5MHY4RndERzlQWV9nRUJGM2xMUDFNVU5fekRfcUhoUlhjcjFGYXdCMGZpMGRvZUhleUh1b3c4TzBWbWtDc3hFQUNsZHRCaXd3OEZNZTFKa2RxRnFyVTVzT2I5OUZCMzJEdzhLVEJ6SzdqakN1cHVSMzQ2RlY3aDdrdw?oc=5 | https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece | https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rupee falls 8 paise to 92.35",
+  "telegram_media_ids": [
+    3073
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "12182324-e3bdc",
+  "kind": "news",
+  "created": "2026-12-18T23:24:35.418995+05:30",
+  "images": [
+    "media/2026-12-18/news-232435-d775_1.jpg"
+  ],
+  "caption": "Stock market news | Indian bonds flat as oil spike fuels inflation fears\n\nIndian bonds closed the week unchanged after Friday's gains were erased. Brent crude jumped 4.9% following tanker attacks in the Middle East, pushing inflation concerns higher and weakening demand for bonds.\n\nNovember inflation rose to 6.17%, above the RBI's tolerance band, reviving expectations of another rate hike. The banking sector faced a liquidity deficit over 3 trillion rupees as the RBI continued repo funding.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianBonds #OilPrices #Inflation #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian bonds flat as oil spike fuels inflation fears\n\nIndian bonds closed the week unchanged after Friday's gains were erased. Brent crude jumped 4.9% following tanker attacks in the Middle East, pushing inflation concerns higher and weakening demand for bonds.\n\nNovember inflation rose to 6.17%, above the RBI's tolerance band, reviving expectations of another rate hike.\n\n#StockMarketIndia #IndianBonds #OilPrices #Inflation #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms | https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2tmNG1lTXN4TXpTajk5T2cxaGludXIycGJiZDM0YzFaWlZEMkNscEJuSnhnV2Y5U2VOam1FY2xMcmh1VGdMOUtrWXc0Nk5yZmNDbGlpLVA5Wks5dUU1QklHTzJ0ZFNhY2ZlcEMxZk1TcnhBczN1SVpBSDc5TXd6NTN3WHhKa2otRFRTcFJiQ1NXNzhHSkZCMnJqRG9VYjVHUVhnTXhmaTh3akdEdXRmckN6U0ZOTFVya2VF?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "market_up",
+      "seed": "bonds bulls end flat oil spike spooks",
+      "tone": null,
+      "quotes": [],
+      "label": "BOND MARKET ALERT",
+      "headline": "Indian bonds flat as *oil spike* fuels *inflation* fears",
+      "points": [
+        "Brent crude rose 4.9% after tanker attacks in the Middle East.",
+        "November inflation hit 6.17%, above RBI's target band.",
+        "Banking liquidity deficit topped 3 trillion rupees as RBI kept repo funding."
+      ],
+      "source": "Economic Times, The Economic Times"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A close-up of a trading screen showing bond yields beside a barrel of crude oil."
+  },
+  "telegram_message_id": 3076,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, The Economic Times\n✅ fresh: newest source 5.0 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms | https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR2tmNG1lTXN4TXpTajk5T2cxaGludXIycGJiZDM0YzFaWlZEMkNscEJuSnhnV2Y5U2VOam1FY2xMcmh1VGdMOUtrWXc0Nk5yZmNDbGlpLVA5Wks5dUU1QklHTzJ0ZFNhY2ZlcEMxZk1TcnhBczN1SVpBSDc5TXd6NTN3WHhKa2otRFRTcFJiQ1NXNzhHSkZCMnJqRG9VYjVHUVhnTXhmaTh3akdEdXRmckN6U0ZOTFVya2VF?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian bonds flat as oil spike fuels inflation fears",
+  "telegram_media_ids": [
+    3075
+  ]
+}
