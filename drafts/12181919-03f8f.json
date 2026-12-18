@@ -1,0 +1,90 @@
+{
+  "id": "12181919-03f8f",
+  "kind": "news",
+  "created": "2026-12-18T19:19:21.673784+05:30",
+  "images": [
+    "media/2026-12-18/news-191921-cab8_1.jpg"
+  ],
+  "caption": "Stock market news | Atomberg 30% debut beats 49% peak, eyes IPO valuation\n\nAtomberg's shares surged on the day of its listing, climbing nearly 30% above the IPO price and touching a peak gain of about 49%.\n\nThe strong debut gives Atomberg a valuation well above legacy fan makers Havells and Orient Electric, highlighting investor appetite for new-age hardware firms.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Atomberg #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Atomberg 30% debut beats 49% peak, eyes IPO valuation\n\nAtomberg's shares surged on the day of its listing, climbing nearly 30% above the IPO price and touching a peak gain of about 49%.\n\nThe strong debut gives Atomberg a valuation well above legacy fan makers Havells and Orient Electric, highlighting investor appetite for new-age hardware firms.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Atomberg #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Atomberg\" - no price box for it"
+    ],
+    [
+      "ok",
+      "HAVELLS ₹1,073.00 (-0.65%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "ORIENTELEC: NSE ₹184.90 vs Yahoo ₹183.79 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/atomberg-vs-havells-vs-orient-electric-can-new-age-fan-maker-beat-legacy-players-on-d-street-after-stellar-ipo-listing-11797595499328.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "ipo",
+      "seed": "age atomberg beat electric fan havells ipo legacy",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Havells India Ltd",
+          "symbol": "HAVELLS",
+          "price": 1073.0,
+          "chg": -7.0,
+          "pct": -0.65,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "IPO DEBUT",
+      "headline": "Atomberg *30%* debut beats *49%* peak, eyes *IPO* valuation",
+      "points": [
+        "Atomberg rose nearly *30%* above its IPO price at listing.",
+        "The stock briefly reached as high as *49%* gain.",
+        "Its valuation is far higher than peers Havells and Orient Electric."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern ceiling fan displayed in a bright showroom with sleek metal blades."
+  },
+  "telegram_message_id": 3046,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Atomberg\" - no price box for it\n✅ HAVELLS ₹1,073.00 (-0.65%): NSE = Yahoo\n⚠️ ORIENTELEC: NSE ₹184.90 vs Yahoo ₹183.79 - no price box\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/atomberg-vs-havells-vs-orient-electric-can-new-age-fan-maker-beat-legacy-players-on-d-street-after-stellar-ipo-listing-11797595499328.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Atomberg 30% debut beats 49% peak, eyes IPO valuation",
+  "telegram_media_ids": [
+    3045
+  ]
+}
