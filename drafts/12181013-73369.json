@@ -1,0 +1,98 @@
+{
+  "id": "12181013-73369",
+  "kind": "news",
+  "created": "2026-12-18T10:13:27.518015+05:30",
+  "images": [
+    "media/2026-12-18/news-101327-4ec1_1.jpg"
+  ],
+  "caption": "Stock market news | Premier Energies Tanks Over 4% After JM Financial Downgrade\n\nOn 18 December 2026, shares of Premier Energies and Waaree Energies fell over 4% each. Sensex was down 200 points, while Nifty 50 traded near 25,600.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PremierEnergies #Nifty50 #Sensex #TickerMarketIndia",
+  "threads_text": "Stock market news | Premier Energies Tanks Over 4% After JM Financial Downgrade\n\nOn 18 December 2026, shares of Premier Energies and Waaree Energies fell over 4% each. Sensex was down 200 points, while Nifty 50 traded near 25,600.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PremierEnergies #Nifty50 #Sensex #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PREMIERENE ₹742.55 (-5.62%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "WAAREEENER ₹2,167.00 (-6.20%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Emmvee Photovoltaic\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/premier-energies-waaree-emmvee-share-price-fall-pm-surya-ghar-yojana-downgrades-target-cut-capacity-concerns-20056875.htm | https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "solar",
+      "seed": "down energies explained friday premier waaree why",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Premier Energies Ltd",
+          "symbol": "PREMIERENE",
+          "price": 742.55,
+          "chg": -44.25,
+          "pct": -5.62,
+          "time_text": "18 Dec, 10:13 AM IST"
+        },
+        {
+          "name": "Waaree Energies Ltd",
+          "symbol": "WAAREEENER",
+          "price": 2167.0,
+          "chg": -143.2,
+          "pct": -6.2,
+          "time_text": "18 Dec, 10:13 AM IST"
+        }
+      ],
+      "label": "STOCK DOWNGRADE",
+      "headline": "Premier Energies *Tanks Over 4%* After JM Financial Downgrade",
+      "points": [
+        "JM Financial downgraded Premier Energies to reduce from buy.",
+        "The price target for Premier Energies was cut to ₹710 from ₹1,050.",
+        "Emmvee Photovoltaic was also downgraded to reduce from buy."
+      ],
+      "source": "NSE prices, CNBC-TV18, NDTV Profit"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "Rows of modern solar panels installed in an open solar farm against a clear blue sky."
+  },
+  "telegram_message_id": 2996,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, NDTV Profit\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ PREMIERENE ₹742.55 (-5.62%): NSE = Yahoo\n✅ WAAREEENER ₹2,167.00 (-6.20%): NSE = Yahoo\n⚠️ no NSE listing matched \"Emmvee Photovoltaic\" - no price box for it\n✅ written by gemini; sources: https://www.cnbctv18.com/market/premier-energies-waaree-emmvee-share-price-fall-pm-surya-ghar-yojana-downgrades-target-cut-capacity-concerns-20056875.htm | https://news.google.com/rss/articles/CBMinwJBVV95cUxQZUVnMFhpUDlHeGliS3BTMF9hc19mdU5Jb2dWV3pXb19QaUpRZ3VMNFJxYXNacGpsNHVSa05veGdiUnNqWE5UTGdNMFNBVmVCSkl6VUlhdHN4bW9qRHlHVUMwVndjRzY4NmM2ZG9mc1lIMW10TXQtd3pCRHAwRU93TFhaLXQtR2VaUW9rQ2poczNkaXhEc1NXNUZaWWtSai1LUUxMZjkxU2ZfS3RUM3hBS0Q0UmhGSjhBNzVKcmZlTVM1a0wyYmw3SFljWFJPajRqOS1UM0JGQV9IclZkQktoMkdURlZYVGhMMTVDcG9saVNpTEhKckNYTjBxanpsWjZGX2xYRm9FTzNUcTU4NGNmTmZFV3A3VllrSk1sRFhud9IBpwJBVV95cUxNWFJ3SXdZY3N5bzJCRXJIYWRDUnlVSklxd1I1b3czeUp6bXhEZURzdGtXQTR4YWNDODJqVTBJMlFBNnpETVRnUEhFZlR6bDduODBsM1A1NzlMdXh6aVRPaXZaT2hHMlEyenJoYngzQ2VocXJySkhqTndUUGpmdGUtX21sakc3MGFVaHVEYWxveXNveGNweHpyYVhxak9oUFZOcHNGdjJyMEpCQUkxWlRlNDNsa3BVSW5Zc05saURiRmxzVzR1dExDTDZQQm9MaU10QWp1dHRJYVRYUUEtbk9STFVNN25rRlZtNE9CZFNCaGlyY1NoOC1NZ0Z6VVFuVWtYNmdCblU0clFYck16ZUQ2czlnVmUxb3JEV3BVT01JSDZvaEZVX1E0?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Premier Energies Tanks Over 4% After JM Financial Downgrade",
+  "telegram_media_ids": [
+    2995
+  ]
+}

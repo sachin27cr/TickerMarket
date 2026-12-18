@@ -1,0 +1,82 @@
+{
+  "id": "12181028-a19f8",
+  "kind": "news",
+  "created": "2026-12-18T10:28:43.956341+05:30",
+  "images": [
+    "media/2026-12-18/news-102843-d22e_1.jpg"
+  ],
+  "caption": "Stock market news | BSE 9.2% Options Fee Rise, 20% Cash Cut from Jan 1\n\nBSE said that from 1 January 2027 it will increase transaction charges on Sensex and Bankex options by 9.2 percent, bringing them in line with NSE, while cash-segment fees will be reduced by 20 percent.\n\nThe higher options cost could raise trading expenses for derivatives users, whereas the cash-fee cut may lower costs for equity traders, potentially influencing market activity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BSE #StockMarket #OptionsFees #TickerMarketIndia",
+  "threads_text": "Stock market news | BSE 9.2% Options Fee Rise, 20% Cash Cut from Jan 1\n\nBSE said that from 1 January 2027 it will increase transaction charges on Sensex and Bankex options by 9.2 percent, bringing them in line with NSE, while cash-segment fees will be reduced by 20 percent.\n\n#StockMarketIndia #BSE #StockMarket #OptionsFees #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, Business Today, Fortune India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "BSE ₹4,226.00 (+6.91%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaGc0cEhLbWxMdWNjS1lGV0lyWVBzREtJTWNnUkJkQ1BsQTNMQTd1T0JEY1c3N0hsMVdETURFVzlrQWNpLUw2d3pQTlFWVmRfUG14Y2d2cm9WV1JfeHlpM1lnRU9YTm9IZU5UdUJrX2dLZGYxcGo3VVNscmZyaF9NbllvRDhteE5xQ1R4NDBoT3hlRVVKY0pubS1ZVEs0b1NoVGgyd25wcWdTRTFXZXlKYVZvd19sclRnZnloUHhReEJsNkhqTnRBQXR4bzlVVWdycGpidUFCckxfM3p1UkJBN2NaMnnSAeoBQVVfeXFMTUlxejJadE5CLWlhZ3dBVVlvdlM0QWdfRjdydGZ0SFk0Wl9uMjY4Y1ZqWGYxRkhOR1hEbkxNeWVWOWRaN1plQl9Vb2M0NjNGaDczWmZIWUFZVFUtY3dBemIzcXFZYzE2cGJsdkVuNjhIeFd3VTFPMXNTYmxkRFBub0dKbnFLTlJSM1RzWVd0Q0lBNzFoYU9sUWJzVEs0M3dzdjFPVF8wUktHOTRZamU1ZTYyNTBxOXRfNWdXQ2xxeHdsUjNPVFBvWVNvTzRlbk9CZ1Y4NVRIdGtLMThZdjlQanR4alJRLXhaNDZn?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFMwSGc2aEFWdjd0Zllyb0NGeE5qNDU4NnJla3ZicnBmYnpxRXpWNklFM3Z2cjFlSDlZZXhKbnlMNVpJUlFkQTV6WWdVV2lYb0xkcWJIYTZfUmN1MWdYYnZSeWk1QWRTNEdrcUxXZk5rTVEtaFdGQ2NScVpHR3JUVEh4ekpUNDN5RnZiR3Q1UHVHdHRtSkY4TXFabER3ZzBVY2ctV3l4bWpadDh5VDMzcENwMzI2VG1IUjA0TF82SzNYYjhPUVU40gHUAUFVX3lxTE1hV3k2RjBFbjNzNkhBUDZvaGEtRlFuZDlIUWJJZ19mdXpWN2VwSVh5dTFFRnpWaTlQa1NROTRjNVhBdkVzWVJ1MFVKNnc0cmk2TGhacnRYSE04dnZ0UEc0WkxobWVjbXpHWGZWQXJQOWwzejhhZjZ5MTN5ZXdFRXBUQlEyRFBzNXRaRk1MSHN1dHk3RXNEWk5IOGY5ZE4xSmJnb2ZVTEhsX2ZJMmExbk9NSTg0ajZQa2ZlSlNFMVdsQzRsb0VRWUFKSEJDMlJyNGV1bGNL?oc=5 | https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "market_up",
+      "seed": "bse cash charges cuts fees match nse options",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "BSE Ltd",
+          "symbol": "BSE",
+          "price": 4226.0,
+          "chg": 273.0,
+          "pct": 6.91,
+          "time_text": "18 Dec, 10:28 AM IST"
+        }
+      ],
+      "label": "FEE CHANGE",
+      "headline": "BSE *9.2%* Options Fee Rise, *20%* Cash Cut from *Jan 1*",
+      "points": [
+        "Effective Jan 1 2027 BSE will raise Sensex and Bankex options charges by 9.2%.",
+        "The increase aligns BSE fees with NSE.",
+        "BSE will cut cash market transaction fees by 20%."
+      ],
+      "source": "NSE prices, Business Standard, Business Today, Fortune India"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A busy trading floor with screens showing market data and traders at desks, without visible logos."
+  },
+  "telegram_message_id": 3000,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, Business Today, Fortune India\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ BSE ₹4,226.00 (+6.91%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaGc0cEhLbWxMdWNjS1lGV0lyWVBzREtJTWNnUkJkQ1BsQTNMQTd1T0JEY1c3N0hsMVdETURFVzlrQWNpLUw2d3pQTlFWVmRfUG14Y2d2cm9WV1JfeHlpM1lnRU9YTm9IZU5UdUJrX2dLZGYxcGo3VVNscmZyaF9NbllvRDhteE5xQ1R4NDBoT3hlRVVKY0pubS1ZVEs0b1NoVGgyd25wcWdTRTFXZXlKYVZvd19sclRnZnloUHhReEJsNkhqTnRBQXR4bzlVVWdycGpidUFCckxfM3p1UkJBN2NaMnnSAeoBQVVfeXFMTUlxejJadE5CLWlhZ3dBVVlvdlM0QWdfRjdydGZ0SFk0Wl9uMjY4Y1ZqWGYxRkhOR1hEbkxNeWVWOWRaN1plQl9Vb2M0NjNGaDczWmZIWUFZVFUtY3dBemIzcXFZYzE2cGJsdkVuNjhIeFd3VTFPMXNTYmxkRFBub0dKbnFLTlJSM1RzWVd0Q0lBNzFoYU9sUWJzVEs0M3dzdjFPVF8wUktHOTRZamU1ZTYyNTBxOXRfNWdXQ2xxeHdsUjNPVFBvWVNvTzRlbk9CZ1Y4NVRIdGtLMThZdjlQanR4alJRLXhaNDZn?oc=5 | https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFMwSGc2aEFWdjd0Zllyb0NGeE5qNDU4NnJla3ZicnBmYnpxRXpWNklFM3Z2cjFlSDlZZXhKbnlMNVpJUlFkQTV6WWdVV2lYb0xkcWJIYTZfUmN1MWdYYnZSeWk1QWRTNEdrcUxXZk5rTVEtaFdGQ2NScVpHR3JUVEh4ekpUNDN5RnZiR3Q1UHVHdHRtSkY4TXFabER3ZzBVY2ctV3l4bWpadDh5VDMzcENwMzI2VG1IUjA0TF82SzNYYjhPUVU40gHUAUFVX3lxTE1hV3k2RjBFbjNzNkhBUDZvaGEtRlFuZDlIUWJJZ19mdXpWN2VwSVh5dTFFRnpWaTlQa1NROTRjNVhBdkVzWVJ1MFVKNnc0cmk2TGhacnRYSE04dnZ0UEc0WkxobWVjbXpHWGZWQXJQOWwzejhhZjZ5MTN5ZXdFRXBUQlEyRFBzNXRaRk1MSHN1dHk3RXNEWk5IOGY5ZE4xSmJnb2ZVTEhsX2ZJMmExbk9NSTg0ajZQa2ZlSlNFMVdsQzRsb0VRWUFKSEJDMlJyNGV1bGNL?oc=5 | https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - BSE 9.2% Options Fee Rise, 20% Cash Cut from Jan 1",
+  "telegram_media_ids": [
+    2999
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "12181028-d732c",
+  "kind": "news",
+  "created": "2026-12-18T10:28:28.202851+05:30",
+  "images": [
+    "media/2026-12-18/news-102828-3535_1.jpg"
+  ],
+  "caption": "Stock market news | Shriram Finance to Replace Trent in Sensex from December 21\n\nShriram Finance is being added to the Sensex, replacing Trent effective December 21 as part of today's index rebalancing.\n\nThe inclusion may attract roughly ₹1,900 crore of index-linked inflows, influencing fund flows and market exposure.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #ShriramFinance #MarketRebalance #TickerMarketIndia",
+  "threads_text": "Stock market news | Shriram Finance to Replace Trent in Sensex from December 21\n\nShriram Finance is being added to the Sensex, replacing Trent effective December 21 as part of today's index rebalancing.\n\nThe inclusion may attract roughly ₹1,900 crore of index-linked inflows, influencing fund flows and market exposure.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #Sensex #ShriramFinance #MarketRebalance #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Kotak Neo, News18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SHRIRAMFIN ₹871.00 (-0.07%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "TRENT ₹3,206.10 (-0.46%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUx2SGtldmhTMmU5ZVhtazAzeW5Hc3N3bzFWYldTcXBjNVVVWG9IT1p0aTdwN0FkQ0QzYnZKSjU4aXhWb2JfeXFBSDBnczBKcFNrOFREMFk3U1RwSjFaeVVwWFZubUxCenhjcXJJOTBPaDY2VGNIeldUVkdkNHRBUzk3WHZ5SzhjbkRsT2lWVHNtSThEaGtMX1M2bVJfVGRXYjRNakRVSTBqeVZBSk4yWTJKSzFwZlRsRTRxVkZ6eXNQaXU4QkswMzJIWmdrbmZVb1Z2SXV1cDIwcS0zMHg0ek1OT1JMUzYwNFZz0gHwAUFVX3lxTE5YVDMtdDhNY2xtNkljbklETVlwT0s2eHNac1RveWtLLU55UFJ0Y0dsd1hCb2hGdlRMdFFuZ2lsQXpjV0hMS1pHeHNodlV6RVlKcGhOQXJIemx0YzQxRmg5Nzk5WjgwQV95UnJsZURKU0RqN0hjcTFRamY5STVwVmM2eWg2cjdBTHdCOGd0TWR6R19EYnNaNUM4RW9LSExSRkc0bGJUanA4QjB6blZseTdZc19sLWVVR043ZFRpUU80SmFZeHdjdWJlQ056SHdWV3dFaW1wTllOTmVtenlaR3pDRm5VZlNmM19XblVCSmtHRw?oc=5 | https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDVtWVA3UHlMaWJaTy1VMlpuZkI3SGN1UGRvWDQ4T0RmLWVfQWtsWDBzMHBpRjl3bnhBUzFaTDRjQjlqME5OekJtWEZPOUN0QV9sZFVQWWJLUVVTdl9vUDFJdGRpMy16UGtVWjY4ai1XaEw5bi1xZk1zRHNrUzVhNTNrOVlad3FKTVMzQkRjcUdlbk9ZWVNkRUxHTUhrYWlIQ1V4YzlZMEtNMW9PaUZCQlpJd3hpZ0pvbXFOQnd3OWxCWVFqVmN4QXltcnhwY256LUpzMnhfcnFtcWlsRHY1S2tUVQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "market_down",
+      "seed": "900 attract crore finance index inflows investors linked",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Shriram Finance Ltd",
+          "symbol": "SHRIRAMFIN",
+          "price": 871.0,
+          "chg": -0.6,
+          "pct": -0.07,
+          "time_text": "18 Dec, 10:28 AM IST"
+        },
+        {
+          "name": "Trent Ltd",
+          "symbol": "TRENT",
+          "price": 3206.1,
+          "chg": -14.9,
+          "pct": -0.46,
+          "time_text": "18 Dec, 10:28 AM IST"
+        }
+      ],
+      "label": "INDEX REBALANCE",
+      "headline": "*Shriram Finance* to *Replace* Trent in *Sensex* from December 21",
+      "points": [
+        "Shriram Finance will replace Trent in the Sensex on December 21",
+        "The change is part of today's Sensex rebalancing",
+        "The swap could draw about ₹1,900 crore of index-linked inflows"
+      ],
+      "source": "NSE prices, Kotak Neo, News18"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A modern trading floor with large digital screens showing market graphs and busy workstations"
+  },
+  "telegram_message_id": 2998,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Kotak Neo, News18\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ SHRIRAMFIN ₹871.00 (-0.07%): NSE = Yahoo\n✅ TRENT ₹3,206.10 (-0.46%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVUx2SGtldmhTMmU5ZVhtazAzeW5Hc3N3bzFWYldTcXBjNVVVWG9IT1p0aTdwN0FkQ0QzYnZKSjU4aXhWb2JfeXFBSDBnczBKcFNrOFREMFk3U1RwSjFaeVVwWFZubUxCenhjcXJJOTBPaDY2VGNIeldUVkdkNHRBUzk3WHZ5SzhjbkRsT2lWVHNtSThEaGtMX1M2bVJfVGRXYjRNakRVSTBqeVZBSk4yWTJKSzFwZlRsRTRxVkZ6eXNQaXU4QkswMzJIWmdrbmZVb1Z2SXV1cDIwcS0zMHg0ek1OT1JMUzYwNFZz0gHwAUFVX3lxTE5YVDMtdDhNY2xtNkljbklETVlwT0s2eHNac1RveWtLLU55UFJ0Y0dsd1hCb2hGdlRMdFFuZ2lsQXpjV0hMS1pHeHNodlV6RVlKcGhOQXJIemx0YzQxRmg5Nzk5WjgwQV95UnJsZURKU0RqN0hjcTFRamY5STVwVmM2eWg2cjdBTHdCOGd0TWR6R19EYnNaNUM4RW9LSExSRkc0bGJUanA4QjB6blZseTdZc19sLWVVR043ZFRpUU80SmFZeHdjdWJlQ056SHdWV3dFaW1wTllOTmVtenlaR3pDRm5VZlNmM19XblVCSmtHRw?oc=5 | https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbDVtWVA3UHlMaWJaTy1VMlpuZkI3SGN1UGRvWDQ4T0RmLWVfQWtsWDBzMHBpRjl3bnhBUzFaTDRjQjlqME5OekJtWEZPOUN0QV9sZFVQWWJLUVVTdl9vUDFJdGRpMy16UGtVWjY4ai1XaEw5bi1xZk1zRHNrUzVhNTNrOVlad3FKTVMzQkRjcUdlbk9ZWVNkRUxHTUhrYWlIQ1V4YzlZMEtNMW9PaUZCQlpJd3hpZ0pvbXFOQnd3OWxCWVFqVmN4QXltcnhwY256LUpzMnhfcnFtcWlsRHY1S2tUVQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Shriram Finance to Replace Trent in Sensex from December 21",
+  "telegram_media_ids": [
+    2997
+  ]
+}
