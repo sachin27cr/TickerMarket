@@ -1,0 +1,73 @@
+{
+  "id": "12181750-ce5ab",
+  "kind": "news",
+  "created": "2026-12-18T17:50:35.917919+05:30",
+  "images": [
+    "media/2026-12-18/news-175035-6c3e_1.jpg"
+  ],
+  "caption": "Stock market news | CRED posts ₹2,846 crore revenue, 46% loss reduction\n\nCRED announced its FY2025-26 results on 18 December 2026, reporting revenue of ₹2,846 crore and a reduced operating loss of ₹159 crore, down 46% from the previous year.\nThe narrower loss reflects higher user engagement and product adoption, while the lending portfolio now exceeds ₹23,000 crore in assets and insurance membership reached 10 lakh, signalling broader revenue streams.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CRED #Earnings #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | CRED posts ₹2,846 crore revenue, 46% loss reduction\n\nCRED announced its FY2025-26 results on 18 December 2026, reporting revenue of ₹2,846 crore and a reduced operating loss of ₹159 crore, down 46% from the previous year.\n\n#StockMarketIndia #CRED #Earnings #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 16 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/cred-recorded-2846-crore-operating-revenue-in-fy26-moved-closer-to-profitability-as-operating-losses-reduced-by-46/article71830664.ece | https://www.cnbctv18.com/market/cred-reports-rs-2846-crore-revenue-fy26-operating-losses-narrow-46-pc-20057085.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "tech",
+      "seed": "846 cred crore fy26 losses narrow operating reports",
+      "tone": "up",
+      "quotes": [],
+      "label": "EARNINGS UPDATE",
+      "headline": "CRED posts *₹2,846* crore revenue, *46%* loss reduction",
+      "points": [
+        "FY2025-26 revenue reached ₹2,846 crore.",
+        "Operating losses fell 46% to ₹159 crore.",
+        "Lending AUM grew over ₹23,000 crore; insurance members hit 10 lakh."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern office desk with a laptop displaying financial charts and a coffee mug, no faces or logos."
+  },
+  "telegram_message_id": 3036,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.4 h old\n✅ headline/banner/points/body: all 16 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/cred-recorded-2846-crore-operating-revenue-in-fy26-moved-closer-to-profitability-as-operating-losses-reduced-by-46/article71830664.ece | https://www.cnbctv18.com/market/cred-reports-rs-2846-crore-revenue-fy26-operating-losses-narrow-46-pc-20057085.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - CRED posts ₹2,846 crore revenue, 46% loss reduction",
+  "telegram_media_ids": [
+    3035
+  ]
+}

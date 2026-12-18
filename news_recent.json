@@ -1301,5 +1301,115 @@
       "little",
       "squeeze"
     ]
+  },
+  {
+    "when": "2026-12-18T17:49:31.144318+05:30",
+    "title": "Carlsberg India IPO subscribed 2x by Day 2, NII portion booked 5x ; Should you bet on the beer major’s issue?",
+    "bucket": null,
+    "lead": [
+      "beer",
+      "bet",
+      "booked",
+      "carlsberg",
+      "ipo",
+      "issue",
+      "major",
+      "nii",
+      "portion",
+      "should",
+      "subscribed",
+      "you"
+    ],
+    "tokens": [
+      "11x",
+      "52x",
+      "73x",
+      "appl",
+      "beer",
+      "bet",
+      "booked",
+      "carlsberg",
+      "containers",
+      "demand",
+      "ipo",
+      "issue",
+      "lead",
+      "major",
+      "niis",
+      "portion",
+      "qib",
+      "sees",
+      "should",
+      "subscribe",
+      "subscription",
+      "times",
+      "you"
+    ]
+  },
+  {
+    "when": "2026-12-18T17:49:40.319147+05:30",
+    "title": "Apar Advertisers SME IPO opens for subscription. All you need to know about the issue",
+    "bucket": null,
+    "lead": [
+      "advertisers",
+      "all",
+      "apar",
+      "ipo",
+      "issue",
+      "know",
+      "need",
+      "opens",
+      "sme",
+      "subscription",
+      "you"
+    ],
+    "tokens": [
+      "advertisers",
+      "all",
+      "apar",
+      "dec",
+      "ipo",
+      "issue",
+      "know",
+      "need",
+      "opens",
+      "sme",
+      "subscription",
+      "technologies",
+      "transline",
+      "you"
+    ]
+  },
+  {
+    "when": "2026-12-18T17:50:38.168217+05:30",
+    "title": "CRED reports ₹2,846 crore revenue in FY26, operating losses narrow 46%",
+    "bucket": null,
+    "lead": [
+      "846",
+      "cred",
+      "crore",
+      "fy26",
+      "losses",
+      "narrow",
+      "operating",
+      "reports",
+      "revenue"
+    ],
+    "tokens": [
+      "846",
+      "closer",
+      "cred",
+      "crore",
+      "fy26",
+      "losses",
+      "moved",
+      "narrow",
+      "operating",
+      "profitability",
+      "recorded",
+      "reduced",
+      "reports",
+      "revenue"
+    ]
   }
 ]

@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows",
+  "report": "✅ confirmed by 2 outlets: Deccan Herald, The Hindu\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The headline states 'BSE Sensex up 0.47%', which contradicts the sources stating the index settled up 0.08% (the 0.47% figure refers to the intraday high, not the closing change).; The draft includes a forecast/prediction: 'may influence future market sentiment', which is not present in the sources.; The draft includes an interpretation not in the sources: 'The rise signals confidence in the banking and healthcare sectors'.\n✅ no advice, prediction or rumour language"
+}
