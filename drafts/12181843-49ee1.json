@@ -25,10 +25,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3043,
-  "posted": {},
+  "posted": {
+    "instagram": "18115385027258591",
+    "facebook": "1374383985767580_122120432559544503"
+  },
   "report_text": "✅ NIFTY 50: 50 stocks with 1-year price return\n✅ caption: all 30 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market India",
   "alt_text": "Stock market India: Ticker Market India carousel - ₹1 lakh in each Nifty 50 stock a year ago: what it is worth now",
@@ -38,5 +41,6 @@
     3040,
     3041,
     3042
-  ]
+  ],
+  "posted_at": "2026-12-18T18:56:54.339719+05:30"
 }
