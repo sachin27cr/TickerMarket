@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "BSE",
+        "last": 4317.1,
+        "chg": 364.1,
+        "pct": 9.21,
+        "prev": 3953.0,
+        "year_high": 4446.8,
+        "year_low": 2377.4,
+        "day_high": 4328.0,
+        "day_low": 4078.8,
+        "name": "BSE"
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "last": 2170.8,
+        "chg": 95.8,
+        "pct": 4.62,
+        "prev": 2075.0,
+        "year_high": 2176.0,
+        "year_low": 1583.7,
+        "day_high": 2176.0,
+        "day_low": 2069.0,
+        "name": "Sun Pharma"
+      },
+      {
+        "symbol": "CIPLA",
+        "last": 1589.5,
+        "chg": 69.0,
+        "pct": 4.54,
+        "prev": 1520.5,
+        "year_high": 1594.9,
+        "year_low": 1165.7,
+        "day_high": 1594.9,
+        "day_low": 1516.5,
+        "name": "Cipla"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VAML",
+        "last": 352.0,
+        "chg": -13.0,
+        "pct": -3.56,
+        "prev": 365.0,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 376.0,
+        "day_low": 340.0,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "INDIGO",
+        "last": 5582.0,
+        "chg": -128.0,
+        "pct": -2.24,
+        "prev": 5710.0,
+        "year_high": 5822.0,
+        "year_low": 3895.2,
+        "day_high": 5605.5,
+        "day_low": 5454.0,
+        "name": "IndiGo"
+      },
+      {
+        "symbol": "BHARTIARTL",
+        "last": 2002.4,
+        "chg": -35.6,
+        "pct": -1.75,
+        "prev": 2038.0,
+        "year_high": 2172.9,
+        "year_low": 1726.3,
+        "day_high": 2037.0,
+        "day_low": 1984.0,
+        "name": "Airtel"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "PIRAMALFIN",
+        "last": 1830.0,
+        "chg": 119.8,
+        "pct": 7.01,
+        "prev": 1710.2,
+        "year_high": 2326.4,
+        "year_low": 1490.1,
+        "day_high": 1856.9,
+        "day_low": 1729.5,
+        "name": "Piramal Finance"
+      },
+      {
+        "symbol": "NLCINDIA",
+        "last": 230.82,
+        "chg": 14.87,
+        "pct": 6.89,
+        "prev": 215.95,
+        "year_high": 387.8,
+        "year_low": 214.77,
+        "day_high": 231.8,
+        "day_low": 214.77,
+        "name": "NLC India"
+      },
+      {
+        "symbol": "YESBANK",
+        "last": 18.58,
+        "chg": 0.85,
+        "pct": 4.79,
+        "prev": 17.73,
+        "year_high": 25.78,
+        "year_low": 15.1,
+        "day_high": 18.77,
+        "day_low": 17.76,
+        "name": "Yes Bank"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "WAAREEENER",
+        "last": 2119.0,
+        "chg": -191.2,
+        "pct": -8.28,
+        "prev": 2310.2,
+        "year_high": 3557.0,
+        "year_low": 2085.0,
+        "day_high": 2321.9,
+        "day_low": 2085.0,
+        "name": "Waaree Energies"
+      },
+      {
+        "symbol": "PREMIERENE",
+        "last": 730.0,
+        "chg": -56.8,
+        "pct": -7.22,
+        "prev": 786.8,
+        "year_high": 1134.0,
+        "year_low": 660.0,
+        "day_high": 777.0,
+        "day_low": 695.4,
+        "name": "Premier Energies"
+      },
+      {
+        "symbol": "PHOENIXLTD",
+        "last": 2201.4,
+        "chg": -104.6,
+        "pct": -4.54,
+        "prev": 2306.0,
+        "year_high": 2564.7,
+        "year_low": 1465.6,
+        "day_high": 2322.6,
+        "day_low": 2201.4,
+        "name": "Phoenix Mills"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "GRAPHITE",
+        "last": 868.35,
+        "prev": 802.1,
+        "chg": 66.25,
+        "pct": 8.259568632340107,
+        "day_high": 873.0,
+        "day_low": 798.2999877929688,
+        "year_high": 874.3499755859375,
+        "year_low": 522.75,
+        "name": "Graphite India"
+      },
+      {
+        "symbol": "URBANCO",
+        "last": 206.25,
+        "prev": 191.35,
+        "chg": 14.9,
+        "pct": 7.786778155212963,
+        "day_high": 207.6999969482422,
+        "day_low": 192.3000030517578,
+        "year_high": 207.6999969482422,
+        "year_low": 100.69999694824219,
+        "name": "Urban Company"
+      },
+      {
+        "symbol": "CUB",
+        "last": 209.0,
+        "prev": 194.3,
+        "chg": 14.7,
+        "pct": 7.565620174987127,
+        "day_high": 209.0,
+        "day_low": 192.1999969482422,
+        "year_high": 253.99000549316406,
+        "year_low": 169.83749389648438,
+        "name": "City Union Bank"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VOGL",
+        "last": 26.68,
+        "prev": 28.05,
+        "chg": -1.37,
+        "pct": -4.88413547237077,
+        "day_high": 29.360000610351562,
+        "day_low": 25.989999771118164,
+        "year_high": 47.599998474121094,
+        "year_low": 25.989999771118164,
+        "name": "Vedanta Oil and Gas"
+      },
+      {
+        "symbol": "EMMVEE",
+        "last": 227.7,
+        "prev": 239.0,
+        "chg": -11.3,
+        "pct": -4.728033472803352,
+        "day_high": 240.35000610351562,
+        "day_low": 226.10000610351562,
+        "year_high": 371.54998779296875,
+        "year_low": 171.50999450683594,
+        "name": "Emmvee Photovoltaic Power"
+      },
+      {
+        "symbol": "USHAMART",
+        "last": 433.15,
+        "prev": 454.55,
+        "chg": -21.4,
+        "pct": -4.707952920470803,
+        "day_high": 459.95001220703125,
+        "day_low": 428.1499938964844,
+        "year_high": 542.5999755859375,
+        "year_low": 380.0,
+        "name": "Usha Martin"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "CENTUM",
+        "last": 5264.5,
+        "prev": 4895.1,
+        "chg": 369.4,
+        "pct": 7.54632183203611,
+        "day_high": 5289.10009765625,
+        "day_low": 4853.5,
+        "year_high": 5289.10009765625,
+        "year_low": 2044.199951171875,
+        "name": "Centum Electronics"
+      },
+      {
+        "symbol": "NFL",
+        "last": 65.72,
+        "prev": 61.17,
+        "chg": 4.55,
+        "pct": 7.438286741866923,
+        "day_high": 69.05999755859375,
+        "day_low": 64.3499984741211,
+        "year_high": 94.19999694824219,
+        "year_low": 56.0099983215332,
+        "name": "National Fertilizers"
+      },
+      {
+        "symbol": "SHAILY",
+        "last": 3799.5,
+        "prev": 3553.8,
+        "chg": 245.7,
+        "pct": 6.913726152287687,
+        "day_high": 3859.300048828125,
+        "day_low": 3553.800048828125,
+        "year_high": 3859.300048828125,
+        "year_low": 1770.9000244140625,
+        "name": "Shaily Engineering Plastics"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "JAIBALAJI",
+        "last": 65.9,
+        "prev": 70.38,
+        "chg": -4.48,
+        "pct": -6.36544472861607,
+        "day_high": 70.0,
+        "day_low": 63.369998931884766,
+        "year_high": 88.5,
+        "year_low": 53.650001525878906,
+        "name": "Jai Balaji Industries"
+      },
+      {
+        "symbol": "RATEGAIN",
+        "last": 560.05,
+        "prev": 595.55,
+        "chg": -35.5,
+        "pct": -5.960876500713627,
+        "day_high": 599.0999755859375,
+        "day_low": 555.0499877929688,
+        "year_high": 1050.0,
+        "year_low": 437.0,
+        "name": "Rategain Travel Technologies"
+      },
+      {
+        "symbol": "UTLSOLAR",
+        "last": 308.25,
+        "prev": 324.45,
+        "chg": -16.2,
+        "pct": -4.9930651872399405,
+        "day_high": 327.95001220703125,
+        "day_low": 308.25,
+        "year_high": 494.25,
+        "year_low": 172.0,
+        "name": "Fujiyama Power Systems"
+      }
+    ]
+  }
+}
