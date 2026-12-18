@@ -1,0 +1,73 @@
+{
+  "id": "12190142-c2d8b",
+  "kind": "news",
+  "created": "2026-12-19T01:42:12.203863+05:30",
+  "images": [
+    "media/2026-12-19/news-014212-42ef_1.jpg"
+  ],
+  "caption": "Stock market news | Maharashtra Oil Extractions SEBI IPO ₹370 crore approved\n\nMaharashtra Oil Extractions received SEBI approval to launch an IPO that will raise ₹370 crore through fresh shares and a promoter stake sale.\n\nThe capital will be used for manufacturing upgrades, expanding capacity, capital expenditure and working capital, supporting the company's growth in the oil sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #SEBI #MaharashtraOil #TickerMarketIndia",
+  "threads_text": "Stock market news | Maharashtra Oil Extractions SEBI IPO ₹370 crore approved\n\nMaharashtra Oil Extractions received SEBI approval to launch an IPO that will raise ₹370 crore through fresh shares and a promoter stake sale.\n\nThe capital will be used for manufacturing upgrades, expanding capacity, capital expenditure and working capital, supporting the company's growth in the oil sector.\n\n#StockMarketIndia #IPO #SEBI #MaharashtraOil #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Economic Times, Kotak Neo, NDTV Profit, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Maharashtra Oil Extractions\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbGhhaTZibW1hc1JubXhSNXVYaHVIdTBwdGRfWTBrdXBLVUNXdXI3dHZSV1BQUHo4UDlIRzA3cml0N1ZEUzlJQ1pDRmQ5Qm1VOG9mbzA0NDl1WWZ5bWR3OHVlSm55cDBKM0lQYmVOcWxoZEFYM01qYzZmY2JPcm5rd3hJcE9BQkVrSkZScm8zNTVIT0JVZ1EwM3JCWmh2VmZKbDZKVVZBY0htM0JRUFpKbWVHQlQ1MWE4SV8xWUlqdHBjV1ZDVUxTZ2hZd2V3aGRWSDdpVWNPckZtOUlvVVlNM3RR0gHnAUFVX3lxTE85ZF95X3pReGJHeTI4dW4waE5BSWdETFBCTUVtOEdONF9RclQ5N0xiWDd3SzV4ZHdYaHBvNFZhanctSlRGWnAyTXNDVFRzSGFvYjVCbVFpZ2ExNjNOYktUdkx1ZVhmZXRKa3Y0akRqZFpiQ1NFdGJMT3BPQ2c4SFVoZ205ZWstMUxZZW1qWmhRdEJOQ1dxTE91b2RsNFpEV2UzdDVVS3hFcXRCaDFSdWJHT01MV1Riai1FQk1lZk1YSG5nbkhlZktlRl9tQ0gtdlZFdGY5SS1YZDFjVjZvaUFhdlZJcnZVTQ?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/maharashtra-oil-extractions-gets-sebi-approval-for-ipo-to-raise-rs-370-crore/articleshow/136858354.cms | https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2V3M1h5QWlOZ0lhTlVHaHNhTDF4LU9uclM4TDRpaUJIRXBKUnl6dTRLcV9ibEstNlhvUENQYXRqNTl3Wks1S2JCTHl5QmxaelozaDk5MEU3azhKTUtVUW9POGtBUk9VNy1oeFh4SXlTcjhfSTY0R0hMZ2NHbHUzcEtObHRVQVJLeHczLTNfOWlTQUQwdmpXWlo1UC1pUmMtVDdTR0ZFQlJ2NTQ5Vkk3dlJQQjA4MHd5QUJyWjNJVUhZbDNxcFlpby1pa19pUFJkOFNFOWFZd0xtZXM?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlpXZ0RXRVc4OWR4cTJMUTBnbS02R3VhZ0Q1MVI1RUFPa05SYU9xMF9DQWQwM04tSHJPYXFKTWdhN0UtY0pvc1lwVlctOHp1XzlfOS1rLThCTkg1OXNjLTI3LW9mSTZWS0dxTmh3RlAwd2xYRV9feEt5NTBiU3F5N092blJrSU9pcGpKUXJQVXpyZTYtUWt6Mi0wQ1ZkTDA4RHVVcGpKX2VEWEwySXBieHhZdGNDTlk2QVRsQXV4endPSFU2czZEWG54ZlNKb1VjdmREOVM0ZjfSAeABQVVfeXFMTTVOOV9ZaEk2WkdReW9IZUNpN2JnRTlwX0tyZk9iR09IZElzbnVnTjdsNjUweV9ha0tNU3BtMXpCYjdZdXViM2dBbXhHc0N5YVpfbml3aGhZZFVkRi0tR3ZVU2FQWGtpUUd0N2hYQ09id0hNdnZYYzBmeFlQbWsxbEJBSU04QjhLaUU2S2U0TzEtZy1CVWp5R01LOHU1RWN0YkFvRHFpZndlclotWHZLdDZBdVhYazlGNzAtcTlEVDdMMkpDc0J6eW44dDhjdXhZUTVuc29pVWZ2OWxQbUIxVEM?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "ipo",
+      "seed": "370 approval crore extractions gets ipo maharashtra oil",
+      "tone": null,
+      "quotes": [],
+      "label": "SEBI APPROVAL",
+      "headline": "Maharashtra Oil Extractions *SEBI* *IPO* *₹370 crore* approved",
+      "points": [
+        "SEBI approved Maharashtra Oil Extractions' IPO to raise *₹370 crore*.",
+        "The issue includes fresh shares and a promoter stake sale.",
+        "Funds will support manufacturing upgrades, capacity expansion and working capital."
+      ],
+      "source": "Economic Times, Kotak Neo, NDTV Profit"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern oil extraction plant with pipelines and storage tanks under a clear sky."
+  },
+  "telegram_message_id": 3079,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Economic Times, Kotak Neo, NDTV Profit, The Economic Times\n✅ fresh: newest source 3.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Maharashtra Oil Extractions\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbGhhaTZibW1hc1JubXhSNXVYaHVIdTBwdGRfWTBrdXBLVUNXdXI3dHZSV1BQUHo4UDlIRzA3cml0N1ZEUzlJQ1pDRmQ5Qm1VOG9mbzA0NDl1WWZ5bWR3OHVlSm55cDBKM0lQYmVOcWxoZEFYM01qYzZmY2JPcm5rd3hJcE9BQkVrSkZScm8zNTVIT0JVZ1EwM3JCWmh2VmZKbDZKVVZBY0htM0JRUFpKbWVHQlQ1MWE4SV8xWUlqdHBjV1ZDVUxTZ2hZd2V3aGRWSDdpVWNPckZtOUlvVVlNM3RR0gHnAUFVX3lxTE85ZF95X3pReGJHeTI4dW4waE5BSWdETFBCTUVtOEdONF9RclQ5N0xiWDd3SzV4ZHdYaHBvNFZhanctSlRGWnAyTXNDVFRzSGFvYjVCbVFpZ2ExNjNOYktUdkx1ZVhmZXRKa3Y0akRqZFpiQ1NFdGJMT3BPQ2c4SFVoZ205ZWstMUxZZW1qWmhRdEJOQ1dxTE91b2RsNFpEV2UzdDVVS3hFcXRCaDFSdWJHT01MV1Riai1FQk1lZk1YSG5nbkhlZktlRl9tQ0gtdlZFdGY5SS1YZDFjVjZvaUFhdlZJcnZVTQ?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/maharashtra-oil-extractions-gets-sebi-approval-for-ipo-to-raise-rs-370-crore/articleshow/136858354.cms | https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2V3M1h5QWlOZ0lhTlVHaHNhTDF4LU9uclM4TDRpaUJIRXBKUnl6dTRLcV9ibEstNlhvUENQYXRqNTl3Wks1S2JCTHl5QmxaelozaDk5MEU3azhKTUtVUW9POGtBUk9VNy1oeFh4SXlTcjhfSTY0R0hMZ2NHbHUzcEtObHRVQVJLeHczLTNfOWlTQUQwdmpXWlo1UC1pUmMtVDdTR0ZFQlJ2NTQ5Vkk3dlJQQjA4MHd5QUJyWjNJVUhZbDNxcFlpby1pa19pUFJkOFNFOWFZd0xtZXM?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVlpXZ0RXRVc4OWR4cTJMUTBnbS02R3VhZ0Q1MVI1RUFPa05SYU9xMF9DQWQwM04tSHJPYXFKTWdhN0UtY0pvc1lwVlctOHp1XzlfOS1rLThCTkg1OXNjLTI3LW9mSTZWS0dxTmh3RlAwd2xYRV9feEt5NTBiU3F5N092blJrSU9pcGpKUXJQVXpyZTYtUWt6Mi0wQ1ZkTDA4RHVVcGpKX2VEWEwySXBieHhZdGNDTlk2QVRsQXV4endPSFU2czZEWG54ZlNKb1VjdmREOVM0ZjfSAeABQVVfeXFMTTVOOV9ZaEk2WkdReW9IZUNpN2JnRTlwX0tyZk9iR09IZElzbnVnTjdsNjUweV9ha0tNU3BtMXpCYjdZdXViM2dBbXhHc0N5YVpfbml3aGhZZFVkRi0tR3ZVU2FQWGtpUUd0N2hYQ09id0hNdnZYYzBmeFlQbWsxbEJBSU04QjhLaUU2S2U0TzEtZy1CVWp5R01LOHU1RWN0YkFvRHFpZndlclotWHZLdDZBdVhYazlGNzAtcTlEVDdMMkpDc0J6eW44dDhjdXhZUTVuc29pVWZ2OWxQbUIxVEM?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Maharashtra Oil Extractions SEBI IPO ₹370 crore approved",
+  "telegram_media_ids": [
+    3078
+  ]
+}
