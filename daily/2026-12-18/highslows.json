@@ -1,0 +1,255 @@
+{
+  "ath": 28,
+  "hi52": 38,
+  "lo52": 23,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Sun Pharma",
+          "pct": 4.62
+        },
+        {
+          "name": "Bosch",
+          "pct": 1.98
+        },
+        {
+          "name": "Torrent Pharma",
+          "pct": 1.69
+        },
+        {
+          "name": "Apollo Hospitals",
+          "pct": 0.55
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": -0.51
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Cipla",
+          "pct": 4.54
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Ambuja Cements",
+          "pct": -1.12
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 6,
+      "lo52_count": 1
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Global Health",
+          "pct": 4.24
+        },
+        {
+          "name": "Billionbrains Garage Ventures",
+          "pct": 4.23
+        },
+        {
+          "name": "Coforge",
+          "pct": 3.19
+        },
+        {
+          "name": "Aster DM Quality Care",
+          "pct": 2.98
+        },
+        {
+          "name": "Marico",
+          "pct": 1.53
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Kalyan Jewellers",
+          "pct": 2.66
+        },
+        {
+          "name": "Nykaa",
+          "pct": 1.56
+        },
+        {
+          "name": "Mankind Pharma",
+          "pct": 0.78
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Waaree Energies",
+          "pct": -8.28
+        },
+        {
+          "name": "Dalmia Bharat",
+          "pct": -2.12
+        },
+        {
+          "name": "NTPC Green",
+          "pct": -1.61
+        },
+        {
+          "name": "Suzlon",
+          "pct": -1.36
+        },
+        {
+          "name": "IRCTC",
+          "pct": 0.54
+        },
+        {
+          "name": "NLC India",
+          "pct": 6.89
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 8,
+      "lo52_count": 6
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Urban Company",
+          "pct": 7.786778155212963
+        },
+        {
+          "name": "Minda Corporation",
+          "pct": 3.5068014476475757
+        },
+        {
+          "name": "Honasa Consumer",
+          "pct": 2.406728102353034
+        },
+        {
+          "name": "Rubicon Research",
+          "pct": 1.5291936978683967
+        },
+        {
+          "name": "Anand Rathi Wealth",
+          "pct": 1.3972055888223553
+        },
+        {
+          "name": "Ather Energy",
+          "pct": 1.154022988505743
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Action Construction Equipment",
+          "pct": 2.852673916281855
+        },
+        {
+          "name": "Poonawalla Fincorp",
+          "pct": 1.1284155553483295
+        },
+        {
+          "name": "PVR INOX",
+          "pct": -1.5746221481523972
+        }
+      ],
+      "lo52": [
+        {
+          "name": "ACC",
+          "pct": -2.9369369369369287
+        },
+        {
+          "name": "Creditaccess Grameen",
+          "pct": -2.3751970572779846
+        },
+        {
+          "name": "TTML",
+          "pct": -0.8430609597924824
+        },
+        {
+          "name": "Inox Wind",
+          "pct": -0.7896335290544657
+        },
+        {
+          "name": "Birlasoft",
+          "pct": -0.7766272189348987
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -0.26241317211216414
+        }
+      ],
+      "ath_count": 10,
+      "hi52_count": 13,
+      "lo52_count": 10
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Centum Electronics",
+          "pct": 7.54632183203611
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": 6.913726152287687
+        },
+        {
+          "name": "Shreeji Shipping Global",
+          "pct": 4.532315244068716
+        },
+        {
+          "name": "Aarti Pharmalabs",
+          "pct": 3.9745094750964363
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 3.2668207811169268
+        },
+        {
+          "name": "UNIMECH",
+          "pct": 1.852415753146569
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Jubilant Pharmova",
+          "pct": 2.6749772756784713
+        },
+        {
+          "name": "AKUMS",
+          "pct": 1.8854596826776686
+        },
+        {
+          "name": "Indegene",
+          "pct": -1.1065689314914045
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Latent View Analytics",
+          "pct": -3.327716933445658
+        },
+        {
+          "name": "Arvind Fashions",
+          "pct": -2.1682699648801242
+        },
+        {
+          "name": "Finolex Industries",
+          "pct": -1.04446217451222
+        },
+        {
+          "name": "CSB Bank",
+          "pct": -0.6221408966148174
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -0.33020066040132373
+        },
+        {
+          "name": "Equitas Small Finance Bank",
+          "pct": 1.649397335588922
+        }
+      ],
+      "ath_count": 8,
+      "hi52_count": 11,
+      "lo52_count": 6
+    }
+  }
+}
