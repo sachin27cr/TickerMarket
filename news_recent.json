@@ -1,115 +1,5 @@
 [
   {
-    "when": "2026-12-16T13:31:05.029995+05:30",
-    "title": "Sillverton Industries IPO opens for subscription. Should you apply or skip?",
-    "bucket": null,
-    "lead": [
-      "apply",
-      "industries",
-      "ipo",
-      "opens",
-      "should",
-      "sillverton",
-      "skip",
-      "subscription",
-      "you"
-    ],
-    "tokens": [
-      "apply",
-      "band",
-      "brokerag",
-      "brokerage",
-      "check",
-      "industries",
-      "ipo",
-      "lot",
-      "objectives",
-      "opens",
-      "price",
-      "should",
-      "sillverton",
-      "size",
-      "skip",
-      "subscription",
-      "view",
-      "you"
-    ]
-  },
-  {
-    "when": "2026-12-16T13:34:00.634126+05:30",
-    "title": "SENSEX, NIFTY50 see rollercoaster ride in 2026: From Middle East war to rising crude oil prices; key factors that shaped stock market",
-    "bucket": "crude_oil",
-    "lead": [
-      "2026",
-      "crude",
-      "east",
-      "factors",
-      "key",
-      "middle",
-      "nifty50",
-      "oil",
-      "prices",
-      "ride",
-      "rising",
-      "rollercoaster",
-      "see",
-      "sensex",
-      "shaped",
-      "war"
-    ],
-    "tokens": [
-      "2026",
-      "crude",
-      "dec",
-      "east",
-      "factors",
-      "key",
-      "middle",
-      "nifty50",
-      "oil",
-      "palm",
-      "prices",
-      "ride",
-      "rising",
-      "rollercoaster",
-      "see",
-      "sensex",
-      "shaped",
-      "steady",
-      "war"
-    ]
-  },
-  {
-    "when": "2026-12-16T13:34:12.372449+05:30",
-    "title": "Premier Energies to invest in US-based Heliene to boost solar module manufacturing",
-    "bucket": null,
-    "lead": [
-      "based",
-      "boost",
-      "energies",
-      "heliene",
-      "invest",
-      "manufacturing",
-      "module",
-      "premier",
-      "solar"
-    ],
-    "tokens": [
-      "based",
-      "boost",
-      "energies",
-      "expand",
-      "heliene",
-      "invest",
-      "manufacturer",
-      "manufacturing",
-      "module",
-      "partnership",
-      "premier",
-      "solar"
-    ]
-  },
-  {
     "when": "2026-12-16T17:48:53.303415+05:30",
     "title": "Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700",
     "bucket": null,
@@ -1318,6 +1208,98 @@
       "second",
       "subscribed",
       "unit"
+    ]
+  },
+  {
+    "when": "2026-12-18T16:18:20.468791+05:30",
+    "title": "Rs 10 Plastic Note Viral Video Is Fake: RBI Clarifies No Polymer Banknotes Have Been Issued",
+    "bucket": "rbi_rates",
+    "lead": [
+      "banknotes",
+      "clarifies",
+      "fake",
+      "have",
+      "issued",
+      "note",
+      "plastic",
+      "polymer",
+      "rbi",
+      "video",
+      "viral"
+    ],
+    "tokens": [
+      "banknotes",
+      "calls",
+      "check",
+      "claims",
+      "clarifies",
+      "fact",
+      "fake",
+      "has",
+      "have",
+      "issued",
+      "misinformation",
+      "note",
+      "notes",
+      "plastic",
+      "polymer",
+      "rbi",
+      "rejects",
+      "revealed",
+      "video",
+      "viral"
+    ]
+  },
+  {
+    "when": "2026-12-18T16:20:18.340969+05:30",
+    "title": "IndiGo shares slide on oil spike, Adani airline buzz",
+    "bucket": null,
+    "lead": [
+      "adani",
+      "airline",
+      "buzz",
+      "indigo",
+      "oil",
+      "slide",
+      "spike"
+    ],
+    "tokens": [
+      "adani",
+      "airline",
+      "buzz",
+      "days",
+      "fall",
+      "foray",
+      "indigo",
+      "oil",
+      "slide",
+      "spike",
+      "two"
+    ]
+  },
+  {
+    "when": "2026-12-18T16:21:56.885559+05:30",
+    "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
+    "bucket": null,
+    "lead": [
+      "bankers",
+      "boom",
+      "cheer",
+      "fee",
+      "ipo",
+      "leaves",
+      "little",
+      "squeeze"
+    ],
+    "tokens": [
+      "bankers",
+      "boom",
+      "cheer",
+      "fee",
+      "ipo",
+      "leaves",
+      "little",
+      "squeeze"
     ]
   }
 ]

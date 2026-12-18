@@ -1,0 +1,82 @@
+{
+  "id": "12181620-06223",
+  "kind": "news",
+  "created": "2026-12-18T16:20:15.675730+05:30",
+  "images": [
+    "media/2026-12-18/news-162015-180e_1.jpg"
+  ],
+  "caption": "Stock market news | IndiGo shares slide on oil spike\n\nOn 18 Dec 2026 IndiGo shares slid as crude oil prices spiked, reflecting market reaction to higher fuel costs.\n\nThe decline highlights investor focus on airline fuel expenses and speculation around Adani Group's planned airline venture.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndiGo #IndianStocks #OilPrices #TickerMarketIndia",
+  "threads_text": "Stock market news | IndiGo shares slide on oil spike\n\nOn 18 Dec 2026 IndiGo shares slid as crude oil prices spiked, reflecting market reaction to higher fuel costs.\n\nThe decline highlights investor focus on airline fuel expenses and speculation around Adani Group's planned airline venture.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndiGo #IndianStocks #OilPrices #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "INDIGO ₹5,582.00 (-2.24%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece | https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece | https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 18 Dec 2026",
+      "theme": "market_down",
+      "seed": "adani airline buzz indigo oil slide spike",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "InterGlobe Aviation Ltd",
+          "symbol": "INDIGO",
+          "price": 5582.0,
+          "chg": -128.0,
+          "pct": -2.24,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "AIRLINE BUZZ",
+      "headline": "IndiGo *shares* *slide* on *oil* spike",
+      "points": [
+        "IndiGo shares fell after crude oil prices rose",
+        "Adani Group is exploring partnership with IndiGo co-founder Rakesh Gangwal",
+        "Shares declined about 6% over two days"
+      ],
+      "source": "NSE prices, Business Standard, BusinessLine"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A runway with an empty aircraft parked under a cloudy sky, fuel trucks positioned nearby."
+  },
+  "telegram_message_id": 3017,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, BusinessLine\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ INDIGO ₹5,582.00 (-2.24%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece | https://www.thehindubusinessline.com/markets/stock-markets/indigo-shares-slide-on-oil-spike-adani-airline-buzz/article71830429.ece | https://www.business-standard.com/markets/news/indigo-shares-fall-6-in-two-days-on-oil-spike-adani-s-airline-foray-buzz-126121800210_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IndiGo shares slide on oil spike",
+  "telegram_media_ids": [
+    3016
+  ]
+}
