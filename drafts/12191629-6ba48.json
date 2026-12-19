@@ -1,0 +1,74 @@
+{
+  "id": "12191629-6ba48",
+  "kind": "weekly_ath",
+  "created": "2026-12-19T16:29:56.435753+05:30",
+  "images": [
+    "media/2026-12-19/weekly_ath-162956-0aa7_1.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_2.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_3.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_4.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_5.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_6.jpg",
+    "media/2026-12-19/weekly_ath-162956-0aa7_7.jpg"
+  ],
+  "caption": "Stocks at all-time highs this week (14-18 Dec 2026)\n\n49 stocks across the four market-cap groups made a new all-time high in the week of 14-18 Dec 2026.\n\nLarge Cap: 11 stocks - Sun Pharma (+12.65%), Zydus (+6.73%), Torrent Pharma (+5.53%)\nMid Cap: 9 stocks - Aster DM Quality Care (+10.89%), Global Health (+7.73%), Glenmark Pharmaceuticals (+7.51%)\nSmall Cap: 18 stocks - Minda Corporation (+14.59%), INOX India (+14.38%), Rubicon Research (+10.67%)\nMicro Cap: 11 stocks - Centum Electronics (+21.97%), Greaves Cotton (+10.81%), Pearl Global Industries (+8.44%)\n\nWeekly % change shown in brackets. Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Stocks listed for less than 52 weeks are not included. Swipe for up to 10 stocks in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time highs this week (14-18 Dec 2026)\n\n49 stocks across the four market-cap groups made a new all-time high in the week of 14-18 Dec 2026.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (11 Dec -> 18 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 100 stocks checked; 11 all-time highs, 3 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 9 all-time highs, 12 52-week lows; 1 dropped (Yahoo and NSE levels differ)"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 243 stocks checked; 18 all-time highs, 23 52-week lows; 5 listed < 1 year skipped, 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 245 stocks checked; 11 all-time highs, 20 52-week lows; 8 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "11 stock(s) left out - Yahoo history does not match NSE closes: CHOICEIN, DOMS, GABRIEL, RHIM, VISL, VOGL, GUJALKALI, JAIBALAJI, SEDEMAC, TARC, WAKEFIT"
+    ],
+    [
+      "ok",
+      "caption: all 25 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 3105,
+  "posted": {},
+  "report_text": "✅ weekly % from NSE bhavcopy closes (11 Dec -> 18 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 100 stocks checked; 11 all-time highs, 3 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 9 all-time highs, 12 52-week lows; 1 dropped (Yahoo and NSE levels differ)\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 243 stocks checked; 18 all-time highs, 23 52-week lows; 5 listed < 1 year skipped, 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 245 stocks checked; 11 all-time highs, 20 52-week lows; 8 listed < 1 year skipped\n✅ 11 stock(s) left out - Yahoo history does not match NSE closes: CHOICEIN, DOMS, GABRIEL, RHIM, VISL, VOGL, GUJALKALI, JAIBALAJI, SEDEMAC, TARC, WAKEFIT\n✅ caption: all 25 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high this week",
+  "alt_text": "Stocks at all-time high this week: Ticker Market India carousel - Stocks at all-time highs this week (14-18 Dec 2026)",
+  "telegram_media_ids": [
+    3098,
+    3099,
+    3100,
+    3101,
+    3102,
+    3103,
+    3104
+  ]
+}
