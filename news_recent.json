@@ -127,5 +127,71 @@
       "times",
       "you"
     ]
+  },
+  {
+    "when": "2026-12-19T10:21:33.764381+05:30",
+    "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
+    "bucket": null,
+    "lead": [
+      "agro",
+      "bambino",
+      "bonus",
+      "bosch",
+      "dates",
+      "dec",
+      "dividend",
+      "gail",
+      "industries",
+      "issue",
+      "next",
+      "record",
+      "split",
+      "upcoming"
+    ],
+    "tokens": [
+      "agro",
+      "bambino",
+      "bonus",
+      "bosch",
+      "dates",
+      "dec",
+      "dividend",
+      "gail",
+      "industries",
+      "issue",
+      "next",
+      "record",
+      "split",
+      "upcoming"
+    ]
+  },
+  {
+    "when": "2026-12-19T10:48:06.247173+05:30",
+    "title": "Patanjali Foods puts ₹965 crore share buyback on hold - Here's what the company said",
+    "bucket": null,
+    "lead": [
+      "965",
+      "buyback",
+      "company",
+      "crore",
+      "foods",
+      "here",
+      "hold",
+      "patanjali",
+      "puts",
+      "what"
+    ],
+    "tokens": [
+      "965",
+      "buyback",
+      "company",
+      "crore",
+      "foods",
+      "here",
+      "hold",
+      "patanjali",
+      "puts",
+      "what"
+    ]
   }
 ]

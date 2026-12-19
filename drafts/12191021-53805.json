@@ -1,0 +1,98 @@
+{
+  "id": "12191021-53805",
+  "kind": "news",
+  "created": "2026-12-19T10:21:30.612491+05:30",
+  "images": [
+    "media/2026-12-19/news-102130-7e24_1.jpg"
+  ],
+  "caption": "Stock market news | GAIL ₹5 interim dividend record date set 22 Dec\n\nThree Indian companies announced corporate actions next week. GAIL will pay a ₹5 interim dividend, Bambino Agro Industries a ₹1.60 final dividend, and Bosch a 3:1 bonus issue with a 5:1 stock split. All record dates fall between 22 and 23 December 2026.\nInvestors must note these dates to be eligible for the dividend, bonus shares, or split. Missing the record date means they will not receive the benefit, affecting portfolio returns.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianStocks #Dividends #CorporateActions #TickerMarketIndia",
+  "threads_text": "Stock market news | GAIL ₹5 interim dividend record date set 22 Dec\n\nThree Indian companies announced corporate actions next week. GAIL will pay a ₹5 interim dividend, Bambino Agro Industries a ₹1.60 final dividend, and Bosch a 3:1 bonus issue with a 5:1 stock split. All record dates fall between 22 and 23 December 2026. Investors must note these dates to be eligible for the dividend, bonus shares, or split.\n\n#StockMarketIndia #IndianStocks #Dividends #CorporateActions #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 23 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "GAIL ₹189.53 (+1.35%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "BOSCHLTD ₹59,100.00 (+1.98%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Bambino Agro Industries\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 19 Dec 2026",
+      "theme": "market_up",
+      "seed": "agro bambino bonus bosch dates dec dividend gail",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "GAIL (India) Ltd",
+          "symbol": "GAIL",
+          "price": 189.53,
+          "chg": 2.52,
+          "pct": 1.35,
+          "time_text": "18 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Bosch Ltd",
+          "symbol": "BOSCHLTD",
+          "price": 59100.0,
+          "chg": 1150.0,
+          "pct": 1.98,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND ALERT",
+      "headline": "GAIL *₹5* interim dividend record date set *22 Dec*",
+      "points": [
+        "GAIL's interim dividend of ₹5 has record date on 22 December 2026.",
+        "Bambino Agro's final dividend of ₹1.60 record date is 23 December 2026.",
+        "Bosch's 3:1 bonus issue and 5:1 stock split record date is 23 December 2026."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A close‑up of a stock certificate and dividend cheque on a wooden desk."
+  },
+  "telegram_message_id": 3086,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 23 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ GAIL ₹189.53 (+1.35%): NSE = Yahoo\n✅ BOSCHLTD ₹59,100.00 (+1.98%): NSE = Yahoo\n⚠️ no NSE listing matched \"Bambino Agro Industries\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - GAIL ₹5 interim dividend record date set 22 Dec",
+  "telegram_media_ids": [
+    3085
+  ]
+}

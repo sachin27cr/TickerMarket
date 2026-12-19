@@ -1,0 +1,82 @@
+{
+  "id": "12191048-3dd5c",
+  "kind": "news",
+  "created": "2026-12-19T10:48:03.174705+05:30",
+  "images": [
+    "media/2026-12-19/news-104803-d251_1.jpg"
+  ],
+  "caption": "Stock market news | Patanjali Foods ₹965 crore buyback on hold at ₹400 price\n\nPatanjali Foods announced that the *₹965 crore* share buyback approved last week is now on hold. The buyback was to be executed through the open market route at a price of up to *₹400* per share.\n\nThe pause may affect investor sentiment and the company's capital allocation, as buybacks can support share price and signal confidence.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PatanjaliFoods #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Patanjali Foods ₹965 crore buyback on hold at ₹400 price\n\nPatanjali Foods announced that the *₹965 crore* share buyback approved last week is now on hold. The buyback was to be executed through the open market route at a price of up to *₹400* per share.\n\nThe pause may affect investor sentiment and the company's capital allocation, as buybacks can support share price and signal confidence.\n\n#StockMarketIndia #PatanjaliFoods #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PATANJALI ₹311.40 (-0.51%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/patanjali-foods-share-price-965-crore-share-buyback-put-on-hold-board-to-revisit-terms-next-date-20057372.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 19 Dec 2026",
+      "theme": "market_down",
+      "seed": "965 buyback company crore foods here hold patanjali",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Patanjali Foods Ltd",
+          "symbol": "PATANJALI",
+          "price": 311.4,
+          "chg": -1.6,
+          "pct": -0.51,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BUYBACK HOLD",
+      "headline": "Patanjali Foods *₹965 crore* buyback on hold at *₹400* price",
+      "points": [
+        "Patanjali Foods approved a *₹965 crore* share buyback last week.",
+        "The buyback was to be done via the open market route.",
+        "The company placed the buyback on hold, price up to *₹400* per share."
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A trading floor screen showing live share price numbers and market graphs, without any logos or text."
+  },
+  "telegram_message_id": 3088,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 3.1 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ PATANJALI ₹311.40 (-0.51%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/patanjali-foods-share-price-965-crore-share-buyback-put-on-hold-board-to-revisit-terms-next-date-20057372.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Patanjali Foods ₹965 crore buyback on hold at ₹400 price",
+  "telegram_media_ids": [
+    3087
+  ]
+}
