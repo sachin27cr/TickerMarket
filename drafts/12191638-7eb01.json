@@ -1,0 +1,96 @@
+{
+  "id": "12191638-7eb01",
+  "kind": "reel_ath",
+  "created": "2026-12-19T16:38:00.333207+05:30",
+  "images": [
+    "media/2026-12-19/reel_ath-163800-3c09_cover.jpg"
+  ],
+  "caption": "Stocks at all-time high | 49 all-time highs, 58 52-week lows this week\n\nAll-time highs this week (49):\n\nLarge Cap (11): Sun Pharma (+12.65%), Zydus (+6.73%), Torrent Pharma (+5.53%), Bosch (+3.87%), Apollo Hospitals (+2.86%), Eicher Motors (+1.33%) and 5 more in the reel\n\nMid Cap (9): Aster DM Quality Care (+10.89%), Global Health (+7.73%), Glenmark Pharmaceuticals (+7.51%), Billionbrains Garage Ventures (+4.24%), Coforge (+2.69%), Marico (+2.02%) and 3 more in the reel\n\nSmall Cap (18): Minda Corporation (+14.59%), INOX India (+14.38%), Rubicon Research (+10.67%), Ather Energy (+8.81%), Honasa Consumer (+8.73%), Urban Company (+8.65%) and 12 more in the reel\n\nMicro Cap (11): Centum Electronics (+21.97%), Greaves Cotton (+10.81%), Pearl Global Industries (+8.44%), Shaily Engineering Plastics (+7.76%), UNIMECH (+5.84%), Leela Palaces Hotels & Resorts (+5.71%) and 5 more in the reel\n\n52-week lows this week (58):\n\nLarge Cap (3): Ambuja Cements (-6.87%), ONGC (-1.04%), PFC (-0.55%)\n\nMid Cap (12): Waaree Energies (-10.94%), Dalmia Bharat (-6.87%), Patanjali Foods (-6.63%), Godfrey Phillips India (-4.86%), Torrent Power (-1.82%), PI Industries (-1.51%) and 6 more in the reel\n\nSmall Cap (23): Afcons Infrastructure (-10.33%), ACC (-9.15%), JBM Auto (-7.98%), Birlasoft (-7.34%), Jaiprakash Power Ventures (-6.63%), India Cements (-5.87%) and 17 more in the reel\n\nMicro Cap (20): Arvind Fashions (-6.98%), Piccadily Agro Industries (-6.85%), Newgen Software Technologies (-5.49%), CSB Bank (-5.17%), Electrosteel Castings (-3.49%), C.E. Info Systems (-3.36%) and 14 more in the reel\n\nWeekly % change in brackets.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time high | 49 all-time highs, 58 52-week lows this week\n\nAll-time highs this week (49):\n\nLarge Cap (11): Sun Pharma (+12.65%), Zydus (+6.73%), Torrent Pharma (+5.53%), Bosch (+3.87%), Apollo Hospitals (+2.86%), Eicher Motors (+1.33%) and 5 more in the reel\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (11 Dec -> 18 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 100 stocks checked; 11 all-time highs, 3 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 9 all-time highs, 12 52-week lows; 1 dropped (Yahoo and NSE levels differ)"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 243 stocks checked; 18 all-time highs, 23 52-week lows; 5 listed < 1 year skipped, 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 245 stocks checked; 11 all-time highs, 20 52-week lows; 8 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "11 stock(s) left out - Yahoo history does not match NSE closes: CHOICEIN, DOMS, GABRIEL, RHIM, VISL, VOGL, GUJALKALI, JAIBALAJI, SEDEMAC, TARC, WAKEFIT"
+    ],
+    [
+      "ok",
+      "voice-over: en-IN-PrabhatNeural"
+    ],
+    [
+      "ok",
+      "reel: 22 scenes, 104 s, 10.0 MB"
+    ],
+    [
+      "ok",
+      "caption: all 66 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-19/reel_ath-163800-3c09.mp4"
+  },
+  "telegram_message_id": 3107,
+  "posted": {},
+  "video": "media/2026-12-19/reel_ath-163800-3c09.mp4",
+  "script": [
+    "1. Stocks at all-time high. This week, 49 stocks hit an all-time high, and 58 sank to a 52-week low. Here are all the names.",
+    "2. First, all-time highs. In large caps, 11 stocks hit an all-time high.",
+    "3. (on-screen list, no voice)",
+    "4. In mid caps, 9 stocks hit an all-time high.",
+    "5. (on-screen list, no voice)",
+    "6. In small caps, 18 stocks hit an all-time high.",
+    "7. (on-screen list, no voice)",
+    "8. (on-screen list, no voice)",
+    "9. In micro caps, 11 stocks hit an all-time high.",
+    "10. (on-screen list, no voice)",
+    "11. Now the 52-week lows. In large caps, 3 stocks fell to a 52-week low.",
+    "12. In mid caps, 12 stocks fell to a 52-week low.",
+    "13. (on-screen list, no voice)",
+    "14. In small caps, 23 stocks fell to a 52-week low.",
+    "15. (on-screen list, no voice)",
+    "16. (on-screen list, no voice)",
+    "17. (on-screen list, no voice)",
+    "18. In micro caps, 20 stocks fell to a 52-week low.",
+    "19. (on-screen list, no voice)",
+    "20. (on-screen list, no voice)",
+    "21. (on-screen list, no voice)",
+    "22. For more market data, visit our page and follow Ticker Market India."
+  ],
+  "report_text": "✅ weekly % from NSE bhavcopy closes (11 Dec -> 18 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 100 stocks checked; 11 all-time highs, 3 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 9 all-time highs, 12 52-week lows; 1 dropped (Yahoo and NSE levels differ)\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 243 stocks checked; 18 all-time highs, 23 52-week lows; 5 listed < 1 year skipped, 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 245 stocks checked; 11 all-time highs, 20 52-week lows; 8 listed < 1 year skipped\n✅ 11 stock(s) left out - Yahoo history does not match NSE closes: CHOICEIN, DOMS, GABRIEL, RHIM, VISL, VOGL, GUJALKALI, JAIBALAJI, SEDEMAC, TARC, WAKEFIT\n✅ voice-over: en-IN-PrabhatNeural\n✅ reel: 22 scenes, 104 s, 10.0 MB\n✅ caption: all 66 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high",
+  "telegram_media_ids": [
+    3106
+  ]
+}
