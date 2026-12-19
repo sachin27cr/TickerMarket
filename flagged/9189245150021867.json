@@ -1,0 +1,5 @@
+{
+  "kind": "weekly_ath",
+  "title": "weekly-ath:2026-12-14",
+  "report": "✅ weekly % from NSE bhavcopy closes (11 Dec -> 18 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 11 all-time highs, 3 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 9 all-time highs, 12 52-week lows; 1 dropped (Yahoo and NSE levels differ)\n❌ Small Cap (NIFTY SMALLCAP 250): NSE list unavailable (NIFTY SMALLCAP 250: only 161 stocks priced; marketWatchApi: 0 of 225+ rows readable; marketWatchApi: 0 of 225+ rows readable; indexTrackerApi: HTTP 200; equity-stockIndices: HTTP 200)\n❌ Micro Cap (NIFTY MICROCAP 250): NSE list unavailable (NIFTY MICROCAP 250: only 125 stocks priced; marketWatchApi: 0 of 225+ rows readable; marketWatchApi: 0 of 225+ rows readable; indexTrackerApi: HTTP 200; equity-stockIndices: HTTP 200)\n❌ need all 4 market-cap groups for this post\n✅ no advice, prediction or rumour language"
+}
