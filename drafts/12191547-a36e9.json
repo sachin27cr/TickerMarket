@@ -1,0 +1,82 @@
+{
+  "id": "12191547-a36e9",
+  "kind": "news",
+  "created": "2026-12-19T15:47:12.154098+05:30",
+  "images": [
+    "media/2026-12-19/news-154712-3009_1.jpg"
+  ],
+  "caption": "Stock market news | Aurobindo Pharma arm buys 70% stake in Lightning Intermediate\n\nOn 18 December 2026, Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, entered into a definitive agreement to acquire a 70% stake in US supplements company Lightning Intermediate I, LLC for $115.5 million.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AurobindoPharma #PharmaStocks #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Aurobindo Pharma arm buys 70% stake in Lightning Intermediate\n\nOn 18 December 2026, Vespyr Brands, a wholly owned subsidiary of Aurobindo Pharma USA, entered into a definitive agreement to acquire a 70% stake in US supplements company Lightning Intermediate I, LLC for $115.5 million.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AurobindoPharma #PharmaStocks #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "AUROPHARMA ₹1,929.40 (+0.69%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html | https://www.cnbctv18.com/market/aurobindo-arm-buys-70-stake-in-us-supplements-company-expects-%25e2%2582%25b92-8-earnings-per-share-boost-20057434.htm | https://www.thehindubusinessline.com/companies/aurobindo-pharma-buys-70-stake-in-us-based-lightning-intermediate-for-115-mn/article71834124.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 19 Dec 2026",
+      "theme": "market_up",
+      "seed": "115 acquires all arm aurobindo firm intermediate know",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Aurobindo Pharma Ltd",
+          "symbol": "AUROPHARMA",
+          "price": 1929.4,
+          "chg": 13.3,
+          "pct": 0.69,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "OVERSEAS ACQUISITION",
+      "headline": "Aurobindo Pharma arm buys *70% stake* in Lightning Intermediate",
+      "points": [
+        "Vespyr Brands agreed to buy 70% of Lightning Intermediate I, LLC.",
+        "The deal was signed on 18 December 2026 for $115.5 million.",
+        "Combined revenues will exceed $120 million after the acquisition."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18, Mint"
+    },
+    "news_sector": "pharma",
+    "photo_prompt": "Assorted dietary supplement bottles and capsules arranged neatly on a modern white production table in a bright facility."
+  },
+  "telegram_message_id": 3094,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Mint\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ AUROPHARMA ₹1,929.40 (+0.69%): NSE = Yahoo\n✅ written by gemini; sources: https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html | https://www.cnbctv18.com/market/aurobindo-arm-buys-70-stake-in-us-supplements-company-expects-%25e2%2582%25b92-8-earnings-per-share-boost-20057434.htm | https://www.thehindubusinessline.com/companies/aurobindo-pharma-buys-70-stake-in-us-based-lightning-intermediate-for-115-mn/article71834124.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Aurobindo Pharma arm buys 70% stake in Lightning Intermediate",
+  "telegram_media_ids": [
+    3093
+  ]
+}

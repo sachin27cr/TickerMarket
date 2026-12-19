@@ -1,0 +1,86 @@
+{
+  "id": "12191551-428c9",
+  "kind": "news",
+  "created": "2026-12-19T15:51:28.737925+05:30",
+  "images": [
+    "media/2026-12-19/news-155128-cf66_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Oil to consider interim dividend for FY27\n\nIndian Oil's board will meet next week to consider an interim dividend for FY27 and set a record date for shareholders. The company disclosed that it paid ₹3.25 per share over the past year, giving a 2.24% yield at the cited share price.\n\nThe dividend decision signals cash returns to investors and provides a yield reference for retail shareholders. Tracking past payouts helps gauge the attractiveness of the stock compared to other PSU offerings.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianOil #Dividend #PSU #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Oil to consider interim dividend for FY27\n\nIndian Oil's board will meet next week to consider an interim dividend for FY27 and set a record date for shareholders. The company disclosed that it paid ₹3.25 per share over the past year, giving a 2.24% yield at the cited share price.\n\nThe dividend decision signals cash returns to investors and provides a yield reference for retail shareholders.\n\n#StockMarketIndia #IndianOil #Dividend #PSU #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "IOC ₹145.00 (+1.81%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 19 Dec 2026",
+      "theme": "oil",
+      "seed": "announcement check date dividend next oil past payout",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "symbol": "IOC",
+          "price": 145.0,
+          "chg": 2.58,
+          "pct": 1.81,
+          "time_text": "18 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND UPDATE",
+      "headline": "Indian Oil to consider *interim* *dividend* for *FY27*",
+      "points": [
+        "Board scheduled to consider an interim dividend for FY27",
+        "Record date to be announced next week",
+        "Paid ₹3.25 per share last year, 2.24% annual yield"
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A large refinery complex with towering storage tanks and pipelines against a clear sky"
+  },
+  "telegram_message_id": 3096,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ IOC ₹145.00 (+1.81%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Oil to consider interim dividend for FY27",
+  "telegram_media_ids": [
+    3095
+  ]
+}
