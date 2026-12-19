@@ -1,0 +1,322 @@
+{
+  "Large Cap": {
+    "index": "NIFTY 100",
+    "gainers": [
+      {
+        "symbol": "SUNPHARMA",
+        "name": "Sun Pharma",
+        "start": 1927.0,
+        "end": 2170.8,
+        "pct": 12.651790347690719
+      },
+      {
+        "symbol": "ZYDUSLIFE",
+        "name": "Zydus",
+        "start": 1254.9,
+        "end": 1339.3,
+        "pct": 6.72563550880547
+      },
+      {
+        "symbol": "CIPLA",
+        "name": "Cipla",
+        "start": 1496.0,
+        "end": 1589.5,
+        "pct": 6.25
+      },
+      {
+        "symbol": "BSE",
+        "name": "BSE",
+        "start": 4085.0,
+        "end": 4317.1,
+        "pct": 5.681762545899641
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "name": "Max Healthcare",
+        "start": 1081.9,
+        "end": 1142.9,
+        "pct": 5.638229041501062
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "INFY",
+        "name": "Infosys",
+        "start": 1204.0,
+        "end": 1098.9,
+        "pct": -8.729235880398663
+      },
+      {
+        "symbol": "AMBUJACEM",
+        "name": "Ambuja Cements",
+        "start": 366.15,
+        "end": 341.0,
+        "pct": -6.868769629933082
+      },
+      {
+        "symbol": "LTM",
+        "name": "LTM",
+        "start": 4435.0,
+        "end": 4161.2,
+        "pct": -6.173618940248031
+      },
+      {
+        "symbol": "VAML",
+        "name": "Vedanta Aluminium Metal",
+        "start": 371.95,
+        "end": 349.15,
+        "pct": -6.129856163462835
+      },
+      {
+        "symbol": "GAIL",
+        "name": "GAIL",
+        "start": 201.72,
+        "end": 189.53,
+        "pct": -6.043029942494546
+      }
+    ],
+    "count": 100,
+    "last_day": "2026-12-18",
+    "prev_day": "2026-12-11"
+  },
+  "Mid Cap": {
+    "index": "NIFTY MIDCAP 150",
+    "gainers": [
+      {
+        "symbol": "ASTERDM",
+        "name": "Aster DM Quality Care",
+        "start": 793.55,
+        "end": 880.0,
+        "pct": 10.894083548610679
+      },
+      {
+        "symbol": "LUPIN",
+        "name": "Lupin",
+        "start": 2080.0,
+        "end": 2285.0,
+        "pct": 9.85576923076923
+      },
+      {
+        "symbol": "APARINDS",
+        "name": "Apar Industries",
+        "start": 14730.0,
+        "end": 16113.0,
+        "pct": 9.389002036659878
+      },
+      {
+        "symbol": "MEDANTA",
+        "name": "Global Health",
+        "start": 1481.6,
+        "end": 1596.2,
+        "pct": 7.73488120950325
+      },
+      {
+        "symbol": "GLENMARK",
+        "name": "Glenmark Pharmaceuticals",
+        "start": 3019.6,
+        "end": 3246.5,
+        "pct": 7.514240296728046
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "MAHABANK",
+        "name": "Bank of Maharashtra",
+        "start": 107.16,
+        "end": 94.0,
+        "pct": -12.280701754385962
+      },
+      {
+        "symbol": "WAAREEENER",
+        "name": "Waaree Energies",
+        "start": 2379.3,
+        "end": 2119.0,
+        "pct": -10.940192493590558
+      },
+      {
+        "symbol": "PREMIERENE",
+        "name": "Premier Energies",
+        "start": 815.5,
+        "end": 730.0,
+        "pct": -10.484365419987737
+      },
+      {
+        "symbol": "RADICO",
+        "name": "Radico Khaitan",
+        "start": 4650.4,
+        "end": 4270.0,
+        "pct": -8.1799415104077
+      },
+      {
+        "symbol": "UPL",
+        "name": "UPL",
+        "start": 543.4,
+        "end": 502.15,
+        "pct": -7.591093117408907
+      }
+    ],
+    "count": 149,
+    "last_day": "2026-12-18",
+    "prev_day": "2026-12-11"
+  },
+  "Small Cap": {
+    "index": "NIFTY SMALLCAP 250",
+    "gainers": [
+      {
+        "symbol": "BLS",
+        "name": "BLS International Services",
+        "start": 236.97,
+        "end": 290.2,
+        "pct": 22.462758999029408
+      },
+      {
+        "symbol": "POLYMED",
+        "name": "Poly Medicure",
+        "start": 1548.9,
+        "end": 1834.2,
+        "pct": 18.419523532829746
+      },
+      {
+        "symbol": "MINDACORP",
+        "name": "Minda Corporation",
+        "start": 723.8,
+        "end": 829.4,
+        "pct": 14.589665653495446
+      },
+      {
+        "symbol": "CMPDI",
+        "name": "CMPDI",
+        "start": 194.67,
+        "end": 222.72,
+        "pct": 14.408999845893057
+      },
+      {
+        "symbol": "INOXINDIA",
+        "name": "INOX India",
+        "start": 2339.0,
+        "end": 2675.4,
+        "pct": 14.38221462163318
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SCI",
+        "name": "Shipping Corporation Of India",
+        "start": 244.88,
+        "end": 204.47,
+        "pct": -16.501960143743872
+      },
+      {
+        "symbol": "EMMVEE",
+        "name": "Emmvee Photovoltaic Power",
+        "start": 260.8,
+        "end": 227.7,
+        "pct": -12.691717791411051
+      },
+      {
+        "symbol": "AFCONS",
+        "name": "Afcons Infrastructure",
+        "start": 216.16,
+        "end": 193.84,
+        "pct": -10.32568467801628
+      },
+      {
+        "symbol": "OLAELEC",
+        "name": "Ola Electric Mobility",
+        "start": 33.38,
+        "end": 29.98,
+        "pct": -10.185739964050335
+      },
+      {
+        "symbol": "FINCABLES",
+        "name": "Finolex Cables",
+        "start": 1194.3,
+        "end": 1079.0,
+        "pct": -9.65419073934522
+      }
+    ],
+    "count": 247,
+    "last_day": "2026-12-18",
+    "prev_day": "2026-12-11"
+  },
+  "Micro Cap": {
+    "index": "NIFTY MICROCAP 250",
+    "gainers": [
+      {
+        "symbol": "CENTUM",
+        "name": "Centum Electronics",
+        "start": 4316.1,
+        "end": 5264.5,
+        "pct": 21.973540928152723
+      },
+      {
+        "symbol": "RAYMONDLSL",
+        "name": "Raymond Lifestyle",
+        "start": 541.95,
+        "end": 630.1,
+        "pct": 16.26533813082387
+      },
+      {
+        "symbol": "WAKEFIT",
+        "name": "Wakefit Innovations",
+        "start": 135.38,
+        "end": 153.78,
+        "pct": 13.591372433151136
+      },
+      {
+        "symbol": "JAIBALAJI",
+        "name": "Jai Balaji Industries",
+        "start": 58.17,
+        "end": 65.9,
+        "pct": 13.288636754340732
+      },
+      {
+        "symbol": "KRN",
+        "name": "KRN",
+        "start": 1003.25,
+        "end": 1122.1,
+        "pct": 11.846498878644397
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "RATEGAIN",
+        "name": "Rategain Travel Technologies",
+        "start": 647.45,
+        "end": 560.05,
+        "pct": -13.499111900532872
+      },
+      {
+        "symbol": "AURIONPRO",
+        "name": "Aurionpro Solutions",
+        "start": 659.0,
+        "end": 572.15,
+        "pct": -13.179059180576635
+      },
+      {
+        "symbol": "WEBELSOLAR",
+        "name": "Websol Energy System",
+        "start": 72.28,
+        "end": 65.15,
+        "pct": -9.864416159380182
+      },
+      {
+        "symbol": "TANLA",
+        "name": "Tanla Platforms",
+        "start": 642.4,
+        "end": 580.45,
+        "pct": -9.643524283935232
+      },
+      {
+        "symbol": "BANCOINDIA",
+        "name": "Banco Products",
+        "start": 798.1,
+        "end": 722.9,
+        "pct": -9.422378148101746
+      }
+    ],
+    "count": 250,
+    "last_day": "2026-12-18",
+    "prev_day": "2026-12-11"
+  }
+}
