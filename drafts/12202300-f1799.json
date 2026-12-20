@@ -1,0 +1,69 @@
+{
+  "id": "12202300-f1799",
+  "kind": "news",
+  "created": "2026-12-20T23:00:27.135163+05:30",
+  "images": [
+    "media/2026-12-20/news-230027-84dd_1.jpg"
+  ],
+  "caption": "Stock market news | Bullion faces weak week across domestic and international markets\n\nBullion recorded a weak week as both precious metals posted losses across domestic and international markets. The performance comes ahead of key events including US inflation data, Federal Reserve signals, and crude oil movements.\n\nDomestic and global market factors continue to drive precious metals. The cautious outlook for gold and silver follows these recent price declines across markets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Bullion #Gold #Silver #TickerMarketIndia",
+  "threads_text": "Stock market news | Bullion faces weak week across domestic and international markets\n\nBullion recorded a weak week as both precious metals posted losses across domestic and international markets. The performance comes ahead of key events including US inflation data, Federal Reserve signals, and crude oil movements.\n\nDomestic and global market factors continue to drive precious metals.\n\n#StockMarketIndia #Bullion #Gold #Silver #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, The Hans India, The Times of India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece | https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0pxblVtMF9lcmlNeTNrdnFNbVFLRW9RdjFoVGhmRWNESTMzSldubHlpbXNnbVJETWxKd180YzhXUjNNZk9pMi1fZnNDUnFMR3BpdnJabUxfNXhhbThmNE9DaW85WGNObG9RRzM5czBKX0h2X2taOUpNY1FoUXBucjhGLVpjeTdkTDFrWU8tbTRZNjJOV25PMUZsRHgzZDJOdUQ5SXhiSVRVelItaHBDZjBUYkUyU3NiU25SOTBoUmhDazNfZXNuVVpB0gHKAUFVX3lxTE1HSnFuVW0wX2VyaU15M2t2cU1tUUtFb1F2MWhUaGZFY0RJMzNKV25seWltc2dtUkRNbEp3XzRjOFdSM01mT2kyLV9mc0NScUxHcGl2clptTF81eGFtOGY0T0NpbzlYY05sb1FHMzlzMEpfSHZfa1o5Sk1jUWhRcG5yOEYtWmN5N2RMMWtZTy1tNFk2Mk5Xbk8xRmxEeDNkMk51RDlJeGJJVFV6Ui1ocENmMFRiRTJTc2JTblI5MGhSaENrM19lc25VWkE?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Sun, 20 Dec 2026",
+      "theme": "gold",
+      "seed": "bullion crude data fed hinges inflation next outlook",
+      "tone": "down",
+      "quotes": [],
+      "label": "BULLION WEAKNESS",
+      "headline": "*Bullion* faces weak week across domestic and international markets",
+      "points": [
+        "Precious metals registered losses across domestic and international markets.",
+        "Gold and silver prices had a weak week recently.",
+        "Outlook connects to US inflation data, Fed signals, and crude."
+      ],
+      "source": "BusinessLine, The Hans India, The Times of India"
+    },
+    "news_sector": "gold",
+    "photo_prompt": "Shiny gold and silver bars stacked neatly together under studio lighting."
+  },
+  "telegram_message_id": 3132,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, The Hans India, The Times of India\n✅ fresh: newest source 4.6 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece | https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxNR0pxblVtMF9lcmlNeTNrdnFNbVFLRW9RdjFoVGhmRWNESTMzSldubHlpbXNnbVJETWxKd180YzhXUjNNZk9pMi1fZnNDUnFMR3BpdnJabUxfNXhhbThmNE9DaW85WGNObG9RRzM5czBKX0h2X2taOUpNY1FoUXBucjhGLVpjeTdkTDFrWU8tbTRZNjJOV25PMUZsRHgzZDJOdUQ5SXhiSVRVelItaHBDZjBUYkUyU3NiU25SOTBoUmhDazNfZXNuVVpB0gHKAUFVX3lxTE1HSnFuVW0wX2VyaU15M2t2cU1tUUtFb1F2MWhUaGZFY0RJMzNKV25seWltc2dtUkRNbEp3XzRjOFdSM01mT2kyLV9mc0NScUxHcGl2clptTF81eGFtOGY0T0NpbzlYY05sb1FHMzlzMEpfSHZfa1o5Sk1jUWhRcG5yOEYtWmN5N2RMMWtZTy1tNFk2Mk5Xbk8xRmxEeDNkMk51RDlJeGJJVFV6Ui1ocENmMFRiRTJTc2JTblI5MGhSaENrM19lc25VWkE?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Bullion faces weak week across domestic and international markets",
+  "telegram_media_ids": [
+    3131
+  ]
+}
