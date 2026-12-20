@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
+  "report": "✅ confirmed by 2 outlets: The Hans India, The Times of India\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states 'Fed signals suggest unchanged policy', but the sources only mention 'Fed signals' as a factor for volatility without specifying that the policy is 'unchanged'.; The draft includes the statement 'Indian investors watch bullion as a hedge, so price swings can impact portfolios and investment decisions,' which is not present in the provided sources.; The draft contains a forecast/prediction ('Analysts say gold and silver prices will be volatile next week'), which triggers the advice_or_prediction flag.\n✅ no advice, prediction or rumour language"
+}

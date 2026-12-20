@@ -1,0 +1,69 @@
+{
+  "id": "12201813-61518",
+  "kind": "news",
+  "created": "2026-12-20T18:13:07.121626+05:30",
+  "images": [
+    "media/2026-12-20/news-181307-db73_1.jpg"
+  ],
+  "caption": "Stock market news | RBI warns of fake ₹10 plastic note\n\nThe Reserve Bank of India warned the public that a fake ₹10 polymer note is being shared on social media platforms. RBI clarified that no new ₹10 plastic notes have been issued and the video is false.\nThis alert aims to prevent the public from being misled and to maintain confidence in the Indian currency system by discouraging the spread of misinformation.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBI #FakeCurrency #IndiaFinance #TickerMarketIndia",
+  "threads_text": "Stock market news | RBI warns of fake ₹10 plastic note\n\nThe Reserve Bank of India warned the public that a fake ₹10 polymer note is being shared on social media platforms. RBI clarified that no new ₹10 plastic notes have been issued and the video is false.\nThis alert aims to prevent the public from being misled and to maintain confidence in the Indian currency system by discouraging the spread of misinformation.\n\n#StockMarketIndia #RBI #FakeCurrency #IndiaFinance #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Deshabhimani, Inshorts, bfsi.economictimes.indiatimes.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFZMd3dnbEdLcHd2ZFdCMEpzaVpucFpZeGhma0VvRFVoMTNfYkZxbEZWSVNsYW1tbldHNTh3TUlnU2thcDFCZ3BqeGc1S3RCWW5ab3J1dUFpNWZfdzFUbmxobzNHT3dCeXc0a2dDUF8xemFvd1BTTXF1a3ZsTUM3eE1zbl9GdFZUR2lMZFN1c056cEcwQ0lyVDFQd1YxTl9kbmtqWllGVkRwRFR5T3ZuVktUYVA1YWZTT1M0RnM1REQ3dmkzVnN6TVJhVkZvd040OFcxVUpGaWVaVTlFUlRz0gHkAUFVX3lxTFBQZW0yTENEZ25BeWhhX1hOVEFTWWRScGZKaEdaeEZVRm5yM25ieWV0RFBoNFFuOXhDUzRFZDcySXNjS1hfSlpWWGFTYUh0OW1GQ21XQThXS3M1RkpxbnlldXZHZFNkLUFlbWVndk4yTGVkR2FyV2ZJUmdUTmFzQmZrRWUzbGpRSzdRZDFPMllmeDBNdmhZZ2ZPZmtzcmRENks1U010SElTbmV3eXBKUmkxa041MDU2emdzZVRKeTJKVjcxTWMzZVlhaURLS0VQaTAzMFktbkFpN3o0V0JPcVJXcEV2aw?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkdpZE9uTkNEaDE0Z0ZTbjRJNUhxalNEZGxPU3J2cVdKc3pnTFR0aFFwd1lqZEY1Q2ZUbFlsSUZGNHBQdVVKVzkyUTFsd3o3MF85Sm5MYkJhdlBETXppLUtrQ2FWa04wU3pzVlZCYzAzZFN6SklWQ0thYXFjM0lrNzlxVEFabHFMaTNuak9Nb1VnZ9IBlwFBVV95cUxQd2ozT3FqT25TdU0wMzN3T1JrTXlTZ2o3T2pVS1dfOFd3Wjl4Mk1hM3FtUmkwODA4UEVKc3BrVm91RlVDRFZmRktxRGZnU3g1SElONU5PanUyU1c2clh6eHR3N0lZblNScUlyMGlSeFNpQlRUUGEtM0w2SG5DVUxIU0gtV2hjVzh5NVdvQ1JjS24xQ2pWQUtR?oc=5 | https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcF9SZ0RVdFpSWFhnNnVKYXU0QjMwUnZxR01UTnlYR2JkeFQ4Q2dsRzV4VHNMN1hmdW1lUjk2akNrWWY3VWRZLVdhSVEyN1BJeEgwMkRGaFlSRS1qcHdfOE5xcmRVZ0UwWjV4NWlVTC1QWV9NQTFpenhUMG5vU1NNQXNjZlhSRUJlMmR5dHY1aU05TDdkVFR6WHdNRzFKTkNSdkF3amVMLXBNUktkc0ZEcUVoam01cGwwanptR3hiTmY4Y1dHeVQ2cW80VFhzR3U1NEQ2VA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Sun, 20 Dec 2026",
+      "theme": "market_up",
+      "seed": "against circulating currency fake media note plastic public",
+      "tone": null,
+      "quotes": [],
+      "label": "RBI ALERT",
+      "headline": "RBI warns of *fake* *₹10* plastic note",
+      "points": [
+        "RBI issued a warning about a fake *₹10* polymer note circulating online",
+        "The note shown in a viral video is not an official RBI issue",
+        "RBI confirmed no new *₹10* plastic currency notes have been released"
+      ],
+      "source": "Deshabhimani, Inshorts, bfsi.economictimes.indiatimes.com"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A pile of Indian rupee notes beside a smartphone showing a social media feed"
+  },
+  "telegram_message_id": 3121,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Deshabhimani, Inshorts, bfsi.economictimes.indiatimes.com\n✅ fresh: newest source 3.5 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOFZMd3dnbEdLcHd2ZFdCMEpzaVpucFpZeGhma0VvRFVoMTNfYkZxbEZWSVNsYW1tbldHNTh3TUlnU2thcDFCZ3BqeGc1S3RCWW5ab3J1dUFpNWZfdzFUbmxobzNHT3dCeXc0a2dDUF8xemFvd1BTTXF1a3ZsTUM3eE1zbl9GdFZUR2lMZFN1c056cEcwQ0lyVDFQd1YxTl9kbmtqWllGVkRwRFR5T3ZuVktUYVA1YWZTT1M0RnM1REQ3dmkzVnN6TVJhVkZvd040OFcxVUpGaWVaVTlFUlRz0gHkAUFVX3lxTFBQZW0yTENEZ25BeWhhX1hOVEFTWWRScGZKaEdaeEZVRm5yM25ieWV0RFBoNFFuOXhDUzRFZDcySXNjS1hfSlpWWGFTYUh0OW1GQ21XQThXS3M1RkpxbnlldXZHZFNkLUFlbWVndk4yTGVkR2FyV2ZJUmdUTmFzQmZrRWUzbGpRSzdRZDFPMllmeDBNdmhZZ2ZPZmtzcmRENks1U010SElTbmV3eXBKUmkxa041MDU2emdzZVRKeTJKVjcxTWMzZVlhaURLS0VQaTAzMFktbkFpN3o0V0JPcVJXcEV2aw?oc=5 | https://news.google.com/rss/articles/CBMikgFBVV95cUxNMkdpZE9uTkNEaDE0Z0ZTbjRJNUhxalNEZGxPU3J2cVdKc3pnTFR0aFFwd1lqZEY1Q2ZUbFlsSUZGNHBQdVVKVzkyUTFsd3o3MF85Sm5MYkJhdlBETXppLUtrQ2FWa04wU3pzVlZCYzAzZFN6SklWQ0thYXFjM0lrNzlxVEFabHFMaTNuak9Nb1VnZ9IBlwFBVV95cUxQd2ozT3FqT25TdU0wMzN3T1JrTXlTZ2o3T2pVS1dfOFd3Wjl4Mk1hM3FtUmkwODA4UEVKc3BrVm91RlVDRFZmRktxRGZnU3g1SElONU5PanUyU1c2clh6eHR3N0lZblNScUlyMGlSeFNpQlRUUGEtM0w2SG5DVUxIU0gtV2hjVzh5NVdvQ1JjS24xQ2pWQUtR?oc=5 | https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcF9SZ0RVdFpSWFhnNnVKYXU0QjMwUnZxR01UTnlYR2JkeFQ4Q2dsRzV4VHNMN1hmdW1lUjk2akNrWWY3VWRZLVdhSVEyN1BJeEgwMkRGaFlSRS1qcHdfOE5xcmRVZ0UwWjV4NWlVTC1QWV9NQTFpenhUMG5vU1NNQXNjZlhSRUJlMmR5dHY1aU05TDdkVFR6WHdNRzFKTkNSdkF3amVMLXBNUktkc0ZEcUVoam01cGwwanptR3hiTmY4Y1dHeVQ2cW80VFhzR3U1NEQ2VA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - RBI warns of fake ₹10 plastic note",
+  "telegram_media_ids": [
+    3120
+  ]
+}

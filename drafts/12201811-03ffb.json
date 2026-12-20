@@ -1,0 +1,69 @@
+{
+  "id": "12201811-03ffb",
+  "kind": "news",
+  "created": "2026-12-20T18:11:53.280201+05:30",
+  "images": [
+    "media/2026-12-20/news-181153-7b98_1.jpg"
+  ],
+  "caption": "Stock market news | Maharashtra State Electricity Distribution Ltd plans ₹10,000 crore IPO March 2027\n\nMaharashtra State Electricity Distribution Ltd filed draft IPO papers with SEBI in December, proposing a fresh issue of shares worth ₹10,000 crore and targeting a launch by the end of March 2027.\n\nThe entire amount will go to reduce the company's debt, and the Maharashtra government will retain its stake, as there is no offer for sale.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MSEDCL #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Maharashtra State Electricity Distribution Ltd plans ₹10,000 crore IPO March 2027\n\nMaharashtra State Electricity Distribution Ltd filed draft IPO papers with SEBI in December, proposing a fresh issue of shares worth ₹10,000 crore and targeting a launch by the end of March 2027.\n\n#StockMarketIndia #MSEDCL #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, BusinessLine, CTech, NewsBytes"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRk1MSXhmUC0xeFgyZ2lPNWFQamlETlBSRndnaHFUNDctOUxlbU9NLUxiWWRLV3l0RXBVeTBScUlYTjFyb0JaOUxBazZrVVRtQ1BHRWhqVmZ1M1FReDk3eWoyN19YUFk?oc=5 | https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXdSTHJWLWhvQXFJNGloR0FqMzlIaFROdE1VbHZJVXdFbG5ZeEw4VGhpUkJ4NUdyS2NjYVRJaTNyYnU3VDJaajFxSjZPUFlIMXZ2YmpBdFJzQ0FlVFdFLUxvWldZald2VkVZWnR0czFkSDVpQzFVRnVzMUdxNzNNVF9CQ2FTWVIwZFhvdVMyRGh3SlRT?oc=5 | https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece | https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Sun, 20 Dec 2026",
+      "theme": "ipo",
+      "seed": "000 2027 crore cut debt ipo launch march",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Maharashtra State Electricity Distribution Ltd plans *₹10,000 crore* *IPO* *March 2027*",
+      "points": [
+        "MSEDCL aims to raise ₹10,000 crore through a fresh issue of shares.",
+        "The IPO is targeted for launch by end of March 2027.",
+        "All proceeds will be used to pay down MSEDCL's debt."
+      ],
+      "source": "Business Standard, BusinessLine, CTech"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A high‑voltage transmission tower against a clear sky with power lines stretching into the horizon."
+  },
+  "telegram_message_id": 3119,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, BusinessLine, CTech, NewsBytes\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRk1MSXhmUC0xeFgyZ2lPNWFQamlETlBSRndnaHFUNDctOUxlbU9NLUxiWWRLV3l0RXBVeTBScUlYTjFyb0JaOUxBazZrVVRtQ1BHRWhqVmZ1M1FReDk3eWoyN19YUFk?oc=5 | https://news.google.com/rss/articles/CBMilAFBVV95cUxPUXdSTHJWLWhvQXFJNGloR0FqMzlIaFROdE1VbHZJVXdFbG5ZeEw4VGhpUkJ4NUdyS2NjYVRJaTNyYnU3VDJaajFxSjZPUFlIMXZ2YmpBdFJzQ0FlVFdFLUxvWldZald2VkVZWnR0czFkSDVpQzFVRnVzMUdxNzNNVF9CQ2FTWVIwZFhvdVMyRGh3SlRT?oc=5 | https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece | https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Maharashtra State Electricity Distribution Ltd plans ₹10,000 crore IPO March 2027",
+  "telegram_media_ids": [
+    3118
+  ]
+}
