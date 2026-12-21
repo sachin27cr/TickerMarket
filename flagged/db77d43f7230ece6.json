@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Sebi probes Stockal’s role in alleged US stock account breach",
+  "report": "✅ confirmed by 3 outlets: Livemint, Mint, NDTV Profit\n✅ fresh: newest source 4.0 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states 'Stockal was previously known as Borderless', but the source (Mint) states 'Borderless, previously known as Stockal', meaning the name change was from Stockal to Borderless, not the other way around.; The draft claims 'SEBI announced a probe' on 21 December 2026, but the sources only report that SEBI is probing or came under scrutiny; they do not explicitly state that an official announcement was made on that specific date.; The draft includes the statement 'The investigation aims to protect Indian investors and ensure compliance...', which is an interpretation or generalization not explicitly stated in the provided sources.\n✅ no advice, prediction or rumour language"
+}

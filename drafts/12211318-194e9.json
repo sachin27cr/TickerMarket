@@ -1,0 +1,81 @@
+{
+  "id": "12211318-194e9",
+  "kind": "news",
+  "created": "2026-12-21T13:18:08.312946+05:30",
+  "images": [
+    "media/2026-12-21/news-131808-b92c_1.jpg"
+  ],
+  "caption": "Stock market news | IPO frenzy: NDR InvIT Trust 0.10x, APPL Containers 5x, Anjali Labtech 5x\n\nOn 21 December 2026, three Indian IPOs showed contrasting demand. NDR InvIT Trust saw a low 0.10x subscription on Day 2, while APPL Containers and Anjali Labtech each attracted nearly 5x overall interest on their respective days.\nRetail investors played a key role, booking more than two times the allocation for APPL Containers and over four times for Anjali Labtech, highlighting strong retail participation despite muted demand for the InvIT offering.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianMarkets #RetailInvestors #TickerMarketIndia",
+  "threads_text": "Stock market news | IPO frenzy: NDR InvIT Trust 0.10x, APPL Containers 5x, Anjali Labtech 5x\n\nOn 21 December 2026, three Indian IPOs showed contrasting demand. NDR InvIT Trust saw a low 0.10x subscription on Day 2, while APPL Containers and Anjali Labtech each attracted nearly 5x overall interest on their respective days.\n\n#StockMarketIndia #IPO #IndianMarkets #RetailInvestors #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Moneycontrol.com, scanx.trade"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 16 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"NDR InvIT Trust\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"APPL Containers\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Anjali Labtech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzM1bllOUlM1SzRCQzZzODhDT3p5MEFMeXk0eWdUcUY2ODQ5b2VVUlBrc09fWm9kMUdUTWVMZXp0aENKWUthanhueG9PTEJWU0xmbTl1djBJUG95LThsSWtDb29mWHY4LVBNZUlnaHJfSmFST2JROW1UcGdWYk1mVVZKTURFLUJXUUVpWXg4WW9rQUlHa0JyXy1CaDNUSWtEYWVZSEpnWlE3cThZZ0NXWFFPejFlaW5waU56b2pnelNCQ1hwWU5qSmg5WFFtSHU1OTJobHZTTExyUQ?oc=5 | https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU1l0UDZUVi1wRXdSeU1mTmFqMmYyMmJnb0FZMmtzODNGUllUd0QxWlVVT2w4blNkTFNLN2xBTHgtNUNNRnFXRXZDZUg2SjJ6NmtuMGdZVlppVWhWdUZyUHVlSXluekFvN3lDNGNVeHA4M2JsejgxNlBkTmJxX2NhY2dUd1JPVEI4SVY0U1dkZUEzN1hTRVV6RnVhR1JYSUphazh3TzZkTGpyc1UzVnVtdHZ5REhvdlZ4dk00YkN5dkVGNWlOaFpjYVppNUpLcHJWX21wOW1vNDFQT2NNQjRXWmpmYjFKMG_SAewBQVVfeXFMTkxaR3cybE8tNVl5Sk1Cb0p6R2tEVG5YNUtSWS00NlFhcUJYT0g1cEZoWjQ4TnBuZ2N0cThyNzc3UHVkXzFBbUptbTMxSi1KN0hycXI4R3Znand6bDQ5ZTFONVBtLTRqbmFCVjZ5XzZQaGdHOEkyZXJocE5WUGdMLW0wMjI0YzlLaGpWS2dRd3pFd0xZREVxbnhQRmRQMFdmaXAtQnJ2TFFzREVCaTd5NmwzWGluazd4TExpQk9XcVAzTlM2ZzBsR3VVYW9ncmdMbjk3RGtJVFBLb1pSQWdjaGFYemRmREhTT0t0RXk?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa05aZDBUbFprbDlSSlJCeHdDbE5oTDg0bnFTdS01UEVfcndETGItZzZtUHZWS0ROVVBTWlBCYnVUODVjalNwT0hBc1lLQ0ZzVVpZWmhONngtUnY3MU1wTDVGejJPd3N5Z0VIY3VLY1dNVVVxU3N6c3ZZaXpiN0NYTU0zdVdkeGhIRmwzbDljeENLRW83dTd6Wm82Rzl6YTJqNFBsRDBLbm9GbXR4UlpBS0I1Y0M0cDNzTmhSbjBYNEFIeXc4aUl3TGg3Z19DNFpCOWtRcHNnd1ZjbHPSAeABQVVfeXFMUEF2cFBSNmxMdXI0djcwSUxOMWkyMjZiUHh5bXU3bXowMTFFRkZHb0lTN09iUkQ5SkR3aWFYaTQ5a1p6N2VjUUhYTHUzcmZGUkwtNDd1NC1td2JGbWtFZ2gtdkZZTXZqbDdfRC13emdEY1l0cG1XYW5ORklSeEE5MlBzczlUU1QwNnhYc2lqNXI1dG83ekRwTXoyekpIZFBYYjVkd3VOWWFlcEtnTXd6QXp0aTd6S29xbE9aZEFONF94MkpQLWhzVjN1VC1uQlYzaGh0cVlYaTdKdGplNGxLbGg?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "ipo",
+      "seed": "appl booked containers far ipo nearly portion retail",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO ROUNDUP",
+      "headline": "IPO frenzy: *NDR InvIT Trust* 0.10x, *APPL Containers* 5x, *Anjali Labtech* 5x",
+      "points": [
+        "NDR InvIT Trust IPO subscribed 0.10x on Day 2, demand muted",
+        "APPL Containers IPO nearly 5x on Day 3, retail booked over 2 times",
+        "Anjali Labtech IPO nearly 5x on Day 2, retail subscribed over 4 times"
+      ],
+      "source": "Moneycontrol.com, scanx.trade"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A bustling stock exchange trading floor with large screens displaying IPO data and market charts"
+  },
+  "telegram_message_id": 3188,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Moneycontrol.com, scanx.trade\n✅ fresh: newest source 1.6 h old\n✅ headline/banner/points/body: all 16 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"NDR InvIT Trust\" - no price box for it\n⚠️ no NSE listing matched \"APPL Containers\" - no price box for it\n⚠️ no NSE listing matched \"Anjali Labtech\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzM1bllOUlM1SzRCQzZzODhDT3p5MEFMeXk0eWdUcUY2ODQ5b2VVUlBrc09fWm9kMUdUTWVMZXp0aENKWUthanhueG9PTEJWU0xmbTl1djBJUG95LThsSWtDb29mWHY4LVBNZUlnaHJfSmFST2JROW1UcGdWYk1mVVZKTURFLUJXUUVpWXg4WW9rQUlHa0JyXy1CaDNUSWtEYWVZSEpnWlE3cThZZ0NXWFFPejFlaW5waU56b2pnelNCQ1hwWU5qSmg5WFFtSHU1OTJobHZTTExyUQ?oc=5 | https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU1l0UDZUVi1wRXdSeU1mTmFqMmYyMmJnb0FZMmtzODNGUllUd0QxWlVVT2w4blNkTFNLN2xBTHgtNUNNRnFXRXZDZUg2SjJ6NmtuMGdZVlppVWhWdUZyUHVlSXluekFvN3lDNGNVeHA4M2JsejgxNlBkTmJxX2NhY2dUd1JPVEI4SVY0U1dkZUEzN1hTRVV6RnVhR1JYSUphazh3TzZkTGpyc1UzVnVtdHZ5REhvdlZ4dk00YkN5dkVGNWlOaFpjYVppNUpLcHJWX21wOW1vNDFQT2NNQjRXWmpmYjFKMG_SAewBQVVfeXFMTkxaR3cybE8tNVl5Sk1Cb0p6R2tEVG5YNUtSWS00NlFhcUJYT0g1cEZoWjQ4TnBuZ2N0cThyNzc3UHVkXzFBbUptbTMxSi1KN0hycXI4R3Znand6bDQ5ZTFONVBtLTRqbmFCVjZ5XzZQaGdHOEkyZXJocE5WUGdMLW0wMjI0YzlLaGpWS2dRd3pFd0xZREVxbnhQRmRQMFdmaXAtQnJ2TFFzREVCaTd5NmwzWGluazd4TExpQk9XcVAzTlM2ZzBsR3VVYW9ncmdMbjk3RGtJVFBLb1pSQWdjaGFYemRmREhTT0t0RXk?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa05aZDBUbFprbDlSSlJCeHdDbE5oTDg0bnFTdS01UEVfcndETGItZzZtUHZWS0ROVVBTWlBCYnVUODVjalNwT0hBc1lLQ0ZzVVpZWmhONngtUnY3MU1wTDVGejJPd3N5Z0VIY3VLY1dNVVVxU3N6c3ZZaXpiN0NYTU0zdVdkeGhIRmwzbDljeENLRW83dTd6Wm82Rzl6YTJqNFBsRDBLbm9GbXR4UlpBS0I1Y0M0cDNzTmhSbjBYNEFIeXc4aUl3TGg3Z19DNFpCOWtRcHNnd1ZjbHPSAeABQVVfeXFMUEF2cFBSNmxMdXI0djcwSUxOMWkyMjZiUHh5bXU3bXowMTFFRkZHb0lTN09iUkQ5SkR3aWFYaTQ5a1p6N2VjUUhYTHUzcmZGUkwtNDd1NC1td2JGbWtFZ2gtdkZZTXZqbDdfRC13emdEY1l0cG1XYW5ORklSeEE5MlBzczlUU1QwNnhYc2lqNXI1dG83ekRwTXoyekpIZFBYYjVkd3VOWWFlcEtnTXd6QXp0aTd6S29xbE9aZEFONF94MkpQLWhzVjN1VC1uQlYzaGh0cVlYaTdKdGplNGxLbGg?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IPO frenzy: NDR InvIT Trust 0.10x, APPL Containers 5x, Anjali Labtech 5x",
+  "telegram_media_ids": [
+    3187
+  ]
+}

@@ -1,71 +1,5 @@
 [
   {
-    "when": "2026-12-19T10:21:33.764381+05:30",
-    "title": "Upcoming dividend, bonus issue, stock split record dates next week Dec 21-24: GAIL, Bosch, and Bambino Agro Industries",
-    "bucket": null,
-    "lead": [
-      "agro",
-      "bambino",
-      "bonus",
-      "bosch",
-      "dates",
-      "dec",
-      "dividend",
-      "gail",
-      "industries",
-      "issue",
-      "next",
-      "record",
-      "split",
-      "upcoming"
-    ],
-    "tokens": [
-      "agro",
-      "bambino",
-      "bonus",
-      "bosch",
-      "dates",
-      "dec",
-      "dividend",
-      "gail",
-      "industries",
-      "issue",
-      "next",
-      "record",
-      "split",
-      "upcoming"
-    ]
-  },
-  {
-    "when": "2026-12-19T10:48:06.247173+05:30",
-    "title": "Patanjali Foods puts ₹965 crore share buyback on hold - Here's what the company said",
-    "bucket": null,
-    "lead": [
-      "965",
-      "buyback",
-      "company",
-      "crore",
-      "foods",
-      "here",
-      "hold",
-      "patanjali",
-      "puts",
-      "what"
-    ],
-    "tokens": [
-      "965",
-      "buyback",
-      "company",
-      "crore",
-      "foods",
-      "here",
-      "hold",
-      "patanjali",
-      "puts",
-      "what"
-    ]
-  },
-  {
     "when": "2026-12-19T15:46:39.962042+05:30",
     "title": "IPO Ahead! Tiger Global-backed Battery Smart files DRHP with Sebi for Rs 1,650 crore offering",
     "bucket": null,
@@ -470,6 +404,105 @@
       "red",
       "sensex",
       "trade"
+    ]
+  },
+  {
+    "when": "2026-12-21T12:51:55.449112+05:30",
+    "title": "Stock markets decline in early trade on rising crude oil prices",
+    "bucket": "crude_oil",
+    "lead": [
+      "crude",
+      "decline",
+      "early",
+      "oil",
+      "prices",
+      "rising",
+      "trade"
+    ],
+    "tokens": [
+      "crude",
+      "decline",
+      "early",
+      "oil",
+      "prices",
+      "rising",
+      "trade"
+    ]
+  },
+  {
+    "when": "2026-12-21T13:10:28.034364+05:30",
+    "title": "Indian Rupee holds steady in thin liquidity as oil risks, RBI action and hawkish Fed balance out",
+    "bucket": "rupee_forex",
+    "lead": [
+      "action",
+      "balance",
+      "fed",
+      "hawkish",
+      "holds",
+      "liquidity",
+      "oil",
+      "out",
+      "rbi",
+      "risks",
+      "rupee",
+      "steady",
+      "thin"
+    ],
+    "tokens": [
+      "action",
+      "balance",
+      "fed",
+      "hawkish",
+      "holds",
+      "liquidity",
+      "move",
+      "oil",
+      "out",
+      "rbi",
+      "risks",
+      "rupee",
+      "steadies",
+      "steady",
+      "thin"
+    ]
+  },
+  {
+    "when": "2026-12-21T13:18:11.194044+05:30",
+    "title": "APPL Containers IPO subscribed nearly 5x on Day 3 so far; retail portion booked over 2 times",
+    "bucket": null,
+    "lead": [
+      "appl",
+      "booked",
+      "containers",
+      "far",
+      "ipo",
+      "nearly",
+      "portion",
+      "retail",
+      "subscribed",
+      "times"
+    ],
+    "tokens": [
+      "10x",
+      "anjali",
+      "appl",
+      "booked",
+      "containers",
+      "demand",
+      "far",
+      "invit",
+      "ipo",
+      "labtech",
+      "muted",
+      "ndr",
+      "nearly",
+      "portion",
+      "qib",
+      "remains",
+      "retail",
+      "subscribed",
+      "times",
+      "trust"
     ]
   }
 ]
