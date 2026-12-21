@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-21T16:17:03.153302+05:30",
   "images": [
-    "media/2026-12-21/cap_movers-161703-c351_1.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_2.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_3.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_4.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_5.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_6.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_7.jpg",
-    "media/2026-12-21/cap_movers-161703-c351_8.jpg"
+    "media/2026-12-21/cap_movers-fii-192122-7170_1.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_2.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_3.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_4.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_5.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_6.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_7.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_8.jpg",
+    "media/2026-12-21/cap_movers-fii-192122-7170_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 21 December 2026\n\nLarge Cap: top gainer HAL (+3.61%), top loser Union Bank (-5.52%).\nMid Cap: top gainer Vishal Mega Mart (+3.23%), top loser Bank of Maharashtra (-6.55%).\nSmall Cap: top gainer Belrise Industries (+15.46%), top loser IIFL Finance (-12.40%).\nMicro Cap: top gainer PARAS (+8.47%), top loser Vikram Solar (-8.10%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 21 December 2026\n\nLarge Cap: top gainer HAL (+3.61%), top loser Union Bank (-5.52%).\nMid Cap: top gainer Vishal Mega Mart (+3.23%), top loser Bank of Maharashtra (-6.55%).\nSmall Cap: top gainer Belrise Industries (+15.46%), top loser IIFL Finance (-12.40%).\nMicro Cap: top gainer PARAS (+8.47%), top loser Vikram Solar (-8.10%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 21 December 2026\n\nLarge Cap: top gainer HAL (+3.61%), top loser Union Bank (-5.52%).\nMid Cap: top gainer Vishal Mega Mart (+3.23%), top loser Bank of Maharashtra (-6.55%).\nSmall Cap: top gainer Belrise Industries (+15.46%), top loser IIFL Finance (-12.40%).\nMicro Cap: top gainer PARAS (+8.47%), top loser Vikram Solar (-8.10%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 21 December 2026, foreign institutional investors (FIIs) were net sellers of ₹9,429.67 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹7,654.64 crore.\n\nDecember so far (14 sessions): FIIs +806.50 crore, DIIs +32,442.49 crore.\n\nIn derivatives, FIIs held 23.7% of their index futures positions long (net -1,00,089 contracts, -5,144 from the previous session). Net index calls: -2,22,334; net index puts: +2,93,966 contracts.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 21 December 2026\n\nLarge Cap: top gainer HAL (+3.61%), top loser Union Bank (-5.52%).\nMid Cap: top gainer Vishal Mega Mart (+3.23%), top loser Bank of Maharashtra (-6.55%).\nSmall Cap: top gainer Belrise Industries (+15.46%), top loser IIFL Finance (-12.40%).\nMicro Cap: top gainer PARAS (+8.47%), top loser Vikram Solar (-8.10%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 21 December 2026: FII -9,429.67, DII +7,654.64 crore"
+    ],
+    [
+      "ok",
+      "FII index futures: long 45,190 / short 145,279 contracts (long 23.7%); NSE file totals add up"
+    ],
+    [
+      "ok",
+      "month FII total: total 806.50 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 23 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-21",
+    "awaiting_fii": null,
     "allowed": [
       21,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 3206,
+  "telegram_message_id": 3242,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 21 December 2026: FII -9,429.67, DII +7,654.64 crore\n✅ FII index futures: long 45,190 / short 145,279 contracts (long 23.7%); NSE file totals add up\n✅ month FII total: total 806.50 = sum of rows\n✅ caption: all 23 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 21 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 21 December 2026",
   "telegram_media_ids": [
-    3198,
-    3199,
-    3200,
-    3201,
-    3202,
-    3203,
-    3204,
-    3205
+    3233,
+    3234,
+    3235,
+    3236,
+    3237,
+    3238,
+    3239,
+    3240,
+    3241
   ]
 }
