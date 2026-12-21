@@ -1,0 +1,73 @@
+{
+  "id": "12211813-1659d",
+  "kind": "news",
+  "created": "2026-12-21T18:13:31.973463+05:30",
+  "images": [
+    "media/2026-12-21/news-181331-f6b9_1.jpg"
+  ],
+  "caption": "Stock market news | Sagar Defence Engineering IPO opens ₹890 Crore order book\n\nSagar Defence Engineering's IPO will open for subscription on 22 Dec 2026. The issue size is ₹3,409.50 crore and the order book has already reached ₹890 crore, drawing attention to fund managers' pre-IPO investments. The prospectus highlights key risks such as heavy reliance on a few customers, the execution of a major manufacturing project, and dependence on government orders, which investors should assess.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #SagarDefence #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sagar Defence Engineering IPO opens ₹890 Crore order book\n\nSagar Defence Engineering's IPO will open for subscription on 22 Dec 2026. The issue size is ₹3,409.50 crore and the order book has already reached ₹890 crore, drawing attention to fund managers' pre-IPO investments.\n\n#StockMarketIndia #IPO #SagarDefence #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sagar Defence Engineering\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkJHZmViQkZmTmYzYWRTWVJlWFowTk40X0lLQjQ1cTEtTU4xYmM5NG9xWkl5NTFDVEo4azF0LUppY2pTRHhEdzU0SFB6bmVYMmVUQWQzQWNtVFdjaDVPRzVUbFJUUDMzOGE5UVFseEQ0Ui0wNGhQa1JXaUJsa1BJVEtKWkxsQzVKWlpfZkVKT3VDZDlSaHdBakdKbFdlYWN2SzdaVGYyNG9na2xjbnVfdTVWaHM1SzBtT1ZkaEpyMkdaR3ctSjMweVNfSkNOdl8zX0Y3SjFrRHh1R3haeUtseThDWlFXUmJ0aUhKMDA1azltOFU?oc=5 | https://www.cnbctv18.com/market/sagar-defence-ipo-key-risks-investors-should-consider-ahead-of-december-22-issue-20058193.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "ipo",
+      "seed": "ahead consider december defence investors ipo issue key",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Sagar Defence Engineering IPO opens *₹890* Crore order book",
+      "points": [
+        "IPO opens on 22 Dec with *₹3,409.50*-crore issue size.",
+        "Order book reached *₹890* Crore on opening day.",
+        "Risks include customer concentration, project execution, and government order dependence."
+      ],
+      "source": "CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern defence manufacturing plant with assembly lines and machinery under bright lights."
+  },
+  "telegram_message_id": 3231,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Kotak Neo\n✅ fresh: newest source 2.8 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Sagar Defence Engineering\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYkJHZmViQkZmTmYzYWRTWVJlWFowTk40X0lLQjQ1cTEtTU4xYmM5NG9xWkl5NTFDVEo4azF0LUppY2pTRHhEdzU0SFB6bmVYMmVUQWQzQWNtVFdjaDVPRzVUbFJUUDMzOGE5UVFseEQ0Ui0wNGhQa1JXaUJsa1BJVEtKWkxsQzVKWlpfZkVKT3VDZDlSaHdBakdKbFdlYWN2SzdaVGYyNG9na2xjbnVfdTVWaHM1SzBtT1ZkaEpyMkdaR3ctSjMweVNfSkNOdl8zX0Y3SjFrRHh1R3haeUtseThDWlFXUmJ0aUhKMDA1azltOFU?oc=5 | https://www.cnbctv18.com/market/sagar-defence-ipo-key-risks-investors-should-consider-ahead-of-december-22-issue-20058193.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sagar Defence Engineering IPO opens ₹890 Crore order book",
+  "telegram_media_ids": [
+    3230
+  ]
+}

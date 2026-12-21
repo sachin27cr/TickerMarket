@@ -1,0 +1,73 @@
+{
+  "id": "12211813-b4259",
+  "kind": "news",
+  "created": "2026-12-21T18:13:26.295589+05:30",
+  "images": [
+    "media/2026-12-21/news-181326-7b76_1.jpg"
+  ],
+  "caption": "Stock market news | Transline Technologies sets ₹252-265 price band, opens Dec 28\n\nTransline Technologies has set the price band for its ₹429-crore IPO at ₹252-265 per share. The public issue will open on 28 December and close on 30 December, with promoters and shareholders offering 1.62 crore shares.\nSince the issue is entirely offer-for-sale, the company will not receive any proceeds, meaning the IPO is a sell-down by existing owners rather than new capital raising.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStocks #MarketNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Transline Technologies sets ₹252-265 price band, opens Dec 28\n\nTransline Technologies has set the price band for its ₹429-crore IPO at ₹252-265 per share. The public issue will open on 28 December and close on 30 December, with promoters and shareholders offering 1.62 crore shares.\n\n#StockMarketIndia #IPO #IndianStocks #MarketNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Transline Technologies\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNHNsYlR6WjdaRktOdDFEcVFMSWQzdnFlSVhnbnZxTnU1MFhfd1ZfT2c4V1V2b21Jd0UydnZNa3B5LU1Cd3BhQ0lsVkZZaUtVQVpweG1VTXA1NG1yYUdYVm5Pb2w5M0tyVllKdkdOc3ZrbGNPQzJHY1NMNTR1YlhaUlBQU2NZMFN4MkJPaEM3M0pJYklGakxjUGRLTnVYRVl4dFlMazBGSVVlbHJHS0c1QTNSekE1eDF0ekU2dS1zZlJDOU9NNFBhUmtKb3JrejFsd1pDUTY2X3owQ3NyTlZDLUVsaVB6VFJxY294SXBEa9IB9AFBVV95cUxPSnZ5bndaVzFTUnRVVEI0ZDNUVDlYcGhwTDFGSlR5NjNTeFpNcXhwN19oWUN3UTI3cXd5NXhTNV9JRXlhZFRWUk00N1k3cEhtYWRRSjFlSjhHZVdiRmdwRkxGMzZBR2M3aW1QR2hxWkRnYXFkazlUaThRamxpTWt2WndEVkRiMlg0V0tuanBBRzVGNWxrWVRaQUEwOTBCWVJJZk1oOElaYzJLb2E3ZVlULVFSem0xeDhyVmpBWndkX1BfdnlMMTRBOTJDYk5hMXFSbXR4Q0REekZ5SkkzUnVKblNDSDJpSFhBRlJQUG10SHhPUGNC?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-fixes-ipo-price-band-at-rs-252-265-issue-to-open-on-december-28/articleshow/136920724.cms | https://www.thehindubusinessline.com/markets/transline-technologies-sets-price-band-at-252-265-per-share-issue-opens-on-dec-28/article71840037.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "ipo",
+      "seed": "252 265 band december fixes ipo issue open",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PRICE BAND",
+      "headline": "*Transline Technologies* sets *₹252-265* price band, opens *Dec 28*",
+      "points": [
+        "IPO price band fixed at ₹252-265 per share",
+        "Issue opens on 28 December and closes on 30 December",
+        "Promoters will sell 1.62 crore shares; company receives no proceeds"
+      ],
+      "source": "BusinessLine, Economic Times, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office desk with a laptop displaying a stock market dashboard and a coffee mug."
+  },
+  "telegram_message_id": 3229,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Economic Times, The Economic Times\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Transline Technologies\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNHNsYlR6WjdaRktOdDFEcVFMSWQzdnFlSVhnbnZxTnU1MFhfd1ZfT2c4V1V2b21Jd0UydnZNa3B5LU1Cd3BhQ0lsVkZZaUtVQVpweG1VTXA1NG1yYUdYVm5Pb2w5M0tyVllKdkdOc3ZrbGNPQzJHY1NMNTR1YlhaUlBQU2NZMFN4MkJPaEM3M0pJYklGakxjUGRLTnVYRVl4dFlMazBGSVVlbHJHS0c1QTNSekE1eDF0ekU2dS1zZlJDOU9NNFBhUmtKb3JrejFsd1pDUTY2X3owQ3NyTlZDLUVsaVB6VFJxY294SXBEa9IB9AFBVV95cUxPSnZ5bndaVzFTUnRVVEI0ZDNUVDlYcGhwTDFGSlR5NjNTeFpNcXhwN19oWUN3UTI3cXd5NXhTNV9JRXlhZFRWUk00N1k3cEhtYWRRSjFlSjhHZVdiRmdwRkxGMzZBR2M3aW1QR2hxWkRnYXFkazlUaThRamxpTWt2WndEVkRiMlg0V0tuanBBRzVGNWxrWVRaQUEwOTBCWVJJZk1oOElaYzJLb2E3ZVlULVFSem0xeDhyVmpBWndkX1BfdnlMMTRBOTJDYk5hMXFSbXR4Q0REekZ5SkkzUnVKblNDSDJpSFhBRlJQUG10SHhPUGNC?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-fixes-ipo-price-band-at-rs-252-265-issue-to-open-on-december-28/articleshow/136920724.cms | https://www.thehindubusinessline.com/markets/transline-technologies-sets-price-band-at-252-265-per-share-issue-opens-on-dec-28/article71840037.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Transline Technologies sets ₹252-265 price band, opens Dec 28",
+  "telegram_media_ids": [
+    3228
+  ]
+}
