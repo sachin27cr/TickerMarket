@@ -1,0 +1,225 @@
+{
+  "ath": 26,
+  "hi52": 30,
+  "lo52": 42,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "HAL",
+          "pct": 3.61
+        },
+        {
+          "name": "Sun Pharma",
+          "pct": -0.5
+        },
+        {
+          "name": "Eicher Motors",
+          "pct": -0.57
+        },
+        {
+          "name": "Bosch",
+          "pct": -4.23
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Ambuja Cements",
+          "pct": -4.91
+        },
+        {
+          "name": "Tata Motors Passenger Vehicles",
+          "pct": -2.31
+        },
+        {
+          "name": "PFC",
+          "pct": -2.19
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 4,
+      "lo52_count": 3
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 1.34
+        },
+        {
+          "name": "Aurobindo Pharma",
+          "pct": 0.51
+        },
+        {
+          "name": "Billionbrains Garage Ventures",
+          "pct": -2.16
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Waaree Energies",
+          "pct": -5.62
+        },
+        {
+          "name": "Suzlon",
+          "pct": -4.42
+        },
+        {
+          "name": "Indian Overseas Bank",
+          "pct": -3.58
+        },
+        {
+          "name": "Patanjali Foods",
+          "pct": -1.73
+        },
+        {
+          "name": "Godfrey Phillips India",
+          "pct": -1.58
+        },
+        {
+          "name": "Astral",
+          "pct": -1.55
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 3,
+      "lo52_count": 9
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Belrise Industries",
+          "pct": 15.456384428022965
+        },
+        {
+          "name": "Engineers India",
+          "pct": 7.333553065260383
+        },
+        {
+          "name": "Privi Speciality Chemicals",
+          "pct": 4.968242412070385
+        },
+        {
+          "name": "Acutaas Chemicals",
+          "pct": 2.4097235283054355
+        },
+        {
+          "name": "Data Patterns",
+          "pct": 1.8783120706575038
+        },
+        {
+          "name": "Aether Industries",
+          "pct": 0.7342726731494434
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Poly Medicure",
+          "pct": 2.8132155708210616
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Tega Industries",
+          "pct": -5.40881337934696
+        },
+        {
+          "name": "Jaiprakash Power Ventures",
+          "pct": -5.218135158254914
+        },
+        {
+          "name": "APTUS",
+          "pct": -3.763702801461619
+        },
+        {
+          "name": "Reliance Power",
+          "pct": -2.950408035153791
+        },
+        {
+          "name": "Creditaccess Grameen",
+          "pct": -2.777478738292599
+        },
+        {
+          "name": "TTML",
+          "pct": -2.6814911706997933
+        }
+      ],
+      "ath_count": 11,
+      "hi52_count": 12,
+      "lo52_count": 18
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "PARAS",
+          "pct": 8.471157724889068
+        },
+        {
+          "name": "Pearl Global Industries",
+          "pct": 3.729013254786448
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": 1.3607053559678859
+        },
+        {
+          "name": "UNIMECH",
+          "pct": 1.006527480193324
+        },
+        {
+          "name": "Dynamatic Technologies",
+          "pct": 0.836424957841484
+        },
+        {
+          "name": "Shreeji Shipping Global",
+          "pct": 0.046958155066267916
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Metropolis Healthcare",
+          "pct": 4.989703785838746
+        },
+        {
+          "name": "Diamond Power Infrastructure",
+          "pct": 0.2758124475356839
+        },
+        {
+          "name": "AKUMS",
+          "pct": -0.14399232040956847
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Equitas Small Finance Bank",
+          "pct": -3.2868733097566016
+        },
+        {
+          "name": "CSB Bank",
+          "pct": -2.577794144724728
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -2.1661569826707443
+        },
+        {
+          "name": "Piccadily Agro Industries",
+          "pct": -2.064220183486239
+        },
+        {
+          "name": "Sandur Manganese & Iron Ores",
+          "pct": -1.8946275629379807
+        },
+        {
+          "name": "Senco Gold",
+          "pct": -1.7713365539452457
+        }
+      ],
+      "ath_count": 8,
+      "hi52_count": 11,
+      "lo52_count": 12
+    }
+  }
+}
