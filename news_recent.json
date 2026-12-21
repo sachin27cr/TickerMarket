@@ -677,5 +677,68 @@
       "terrain",
       "vehicles"
     ]
+  },
+  {
+    "when": "2026-12-22T02:37:45.668514+05:30",
+    "title": "Closing Bell, 21 December 2026: Domestic and Global Headwinds Pull Down BSE Sensex and Nifty 50 in Today’s Trade",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "bell",
+      "bse",
+      "closing",
+      "december",
+      "domestic",
+      "down",
+      "global",
+      "headwinds",
+      "nifty",
+      "pull",
+      "sensex",
+      "trade"
+    ],
+    "tokens": [
+      "2026",
+      "bell",
+      "bond",
+      "bse",
+      "closing",
+      "december",
+      "domestic",
+      "down",
+      "global",
+      "headwinds",
+      "high",
+      "hurt",
+      "midday",
+      "nifty",
+      "oil",
+      "prices",
+      "pull",
+      "red",
+      "sensex",
+      "sentiment",
+      "trade",
+      "yields"
+    ]
+  },
+  {
+    "when": "2026-12-22T03:08:43.257417+05:30",
+    "title": "SEBI board meets today to discuss market reforms",
+    "bucket": null,
+    "lead": [
+      "board",
+      "discuss",
+      "meets",
+      "reforms",
+      "sebi"
+    ],
+    "tokens": [
+      "board",
+      "discuss",
+      "meets",
+      "reforms",
+      "sebi"
+    ]
   }
 ]
