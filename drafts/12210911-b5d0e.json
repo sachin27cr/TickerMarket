@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3163,
-  "posted": {},
+  "posted": {
+    "instagram": "18106855136421462",
+    "facebook": "1374383985767580_122121403053544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: KBUILD\n✅ caption: all 7 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Krishna Buildspace IPO opens 22 Dec",
@@ -36,5 +39,6 @@
     3160,
     3161,
     3162
-  ]
+  ],
+  "posted_at": "2026-12-21T09:27:37.402721+05:30"
 }

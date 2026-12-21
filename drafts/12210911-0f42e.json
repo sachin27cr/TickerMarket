@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3158,
-  "posted": {},
+  "posted": {
+    "instagram": "18358767985264743",
+    "facebook": "1374383985767580_122121402519544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: ECOFUEL\n✅ caption: all 6 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Eco Fuel Systems (India) IPO opens today",
@@ -36,5 +39,6 @@
     3155,
     3156,
     3157
-  ]
+  ],
+  "posted_at": "2026-12-21T09:26:47.805030+05:30"
 }
