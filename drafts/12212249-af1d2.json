@@ -1,0 +1,86 @@
+{
+  "id": "12212249-af1d2",
+  "kind": "news",
+  "created": "2026-12-21T22:49:52.722443+05:30",
+  "images": [
+    "media/2026-12-21/news-224952-47ea_1.jpg"
+  ],
+  "caption": "Stock market news | BEML secures 284-crore order, lifts FY27 guidance to 35%\n\nBEML, the defence public sector unit, received a *284-crore* contract to produce indigenously developed all-terrain military vehicles. Production will take place at its Palakkad and Mysore plants, subject to operational feasibility.\n\nThe company also raised its FY27 revenue growth guidance to over *35%*, up from *30%*, after a recent *768-crore* mine-laying equipment deal, signalling stronger demand in the defence sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BEML #DefenceSector #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | BEML secures 284-crore order, lifts FY27 guidance to 35%\n\nBEML, the defence public sector unit, received a *284-crore* contract to produce indigenously developed all-terrain military vehicles. Production will take place at its Palakkad and Mysore plants, subject to operational feasibility.\n\n#StockMarketIndia #BEML #DefenceSector #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "BEML ₹2,401.00 (-0.68%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/beml-bags-rs-284-crore-order-for-all-terrain-military-vehicles/article71842137.ece | https://www.cnbctv18.com/business/companies/beml-bags-rs284-crore-defence-ministry-order-for-military-vehicles-20058352.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "market_down",
+      "seed": "284 bags beml crore defence military ministry order",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "BEML Ltd",
+          "symbol": "BEML",
+          "price": 2401.0,
+          "chg": -16.5,
+          "pct": -0.68,
+          "time_text": "21 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BIG ORDER WIN",
+      "headline": "BEML secures *284-crore* order, lifts FY27 guidance to *35%*",
+      "points": [
+        "BEML won a *284-crore* order for all-terrain military vehicles.",
+        "Vehicles will be built at Palakkad and Mysore facilities, pending feasibility.",
+        "BEML raised FY27 revenue growth guidance to over *35%*, up from *30%*."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A manufacturing floor showing rugged military vehicles being assembled on a factory line."
+  },
+  "telegram_message_id": 3254,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ BEML ₹2,401.00 (-0.68%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/beml-bags-rs-284-crore-order-for-all-terrain-military-vehicles/article71842137.ece | https://www.cnbctv18.com/business/companies/beml-bags-rs284-crore-defence-ministry-order-for-military-vehicles-20058352.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - BEML secures 284-crore order, lifts FY27 guidance to 35%",
+  "telegram_media_ids": [
+    3253
+  ]
+}

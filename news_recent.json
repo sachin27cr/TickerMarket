@@ -617,5 +617,65 @@
       "shelving",
       "stake"
     ]
+  },
+  {
+    "when": "2026-12-21T22:36:07.703073+05:30",
+    "title": "BharatPe secures RBI's final approval for Payment Aggregator Licences",
+    "bucket": "rbi_rates",
+    "lead": [
+      "aggregator",
+      "approval",
+      "bharatpe",
+      "final",
+      "licences",
+      "payment",
+      "rbi",
+      "secures"
+    ],
+    "tokens": [
+      "aggregation",
+      "aggregator",
+      "approval",
+      "bharatpe",
+      "final",
+      "gets",
+      "licences",
+      "nod",
+      "offline",
+      "online",
+      "payment",
+      "rbi",
+      "secures",
+      "store"
+    ]
+  },
+  {
+    "when": "2026-12-21T22:49:55.861792+05:30",
+    "title": "BEML bags ₹284-crore Defence Ministry order for military vehicles",
+    "bucket": null,
+    "lead": [
+      "284",
+      "bags",
+      "beml",
+      "crore",
+      "defence",
+      "military",
+      "ministry",
+      "order",
+      "vehicles"
+    ],
+    "tokens": [
+      "284",
+      "all",
+      "bags",
+      "beml",
+      "crore",
+      "defence",
+      "military",
+      "ministry",
+      "order",
+      "terrain",
+      "vehicles"
+    ]
   }
 ]
