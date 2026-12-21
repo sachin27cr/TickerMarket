@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "HAL",
+        "last": 5762.5,
+        "chg": 201.0,
+        "pct": 3.61,
+        "prev": 5561.5,
+        "year_high": 5965.0,
+        "year_low": 3479.1,
+        "day_high": 5965.0,
+        "day_low": 5708.0,
+        "name": "HAL"
+      },
+      {
+        "symbol": "MAZDOCK",
+        "last": 1904.0,
+        "chg": 54.0,
+        "pct": 2.92,
+        "prev": 1850.0,
+        "year_high": 2810.0,
+        "year_low": 1687.5,
+        "day_high": 1940.0,
+        "day_low": 1850.1,
+        "name": "Mazagon Dock"
+      },
+      {
+        "symbol": "CUMMINSIND",
+        "last": 4331.1,
+        "chg": 79.7,
+        "pct": 1.87,
+        "prev": 4251.4,
+        "year_high": 6100.0,
+        "year_low": 3883.1,
+        "day_high": 4349.0,
+        "day_low": 4275.0,
+        "name": "Cummins India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "UNIONBANK",
+        "last": 195.11,
+        "chg": -11.39,
+        "pct": -5.52,
+        "prev": 206.5,
+        "year_high": 219.72,
+        "year_low": 148.12,
+        "day_high": 205.73,
+        "day_low": 194.5,
+        "name": "Union Bank"
+      },
+      {
+        "symbol": "PNB",
+        "last": 141.22,
+        "chg": -7.48,
+        "pct": -5.03,
+        "prev": 148.7,
+        "year_high": 156.49,
+        "year_low": 98.5,
+        "day_high": 148.5,
+        "day_low": 140.34,
+        "name": "PNB"
+      },
+      {
+        "symbol": "ADANIENT",
+        "last": 2265.8,
+        "chg": -120.0,
+        "pct": -5.03,
+        "prev": 2385.8,
+        "year_high": 3245.0,
+        "year_low": 1753.0,
+        "day_high": 2307.9,
+        "day_low": 2170.0,
+        "name": "Adani Enterprises"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "VMM",
+        "last": 85.27,
+        "chg": 2.67,
+        "pct": 3.23,
+        "prev": 82.6,
+        "year_high": 139.5,
+        "year_low": 76.1,
+        "day_high": 85.78,
+        "day_low": 82.6,
+        "name": "Vishal Mega Mart"
+      },
+      {
+        "symbol": "BDL",
+        "last": 1139.6,
+        "chg": 25.2,
+        "pct": 2.26,
+        "prev": 1114.4,
+        "year_high": 1593.9,
+        "year_low": 974.0,
+        "day_high": 1154.8,
+        "day_low": 1116.0,
+        "name": "Bharat Dynamics"
+      },
+      {
+        "symbol": "LODHA",
+        "last": 1250.0,
+        "chg": 20.0,
+        "pct": 1.63,
+        "prev": 1230.0,
+        "year_high": 1344.95,
+        "year_low": 650.8,
+        "day_high": 1260.0,
+        "day_low": 1221.8,
+        "name": "Lodha"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "MAHABANK",
+        "last": 87.84,
+        "chg": -6.16,
+        "pct": -6.55,
+        "prev": 94.0,
+        "year_high": 107.56,
+        "year_low": 56.0,
+        "day_high": 91.3,
+        "day_low": 87.42,
+        "name": "Bank of Maharashtra"
+      },
+      {
+        "symbol": "NH",
+        "last": 1977.9,
+        "chg": -138.0,
+        "pct": -6.52,
+        "prev": 2115.9,
+        "year_high": 2135.0,
+        "year_low": 1589.0,
+        "day_high": 2026.0,
+        "day_low": 1847.0,
+        "name": "Narayana Hrudayalaya"
+      },
+      {
+        "symbol": "BANKINDIA",
+        "last": 160.8,
+        "chg": -11.19,
+        "pct": -6.51,
+        "prev": 171.99,
+        "year_high": 184.0,
+        "year_low": 123.64,
+        "day_high": 171.22,
+        "day_low": 160.61,
+        "name": "Bank of India"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "BELRISE",
+        "last": 279.67,
+        "prev": 242.23,
+        "chg": 37.44,
+        "pct": 15.456384428022965,
+        "day_high": 283.3999938964844,
+        "day_low": 250.0,
+        "year_high": 283.3999938964844,
+        "year_low": 155.25,
+        "name": "Belrise Industries"
+      },
+      {
+        "symbol": "AFFLE",
+        "last": 1581.3,
+        "prev": 1444.9,
+        "chg": 136.4,
+        "pct": 9.440099660876175,
+        "day_high": 1599.0,
+        "day_low": 1471.199951171875,
+        "year_high": 1829.0999755859375,
+        "year_low": 1251.300048828125,
+        "name": "Affle 3i"
+      },
+      {
+        "symbol": "ENGINERSIN",
+        "last": 325.65,
+        "prev": 303.4,
+        "chg": 22.25,
+        "pct": 7.333553065260383,
+        "day_high": 331.8999938964844,
+        "day_low": 303.04998779296875,
+        "year_high": 331.8999938964844,
+        "year_low": 163.5500030517578,
+        "name": "Engineers India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "IIFL",
+        "last": 458.3,
+        "prev": 523.15,
+        "chg": -64.85,
+        "pct": -12.396062314823658,
+        "day_high": 524.0,
+        "day_low": 451.0,
+        "year_high": 705.0,
+        "year_low": 409.1000061035156,
+        "name": "IIFL Finance"
+      },
+      {
+        "symbol": "VOGL",
+        "last": 24.63,
+        "prev": 26.68,
+        "chg": -2.05,
+        "pct": -7.683658170914545,
+        "day_high": 26.700000762939453,
+        "day_low": 24.450000762939453,
+        "year_high": 47.599998474121094,
+        "year_low": 24.450000762939453,
+        "name": "Vedanta Oil and Gas"
+      },
+      {
+        "symbol": "CUB",
+        "last": 193.0,
+        "prev": 209.0,
+        "chg": -16.0,
+        "pct": -7.655502392344498,
+        "day_high": 204.99000549316406,
+        "day_low": 188.10000610351562,
+        "year_high": 253.99000549316406,
+        "year_low": 169.83749389648438,
+        "name": "City Union Bank"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "PARAS",
+        "last": 1613.4,
+        "prev": 1487.4,
+        "chg": 126.0,
+        "pct": 8.471157724889068,
+        "day_high": 1639.0,
+        "day_low": 1501.5999755859375,
+        "year_high": 1639.0,
+        "year_low": 580.5,
+        "name": "PARAS"
+      },
+      {
+        "symbol": "NAZARA",
+        "last": 393.2,
+        "prev": 369.75,
+        "chg": 23.45,
+        "pct": 6.3421230561189965,
+        "day_high": 408.79998779296875,
+        "day_low": 367.45001220703125,
+        "year_high": 435.25,
+        "year_low": 215.6999969482422,
+        "name": "Nazara Technologies"
+      },
+      {
+        "symbol": "MIDHANI",
+        "last": 402.05,
+        "prev": 381.35,
+        "chg": 20.7,
+        "pct": 5.428084436869015,
+        "day_high": 416.29998779296875,
+        "day_low": 382.0,
+        "year_high": 482.3999938964844,
+        "year_low": 266.6499938964844,
+        "name": "Mishra Dhatu Nigam"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "VIKRAMSOLR",
+        "last": 148.79,
+        "prev": 161.9,
+        "chg": -13.11,
+        "pct": -8.097591105620761,
+        "day_high": 161.5,
+        "day_low": 147.0,
+        "year_high": 254.75,
+        "year_low": 124.5,
+        "name": "Vikram Solar"
+      },
+      {
+        "symbol": "SOUTHBANK",
+        "last": 50.94,
+        "prev": 54.84,
+        "chg": -3.9,
+        "pct": -7.111597374179442,
+        "day_high": 55.0,
+        "day_low": 50.54999923706055,
+        "year_high": 62.56999969482422,
+        "year_low": 33.380001068115234,
+        "name": "South Indian Bank"
+      },
+      {
+        "symbol": "KTKBANK",
+        "last": 283.95,
+        "prev": 305.6,
+        "chg": -21.65,
+        "pct": -7.084424083769644,
+        "day_high": 305.0,
+        "day_low": 281.3500061035156,
+        "year_high": 370.79998779296875,
+        "year_low": 175.32000732421875,
+        "name": "Karnataka Bank"
+      }
+    ]
+  }
+}
