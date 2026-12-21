@@ -1,0 +1,69 @@
+{
+  "id": "12212112-d69d0",
+  "kind": "news",
+  "created": "2026-12-21T21:12:37.048694+05:30",
+  "images": [
+    "media/2026-12-21/news-211237-42bc_1.jpg"
+  ],
+  "caption": "Stock market news | Bandhan Financial Services explores 2027 IPO after stake sale shelved\n\nBandhan Financial Services, backed by GIC, announced it is exploring a 2027 initial public offering after it shelved a planned stake sale.\nThe proposed listing could give foreign shareholders an exit route and shows the holding company is evaluating fundraising options from market investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BandhanIPO #IndianMarkets #IPO2027 #TickerMarketIndia",
+  "threads_text": "Stock market news | Bandhan Financial Services explores 2027 IPO after stake sale shelved\n\nBandhan Financial Services, backed by GIC, announced it is exploring a 2027 initial public offering after it shelved a planned stake sale.\nThe proposed listing could give foreign shareholders an exit route and shows the holding company is evaluating fundraising options from market investors.\n\n#StockMarketIndia #BandhanIPO #IndianMarkets #IPO2027 #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/gic-backed-bandhan-financial-services-explores-2027-ipo-after-shelving-stake-sale/article71842048.ece | https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1ZXU2k0YlJTdGVmdzRMdXNfeXBodlRNcnFJemJITFVDZE9pTnFNb0g5Nm9hWk5xQzlxYVpUakFzSVRTTGlQUFVkNUpsMnd3TlRFeTRQeEI0cl82YVhKTlF2aEFVeWNaSVBRMGlEeU5ZTEhMZlBWMjZJckZVQjVOUG1QaDFnUU55aHQ4Y0x4bGFhY3ZvZkpBS1E2Y2VDaVhVZTczYWx3cEdCaWlOMVhJX0Qyek11YTlBbm1naE4xNVIzaHV2UUpVYVdSd3pHTm9oTkd6LWJMaEdsVVd4YWZj0gHmAUFVX3lxTE9rSGZOUUxRdm04QjZOV1I2SzdqMEZNQjgyMzkxaUZ2SVh0eDRwWFdXbl9jMW1kbk1LLWVFOFIxYzBhamZ0SjhTblJLV3NHZjhHN081NkJrcWtpcEM0cTZERjZPQ3NrdFU0XzQxd0cwd1hOR2NRQVdsVFNQaUo3MlR1RVl4aF81UERGbnRYaTZOcm9RajRSQnZsSThkRC0wTDlHaEgwZlA2TDJ4VmVmZmQ4NXJuVTlJb0hPWjdadHl6RGlRSW9UTDR4dGxQUDh4cFNvMzhLdlFvNGpnUngwekozdzAwNjBR?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "ipo",
+      "seed": "2027 backed bandhan explores financial gic ipo sale",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PLANNING",
+      "headline": "Bandhan Financial Services *explores* *2027* *IPO* after stake sale shelved",
+      "points": [
+        "Bandhan Financial Services is considering a *2027* IPO.",
+        "The company had previously shelved a stake sale.",
+        "The move could give foreign shareholders an exit route."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A sleek corporate office tower with glass windows reflecting sunrise, symbolizing new market entry."
+  },
+  "telegram_message_id": 3249,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/gic-backed-bandhan-financial-services-explores-2027-ipo-after-shelving-stake-sale/article71842048.ece | https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1ZXU2k0YlJTdGVmdzRMdXNfeXBodlRNcnFJemJITFVDZE9pTnFNb0g5Nm9hWk5xQzlxYVpUakFzSVRTTGlQUFVkNUpsMnd3TlRFeTRQeEI0cl82YVhKTlF2aEFVeWNaSVBRMGlEeU5ZTEhMZlBWMjZJckZVQjVOUG1QaDFnUU55aHQ4Y0x4bGFhY3ZvZkpBS1E2Y2VDaVhVZTczYWx3cEdCaWlOMVhJX0Qyek11YTlBbm1naE4xNVIzaHV2UUpVYVdSd3pHTm9oTkd6LWJMaEdsVVd4YWZj0gHmAUFVX3lxTE9rSGZOUUxRdm04QjZOV1I2SzdqMEZNQjgyMzkxaUZ2SVh0eDRwWFdXbl9jMW1kbk1LLWVFOFIxYzBhamZ0SjhTblJLV3NHZjhHN081NkJrcWtpcEM0cTZERjZPQ3NrdFU0XzQxd0cwd1hOR2NRQVdsVFNQaUo3MlR1RVl4aF81UERGbnRYaTZOcm9RajRSQnZsSThkRC0wTDlHaEgwZlA2TDJ4VmVmZmQ4NXJuVTlJb0hPWjdadHl6RGlRSW9UTDR4dGxQUDh4cFNvMzhLdlFvNGpnUngwekozdzAwNjBR?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Bandhan Financial Services explores 2027 IPO after stake sale shelved",
+  "telegram_media_ids": [
+    3248
+  ]
+}

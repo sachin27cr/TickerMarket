@@ -1,0 +1,73 @@
+{
+  "id": "12212110-52d36",
+  "kind": "news",
+  "created": "2026-12-21T21:10:30.047531+05:30",
+  "images": [
+    "media/2026-12-21/news-211030-72fa_1.jpg"
+  ],
+  "caption": "Stock market news | Carlsberg India IPO 65x bids, 178x institutional demand\n\nCarlsberg India's initial public offering saw massive interest, with the issue receiving a *65x* overall subscription on the final day and institutional investors placing bids *178x* the offer size.\n\nThe shares are set to list on both BSE and NSE on *24 December*, adding a new player to the market and reflecting strong investor confidence in the beverage sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Carlsberg India IPO 65x bids, 178x institutional demand\n\nCarlsberg India's initial public offering saw massive interest, with the issue receiving a *65x* overall subscription on the final day and institutional investors placing bids *178x* the offer size.\n\n#StockMarketIndia #CarlsbergIndia #IPO #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Economic Times, Telegraph India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Carlsberg India\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0ZxLVhVNHo4X0g0N0hMb2NibmlHckdHNk9nVFBEbHAzazFuU3Q2dzFaQ0ZqbHNDbFNNaE1TcG94Z0d5b3VDTHEwQ1lpSlI2S1JtVFJUU3RKQTRDcm1LTTR4dkpjRGtyazNFd0FRcXhrNFZuZXRhVkR5LVZCdFFUZFhleTUxX1F6THlqRWw2NHhsX3ljTHhoUWpfalJVYjdUS1FiblhLVC1XQWtjdnRJR0E0LXBmdEJCbGxiOXNUNHE1VVBpM2gxRjdSSWVsQS1MVWpTakgtT2hUUdIB3wFBVV95cUxOQWVWMXYxcnctaXRQUncyakctRzg4eVNhQXlSZ0VibnRVczhJZy1XZGxGSmpGVjJwdjJmMDZTMGdOUUt4aVd3OVNpamZjQS1uWnVoUGJJQy05VjZyNmZBd1ZZZVk2TTdTcmJSRFBpdTVoTzc2aXVaSThfR2loRkVMakxUTUFOWkg5UWVZcnVBcjZ6M1dKVThxWDZzNGwySlJFVmpxbEZWTHV6LWxiR0pmLUVqQTBxZ0M2Mm1UbFBrNEFmWFRyTE1VRWZHSDBkczJGeDE4WkJLM25vQ3lEVDRF?oc=5 | https://www.thehindubusinessline.com/markets/carlsberg-india-ipo-draws-over-55x-bids-so-far-ujin-pharma-appl-containers-hotel-polo-also-close-today/article71840747.ece | https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-3-subscription-status-live-news-updates/article71837805.ece | https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcTBqM09USDZlZnhpa0E0RWV2TE1ZX1dLdHFobXpDclFRN0VlOWIwQUtjWW5jNjVyMURJWGdrQjhNN0ZJRkNrcjA5bzdKLVZEZjlQcXFMM2VEZnF4M1dQUzVQakIyb3htTk8zcUxpTHJDOVBJUUdkbmVrdGNIb19MRVp3R3hjREk0MDk4cGlPLVpXN3BWOE1jWjFjNGJTYzFqcm5hSUoxTkVmZDdpY3U5NTVvSzl3elQzMUJTVW5VeXA0Q0lRNEVJSkY2eGFPaDNSOTNUWHNxYkU1dFdwVTktR0JUQ1B1aWRkbDBsZks3VkhtaGNoM1hwY3BrZ9IBggJBVV95cUxNRU9oMG9TSmlXZ1FPZk5mcy1LdFVkYnUza0NwNDByd0QtcXFBaTNhd2ZYN1lOMkwzRWF2akJCQUtOMERtRjI0UER2M1FmUDJPbmpja2FzMHRPZzhfV3BGdlItYmJ6QXpTNEhxLUtNR21zSWtGYzlsUGUtOXhEbUhBR1V4MUtVSnAzLU1peFB1V280Q1JjVG1zVDM3bVM2dFEzVW1PSGpOdUc0aEtKSmtfbTZNX0lrdWFuOGs0LTR5QjU5TXREWndFd2QxRnBBdVVSMWl4X3ZqMWZMVzY4b3JScGtLTlpadkZTOVZHUExHTHluMlJiT1JGWi1HdnpEbzd0anc?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "ipo",
+      "seed": "appl check containers dates hotel invit ipos key",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO SURGE",
+      "headline": "Carlsberg India IPO *65x* bids, *178x* institutional demand",
+      "points": [
+        "IPO received *65x* overall subscription on final day.",
+        "Institutional demand surged *178x* the offer size.",
+        "Shares will debut on BSE and NSE on *24 December*."
+      ],
+      "source": "BusinessLine, Economic Times, Telegraph India"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A trading floor with rows of monitors displaying IPO data and bustling activity"
+  },
+  "telegram_message_id": 3245,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Economic Times, Telegraph India\n✅ fresh: newest source 0.5 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Carlsberg India\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0ZxLVhVNHo4X0g0N0hMb2NibmlHckdHNk9nVFBEbHAzazFuU3Q2dzFaQ0ZqbHNDbFNNaE1TcG94Z0d5b3VDTHEwQ1lpSlI2S1JtVFJUU3RKQTRDcm1LTTR4dkpjRGtyazNFd0FRcXhrNFZuZXRhVkR5LVZCdFFUZFhleTUxX1F6THlqRWw2NHhsX3ljTHhoUWpfalJVYjdUS1FiblhLVC1XQWtjdnRJR0E0LXBmdEJCbGxiOXNUNHE1VVBpM2gxRjdSSWVsQS1MVWpTakgtT2hUUdIB3wFBVV95cUxOQWVWMXYxcnctaXRQUncyakctRzg4eVNhQXlSZ0VibnRVczhJZy1XZGxGSmpGVjJwdjJmMDZTMGdOUUt4aVd3OVNpamZjQS1uWnVoUGJJQy05VjZyNmZBd1ZZZVk2TTdTcmJSRFBpdTVoTzc2aXVaSThfR2loRkVMakxUTUFOWkg5UWVZcnVBcjZ6M1dKVThxWDZzNGwySlJFVmpxbEZWTHV6LWxiR0pmLUVqQTBxZ0M2Mm1UbFBrNEFmWFRyTE1VRWZHSDBkczJGeDE4WkJLM25vQ3lEVDRF?oc=5 | https://www.thehindubusinessline.com/markets/carlsberg-india-ipo-draws-over-55x-bids-so-far-ujin-pharma-appl-containers-hotel-polo-also-close-today/article71840747.ece | https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-3-subscription-status-live-news-updates/article71837805.ece | https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcTBqM09USDZlZnhpa0E0RWV2TE1ZX1dLdHFobXpDclFRN0VlOWIwQUtjWW5jNjVyMURJWGdrQjhNN0ZJRkNrcjA5bzdKLVZEZjlQcXFMM2VEZnF4M1dQUzVQakIyb3htTk8zcUxpTHJDOVBJUUdkbmVrdGNIb19MRVp3R3hjREk0MDk4cGlPLVpXN3BWOE1jWjFjNGJTYzFqcm5hSUoxTkVmZDdpY3U5NTVvSzl3elQzMUJTVW5VeXA0Q0lRNEVJSkY2eGFPaDNSOTNUWHNxYkU1dFdwVTktR0JUQ1B1aWRkbDBsZks3VkhtaGNoM1hwY3BrZ9IBggJBVV95cUxNRU9oMG9TSmlXZ1FPZk5mcy1LdFVkYnUza0NwNDByd0QtcXFBaTNhd2ZYN1lOMkwzRWF2akJCQUtOMERtRjI0UER2M1FmUDJPbmpja2FzMHRPZzhfV3BGdlItYmJ6QXpTNEhxLUtNR21zSWtGYzlsUGUtOXhEbUhBR1V4MUtVSnAzLU1peFB1V280Q1JjVG1zVDM3bVM2dFEzVW1PSGpOdUc0aEtKSmtfbTZNX0lrdWFuOGs0LTR5QjU5TXREWndFd2QxRnBBdVVSMWl4X3ZqMWZMVzY4b3JScGtLTlpadkZTOVZHUExHTHluMlJiT1JGWi1HdnpEbzd0anc?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Carlsberg India IPO 65x bids, 178x institutional demand",
+  "telegram_media_ids": [
+    3244
+  ]
+}

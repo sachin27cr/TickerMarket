@@ -1,0 +1,69 @@
+{
+  "id": "12212110-95db3",
+  "kind": "news",
+  "created": "2026-12-21T21:10:55.675585+05:30",
+  "images": [
+    "media/2026-12-21/news-211055-e3f9_1.jpg"
+  ],
+  "caption": "Stock market news | RBI monitors NBFC gold loan norms unchanged\n\nThe Reserve Bank of India is keeping a close watch on gold loan portfolios held by non-bank finance companies. Finance Minister Nirmala Sitharaman confirmed that lending norms will remain unchanged.\nWhy it matters: Stability in gold loan regulations reassures investors and borrowers, keeping credit flow steady in the gold-linked finance segment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBI #GoldLoans #NBFC #TickerMarketIndia",
+  "threads_text": "Stock market news | RBI monitors NBFC gold loan norms unchanged\n\nThe Reserve Bank of India is keeping a close watch on gold loan portfolios held by non-bank finance companies. Finance Minister Nirmala Sitharaman confirmed that lending norms will remain unchanged.\nWhy it matters: Stability in gold loan regulations reassures investors and borrowers, keeping credit flow steady in the gold-linked finance segment.\n\n#StockMarketIndia #RBI #GoldLoans #NBFC #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Fortune India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMizgFBVV95cUxNSi1YdmJPRWdyZEtla3JYcTNwYm4xTnZnRENjVjZURmVLUVZvMll3RzVVMUpoSjZ0ZW5NaG41a081TTZMenpBQ0V3cll0TFFSbVBEWEloX3M1Zm1zX1lGZzBUcXE5QWktel9qYmVhNG4yY0o5QzJaci1JQW5DV3JkU3d3akNyWVVSV2xrMEpieC16eGtjRkFKX08zeERxYnVkVGkwaFBoZWtWOGhYa0N1ZXFtdzZrXzdzR1k3b0NaYVkzR21STUIzSENwbmdzd9IB2wFBVV95cUxORG5aam94TUQ5dEYwN1ZFNy1zM21KYUhoU3NHLTE4Snh6UVA0M1ROZHBqOTE1bjhSR19hMFctT0VaQTdCa0pXOHBGQnhuR1JkZlNmTTEzNzkwc3lobmc4Q1doaWw1OGI3WVlUQllwQ0VocXdNS0s1UkJZazluT3p2a3ItVXhzZ2JJSUNuZm9ldEdfeE5jOTVpU3RndVBNVFNocHo1ckVtZEU1ZnMybW9Rc0xEcldSeXk1VjBfWFpGNjc5T1RkTHp1emNyNzBtN0Z2bVpXZEZMb2FxQ3M?oc=5 | https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRlFVTzlHenlTQzZXYTVIQTh6dUxyNzhwdk5xN2ZLRTlqbmZkY3hjSGNYOTFnSHo4TWVEaHNhNFJiOGJJQ2NrRWx4eEVqNEljTDhTM1FwWmRGY1VNV0E5YTJiZFZtTUlUNDJGb0dqc2FweEtQV1F1Rk9KXzNheXIxeHdFeUFOTWRpY25QM085WTJnYkFRZkMtcE1UTUhNY29LZGtuOThkODJEanZ1TnI2LUpHcWR4MFJ1UG53TlB3eGI4dXdXd0JqbGFid3NCdjFQLS1kRkg1VUN0ZnNoRnhKYTZTY3J5NXljM1NEZUM5ONIB9gFBVV95cUxNWUZDLVpZWTgzQmRyMXctdmR6NnFldzZGdVpzUzZiLUt3bFRtcnAtVGpQS21qLW0xOHZZMWp6SU81dDVBbTVtTHRDU25SWlZKalN1ejlqMmhKTEJQRDZsVExST25DWTNXeTlRbzZ2emZWWl9qUjRsd3J3MFhrQkFMNXBoMVBVOE04NmRnMG9IRXg0Q2NiY3JFNEhkWUhaTHVyMGlhTDhCMnBHUFVTMjExM3ozMDdBb19KRWJOUFJtQjNvd09JVUw0ZXJTN25SMUphMlpiWXdjOV90MzZ1YkVKcGlPNm1qcXVhOWVuSHItYktrbEdPZ1E?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Mon, 21 Dec 2026",
+      "theme": "gold",
+      "seed": "change finance gold loans minister monitors nbfc nirmala",
+      "tone": null,
+      "quotes": [],
+      "label": "RBI POLICY",
+      "headline": "RBI *monitors* NBFC *gold* loan *norms* unchanged",
+      "points": [
+        "RBI is actively monitoring gold loan portfolios of NBFCs.",
+        "Finance Minister Nirmala Sitharaman said no change in lending norms.",
+        "No new regulatory changes are proposed for NBFC gold loans."
+      ],
+      "source": "BusinessLine, Fortune India"
+    },
+    "news_sector": "gold",
+    "photo_prompt": "A close‑up of gold bars stacked beside a bank vault door, highlighting the gold loan market."
+  },
+  "telegram_message_id": 3247,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Fortune India\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMizgFBVV95cUxNSi1YdmJPRWdyZEtla3JYcTNwYm4xTnZnRENjVjZURmVLUVZvMll3RzVVMUpoSjZ0ZW5NaG41a081TTZMenpBQ0V3cll0TFFSbVBEWEloX3M1Zm1zX1lGZzBUcXE5QWktel9qYmVhNG4yY0o5QzJaci1JQW5DV3JkU3d3akNyWVVSV2xrMEpieC16eGtjRkFKX08zeERxYnVkVGkwaFBoZWtWOGhYa0N1ZXFtdzZrXzdzR1k3b0NaYVkzR21STUIzSENwbmdzd9IB2wFBVV95cUxORG5aam94TUQ5dEYwN1ZFNy1zM21KYUhoU3NHLTE4Snh6UVA0M1ROZHBqOTE1bjhSR19hMFctT0VaQTdCa0pXOHBGQnhuR1JkZlNmTTEzNzkwc3lobmc4Q1doaWw1OGI3WVlUQllwQ0VocXdNS0s1UkJZazluT3p2a3ItVXhzZ2JJSUNuZm9ldEdfeE5jOTVpU3RndVBNVFNocHo1ckVtZEU1ZnMybW9Rc0xEcldSeXk1VjBfWFpGNjc5T1RkTHp1emNyNzBtN0Z2bVpXZEZMb2FxQ3M?oc=5 | https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRlFVTzlHenlTQzZXYTVIQTh6dUxyNzhwdk5xN2ZLRTlqbmZkY3hjSGNYOTFnSHo4TWVEaHNhNFJiOGJJQ2NrRWx4eEVqNEljTDhTM1FwWmRGY1VNV0E5YTJiZFZtTUlUNDJGb0dqc2FweEtQV1F1Rk9KXzNheXIxeHdFeUFOTWRpY25QM085WTJnYkFRZkMtcE1UTUhNY29LZGtuOThkODJEanZ1TnI2LUpHcWR4MFJ1UG53TlB3eGI4dXdXd0JqbGFid3NCdjFQLS1kRkg1VUN0ZnNoRnhKYTZTY3J5NXljM1NEZUM5ONIB9gFBVV95cUxNWUZDLVpZWTgzQmRyMXctdmR6NnFldzZGdVpzUzZiLUt3bFRtcnAtVGpQS21qLW0xOHZZMWp6SU81dDVBbTVtTHRDU25SWlZKalN1ejlqMmhKTEJQRDZsVExST25DWTNXeTlRbzZ2emZWWl9qUjRsd3J3MFhrQkFMNXBoMVBVOE04NmRnMG9IRXg0Q2NiY3JFNEhkWUhaTHVyMGlhTDhCMnBHUFVTMjExM3ozMDdBb19KRWJOUFJtQjNvd09JVUw0ZXJTN25SMUphMlpiWXdjOV90MzZ1YkVKcGlPNm1qcXVhOWVuSHItYktrbEdPZ1E?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - RBI monitors NBFC gold loan norms unchanged",
+  "telegram_media_ids": [
+    3246
+  ]
+}
