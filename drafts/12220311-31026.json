@@ -1,0 +1,64 @@
+{
+  "id": "12220311-31026",
+  "kind": "insight",
+  "created": "2026-12-22T03:11:55.266291+05:30",
+  "images": [
+    "media/2026-12-22/insight-031155-008a_1.jpg",
+    "media/2026-12-22/insight-031155-008a_2.jpg",
+    "media/2026-12-22/insight-031155-008a_3.jpg",
+    "media/2026-12-22/insight-031155-008a_4.jpg"
+  ],
+  "caption": "Stock market India | Sector scorecard: 1 week, 1 month, 1 year\n\nHow NSE sector indices have moved, as of 22 December 2026, sorted by 1-month change.\n\nNifty India Defence: +11.02% in 1 month, +32.18% in 1 year\nNifty Pharma: +10.01% in 1 month, +37.26% in 1 year\nNifty Healthcare: +8.91% in 1 month, +29.37% in 1 year\nNifty Capital Markets: +7.32% in 1 month, +33.73% in 1 year\nNifty IT: +4.53% in 1 month, -15.38% in 1 year\nNifty FMCG: +0.04% in 1 month, -11.36% in 1 year\nNifty Realty: -1.05% in 1 month, +4.99% in 1 year\nNifty Financial Services: -1.49% in 1 month, +3.88% in 1 year\nNifty Auto: -1.89% in 1 month, +2.12% in 1 year\nNifty Consumer Durables: -2.03% in 1 month, +1.86% in 1 year\nNifty Bank: -2.67% in 1 month, +6.50% in 1 year\nNifty Energy: -2.71% in 1 month, +4.35% in 1 year\nNifty Oil & Gas: -5.05% in 1 month, -8.38% in 1 year\nNifty Metal: -6.69% in 1 month, +8.83% in 1 year\nNifty PSU Bank: -7.27% in 1 month, +9.64% in 1 year\nNifty Media: -7.64% in 1 month, +16.29% in 1 year\nNifty 50: -0.92% in 1 month, -1.56% in 1 year\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SectorRotation #Nifty50 #NiftyIT #TickerMarketIndia",
+  "threads_text": "Stock market India | Sector scorecard: 1 week, 1 month, 1 year\n\nHow NSE sector indices have moved, as of 22 December 2026, sorted by 1-month change.\n\n#StockMarketIndia #SectorRotation #Nifty50 #NiftyIT #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "NIFTY IT: Yahoo level 32692.70 vs NSE 32741.80"
+    ],
+    [
+      "warn",
+      "NIFTY BANK: Yahoo level 63909.60 vs NSE 62906.95"
+    ],
+    [
+      "warn",
+      "NIFTY AUTO: Yahoo level 28396.55 vs NSE 28242.40"
+    ],
+    [
+      "warn",
+      "NIFTY PHARMA: Yahoo level 31693.90 vs NSE 31227.50"
+    ],
+    [
+      "warn",
+      "NIFTY FMCG: Yahoo level 49103.90 vs NSE 48556.65"
+    ],
+    [
+      "warn",
+      "NIFTY METAL: Yahoo level 11638.20 vs NSE 11450.30"
+    ],
+    [
+      "ok",
+      "17 indices with 1-week, 1-month and 1-year change from NSE"
+    ],
+    [
+      "ok",
+      "caption: all 74 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 3267,
+  "posted": {},
+  "report_text": "⚠️ NIFTY IT: Yahoo level 32692.70 vs NSE 32741.80\n⚠️ NIFTY BANK: Yahoo level 63909.60 vs NSE 62906.95\n⚠️ NIFTY AUTO: Yahoo level 28396.55 vs NSE 28242.40\n⚠️ NIFTY PHARMA: Yahoo level 31693.90 vs NSE 31227.50\n⚠️ NIFTY FMCG: Yahoo level 49103.90 vs NSE 48556.65\n⚠️ NIFTY METAL: Yahoo level 11638.20 vs NSE 11450.30\n✅ 17 indices with 1-week, 1-month and 1-year change from NSE\n✅ caption: all 74 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market India",
+  "alt_text": "Stock market India: Ticker Market India carousel - Sector scorecard: 1 week, 1 month, 1 year",
+  "telegram_media_ids": [
+    3263,
+    3264,
+    3265,
+    3266
+  ]
+}
