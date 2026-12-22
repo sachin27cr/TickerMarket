@@ -1,0 +1,69 @@
+{
+  "id": "12230052-306b2",
+  "kind": "news",
+  "created": "2026-12-23T00:52:15.664301+05:30",
+  "images": [
+    "media/2026-12-23/news-005215-c651_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI Scraps Additional FPI Disclosures and Overhauls SME IPO Norms\n\nOn 22 December 2026, SEBI scrapped additional disclosures for Foreign Portfolio Investors and shifted compliance onus to promoters. Promoters must furnish quarterly undertakings on control. SEBI will seek extra affirmations to prevent circumvention of public shareholding and takeover norms.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #SMEIPO #FPI #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI Scraps Additional FPI Disclosures and Overhauls SME IPO Norms\n\nOn 22 December 2026, SEBI scrapped additional disclosures for Foreign Portfolio Investors and shifted compliance onus to promoters. Promoters must furnish quarterly undertakings on control. SEBI will seek extra affirmations to prevent circumvention of public shareholding and takeover norms.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #SEBI #SMEIPO #FPI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/markets/sebi-scraps-additional-fpi-disclosures-overhauls-sme-ipo-norms/article71846017.ece | https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW5UOHpJbG1HVTVwQW5fXzhjcTM5MXZUZzczMllqZWJzdkZQdXRWTndwU1ZtZngxc2NYc054RE9zNGhPdkdYa2twQ3ptTHRNTTRLdmJLUUU3OHlEQ0s1bUJvbzFJWjhyd1hqU0ZVMDAyam1XOXRQMnd2UkUwNkw2cXJFTTN2bTV4ZU9CS01WTGsyb0lDX2VOM2JodUpKVFhVa3J0RXUxSTJUOE91RmczV2ZHM2ZvcGhDZS13MGNQRW4xM1VYTEHSAcwBQVVfeXFMTmhuYTFtUG0wUUFRMHdnOTlETU1jd1ZxdmcwR2lRY2tDVWdEcVZhM2hmZnNyd2M3QzNYbTBDX0t6X1lYeDB0Z1pRMFIwdUVNMWVuYTZnMGJLLVNVRFZ2ZWtORVIxNXdXalpBSkJxNTlFYmc2ZUt5QVczNmhaNWJFbWdTcUpnbTJiSUEzYWhoX0F0LTJ0U1VianR5dS1jeEhOSnVYeU1OSElEbnJfeDZOSWMtSVVQdUZISFBFWDFuXzRHNDhPWXhidE91VGU4?oc=5 | https://www.thehindubusinessline.com/markets/sebi-scraps-additional-fpi-disclosures-shifts-focus-to-promoters/article71845395.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEUwczhwUmsyRzJ5MmlzOTNvTEsySFVHbzdOQjQzYlpSZEl3Yng2N3Z2NjUzbWhucTNKTmp6eTB3Tk5hS3IwSldlcHhkWndiQnphUWlTUG5sazNhOG8zYS04TlVWdW1xTnJOUTY2Z2JWYjFvdXRWRmIyVXZ1c0w5Sy1iOHNaZXRBRVpUanhYN0d3Mnl6SWFRNFpKdTZ5STNJajNHenN6Z2Znc3l2M1lIWjBIeHF2dm1mVEd4U3VselFkYW80YVdUVtIBzwFBVV95cUxOYWxsZDhFTHFiWm9fWGs5YXBScjkzYXAxZ1JZLXRraC1VdXhUcmsyRll0bFRISUtkd053Q0lpTjQzSTl1a1d0bEVUdi1EWlZFV1FkdnZSTnBlMm5VRDl6c2dJeE5pUXZGOTdsUGx3UXcxTUd3Z1pCbHZZODJBVzdGbG1pdi1YZFhEcHpDdzhEVU9mZk5yWi10ck9NTlhIMFpIM3JlU2pmOUFzVTdNVUZ5LWgzT2dsTmtHWXJ5cVE5Q3B5OTVZMEZKUUtPM3FmRWc?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "market_up",
+      "seed": "additional disclosures focus fpi promoters scraps sebi shifts",
+      "tone": null,
+      "quotes": [],
+      "label": "SEBI NORMS OVERHAUL",
+      "headline": "*SEBI* Scraps Additional FPI Disclosures and Overhauls SME IPO Norms",
+      "points": [
+        "SEBI scrapped additional disclosures required for Foreign Portfolio Investors.",
+        "Compliance onus has been shifted directly to company promoters and certain acquirers.",
+        "Minimum application value for SME IPOs is reduced to 1 lakh rupees."
+      ],
+      "source": "Business Standard, BusinessLine"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern office building facade made of glass and steel reflecting the blue sky."
+  },
+  "telegram_message_id": 3345,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, BusinessLine\n✅ fresh: newest source 3.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.thehindubusinessline.com/markets/sebi-scraps-additional-fpi-disclosures-overhauls-sme-ipo-norms/article71846017.ece | https://news.google.com/rss/articles/CBMixgFBVV95cUxOSW5UOHpJbG1HVTVwQW5fXzhjcTM5MXZUZzczMllqZWJzdkZQdXRWTndwU1ZtZngxc2NYc054RE9zNGhPdkdYa2twQ3ptTHRNTTRLdmJLUUU3OHlEQ0s1bUJvbzFJWjhyd1hqU0ZVMDAyam1XOXRQMnd2UkUwNkw2cXJFTTN2bTV4ZU9CS01WTGsyb0lDX2VOM2JodUpKVFhVa3J0RXUxSTJUOE91RmczV2ZHM2ZvcGhDZS13MGNQRW4xM1VYTEHSAcwBQVVfeXFMTmhuYTFtUG0wUUFRMHdnOTlETU1jd1ZxdmcwR2lRY2tDVWdEcVZhM2hmZnNyd2M3QzNYbTBDX0t6X1lYeDB0Z1pRMFIwdUVNMWVuYTZnMGJLLVNVRFZ2ZWtORVIxNXdXalpBSkJxNTlFYmc2ZUt5QVczNmhaNWJFbWdTcUpnbTJiSUEzYWhoX0F0LTJ0U1VianR5dS1jeEhOSnVYeU1OSElEbnJfeDZOSWMtSVVQdUZISFBFWDFuXzRHNDhPWXhidE91VGU4?oc=5 | https://www.thehindubusinessline.com/markets/sebi-scraps-additional-fpi-disclosures-shifts-focus-to-promoters/article71845395.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTEUwczhwUmsyRzJ5MmlzOTNvTEsySFVHbzdOQjQzYlpSZEl3Yng2N3Z2NjUzbWhucTNKTmp6eTB3Tk5hS3IwSldlcHhkWndiQnphUWlTUG5sazNhOG8zYS04TlVWdW1xTnJOUTY2Z2JWYjFvdXRWRmIyVXZ1c0w5Sy1iOHNaZXRBRVpUanhYN0d3Mnl6SWFRNFpKdTZ5STNJajNHenN6Z2Znc3l2M1lIWjBIeHF2dm1mVEd4U3VselFkYW80YVdUVtIBzwFBVV95cUxOYWxsZDhFTHFiWm9fWGs5YXBScjkzYXAxZ1JZLXRraC1VdXhUcmsyRll0bFRISUtkd053Q0lpTjQzSTl1a1d0bEVUdi1EWlZFV1FkdnZSTnBlMm5VRDl6c2dJeE5pUXZGOTdsUGx3UXcxTUd3Z1pCbHZZODJBVzdGbG1pdi1YZFhEcHpDdzhEVU9mZk5yWi10ck9NTlhIMFpIM3JlU2pmOUFzVTdNVUZ5LWgzT2dsTmtHWXJ5cVE5Q3B5OTVZMEZKUUtPM3FmRWc?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI Scraps Additional FPI Disclosures and Overhauls SME IPO Norms",
+  "telegram_media_ids": [
+    3344
+  ]
+}

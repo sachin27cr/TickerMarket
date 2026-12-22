@@ -1,118 +1,5 @@
 [
   {
-    "when": "2026-12-20T23:00:29.483365+05:30",
-    "title": "Bullion outlook hinges on US inflation data, Fed signals, crude next week",
-    "bucket": "gold_metals",
-    "lead": [
-      "bullion",
-      "crude",
-      "data",
-      "fed",
-      "hinges",
-      "inflation",
-      "next",
-      "outlook",
-      "signals"
-    ],
-    "tokens": [
-      "analysts",
-      "bullion",
-      "crude",
-      "data",
-      "fed",
-      "gold",
-      "hinges",
-      "inflation",
-      "keep",
-      "next",
-      "outlook",
-      "prices",
-      "signals",
-      "silver",
-      "volatile"
-    ]
-  },
-  {
-    "when": "2026-12-20T23:05:28.852079+05:30",
-    "title": "Bank dividend king: SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda - Which bank paid the biggest dividend in 2026?",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "bank",
-      "baroda",
-      "biggest",
-      "dividend",
-      "hdfc",
-      "icici",
-      "king",
-      "paid",
-      "sbi",
-      "which"
-    ],
-    "tokens": [
-      "2026",
-      "attacks",
-      "bank",
-      "baroda",
-      "biggest",
-      "cyber",
-      "dividend",
-      "electronics",
-      "hdfc",
-      "icici",
-      "king",
-      "kudankulam",
-      "leak",
-      "paid",
-      "sbi",
-      "tata",
-      "which"
-    ]
-  },
-  {
-    "when": "2026-12-20T23:08:52.534474+05:30",
-    "title": "Rupee stages sharp recovery in 2026 after hitting record low, gains support from foreign inflows and India-US trade deal",
-    "bucket": "rupee_forex",
-    "lead": [
-      "2026",
-      "deal",
-      "foreign",
-      "gains",
-      "hitting",
-      "inflows",
-      "low",
-      "record",
-      "recovery",
-      "rupee",
-      "sharp",
-      "stages",
-      "support",
-      "trade"
-    ],
-    "tokens": [
-      "2026",
-      "deal",
-      "ender",
-      "fiis",
-      "foreign",
-      "gains",
-      "hitting",
-      "inflows",
-      "low",
-      "nifty",
-      "record",
-      "recovery",
-      "return",
-      "rupee",
-      "sensex",
-      "sharp",
-      "stage",
-      "stages",
-      "support",
-      "trade"
-    ]
-  },
-  {
     "when": "2026-12-21T10:07:55.041063+05:30",
     "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
     "bucket": null,
@@ -1049,6 +936,92 @@
       "sagar",
       "sebi",
       "stakes"
+    ]
+  },
+  {
+    "when": "2026-12-23T00:52:18.582680+05:30",
+    "title": "SEBI scraps additional FPI disclosures, shifts focus to promoters",
+    "bucket": "fii_flows",
+    "lead": [
+      "additional",
+      "disclosures",
+      "focus",
+      "fpi",
+      "promoters",
+      "scraps",
+      "sebi",
+      "shifts"
+    ],
+    "tokens": [
+      "additional",
+      "disclosures",
+      "focus",
+      "fpi",
+      "ipo",
+      "norms",
+      "overhauls",
+      "promoters",
+      "scraps",
+      "sebi",
+      "shifts",
+      "sme"
+    ]
+  },
+  {
+    "when": "2026-12-23T00:56:13.512196+05:30",
+    "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
+    "bucket": null,
+    "lead": [
+      "among",
+      "energies",
+      "hit",
+      "lows",
+      "month",
+      "slipped",
+      "waaree"
+    ],
+    "tokens": [
+      "500",
+      "among",
+      "bse",
+      "energies",
+      "financial",
+      "hit",
+      "jio",
+      "lows",
+      "month",
+      "other",
+      "slipped",
+      "suzlon",
+      "tamo",
+      "waaree"
+    ]
+  },
+  {
+    "when": "2026-12-23T00:56:18.691663+05:30",
+    "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
+    "bucket": null,
+    "lead": [
+      "business",
+      "cyber",
+      "pressure",
+      "regulatory",
+      "reset",
+      "risks",
+      "sebi",
+      "stories",
+      "top"
+    ],
+    "tokens": [
+      "business",
+      "cyber",
+      "pressure",
+      "regulatory",
+      "reset",
+      "risks",
+      "sebi",
+      "stories",
+      "top"
     ]
   }
 ]

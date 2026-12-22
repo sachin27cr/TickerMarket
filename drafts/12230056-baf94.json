@@ -1,0 +1,90 @@
+{
+  "id": "12230056-baf94",
+  "kind": "news",
+  "created": "2026-12-23T00:56:10.681985+05:30",
+  "images": [
+    "media/2026-12-23/news-005610-048b_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex drops 446 points to 82,831, 11 stocks hit 52-week lows\n\nOn 22 December 2026 the BSE Sensex slipped 446 points to 82,831. The decline pushed eleven BSE 200 stocks to fresh 52-week lows, including Ambuja Cements, Waaree Energies, Suzlon Energy and Jio Financial Services.\n\nThe broad sell-off reflects sustained pressure on these stocks and signals caution for investors tracking the market's momentum.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #BSE200 #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex drops 446 points to 82,831, 11 stocks hit 52-week lows\n\nOn 22 December 2026 the BSE Sensex slipped 446 points to 82,831. The decline pushed eleven BSE 200 stocks to fresh 52-week lows, including Ambuja Cements, Waaree Energies, Suzlon Energy and Jio Financial Services.\n\nThe broad sell-off reflects sustained pressure on these stocks and signals caution for investors tracking the market's momentum.\n\n#StockMarketIndia #Sensex #BSE200 #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "AMBUJACEM ₹323.70 (-0.17%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "WAAREEENER: NSE ₹1,923.50 vs Yahoo ₹2,000.00 - no price box"
+    ],
+    [
+      "warn",
+      "SUZLON: NSE ₹31.02 vs Yahoo ₹31.98 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms | https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms | https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "market_down",
+      "seed": "among energies hit lows month slipped waaree",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Ambuja Cements Ltd",
+          "symbol": "AMBUJACEM",
+          "price": 323.7,
+          "chg": -0.55,
+          "pct": -0.17,
+          "time_text": "22 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MARKET SLUMP",
+      "headline": "*Sensex* drops *446 points* to 82,831, 11 stocks hit 52-week lows",
+      "points": [
+        "Sensex fell 446 points to 82,831 on 22 Dec 2026.",
+        "Eleven BSE 200 stocks reached fresh 52-week lows.",
+        "Ambuja Cements, Waaree Energies, Suzlon Energy, Jio Financial faced sustained selling pressure."
+      ],
+      "source": "NSE prices, Business Standard, Economic Times"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A panoramic view of the Bombay Stock Exchange trading floor with empty screens and falling ticker numbers."
+  },
+  "telegram_message_id": 3347,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Economic Times\n✅ fresh: newest source 6.8 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ AMBUJACEM ₹323.70 (-0.17%): NSE = Yahoo\n⚠️ WAAREEENER: NSE ₹1,923.50 vs Yahoo ₹2,000.00 - no price box\n⚠️ SUZLON: NSE ₹31.02 vs Yahoo ₹31.98 - no price box\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms | https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-11-stocks-that-hit-52-week-lows-and-slipped-up-to-22-in-a-month/slideshow/136952209.cms | https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex drops 446 points to 82,831, 11 stocks hit 52-week lows",
+  "telegram_media_ids": [
+    3346
+  ]
+}
