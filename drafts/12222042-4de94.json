@@ -1,0 +1,69 @@
+{
+  "id": "12222042-4de94",
+  "kind": "news",
+  "created": "2026-12-22T20:42:19.354990+05:30",
+  "images": [
+    "media/2026-12-22/news-204219-c0f1_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI Probes Fund Manager Personal Stakes In Sagar Defence IPO\n\nSEBI has started a probe into investment professionals holding personal stakes in Sagar Defence. The regulator is examining whether fund managers who own shares personally participated in the IPO anchor book through the mutual funds they manage.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #SagarDefence #IPO #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI Probes Fund Manager Personal Stakes In Sagar Defence IPO\n\nSEBI has started a probe into investment professionals holding personal stakes in Sagar Defence. The regulator is examining whether fund managers who own shares personally participated in the IPO anchor book through the mutual funds they manage.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #SagarDefence #IPO #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Moneycontrol.com, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWozYXdIVm5XT09zV252T0pyOTlQUVBmNlJaQllQLWVPaE5wQnpWNmt3cTdHbHVTRDMzeWtjdHp1a2FzWWtBczJ3RkxfZkg3dzAydnVmUUdaV01oU1lQYU1rbmlQRkJRVmx2Y2ZzT3NPejRBRnhteGdaeWppRHU0WEIwcXRlNEQ5bTZXaUdrZ0Z6QzJwZVlMZ25QOGE1V25VWlhlNm8tQUUyblhnRTJqQ2UzbXQ5SW81ZzZiZzZWc0YzSUZteFg2SEYzT013QdIB1gFBVV95cUxNWHVwNko0M3BscDIzemo2T3ZmbkMwRzZCUFpvY2N3Z1ctRjRPNWw3VUVBR2ZyMzJkaVRMRndXekhTNDY3NVhXNjA5elVWdlFPckZjNEh0NnAyVm5SZ2dPYmxWNnJ5UjVqazZkLTNVWUwwY0FzVEtJYWZrWGxJMHRkOE53SDJ3Wk5MYTBYUW9nUmFUaGFsbjdvVVZWQ0poSEM3ZGVCWm1wSzUxRXRRRjh5NUx1a05TV1h2Zms4bVJGVEFXV21mZGFuMWF4LU9rclVfdUdCTzRR?oc=5 | https://www.cnbctv18.com/market/sebi-begins-probe-into-fund-managers-personal-stakes-in-sagar-defence-ipo-focus-on-anchor-book-participants-20058891.htm | https://news.google.com/rss/articles/CBMigwJBVV95cUxNcGNNck1XYUpzdGNyX2p2bFdfa1RQMVZrNkxjYzh0ZkxOMktXc3dIdU0tcWZlYk1PWl9TODVzS2tUY0RvNjBZbU11ZWV4cGpsbUxpa3p4Yl90LTJlUVVHXzRuNTA0cUhzY3NWWW9LVzFrd25sUS1kNGM3RjNPZlhPTVBnaV9xQlN3bmlLSmh6U0dHeGQ3d3M1bFN1UFJSbVBUVjJlMmREcmlPWnZUb0ZLZE91NXZRcG5RUnRXSjhPR2txbVlKQWRuUFNTMkQ3UVltQlZ4UzlVOWtlZ1VYajlQQ0M5ZmJyZzY2WGQzNURvS1gwMFJreUNVbmswX1JSdUxIN1NJ0gGIAkFVX3lxTE1PQ3JHSWNHWHdTeV8zUm53b0pQN3ZVUkd3ZE02MmhzRXpUS01wUGUxS25fcUZhaktSTkY4MUpaaUg0Ni16dklVNm1nbHdJbmJqb0Vta0piZ2dJc0NtbTJGNXJNQUtpRmpfVXhaZzBjQlYxNVZQWXl2S2JGWW9mdHlUekVtTG9IbXhPczZlZ2pWR1FZazFPUldZQ2s1WTV4N2l5Z0Z4azNJWlg1X0djc3hIVlNSWVQtRUJ5a0pkUDhTTFZPNHlINU9FV3lrSXZHZEpCVmZVNHl5dWJ4V3VMMzFLYkZlcHBIM1VaZWZxMWVZVFZDcy1halBTa3psQ3p1NmFtTGNlbTJaaQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "ipo",
+      "seed": "anchor begins book defence focus fund ipo manager",
+      "tone": null,
+      "quotes": [],
+      "label": "SEBI PROBE",
+      "headline": "*SEBI Probes* Fund Manager Personal Stakes In Sagar Defence IPO",
+      "points": [
+        "SEBI started a probe into fund managers holding personal stakes in Sagar Defence.",
+        "The regulator is examining mutual fund participation in the IPO anchor book.",
+        "Anchor allocations can influence how public investors perceive an issue."
+      ],
+      "source": "CNBC-TV18, Moneycontrol.com, NDTV Profit"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close up view of a wooden gavel sitting beside financial documents on a dark wooden office table."
+  },
+  "telegram_message_id": 3340,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Moneycontrol.com, NDTV Profit\n✅ fresh: newest source 2.3 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMizgFBVV95cUxOTWozYXdIVm5XT09zV252T0pyOTlQUVBmNlJaQllQLWVPaE5wQnpWNmt3cTdHbHVTRDMzeWtjdHp1a2FzWWtBczJ3RkxfZkg3dzAydnVmUUdaV01oU1lQYU1rbmlQRkJRVmx2Y2ZzT3NPejRBRnhteGdaeWppRHU0WEIwcXRlNEQ5bTZXaUdrZ0Z6QzJwZVlMZ25QOGE1V25VWlhlNm8tQUUyblhnRTJqQ2UzbXQ5SW81ZzZiZzZWc0YzSUZteFg2SEYzT013QdIB1gFBVV95cUxNWHVwNko0M3BscDIzemo2T3ZmbkMwRzZCUFpvY2N3Z1ctRjRPNWw3VUVBR2ZyMzJkaVRMRndXekhTNDY3NVhXNjA5elVWdlFPckZjNEh0NnAyVm5SZ2dPYmxWNnJ5UjVqazZkLTNVWUwwY0FzVEtJYWZrWGxJMHRkOE53SDJ3Wk5MYTBYUW9nUmFUaGFsbjdvVVZWQ0poSEM3ZGVCWm1wSzUxRXRRRjh5NUx1a05TV1h2Zms4bVJGVEFXV21mZGFuMWF4LU9rclVfdUdCTzRR?oc=5 | https://www.cnbctv18.com/market/sebi-begins-probe-into-fund-managers-personal-stakes-in-sagar-defence-ipo-focus-on-anchor-book-participants-20058891.htm | https://news.google.com/rss/articles/CBMigwJBVV95cUxNcGNNck1XYUpzdGNyX2p2bFdfa1RQMVZrNkxjYzh0ZkxOMktXc3dIdU0tcWZlYk1PWl9TODVzS2tUY0RvNjBZbU11ZWV4cGpsbUxpa3p4Yl90LTJlUVVHXzRuNTA0cUhzY3NWWW9LVzFrd25sUS1kNGM3RjNPZlhPTVBnaV9xQlN3bmlLSmh6U0dHeGQ3d3M1bFN1UFJSbVBUVjJlMmREcmlPWnZUb0ZLZE91NXZRcG5RUnRXSjhPR2txbVlKQWRuUFNTMkQ3UVltQlZ4UzlVOWtlZ1VYajlQQ0M5ZmJyZzY2WGQzNURvS1gwMFJreUNVbmswX1JSdUxIN1NJ0gGIAkFVX3lxTE1PQ3JHSWNHWHdTeV8zUm53b0pQN3ZVUkd3ZE02MmhzRXpUS01wUGUxS25fcUZhaktSTkY4MUpaaUg0Ni16dklVNm1nbHdJbmJqb0Vta0piZ2dJc0NtbTJGNXJNQUtpRmpfVXhaZzBjQlYxNVZQWXl2S2JGWW9mdHlUekVtTG9IbXhPczZlZ2pWR1FZazFPUldZQ2s1WTV4N2l5Z0Z4azNJWlg1X0djc3hIVlNSWVQtRUJ5a0pkUDhTTFZPNHlINU9FV3lrSXZHZEpCVmZVNHl5dWJ4V3VMMzFLYkZlcHBIM1VaZWZxMWVZVFZDcy1halBTa3psQ3p1NmFtTGNlbTJaaQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI Probes Fund Manager Personal Stakes In Sagar Defence IPO",
+  "telegram_media_ids": [
+    3339
+  ]
+}
