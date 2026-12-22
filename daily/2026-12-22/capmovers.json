@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "DIVISLAB",
+        "last": 12924.0,
+        "chg": 324.0,
+        "pct": 2.57,
+        "prev": 12600.0,
+        "year_high": 13039.0,
+        "year_low": 5647.5,
+        "day_high": 12955.0,
+        "day_low": 12601.0,
+        "name": "Divi's Labs"
+      },
+      {
+        "symbol": "TITAN",
+        "last": 4800.0,
+        "chg": 58.0,
+        "pct": 1.22,
+        "prev": 4742.0,
+        "year_high": 5186.7,
+        "year_low": 3825.0,
+        "day_high": 4802.7,
+        "day_low": 4716.6,
+        "name": "Titan"
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "last": 1315.2,
+        "chg": 14.7,
+        "pct": 1.13,
+        "prev": 1300.5,
+        "year_high": 1370.0,
+        "year_low": 1077.7,
+        "day_high": 1315.2,
+        "day_low": 1294.5,
+        "name": "JSW Steel"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ADANIGREEN",
+        "last": 1053.9,
+        "chg": -40.8,
+        "pct": -3.73,
+        "prev": 1094.7,
+        "year_high": 1631.5,
+        "year_low": 765.0,
+        "day_high": 1094.7,
+        "day_low": 1048.8,
+        "name": "Adani Green"
+      },
+      {
+        "symbol": "BOSCHLTD",
+        "last": 54735.0,
+        "chg": -1865.0,
+        "pct": -3.3,
+        "prev": 56600.0,
+        "year_high": 59350.0,
+        "year_low": 28610.0,
+        "day_high": 57540.0,
+        "day_low": 54735.0,
+        "name": "Bosch"
+      },
+      {
+        "symbol": "ENRIN",
+        "last": 3358.0,
+        "chg": -103.7,
+        "pct": -3.0,
+        "prev": 3461.7,
+        "year_high": 3968.0,
+        "year_low": 2115.0,
+        "day_high": 3451.3,
+        "day_low": 3321.2,
+        "name": "Siemens Energy India"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "LAURUSLABS",
+        "last": 2860.0,
+        "chg": 169.4,
+        "pct": 6.3,
+        "prev": 2690.6,
+        "year_high": 2860.0,
+        "year_low": 917.95,
+        "day_high": 2860.0,
+        "day_low": 2711.6,
+        "name": "Laurus Labs"
+      },
+      {
+        "symbol": "LTTS",
+        "last": 4719.0,
+        "chg": 210.4,
+        "pct": 4.67,
+        "prev": 4508.6,
+        "year_high": 4739.4,
+        "year_low": 3010.0,
+        "day_high": 4739.4,
+        "day_low": 4458.1,
+        "name": "L&T Technology Services"
+      },
+      {
+        "symbol": "ASTERDM",
+        "last": 876.0,
+        "chg": 21.45,
+        "pct": 2.51,
+        "prev": 854.55,
+        "year_high": 901.3,
+        "year_low": 519.1,
+        "day_high": 886.0,
+        "day_low": 847.6,
+        "name": "Aster DM Quality Care"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SRF",
+        "last": 2525.0,
+        "chg": -116.8,
+        "pct": -4.42,
+        "prev": 2641.8,
+        "year_high": 3143.0,
+        "year_low": 2178.3,
+        "day_high": 2641.8,
+        "day_low": 2474.0,
+        "name": "SRF"
+      },
+      {
+        "symbol": "MAHABANK",
+        "last": 84.37,
+        "chg": -3.47,
+        "pct": -3.95,
+        "prev": 87.84,
+        "year_high": 107.56,
+        "year_low": 56.89,
+        "day_high": 88.38,
+        "day_low": 84.31,
+        "name": "Bank of Maharashtra"
+      },
+      {
+        "symbol": "PIIND",
+        "last": 1270.0,
+        "chg": -51.9,
+        "pct": -3.93,
+        "prev": 1321.9,
+        "year_high": 3400.0,
+        "year_low": 1270.0,
+        "day_high": 1321.9,
+        "day_low": 1270.0,
+        "name": "PI Industries"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "SJVN",
+        "last": 63.82,
+        "prev": 53.19,
+        "chg": 10.63,
+        "pct": 19.984959578868214,
+        "day_high": 63.81999969482422,
+        "day_low": 52.70000076293945,
+        "year_high": 88.80000305175781,
+        "year_low": 46.08000183105469,
+        "name": "SJVN"
+      },
+      {
+        "symbol": "SCI",
+        "last": 232.86,
+        "prev": 206.31,
+        "chg": 26.55,
+        "pct": 12.868983568416468,
+        "day_high": 236.97999572753906,
+        "day_low": 204.97999572753906,
+        "year_high": 368.75,
+        "year_low": 195.5500030517578,
+        "name": "Shipping Corporation Of India"
+      },
+      {
+        "symbol": "REDINGTON",
+        "last": 321.05,
+        "prev": 306.65,
+        "chg": 14.4,
+        "pct": 4.695907386271005,
+        "day_high": 322.95001220703125,
+        "day_low": 302.25,
+        "year_high": 419.5,
+        "year_low": 191.30999755859375,
+        "name": "Redington"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CGCL",
+        "last": 199.04,
+        "prev": 238.33,
+        "chg": -39.29,
+        "pct": -16.485545252381158,
+        "day_high": 235.10000610351562,
+        "day_low": 190.67999267578125,
+        "year_high": 287.45001220703125,
+        "year_low": 151.10000610351562,
+        "name": "Capri Global Capital"
+      },
+      {
+        "symbol": "CUPID",
+        "last": 402.9,
+        "prev": 431.7,
+        "chg": -28.8,
+        "pct": -6.671299513551079,
+        "day_high": 438.45001220703125,
+        "day_low": 396.1499938964844,
+        "year_high": 475.0,
+        "year_low": 67.41999816894531,
+        "name": "Cupid"
+      },
+      {
+        "symbol": "ANURAS",
+        "last": 1350.5,
+        "prev": 1440.7,
+        "chg": -90.2,
+        "pct": -6.260845422364132,
+        "day_high": 1448.0,
+        "day_low": 1341.9000244140625,
+        "year_high": 1451.5,
+        "year_low": 1067.800048828125,
+        "name": "Anupam Rasayan India"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "SUVEN",
+        "last": 304.45,
+        "prev": 286.3,
+        "chg": 18.15,
+        "pct": 6.3395040167656225,
+        "day_high": 315.0,
+        "day_low": 282.0,
+        "year_high": 403.3500061035156,
+        "year_low": 124.11000061035156,
+        "name": "Suven Life Sciences"
+      },
+      {
+        "symbol": "AMAGI",
+        "last": 578.3,
+        "prev": 546.95,
+        "chg": 31.35,
+        "pct": 5.731785355151276,
+        "day_high": 586.0499877929688,
+        "day_low": 551.0499877929688,
+        "year_high": 727.4000244140625,
+        "year_low": 310.20001220703125,
+        "name": "Amagi Media Labs"
+      },
+      {
+        "symbol": "GODREJAGRO",
+        "last": 599.75,
+        "prev": 570.1,
+        "chg": 29.65,
+        "pct": 5.200841957551303,
+        "day_high": 606.9500122070312,
+        "day_low": 570.0,
+        "year_high": 698.4000244140625,
+        "year_low": 506.1000061035156,
+        "name": "Godrej Agrovet"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "EMIL",
+        "last": 131.35,
+        "prev": 140.57,
+        "chg": -9.22,
+        "pct": -6.559009746034004,
+        "day_high": 139.80999755859375,
+        "day_low": 130.57000732421875,
+        "year_high": 212.63999938964844,
+        "year_low": 84.9000015258789,
+        "name": "Electronics Mart India"
+      },
+      {
+        "symbol": "SOUTHBANK",
+        "last": 47.76,
+        "prev": 50.94,
+        "chg": -3.18,
+        "pct": -6.24263839811543,
+        "day_high": 51.20000076293945,
+        "day_low": 47.5,
+        "year_high": 62.56999969482422,
+        "year_low": 33.380001068115234,
+        "name": "South Indian Bank"
+      },
+      {
+        "symbol": "DIACABS",
+        "last": 392.55,
+        "prev": 418.1,
+        "chg": -25.55,
+        "pct": -6.110978234872043,
+        "day_high": 419.3999938964844,
+        "day_low": 376.29998779296875,
+        "year_high": 431.45001220703125,
+        "year_low": 115.56999969482422,
+        "name": "Diamond Power Infrastructure"
+      }
+    ]
+  }
+}
