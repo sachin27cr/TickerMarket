@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Indian shares eye positive start, but caution persists with crude at $90",
+  "report": "✅ confirmed by 5 outlets: Dailyhunt, Hindustan Times on MSN, Livemint, Mint, Moneycontrol.com\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The draft states 'Nifty 50 opens near 25,625', but the sources only state that GIFT Nifty futures traded at 25,625. The actual opening price of the Nifty 50 index is not provided in the sources.; The draft claims 'The market opened flat', which contradicts the Mint and Moneycontrol sources that describe the start as 'positive' or 'mildly positive' based on the GIFT Nifty level (25,625 vs previous close 25,562.55). While Hindustan Times mentions 'open flat', the specific numerical data in the draft supports a positive start, making the 'flat' claim contradictory to the provided numbers and other sources.\n✅ no advice, prediction or rumour language"
+}
