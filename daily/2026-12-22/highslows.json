@@ -1,0 +1,201 @@
+{
+  "ath": 11,
+  "hi52": 15,
+  "lo52": 80,
+  "groups": {
+    "Large Cap": {
+      "ath": [],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "PFC",
+          "pct": -1.91
+        },
+        {
+          "name": "Jio Financial",
+          "pct": -1.33
+        },
+        {
+          "name": "Vedanta",
+          "pct": -0.94
+        },
+        {
+          "name": "Tata Motors Passenger Vehicles",
+          "pct": -0.2
+        },
+        {
+          "name": "Ambuja Cements",
+          "pct": -0.17
+        }
+      ],
+      "ath_count": 0,
+      "hi52_count": 0,
+      "lo52_count": 5
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Laurus Labs",
+          "pct": 6.3
+        },
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 1.24
+        },
+        {
+          "name": "Coforge",
+          "pct": 0.03
+        }
+      ],
+      "hi52": [
+        {
+          "name": "L&T Technology Services",
+          "pct": 4.67
+        }
+      ],
+      "lo52": [
+        {
+          "name": "PI Industries",
+          "pct": -3.93
+        },
+        {
+          "name": "Waaree Energies",
+          "pct": -3.83
+        },
+        {
+          "name": "Indian Overseas Bank",
+          "pct": -3.11
+        },
+        {
+          "name": "Suzlon",
+          "pct": -3.0
+        },
+        {
+          "name": "Astral",
+          "pct": -2.63
+        },
+        {
+          "name": "Tube Investments",
+          "pct": -2.3
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 4,
+      "lo52_count": 19
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Acutaas Chemicals",
+          "pct": 2.0063818553293
+        },
+        {
+          "name": "Data Patterns",
+          "pct": 1.527732290442526
+        },
+        {
+          "name": "Force Motors",
+          "pct": 1.3477088948787064
+        },
+        {
+          "name": "Engineers India",
+          "pct": 0.6295102103485373
+        },
+        {
+          "name": "Belrise Industries",
+          "pct": -0.29677834590769153
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Cyient",
+          "pct": 2.0480611687602406
+        }
+      ],
+      "lo52": [
+        {
+          "name": "JBM Auto",
+          "pct": -3.94382679929784
+        },
+        {
+          "name": "Intellect Design Arena",
+          "pct": -3.881663853866764
+        },
+        {
+          "name": "Manappuram Finance",
+          "pct": -3.1996759821790217
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -3.1855249745158005
+        },
+        {
+          "name": "NCC",
+          "pct": -2.940919801029762
+        },
+        {
+          "name": "ZFCVINDIA",
+          "pct": -2.9108732619785957
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 6,
+      "lo52_count": 30
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Centum Electronics",
+          "pct": 3.286160209885298
+        },
+        {
+          "name": "PARAS",
+          "pct": 1.7726540225610452
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": -0.5530743664312352
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": 2.1523178807946994
+        },
+        {
+          "name": "Indegene",
+          "pct": -0.44733347312505
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Electrosteel Castings",
+          "pct": -3.59482613808164
+        },
+        {
+          "name": "Transrail Lighting",
+          "pct": -3.254364089775564
+        },
+        {
+          "name": "Borosil Renewables",
+          "pct": -3.146710257458115
+        },
+        {
+          "name": "Network18 Media & Investments",
+          "pct": -2.457956015523934
+        },
+        {
+          "name": "KNR Constructions",
+          "pct": -2.3374194888842714
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -2.3313362854910107
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 5,
+      "lo52_count": 26
+    }
+  }
+}
