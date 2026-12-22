@@ -1,0 +1,86 @@
+{
+  "id": "12230310-bb95a",
+  "kind": "news",
+  "created": "2026-12-23T03:10:38.950244+05:30",
+  "images": [
+    "media/2026-12-23/news-031038-a697_1.jpg"
+  ],
+  "caption": "Stock market news | Maruti Suzuki fire may cut 35,000 cars in FY27\n\nA fire broke out at a component supplier for Maruti Suzuki. The incident may disrupt the flow of parts to the carmaker's factories.\nThe disruption could lower Maruti Suzuki's FY27 output by as many as 35,000 vehicles. The company is cooperating with the supplier to restore supplies and limit the impact.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MarutiSuzuki #AutoNews #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Maruti Suzuki fire may cut 35,000 cars in FY27\n\nA fire broke out at a component supplier for Maruti Suzuki. The incident may disrupt the flow of parts to the carmaker's factories.\nThe disruption could lower Maruti Suzuki's FY27 output by as many as 35,000 vehicles. The company is cooperating with the supplier to restore supplies and limit the impact.\n\n#StockMarketIndia #MarutiSuzuki #AutoNews #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "MARUTI ₹13,625.00 (-0.10%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/maruti-suzukis-fy27-production-at-risk-supplier-fire-may-impact-up-to-35000-vehicles/article71845240.ece | https://www.cnbctv18.com/auto/maruti-suzuki-estimates-up-to-35000-unit-production-impact-in-fy27-due-to-supplier-fire-20059046.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "market_down",
+      "seed": "000 cars fire fy27 hit maruti production supplier",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Maruti Suzuki India Ltd",
+          "symbol": "MARUTI",
+          "price": 13625.0,
+          "chg": -14.0,
+          "pct": -0.1,
+          "time_text": "22 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "PRODUCTION RISK",
+      "headline": "Maruti Suzuki *fire* may cut *35,000* cars in *FY27*",
+      "points": [
+        "A fire at a supplier's facility could affect Maruti Suzuki production.",
+        "Impact could be up to 35,000 vehicles in FY27.",
+        "Company is working with the supplier to restore component supplies and minimise disruption."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A factory floor with idle car assembly lines and empty component racks."
+  },
+  "telegram_message_id": 3356,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 7.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ MARUTI ₹13,625.00 (-0.10%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/maruti-suzukis-fy27-production-at-risk-supplier-fire-may-impact-up-to-35000-vehicles/article71845240.ece | https://www.cnbctv18.com/auto/maruti-suzuki-estimates-up-to-35000-unit-production-impact-in-fy27-due-to-supplier-fire-20059046.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Maruti Suzuki fire may cut 35,000 cars in FY27",
+  "telegram_media_ids": [
+    3355
+  ]
+}

@@ -1023,5 +1023,111 @@
       "stories",
       "top"
     ]
+  },
+  {
+    "when": "2026-12-23T02:46:43.053994+05:30",
+    "title": "AGI Infra share price crashes 20% to lower circuit, biggest fall since mainboard listing: Here's why",
+    "bucket": null,
+    "lead": [
+      "agi",
+      "biggest",
+      "circuit",
+      "crashes",
+      "fall",
+      "here",
+      "infra",
+      "listing",
+      "lower",
+      "mainboard",
+      "price",
+      "since",
+      "why"
+    ],
+    "tokens": [
+      "agi",
+      "biggest",
+      "circuit",
+      "crash",
+      "crashes",
+      "down",
+      "fall",
+      "freeze",
+      "here",
+      "hubtown",
+      "infra",
+      "limit",
+      "listing",
+      "lower",
+      "mainboard",
+      "marsons",
+      "precision",
+      "price",
+      "ratnaveer",
+      "since",
+      "tuesday",
+      "why"
+    ]
+  },
+  {
+    "when": "2026-12-23T03:01:24.689873+05:30",
+    "title": "Aditya Birla Group completes ₹17,200-crore Sprng Energy acquisition from Shell",
+    "bucket": null,
+    "lead": [
+      "200",
+      "acquisition",
+      "aditya",
+      "birla",
+      "completes",
+      "crore",
+      "energy",
+      "group",
+      "shell",
+      "sprng"
+    ],
+    "tokens": [
+      "200",
+      "acquisition",
+      "aditya",
+      "birla",
+      "completes",
+      "crore",
+      "energy",
+      "group",
+      "renewables",
+      "shell",
+      "sprng"
+    ]
+  },
+  {
+    "when": "2026-12-23T03:10:41.853487+05:30",
+    "title": "Maruti Suzuki warns supplier fire could hit FY27 production by 35,000 cars",
+    "bucket": null,
+    "lead": [
+      "000",
+      "cars",
+      "fire",
+      "fy27",
+      "hit",
+      "maruti",
+      "production",
+      "supplier",
+      "suzuki",
+      "warns"
+    ],
+    "tokens": [
+      "000",
+      "cars",
+      "fire",
+      "fy27",
+      "hit",
+      "impact",
+      "maruti",
+      "production",
+      "risk",
+      "supplier",
+      "suzuki",
+      "vehicles",
+      "warns"
+    ]
   }
 ]

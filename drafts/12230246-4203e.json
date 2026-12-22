@@ -1,0 +1,73 @@
+{
+  "id": "12230246-4203e",
+  "kind": "news",
+  "created": "2026-12-23T02:46:40.339431+05:30",
+  "images": [
+    "media/2026-12-23/news-024640-9fec_1.jpg"
+  ],
+  "caption": "Stock market news | AGI Infra Shares Hit 20% Lower Circuit After ED Raids\n\nOn 22 December 2026, AGI Infra share price hit a 20 percent lower circuit. The drop occurred following reports of ED raids at multiple locations in Punjab, including the premises of the company's managing director.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AGIInfra #BSE #LowerCircuit #TickerMarketIndia",
+  "threads_text": "Stock market news | AGI Infra Shares Hit 20% Lower Circuit After ED Raids\n\nOn 22 December 2026, AGI Infra share price hit a 20 percent lower circuit. The drop occurred following reports of ED raids at multiple locations in Punjab, including the premises of the company's managing director.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AGIInfra #BSE #LowerCircuit #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 11.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "AGIIL: NSE ₹306.40 vs Yahoo ₹383.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.business-standard.com/markets/news/hubtown-ratnaveer-precision-agi-infra-marson-freeze-at-20-lower-circuit-126122200595_1.html | https://www.livemint.com/market/stock-market-news/agi-infra-share-price-crashes-20-to-lower-circuit-biggest-fall-since-mainboard-listing-heres-why-11797928486584.html | https://www.cnbctv18.com/market/agi-infra-share-price-stock-crash-20-percent-lower-circuit-key-reason-explained-20058763.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "market_down",
+      "seed": "agi biggest circuit crashes fall here infra listing",
+      "tone": "down",
+      "quotes": [],
+      "label": "STOCK CRASH",
+      "headline": "AGI Infra Shares Hit *20% Lower Circuit* After ED Raids",
+      "points": [
+        "AGI Infra shares fell 20% to hit lower circuit on 22 December 2026.",
+        "ED conducted raids at multiple locations in Punjab including its managing director's premises.",
+        "This was the stock's biggest single-day fall since its mainboard migration."
+      ],
+      "source": "Business Standard, CNBC-TV18, Mint"
+    },
+    "news_sector": "realty",
+    "photo_prompt": "A real estate construction site featuring unfinished modern buildings under a daylight sky with cranes visible in the background."
+  },
+  "telegram_message_id": 3352,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, CNBC-TV18, Mint\n✅ fresh: newest source 11.8 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ AGIIL: NSE ₹306.40 vs Yahoo ₹383.00 - no price box\n✅ written by gemini; sources: https://www.business-standard.com/markets/news/hubtown-ratnaveer-precision-agi-infra-marson-freeze-at-20-lower-circuit-126122200595_1.html | https://www.livemint.com/market/stock-market-news/agi-infra-share-price-crashes-20-to-lower-circuit-biggest-fall-since-mainboard-listing-heres-why-11797928486584.html | https://www.cnbctv18.com/market/agi-infra-share-price-stock-crash-20-percent-lower-circuit-key-reason-explained-20058763.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - AGI Infra Shares Hit 20% Lower Circuit After ED Raids",
+  "telegram_media_ids": [
+    3351
+  ]
+}
