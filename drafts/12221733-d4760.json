@@ -1,0 +1,81 @@
+{
+  "id": "12221733-d4760",
+  "kind": "news",
+  "created": "2026-12-22T17:33:22.782502+05:30",
+  "images": [
+    "media/2026-12-22/news-173322-50f0_1.jpg"
+  ],
+  "caption": "Stock market news | Krishna Buildspace IPO 14% Subscribed by Noon\n\nKrishna Buildspace's IPO opened on 22 December 2026 with a ₹135 crore issue priced between ₹129 and ₹136 per share. By noon the issue was *12%* subscribed, rising to *14%* by early afternoon, indicating modest early demand.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #KrishnaBuildspace #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Krishna Buildspace IPO 14% Subscribed by Noon\n\nKrishna Buildspace's IPO opened on 22 December 2026 with a ₹135 crore issue priced between ₹129 and ₹136 per share. By noon the issue was *12%* subscribed, rising to *14%* by early afternoon, indicating modest early demand.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #KrishnaBuildspace #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: BusinessLine, Economic Times, Groww, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Krishna Buildspace\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Supreet Chemicals\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sagar Defence Engineering\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/krishna-buildspace-ipo-gmp-day-1-subscription-status-live-news-updates/article71840629.ece | https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmk4RUkwSkV2aVI3SUxFWE5DZjZMd2E1am1JV0xLVl9NdDFUVERzdGQyM0I4cDBqMTJIVnl4X3FnWU5iUW1LckZ2SGU1WUJqTkVuOGVBUHp4NHNHNjZkTEZGVVJXSmVtbm5Lby1kNnVFaGpKZEZudjVkSUtVaXdxMmNHT0c?oc=5 | https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2EzVndwV0gzRFNIaHo2dzd2bXVOZ2ZlQ2NTLURMZ1ozYUFzclIyQkU5cE9GeV9leXJBb3U0bXZuVks1ZTVxdTVIaU0zb1JwNk5lY0x0dktkVEhpWXFrNkNtdFBCWHl1dVY0aGhEWVNjZm9YZmxjc1psSGtZNzJXUzFQcw?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXY3T3dIY0RETENlMXlTajBFQjRUd3A1dXlSSWd0TmVQNF9tdGtUVVZYQnN5MWdVVXJVR2NlZkxoSVViSllEZGg1QXljYTRUUVoxeVlJdmJBdHdFdnpJTzlHMU5RNjVsaHZoNWoybzdFUjUyT0RtMlVYZGpLU3dFaFZ6d0hCZG82QVZMbndZMGl0WHlwOThncEx2VVc4T1ZrUTNUeWI1UWZnVkNT?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Tue, 22 Dec 2026",
+      "theme": "ipo",
+      "seed": "135 buildspace check crore details ipo issue key",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "*Krishna Buildspace* IPO *14%* Subscribed by Noon",
+      "points": [
+        "Day 1 subscription reached *14%* by early afternoon.",
+        "Earlier, subscription was *12%* by noon.",
+        "Issue size *₹135 crore* with price band *₹129 - ₹136* per share."
+      ],
+      "source": "BusinessLine, Economic Times, Groww"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern corporate office building under construction, symbolizing a new public listing."
+  },
+  "telegram_message_id": 3320,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: BusinessLine, Economic Times, Groww, Kotak Neo\n✅ fresh: newest source 2.5 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Krishna Buildspace\" - no price box for it\n⚠️ no NSE listing matched \"Supreet Chemicals\" - no price box for it\n⚠️ no NSE listing matched \"Sagar Defence Engineering\" - no price box for it\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/krishna-buildspace-ipo-gmp-day-1-subscription-status-live-news-updates/article71840629.ece | https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmk4RUkwSkV2aVI3SUxFWE5DZjZMd2E1am1JV0xLVl9NdDFUVERzdGQyM0I4cDBqMTJIVnl4X3FnWU5iUW1LckZ2SGU1WUJqTkVuOGVBUHp4NHNHNjZkTEZGVVJXSmVtbm5Lby1kNnVFaGpKZEZudjVkSUtVaXdxMmNHT0c?oc=5 | https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2EzVndwV0gzRFNIaHo2dzd2bXVOZ2ZlQ2NTLURMZ1ozYUFzclIyQkU5cE9GeV9leXJBb3U0bXZuVks1ZTVxdTVIaU0zb1JwNk5lY0x0dktkVEhpWXFrNkNtdFBCWHl1dVY0aGhEWVNjZm9YZmxjc1psSGtZNzJXUzFQcw?oc=5 | https://news.google.com/rss/articles/CBMirAFBVV95cUxNNXY3T3dIY0RETENlMXlTajBFQjRUd3A1dXlSSWd0TmVQNF9tdGtUVVZYQnN5MWdVVXJVR2NlZkxoSVViSllEZGg1QXljYTRUUVoxeVlJdmJBdHdFdnpJTzlHMU5RNjVsaHZoNWoybzdFUjUyT0RtMlVYZGpLU3dFaFZ6d0hCZG82QVZMbndZMGl0WHlwOThncEx2VVc4T1ZrUTNUeWI1UWZnVkNT?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Krishna Buildspace IPO 14% Subscribed by Noon",
+  "telegram_media_ids": [
+    3319
+  ]
+}
