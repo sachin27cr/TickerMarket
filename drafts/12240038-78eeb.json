@@ -1,0 +1,69 @@
+{
+  "id": "12240038-78eeb",
+  "kind": "news",
+  "created": "2026-12-24T00:38:09.803907+05:30",
+  "images": [
+    "media/2026-12-24/news-003809-18f7_1.jpg"
+  ],
+  "caption": "Stock market news | GIFT NIFTY sees moderate open as crude oil rebounds 4%\n\nGIFT NIFTY futures pointed to a moderate opening on 23 December 2026 while crude oil rebounded 4% due to West Asia stress.\n\nOil price movements can influence Indian market sentiment and energy sector performance, affecting trading decisions today.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GIFTNIFTY #CrudeOil #IndiaMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | GIFT NIFTY sees moderate open as crude oil rebounds 4%\n\nGIFT NIFTY futures pointed to a moderate opening on 23 December 2026 while crude oil rebounded 4% due to West Asia stress.\n\nOil price movements can influence Indian market sentiment and energy sector performance, affecting trading decisions today.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GIFTNIFTY #CrudeOil #IndiaMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Dailyhunt, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 14.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMipwJBVV95cUxPbXlnWmtvQUhUTDBxRHplclpHNm1MLWt3NVhKUTVCWERCazdnS19XenhrWjVsWDFxV2pUUF9nM1pQblBFVlFVT2hhRnFkZTgtMXZZbWMzcXN1cllIa0t1azZpN3lqM3VUOUh3UHNGRERvSDlkUldYdjY0U0ltRW1RaGtkQnJzbnRwNmd5ZXJVS3FsV2ktbF85RFplX3BscUpQTTN1U2U4c0VIRUNaS1JDWGw1b2FQRXl3S2g4bDMtSV93eFRqdE1CUmZ4M19tQmo5NVRSTHhxTHNlb1h0UkxsTjJKVUpjR0Y0VU5oUmlITGk1dzVvM0dRYlFVbWduZmU4ZWJuZ3NSWTRGYUdtUWFaNFgxWUI0NGNNQ0pKcS1feVpsVVFTN1pn?oc=5 | https://news.google.com/rss/articles/CBMiigJBVV95cUxObGJhcHVlZUpRZzRSVGxoTXZlUklMNnZJWG9tTU4yczcyNDNiLVdMbmprT0FhRVZXX0NrZDI3Qm5sOS1RWE9Sdi03cXo3SzZ0YkZSUlBHX1hpWlZfcE1BTThpTVNlUzdERDFhMGhiaUNVX0tyQzBpc1NHTlFSaW12YnBQaURPTFF0NWwwZWF1TU9VVnl1V29KakppM256T19nTm1mSEtYVFVlRVRfenJCWUEzdUd2UXIxTE5SY09vQ2paNmxLaVZsN0EyTUl2UlRoMmpXWXVoY2tkQnV1eVdLMm5ORVgtRnJaX2NQb2l2Q01UWWhfVXRuVThNTmVSa1ZyRXRmTmtJUEhFUQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_up",
+      "seed": "asia crude dec futures gift key moderate nifty",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET OPEN",
+      "headline": "*GIFT NIFTY* sees moderate open as *crude oil* rebounds *4%*",
+      "points": [
+        "GIFT NIFTY futures indicate a moderate market opening on 23 Dec 2026",
+        "Crude oil prices rose 4% amid West Asia geopolitical stress",
+        "Investors will watch oil impact on Indian market sentiment today"
+      ],
+      "source": "Dailyhunt, Upstox"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A stock market display board with fluctuating green and red line graphs representing index movement"
+  },
+  "telegram_message_id": 3433,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Dailyhunt, Upstox\n✅ fresh: newest source 14.0 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMipwJBVV95cUxPbXlnWmtvQUhUTDBxRHplclpHNm1MLWt3NVhKUTVCWERCazdnS19XenhrWjVsWDFxV2pUUF9nM1pQblBFVlFVT2hhRnFkZTgtMXZZbWMzcXN1cllIa0t1azZpN3lqM3VUOUh3UHNGRERvSDlkUldYdjY0U0ltRW1RaGtkQnJzbnRwNmd5ZXJVS3FsV2ktbF85RFplX3BscUpQTTN1U2U4c0VIRUNaS1JDWGw1b2FQRXl3S2g4bDMtSV93eFRqdE1CUmZ4M19tQmo5NVRSTHhxTHNlb1h0UkxsTjJKVUpjR0Y0VU5oUmlITGk1dzVvM0dRYlFVbWduZmU4ZWJuZ3NSWTRGYUdtUWFaNFgxWUI0NGNNQ0pKcS1feVpsVVFTN1pn?oc=5 | https://news.google.com/rss/articles/CBMiigJBVV95cUxObGJhcHVlZUpRZzRSVGxoTXZlUklMNnZJWG9tTU4yczcyNDNiLVdMbmprT0FhRVZXX0NrZDI3Qm5sOS1RWE9Sdi03cXo3SzZ0YkZSUlBHX1hpWlZfcE1BTThpTVNlUzdERDFhMGhiaUNVX0tyQzBpc1NHTlFSaW12YnBQaURPTFF0NWwwZWF1TU9VVnl1V29KakppM256T19nTm1mSEtYVFVlRVRfenJCWUEzdUd2UXIxTE5SY09vQ2paNmxLaVZsN0EyTUl2UlRoMmpXWXVoY2tkQnV1eVdLMm5ORVgtRnJaX2NQb2l2Q01UWWhfVXRuVThNTmVSa1ZyRXRmTmtJUEhFUQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - GIFT NIFTY sees moderate open as crude oil rebounds 4%",
+  "telegram_media_ids": [
+    3432
+  ]
+}
