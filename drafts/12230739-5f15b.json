@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2026-12-23/reel_morning-073929-07ff.mp4"
   },
   "telegram_message_id": 3364,
-  "posted": {},
+  "posted": {
+    "instagram": "18366759697216844",
+    "facebook": "1730980855286364"
+  },
   "video": "media/2026-12-23/reel_morning-073929-07ff.mp4",
   "script": [
     "1. Stock market today. Wall Street slipped. FIIs sold 2,534 crore rupees. Your 60-second brief before the bell.",
@@ -75,5 +78,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     3363
-  ]
+  ],
+  "posted_at": "2026-12-23T07:52:34.706799+05:30"
 }
