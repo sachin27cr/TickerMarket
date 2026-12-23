@@ -1,0 +1,86 @@
+{
+  "id": "12232041-f8762",
+  "kind": "news",
+  "created": "2026-12-23T20:41:33.956071+05:30",
+  "images": [
+    "media/2026-12-23/news-204133-3f64_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Oil Corporation declares ₹3 interim dividend 30%\n\nIndian Oil Corporation declared an interim dividend of ₹3 per share for FY27, equal to 30% of its ₹10 face value. The record date for eligibility is 30 December 2026.\n\nThe payout adds to earlier dividends of ₹1.25 and ₹2 this year, bringing the five-year total to ₹30 per share, indicating steady cash returns for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianOil #Dividend #PSU #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Oil Corporation declares ₹3 interim dividend 30%\n\nIndian Oil Corporation declared an interim dividend of ₹3 per share for FY27, equal to 30% of its ₹10 face value. The record date for eligibility is 30 December 2026.\n\nThe payout adds to earlier dividends of ₹1.25 and ₹2 this year, bringing the five-year total to ₹30 per share, indicating steady cash returns for investors.\n\n#StockMarketIndia #IndianOil #Dividend #PSU #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 17 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "IOC ₹146.14 (+0.72%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html | https://www.cnbctv18.com/market/indian-oil-corporation-ioc-share-price-dividend-stock-fy27-announcement-record-date-payout-schedule-psu-refiner-record-profit-crude-20059404.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "oil",
+      "seed": "2026 check date declares dividend good ioc oil",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "symbol": "IOC",
+          "price": 146.14,
+          "chg": 1.05,
+          "pct": 0.72,
+          "time_text": "23 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND ANNOUNCEMENT",
+      "headline": "Indian Oil Corporation declares *₹3* interim dividend *30%*",
+      "points": [
+        "IOC announced *₹3* per share interim dividend for FY27, 30% of face value.",
+        "Record date for dividend eligibility is *30 December 2026*.",
+        "Earlier payouts were *₹1.25* and *₹2* per share; five-year total *₹30*."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A large refinery complex with storage tanks, pipelines, and smokestacks under a clear sky."
+  },
+  "telegram_message_id": 3424,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 6.7 h old\n✅ headline/banner/points/body: all 17 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ IOC ₹146.14 (+0.72%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-good-news-for-ioc-shareholders-psu-stock-declares-rs-3-share-payout-check-record-date-11798013616827.html | https://www.cnbctv18.com/market/indian-oil-corporation-ioc-share-price-dividend-stock-fy27-announcement-record-date-payout-schedule-psu-refiner-record-profit-crude-20059404.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Oil Corporation declares ₹3 interim dividend 30%",
+  "telegram_media_ids": [
+    3423
+  ]
+}

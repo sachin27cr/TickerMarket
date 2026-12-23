@@ -1,0 +1,86 @@
+{
+  "id": "12232041-9c33e",
+  "kind": "news",
+  "created": "2026-12-23T20:41:13.477889+05:30",
+  "images": [
+    "media/2026-12-23/news-204113-1ed7_1.jpg"
+  ],
+  "caption": "Stock market news | TCS to announce Q3 results on 12 January 2027\n\nTCS will hold a board meeting on 12 January 2027 to approve its Q3 FY27 earnings.\nThe board will also consider a third interim dividend, with the record date set for 16 January 2027.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TCS #Earnings #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | TCS to announce Q3 results on 12 January 2027\n\nTCS will hold a board meeting on 12 January 2027 to approve its Q3 FY27 earnings.\nThe board will also consider a third interim dividend, with the record date set for 16 January 2027.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TCS #Earnings #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TCS ₹2,500.00 (-1.30%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html | https://www.cnbctv18.com/market/stocks/tcs-to-announce-q3-results-on-january-12-2027-board-to-consider-third-interim-dividend-20059705.htm | https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_down",
+      "seed": "announcement date declared details dividend earnings exchange filing",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Tata Consultancy Services Ltd",
+          "symbol": "TCS",
+          "price": 2500.0,
+          "chg": -33.0,
+          "pct": -1.3,
+          "time_text": "23 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "Q3 RESULTS",
+      "headline": "TCS to announce *Q3* results on *12 January 2027*",
+      "points": [
+        "Board meeting set for *12 January 2027* to review Q3 FY27 results",
+        "Board will consider a *third interim dividend* for TCS",
+        "If declared, record date will be *16 January 2027*"
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint"
+    },
+    "news_sector": "results",
+    "photo_prompt": "A modern glass office building with an empty boardroom table and chairs, a digital clock displaying the meeting date, and soft daylight streaming through large windows."
+  },
+  "telegram_message_id": 3422,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ TCS ₹2,500.00 (-1.30%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html | https://www.cnbctv18.com/market/stocks/tcs-to-announce-q3-results-on-january-12-2027-board-to-consider-third-interim-dividend-20059705.htm | https://www.livemint.com/market/stock-market-news/icici-bank-q3-results-date-board-meeting-dividend-earnings-call-share-price-history-11798018910610.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - TCS to announce Q3 results on 12 January 2027",
+  "telegram_media_ids": [
+    3421
+  ]
+}

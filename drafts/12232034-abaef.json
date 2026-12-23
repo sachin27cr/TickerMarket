@@ -1,0 +1,69 @@
+{
+  "id": "12232034-abaef",
+  "kind": "news",
+  "created": "2026-12-23T20:34:59.616673+05:30",
+  "images": [
+    "media/2026-12-23/news-203459-a866_1.jpg"
+  ],
+  "caption": "Stock market news | SAT Overturns SEBI Order Against Franklin Templeton\n\nOn 23 December 2026, the Securities Appellate Tribunal set aside SEBI's order against Franklin Templeton. SEBI had previously directed the fund house to refund ₹512.5 crore in fees.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FranklinTempleton #SEBI #SAT #TickerMarketIndia",
+  "threads_text": "Stock market news | SAT Overturns SEBI Order Against Franklin Templeton\n\nOn 23 December 2026, the Securities Appellate Tribunal set aside SEBI's order against Franklin Templeton. SEBI had previously directed the fund house to refund ₹512.5 crore in fees.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FranklinTempleton #SEBI #SAT #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Fortune India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeFZTMVFlU3ZpN19tWEVlUURyQl9IZHBxakd0aERidVRWNTYtNnZpU010Uy11dVhEZjVEYUZlaXpxRTlsR3lKV0lCc3dYMWRmSGlRSVVCaUpmUUJTN3h2UVdxc0hJQ0RPdllsN1kweVA1dUFTRXhaVHl6YWVtRDBYODBKY2N6TjAtU3d0dmxCOHF2S21feWo0RWNpSTRGRW1IZTRRcDBnSDJkdU8xSmxJQlBLQ2g5Sk5qYjFTZDNUVHRTZS1QZF9QbFVSN0RMMnl6NWlDdjNLVzU2cnQ4cmRhMW930gHvAUFVX3lxTE5wS2tMa0pjdndidkROTHBjZldydzdYeXI2YTMzM1J5Z214TEl2SDRqdlJMR1h0dmRiOHhqSFV3ODJSdkVmb3J5ZUpuMW9pc3U2VVNfU1FfOXlfTWJyRXpHS203V096U05JSXhPbGJtOEMxQ2k4eFJqMnRORzV0R09TaXM3S3ZlUXB4QkZfMDN2S1NDZGV5YXVlc2FudEdONFFZZUFmOG1XX2ZLdDJVZ0FYUHZRajlmaGFQbTBUYzdCYk03c3dkOWVwVmhRdUlzcGhnRkdWMFFVMFhUVVc4UENzTlVrX0VMTUdGMkUxQlU0?oc=5 | https://www.thehindubusinessline.com/markets/franklin-templeton-gets-major-relief-as-sat-overturns-sebis-5125-crore-fee-refund-order/article71848583.ece | https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblFLcjFJc0RwNExzVlJEU2xlSzlyalEzajBMMFBEZC0teWFZTm9uNUVFbXlZbEtocGxrUUk0YmxuQlltSGlqZkhIZlk4T0x1ZzhnWnVUNC1vaWJuVWtkYjhueHd3Vk1rV3pleHF6bExTZDk4RmVJbHNnY0o5M2lVdVJzeGNwX1hPa1J6OFFqcVFwbUdKWE1JNG9wQUZyTlVWWklVbmNsbUdzQ0ZHZU1PMFpDNmlVZHlTeW95U19sNF8zMm5JSmI5NjlJdkNWTjJraVNoSUJRNFk3YnQyV0RnVEVkaWhMQTjSAe4BQVVfeXFMTWNDZVdtOEJ3eWVHcXBXUG9KUkx6V2VJTkZEWmkwNmxuRjZ4TVdZeXhDbDVkWUNBY2RCWHZrOWktQ0NQM1dKeUQ2UTEySHhfRUtrNTRPU2NsUmNzV1RMeTVvdU9SSUJIWVFsUXVVU0w3SnNlVjYyNUE0czB3ODF5bncwV3RZZzZnSXotLXBjUUpqNXRhWUZVay1NOTJHSjJfaV9SbUUzQWZmbWljczQ3cjZzQ2FOc1plX19QZGdLUzhlUXFiN3dKM0p2S09ObG82eTNLc0lKZ1c3THpXRzJIUVZiX0dZbXg3OF9MdnM3QQ?oc=5 | https://www.cnbctv18.com/market/franklin-templeton-debt-fund-case-sat-sets-aside-sebi-refund-order-reduces-penalty-20059580.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_up",
+      "seed": "512 aside case crore debt franklin fund order",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY RELIEF",
+      "headline": "SAT Overturns SEBI Order Against *Franklin Templeton*",
+      "points": [
+        "SAT set aside SEBI's ₹512.5 crore refund order against Franklin Templeton.",
+        "The tribunal reduced Franklin Templeton's penalty to ₹50 lakh.",
+        "The case involves the closure of six debt schemes in 2020."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Fortune India"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A wooden gavel resting on a desk inside a formal legal courtroom setting."
+  },
+  "telegram_message_id": 3420,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Fortune India\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeFZTMVFlU3ZpN19tWEVlUURyQl9IZHBxakd0aERidVRWNTYtNnZpU010Uy11dVhEZjVEYUZlaXpxRTlsR3lKV0lCc3dYMWRmSGlRSVVCaUpmUUJTN3h2UVdxc0hJQ0RPdllsN1kweVA1dUFTRXhaVHl6YWVtRDBYODBKY2N6TjAtU3d0dmxCOHF2S21feWo0RWNpSTRGRW1IZTRRcDBnSDJkdU8xSmxJQlBLQ2g5Sk5qYjFTZDNUVHRTZS1QZF9QbFVSN0RMMnl6NWlDdjNLVzU2cnQ4cmRhMW930gHvAUFVX3lxTE5wS2tMa0pjdndidkROTHBjZldydzdYeXI2YTMzM1J5Z214TEl2SDRqdlJMR1h0dmRiOHhqSFV3ODJSdkVmb3J5ZUpuMW9pc3U2VVNfU1FfOXlfTWJyRXpHS203V096U05JSXhPbGJtOEMxQ2k4eFJqMnRORzV0R09TaXM3S3ZlUXB4QkZfMDN2S1NDZGV5YXVlc2FudEdONFFZZUFmOG1XX2ZLdDJVZ0FYUHZRajlmaGFQbTBUYzdCYk03c3dkOWVwVmhRdUlzcGhnRkdWMFFVMFhUVVc4UENzTlVrX0VMTUdGMkUxQlU0?oc=5 | https://www.thehindubusinessline.com/markets/franklin-templeton-gets-major-relief-as-sat-overturns-sebis-5125-crore-fee-refund-order/article71848583.ece | https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblFLcjFJc0RwNExzVlJEU2xlSzlyalEzajBMMFBEZC0teWFZTm9uNUVFbXlZbEtocGxrUUk0YmxuQlltSGlqZkhIZlk4T0x1ZzhnWnVUNC1vaWJuVWtkYjhueHd3Vk1rV3pleHF6bExTZDk4RmVJbHNnY0o5M2lVdVJzeGNwX1hPa1J6OFFqcVFwbUdKWE1JNG9wQUZyTlVWWklVbmNsbUdzQ0ZHZU1PMFpDNmlVZHlTeW95U19sNF8zMm5JSmI5NjlJdkNWTjJraVNoSUJRNFk3YnQyV0RnVEVkaWhMQTjSAe4BQVVfeXFMTWNDZVdtOEJ3eWVHcXBXUG9KUkx6V2VJTkZEWmkwNmxuRjZ4TVdZeXhDbDVkWUNBY2RCWHZrOWktQ0NQM1dKeUQ2UTEySHhfRUtrNTRPU2NsUmNzV1RMeTVvdU9SSUJIWVFsUXVVU0w3SnNlVjYyNUE0czB3ODF5bncwV3RZZzZnSXotLXBjUUpqNXRhWUZVay1NOTJHSjJfaV9SbUUzQWZmbWljczQ3cjZzQ2FOc1plX19QZGdLUzhlUXFiN3dKM0p2S09ObG82eTNLc0lKZ1c3THpXRzJIUVZiX0dZbXg3OF9MdnM3QQ?oc=5 | https://www.cnbctv18.com/market/franklin-templeton-debt-fund-case-sat-sets-aside-sebi-refund-order-reduces-penalty-20059580.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SAT Overturns SEBI Order Against Franklin Templeton",
+  "telegram_media_ids": [
+    3419
+  ]
+}
