@@ -1,0 +1,69 @@
+{
+  "id": "12240235-bab11",
+  "kind": "news",
+  "created": "2026-12-24T02:35:08.607504+05:30",
+  "images": [
+    "media/2026-12-24/news-023508-95a3_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI revises clearing corporations investment rules\n\nOn 23 December 2026 SEBI changed the rules for clearing corporations, allowing them to invest their own capital and the Core SGF corpus in gilt mutual funds, State Government securities and AAA-rated PSU bonds. \nThese changes aim to broaden investment options for clearing houses while keeping tighter controls on client money, which could affect market liquidity and risk management.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #ClearingCorporation #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI revises clearing corporations investment rules\n\nOn 23 December 2026 SEBI changed the rules for clearing corporations, allowing them to invest their own capital and the Core SGF corpus in gilt mutual funds, State Government securities and AAA-rated PSU bonds.\n\n#StockMarketIndia #SEBI #ClearingCorporation #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC TV18, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMimgFBVV95cUxPWktTLVBtVC1kRDEwa1J1OGtnWVdiX0IwZ181bXpwcDJNWndhT0hBeGlxRHJjenZXS1d5eUphSFRFX2lyZ3UwcWhHOEt5c040OUJGdmFCenFHZkNVcVc3YThfbWVidE52NDRYNnhkTkJaQTk3T2I5N3BPN20tWDFvdV90TjRGZ3pzYlJiV3E5b2tEYVBzSlFPS2xR0gGfAUFVX3lxTE5rTGEySFBNQkktX2N5eWFpNDV5RTFQSC1NcjBQT0NadXhSNE5HeGRmNmpUVEplNEQ3d2xGbkRMaVRyUmZkVHRrekN1ajhFQm5tWmhoMDhpSDFnZDA3ZVRIVXU1d0JnZXhiemRxeEZJNTI3MEF0bHAyRmRSTDJUNVE2bF83OVEwVEV3aDN0YTg0cTBwTkYwWi02TVNFNnZnUQ?oc=5 | https://www.cnbctv18.com/market/sebi-clearing-corporations-investment-rules-funds-20059835.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_up",
+      "seed": "changes clearing corporations money revises rules sebi what",
+      "tone": null,
+      "quotes": [],
+      "label": "RULES UPDATE",
+      "headline": "SEBI revises *clearing corporations* *investment* rules",
+      "points": [
+        "SEBI permits clearing corporations to invest own funds in gilt mutual funds.",
+        "Core SGF corpus can be placed in State Government securities and AAA-rated PSU bonds.",
+        "Stricter rules remain for client funds held by clearing corporations."
+      ],
+      "source": "CNBC TV18, CNBC-TV18"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern trading floor with screens showing bond yields, empty desks, and stacks of government bond certificates."
+  },
+  "telegram_message_id": 3436,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC TV18, CNBC-TV18\n✅ fresh: newest source 4.8 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMimgFBVV95cUxPWktTLVBtVC1kRDEwa1J1OGtnWVdiX0IwZ181bXpwcDJNWndhT0hBeGlxRHJjenZXS1d5eUphSFRFX2lyZ3UwcWhHOEt5c040OUJGdmFCenFHZkNVcVc3YThfbWVidE52NDRYNnhkTkJaQTk3T2I5N3BPN20tWDFvdV90TjRGZ3pzYlJiV3E5b2tEYVBzSlFPS2xR0gGfAUFVX3lxTE5rTGEySFBNQkktX2N5eWFpNDV5RTFQSC1NcjBQT0NadXhSNE5HeGRmNmpUVEplNEQ3d2xGbkRMaVRyUmZkVHRrekN1ajhFQm5tWmhoMDhpSDFnZDA3ZVRIVXU1d0JnZXhiemRxeEZJNTI3MEF0bHAyRmRSTDJUNVE2bF83OVEwVEV3aDN0YTg0cTBwTkYwWi02TVNFNnZnUQ?oc=5 | https://www.cnbctv18.com/market/sebi-clearing-corporations-investment-rules-funds-20059835.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI revises clearing corporations investment rules",
+  "telegram_media_ids": [
+    3435
+  ]
+}

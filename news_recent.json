@@ -1128,5 +1128,53 @@
       "track",
       "west"
     ]
+  },
+  {
+    "when": "2026-12-24T02:35:11.314787+05:30",
+    "title": "SEBI revises rules for clearing corporations: What changes for your money?",
+    "bucket": null,
+    "lead": [
+      "changes",
+      "clearing",
+      "corporations",
+      "money",
+      "revises",
+      "rules",
+      "sebi",
+      "what",
+      "your"
+    ],
+    "tokens": [
+      "changes",
+      "clearing",
+      "corporations",
+      "money",
+      "revises",
+      "rules",
+      "sebi",
+      "what",
+      "your"
+    ]
+  },
+  {
+    "when": "2026-12-24T03:07:23.365027+05:30",
+    "title": "Rupee ends 1 paisa lower at 92.83 against US dollar",
+    "bucket": "rupee_forex",
+    "lead": [
+      "against",
+      "dollar",
+      "ends",
+      "lower",
+      "paisa",
+      "rupee"
+    ],
+    "tokens": [
+      "against",
+      "dollar",
+      "ends",
+      "lower",
+      "paisa",
+      "rupee"
+    ]
   }
 ]
