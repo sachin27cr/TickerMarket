@@ -1,0 +1,73 @@
+{
+  "id": "12231035-8ab0d",
+  "kind": "news",
+  "created": "2026-12-23T10:35:37.998938+05:30",
+  "images": [
+    "media/2026-12-23/news-103537-0c27_1.jpg"
+  ],
+  "caption": "Stock market news | Vedanta Aluminium ₹3,400 crore buyback at ₹425 per share\n\nVedanta Aluminium announced a share buyback of up to 8 crore shares at ₹425 each, totalling ₹3,400 crore and representing about 2.05 % of its paid-up equity capital.\nThe tender offer runs until 28 December, with 29 December as the record date, affecting shareholders who wish to participate.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #VedantaAluminium #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Vedanta Aluminium ₹3,400 crore buyback at ₹425 per share\n\nVedanta Aluminium announced a share buyback of up to 8 crore shares at ₹425 each, totalling ₹3,400 crore and representing about 2.05 % of its paid-up equity capital.\nThe tender offer runs until 28 December, with 29 December as the record date, affecting shareholders who wish to participate.\n\n#StockMarketIndia #VedantaAluminium #ShareBuyback #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Vedanta Aluminium\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html | https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-anil-agarwal-s-firm-approves-rs-3-400-crore-plan-at-rs-425-apiece-check-record-date-11797936037138.html | https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_down",
+      "seed": "400 agarwal aluminium anil buyback date fall firm",
+      "tone": "down",
+      "quotes": [],
+      "label": "BUYBACK ANNOUNCEMENT",
+      "headline": "Vedanta Aluminium *₹3,400 crore* buyback at *₹425* per share",
+      "points": [
+        "Buyback up to 8 crore shares at ₹425 each.",
+        "Covers 2.05% of paid-up equity capital.",
+        "Record date 29 December; eligibility purchase deadline 28 December."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A pile of aluminium ingots stacked in a bright warehouse with a crane in the background."
+  },
+  "telegram_message_id": 3375,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Vedanta Aluminium\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/vedanta-aluminium-3-400-cr-buyback-anil-agarwal-led-firms-shares-fall-3-from-days-high-offer-price-record-date-11797998604589.html | https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-anil-agarwal-s-firm-approves-rs-3-400-crore-plan-at-rs-425-apiece-check-record-date-11797936037138.html | https://www.cnbctv18.com/market/stocks/vedanta-aluminium-announces-rs-3400-crore-share-buyback-at-rs-425-per-share-record-date-dec-29-20058984.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Vedanta Aluminium ₹3,400 crore buyback at ₹425 per share",
+  "telegram_media_ids": [
+    3374
+  ]
+}
