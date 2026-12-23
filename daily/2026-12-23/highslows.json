@@ -1,0 +1,218 @@
+{
+  "ath": 15,
+  "hi52": 24,
+  "lo52": 31,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Bosch",
+          "pct": 19.56
+        },
+        {
+          "name": "Divi's Labs",
+          "pct": -0.29
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Tata Power",
+          "pct": -1.15
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 2,
+      "lo52_count": 1
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Laurus Labs",
+          "pct": 0.74
+        },
+        {
+          "name": "Coforge",
+          "pct": -0.94
+        }
+      ],
+      "hi52": [
+        {
+          "name": "L&T Technology Services",
+          "pct": -1.23
+        }
+      ],
+      "lo52": [
+        {
+          "name": "KEI Industries",
+          "pct": -1.71
+        },
+        {
+          "name": "Page Industries",
+          "pct": -1.0
+        },
+        {
+          "name": "Astral",
+          "pct": -0.26
+        },
+        {
+          "name": "M&MFIN",
+          "pct": 0.2
+        },
+        {
+          "name": "IRCTC",
+          "pct": 0.64
+        },
+        {
+          "name": "AIA Engineering",
+          "pct": 1.54
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 6
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aegis Logistics",
+          "pct": 6.2217423577839135
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": 4.711769982531523
+        },
+        {
+          "name": "Aegis Vopak Terminals",
+          "pct": 2.926986169186241
+        },
+        {
+          "name": "Belrise Industries",
+          "pct": 2.119495050925271
+        },
+        {
+          "name": "Acutaas Chemicals",
+          "pct": 1.8341397546978733
+        },
+        {
+          "name": "Force Motors",
+          "pct": 1.5197568389057752
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Cohance Lifesciences",
+          "pct": 4.300981840298896
+        },
+        {
+          "name": "Poly Medicure",
+          "pct": 3.80186721991701
+        },
+        {
+          "name": "Cyient",
+          "pct": 1.8932298635268903
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Indiamart Intermesh",
+          "pct": -2.122287430053237
+        },
+        {
+          "name": "Birlasoft",
+          "pct": -1.1985018726591719
+        },
+        {
+          "name": "Clean Science and Technology",
+          "pct": -0.7268272764393705
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -0.7265069755198713
+        },
+        {
+          "name": "Creditaccess Grameen",
+          "pct": -0.5803470813612776
+        },
+        {
+          "name": "ZFCVINDIA",
+          "pct": -0.5615083453533943
+        }
+      ],
+      "ath_count": 7,
+      "hi52_count": 10,
+      "lo52_count": 12
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 5.827591863517057
+        },
+        {
+          "name": "Centum Electronics",
+          "pct": 0.967831649207376
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": 0.6344813180500725
+        },
+        {
+          "name": "Dynamatic Technologies",
+          "pct": 0.33222591362126247
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Chalet Hotels",
+          "pct": 1.955883950885581
+        },
+        {
+          "name": "Indegene",
+          "pct": 1.7552481920943621
+        },
+        {
+          "name": "AKUMS",
+          "pct": 0.7842317143305275
+        },
+        {
+          "name": "Metropolis Healthcare",
+          "pct": 0.6614460579335547
+        },
+        {
+          "name": "Jubilant Pharmova",
+          "pct": 0.5312592970376981
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Waaree Renewable Technologies",
+          "pct": -3.734628814331262
+        },
+        {
+          "name": "Arvind Fashions",
+          "pct": -2.492012779552719
+        },
+        {
+          "name": "Dilip Buildcon",
+          "pct": -2.343857714049359
+        },
+        {
+          "name": "Electrosteel Castings",
+          "pct": -1.2371493291514217
+        },
+        {
+          "name": "Sharda Cropchem",
+          "pct": -1.093762384084961
+        },
+        {
+          "name": "GMR Power and Urban Infra",
+          "pct": -1.0178117048346005
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 9,
+      "lo52_count": 12
+    }
+  }
+}
