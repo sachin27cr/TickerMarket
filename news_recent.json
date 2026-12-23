@@ -1,104 +1,5 @@
 [
   {
-    "when": "2026-12-21T12:51:55.449112+05:30",
-    "title": "Stock markets decline in early trade on rising crude oil prices",
-    "bucket": "crude_oil",
-    "lead": [
-      "crude",
-      "decline",
-      "early",
-      "oil",
-      "prices",
-      "rising",
-      "trade"
-    ],
-    "tokens": [
-      "crude",
-      "decline",
-      "early",
-      "oil",
-      "prices",
-      "rising",
-      "trade"
-    ]
-  },
-  {
-    "when": "2026-12-21T13:10:28.034364+05:30",
-    "title": "Indian Rupee holds steady in thin liquidity as oil risks, RBI action and hawkish Fed balance out",
-    "bucket": "rupee_forex",
-    "lead": [
-      "action",
-      "balance",
-      "fed",
-      "hawkish",
-      "holds",
-      "liquidity",
-      "oil",
-      "out",
-      "rbi",
-      "risks",
-      "rupee",
-      "steady",
-      "thin"
-    ],
-    "tokens": [
-      "action",
-      "balance",
-      "fed",
-      "hawkish",
-      "holds",
-      "liquidity",
-      "move",
-      "oil",
-      "out",
-      "rbi",
-      "risks",
-      "rupee",
-      "steadies",
-      "steady",
-      "thin"
-    ]
-  },
-  {
-    "when": "2026-12-21T13:18:11.194044+05:30",
-    "title": "APPL Containers IPO subscribed nearly 5x on Day 3 so far; retail portion booked over 2 times",
-    "bucket": null,
-    "lead": [
-      "appl",
-      "booked",
-      "containers",
-      "far",
-      "ipo",
-      "nearly",
-      "portion",
-      "retail",
-      "subscribed",
-      "times"
-    ],
-    "tokens": [
-      "10x",
-      "anjali",
-      "appl",
-      "booked",
-      "containers",
-      "demand",
-      "far",
-      "invit",
-      "ipo",
-      "labtech",
-      "muted",
-      "ndr",
-      "nearly",
-      "portion",
-      "qib",
-      "remains",
-      "retail",
-      "subscribed",
-      "times",
-      "trust"
-    ]
-  },
-  {
     "when": "2026-12-21T18:11:48.514532+05:30",
     "title": "Sebi warns investors against unregulated fractional real estate platforms",
     "bucket": null,
@@ -1184,6 +1085,100 @@
       "subscription",
       "tepid",
       "times"
+    ]
+  },
+  {
+    "when": "2026-12-23T17:19:25.544117+05:30",
+    "title": "Sensex, Nifty erase losses in final hour: 7 stocks that drove today's market action",
+    "bucket": null,
+    "lead": [
+      "action",
+      "drove",
+      "erase",
+      "final",
+      "hour",
+      "losses",
+      "nifty",
+      "sensex"
+    ],
+    "tokens": [
+      "action",
+      "cnbc",
+      "drove",
+      "erase",
+      "final",
+      "hour",
+      "losses",
+      "nifty",
+      "sensex",
+      "tv18"
+    ]
+  },
+  {
+    "when": "2026-12-23T17:20:07.401393+05:30",
+    "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment",
+    "bucket": "crude_oil",
+    "lead": [
+      "crude",
+      "dents",
+      "flat",
+      "nifty",
+      "oil",
+      "opening",
+      "seen",
+      "sensex",
+      "sentiment"
+    ],
+    "tokens": [
+      "crude",
+      "dents",
+      "flat",
+      "nifty",
+      "oil",
+      "opening",
+      "seen",
+      "sensex",
+      "sentiment",
+      "surge"
+    ]
+  },
+  {
+    "when": "2026-12-23T17:20:27.519917+05:30",
+    "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3 as global rates ease",
+    "bucket": null,
+    "lead": [
+      "cuts",
+      "diesel",
+      "ease",
+      "energy",
+      "global",
+      "nayara",
+      "petrol",
+      "price",
+      "rates"
+    ],
+    "tokens": [
+      "000",
+      "across",
+      "crude",
+      "cuts",
+      "diesel",
+      "ease",
+      "energy",
+      "global",
+      "higher",
+      "litre",
+      "nayara",
+      "oil",
+      "outlets",
+      "per",
+      "petrol",
+      "price",
+      "prices",
+      "psu",
+      "rates",
+      "remain",
+      "slashes"
     ]
   }
 ]

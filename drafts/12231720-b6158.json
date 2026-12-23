@@ -1,0 +1,69 @@
+{
+  "id": "12231720-b6158",
+  "kind": "news",
+  "created": "2026-12-23T17:20:24.670649+05:30",
+  "images": [
+    "media/2026-12-23/news-172024-57f8_1.jpg"
+  ],
+  "caption": "Stock market news | Nayara Energy cuts petrol by ₹5 and diesel by ₹3\n\nOn 23 December 2026, Nayara Energy announced a reduction of petrol prices by ₹5 per litre and diesel by ₹3 per litre across its roughly 7,200 retail outlets.\n\nThe move reverses earlier hikes and reflects softened global crude benchmarks, easing margin pressure for the private retailer while keeping prices above state-run stations.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FuelPrices #IndiaEnergy #PetrolCut #TickerMarketIndia",
+  "threads_text": "Stock market news | Nayara Energy cuts petrol by ₹5 and diesel by ₹3\n\nOn 23 December 2026, Nayara Energy announced a reduction of petrol prices by ₹5 per litre and diesel by ₹3 per litre across its roughly 7,200 retail outlets.\n\nThe move reverses earlier hikes and reflects softened global crude benchmarks, easing margin pressure for the private retailer while keeping prices above state-run stations.\n\n#StockMarketIndia #FuelPrices #IndiaEnergy #PetrolCut #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, BusinessLine, Mint, https://www.indiagazette.com/"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html | https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html | https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGtlYzhTRzNadmkxRVFmS0pGb0U1RTNGRHh1MUg2SDFRZjZvbllSYlppMTVwbGxCZHI3bVN2NlY3S0VubUdfclVoZGpFUXBtRXlpUGtsM3hQazV5Wml6Slc3UkdhY2lrRHZLb3cxRC1PUFhYLXd1YmQ4dVNOUXRRT2cyMTc0Y05sLVZBbDdUSHU2YjBwZjgzWGZBZC14WDZYTmkxUlQ2SU96elU2SW1xdzhHOGVTUUxKR2VrNHVXNThaVW5DT09WblZ6Z3YzMHlhMUVjRVV4MDV2dw?oc=5 | https://www.thehindubusinessline.com/companies/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847590.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "oil",
+      "seed": "cuts diesel ease energy global nayara petrol price",
+      "tone": "down",
+      "quotes": [],
+      "label": "FUEL PRICE CUT",
+      "headline": "Nayara Energy *cuts* petrol by *₹5* and diesel by *₹3*",
+      "points": [
+        "Nayara Energy reduced petrol price by ₹5 per litre across ~7,200 outlets",
+        "Diesel price was lowered by ₹3 per litre at the same outlets",
+        "Cuts follow easing of international benchmark crude rates after earlier hikes"
+      ],
+      "source": "Business Standard, BusinessLine, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A busy highway fuel station with rows of petrol pumps and a price board showing lower rates."
+  },
+  "telegram_message_id": 3404,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, BusinessLine, Mint, https://www.indiagazette.com/\n✅ fresh: newest source 7.0 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html | https://www.business-standard.com/markets/commodities/nayara-energy-cuts-petrol-price-by-5-diesel-by-3-as-global-rates-ease-126122300093_1.html | https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGtlYzhTRzNadmkxRVFmS0pGb0U1RTNGRHh1MUg2SDFRZjZvbllSYlppMTVwbGxCZHI3bVN2NlY3S0VubUdfclVoZGpFUXBtRXlpUGtsM3hQazV5Wml6Slc3UkdhY2lrRHZLb3cxRC1PUFhYLXd1YmQ4dVNOUXRRT2cyMTc0Y05sLVZBbDdUSHU2YjBwZjgzWGZBZC14WDZYTmkxUlQ2SU96elU2SW1xdzhHOGVTUUxKR2VrNHVXNThaVW5DT09WblZ6Z3YzMHlhMUVjRVV4MDV2dw?oc=5 | https://www.thehindubusinessline.com/companies/nayara-energy-cuts-petrol-price-by-5-diesel-by-3/article71847590.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nayara Energy cuts petrol by ₹5 and diesel by ₹3",
+  "telegram_media_ids": [
+    3403
+  ]
+}

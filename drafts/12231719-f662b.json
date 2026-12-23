@@ -1,0 +1,69 @@
+{
+  "id": "12231719-f662b",
+  "kind": "news",
+  "created": "2026-12-23T17:19:22.691469+05:30",
+  "images": [
+    "media/2026-12-23/news-171922-4da8_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex climbs 260 points to 83,126 as banks rally\n\nOn 23 December 2026 the Sensex increased by 260 points to 83,126 and the Nifty rose 122 points to 25,579. The recovery was led by banking stocks, with the Nifty Bank gaining more than 600 points.\n\nThe bounce erased earlier losses, showing resilience in the financial sector and supporting overall market sentiment.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #BankingStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex climbs 260 points to 83,126 as banks rally\n\nOn 23 December 2026 the Sensex increased by 260 points to 83,126 and the Nifty rose 122 points to 25,579. The recovery was led by banking stocks, with the Nifty Bank gaining more than 600 points.\n\nThe bounce erased earlier losses, showing resilience in the financial sector and supporting overall market sentiment.\n\n#StockMarketIndia #Sensex #Nifty #BankingStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzU2bExnN2JodkNJTnpnNXhHOFFWcUpDT1I0WHphUVdnUGhFSUJRWnk2QjZyX0tkQ2YyeXR6Q2Y1YXRuckRxVXZrbVhyZEppWjFIR0pLai00b0VWUmhZbUoyYmxuLTFKejk0M0lsMHBYT01mUjRGLTE3UkZYVS1UUmlMS1pBblB2QjNVaFNaTFdyTW9WNXZOTDlkNWpEN2M2YldqVWgxXzRMQVlyTHExMWRSNXA?oc=5 | https://news.google.com/rss/articles/CBMihgJBVV95cUxORnZXX2lRSDZITWItaFF3OXkxUjgxVmZLZ1RQcHlLSjRLWk1ENkxMZTdEeGtBcVRucDNFWEdxSG9Bd1BSZXZsem1wdHlRVlRWZjl5cV9QbzVPbUQwY2ltRFhhMS1mQVNCOE9vMlJEVmpEXzFCTzFteHVseWc4YVlhbGVMaVlKaC0wRkV1amlzRG9EcTRscS1pT0w1NGVpQ1VYeFBRODg4bWZkTmU5VWlMRmdORDhrLTBEVkhfZTZoX1N4akFjZkFtdnN6eWxQSEpkYmNJQ0l4aEppYVBPQVRQNXVJdWxKcGpXdUdNZFQxZVhBUlp5TjRWU280Z0c4ZE1Gc185VV930gGLAkFVX3lxTE44Q0ZPZmFOVTJnZnROUzZvcDRMZW9XUm1OMmN6cGR6RzRZUjg4NXcxX3A1ZUpnVTBZR21JQmpnSGFCc3U3OXFRY2JlcVVzQTMyQzRYbmUxbm1OZUI3cVpRZkxTeldCYlJHSVdJT05PM1VMUXhSSUxRU08tZXJXOGdsUzhqNG5uNkNCOWdaSGh2bnBDZktvRHZHdVU0TnJmR1ZFZi02UVB1b3ZVMjlBWVQ3Ny1oZnlEbjI2bk82bkFWZHRvV2k1MEViVllTX0cxZGNqSWxlY2o4V2xuOUdYWVBTTlkwQ2NjVU5LajlWUlhhYXk1WS1yUG5DTDJfek0xNU43SzNmX01KQncyaw?oc=5 | https://www.cnbctv18.com/market/sensex-nifty-market-close-december-23-2026-nifty-reclaims-25500-jbm-auto-olectra-bosch-eternal-cipla-financial-stocks-solar-stocks-20059654.htm | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb4864a014a39a7d5be3fe332bd18&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-market-close-december-23-2026-nifty-reclaims-25500-jbm-auto-olectra-bosch-eternal-cipla-financial-stocks-solar-stocks-20059654.htm&c=16106875046337552509&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "market_up",
+      "seed": "action drove erase final hour losses nifty sensex",
+      "tone": "up",
+      "quotes": [],
+      "label": "BANKING RALLY",
+      "headline": "Sensex climbs *260 points* to *83,126* as banks rally",
+      "points": [
+        "Sensex rose 260 points, 0.31%, closing at 83,126.",
+        "Nifty gained 122 points, 0.48%, ending at 25,579.",
+        "Nifty Bank jumped over 600 points, finishing 480 points higher at 63,199."
+      ],
+      "source": "CNBC TV18, CNBC-TV18, CNBCTV18"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large display boards showing upward stock graphs and busy activity, no visible faces."
+  },
+  "telegram_message_id": 3400,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: CNBC TV18, CNBC-TV18, CNBCTV18, LinkedIn\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 18 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMitAFBVV95cUxQdzU2bExnN2JodkNJTnpnNXhHOFFWcUpDT1I0WHphUVdnUGhFSUJRWnk2QjZyX0tkQ2YyeXR6Q2Y1YXRuckRxVXZrbVhyZEppWjFIR0pLai00b0VWUmhZbUoyYmxuLTFKejk0M0lsMHBYT01mUjRGLTE3UkZYVS1UUmlMS1pBblB2QjNVaFNaTFdyTW9WNXZOTDlkNWpEN2M2YldqVWgxXzRMQVlyTHExMWRSNXA?oc=5 | https://news.google.com/rss/articles/CBMihgJBVV95cUxORnZXX2lRSDZITWItaFF3OXkxUjgxVmZLZ1RQcHlLSjRLWk1ENkxMZTdEeGtBcVRucDNFWEdxSG9Bd1BSZXZsem1wdHlRVlRWZjl5cV9QbzVPbUQwY2ltRFhhMS1mQVNCOE9vMlJEVmpEXzFCTzFteHVseWc4YVlhbGVMaVlKaC0wRkV1amlzRG9EcTRscS1pT0w1NGVpQ1VYeFBRODg4bWZkTmU5VWlMRmdORDhrLTBEVkhfZTZoX1N4akFjZkFtdnN6eWxQSEpkYmNJQ0l4aEppYVBPQVRQNXVJdWxKcGpXdUdNZFQxZVhBUlp5TjRWU280Z0c4ZE1Gc185VV930gGLAkFVX3lxTE44Q0ZPZmFOVTJnZnROUzZvcDRMZW9XUm1OMmN6cGR6RzRZUjg4NXcxX3A1ZUpnVTBZR21JQmpnSGFCc3U3OXFRY2JlcVVzQTMyQzRYbmUxbm1OZUI3cVpRZkxTeldCYlJHSVdJT05PM1VMUXhSSUxRU08tZXJXOGdsUzhqNG5uNkNCOWdaSGh2bnBDZktvRHZHdVU0TnJmR1ZFZi02UVB1b3ZVMjlBWVQ3Ny1oZnlEbjI2bk82bkFWZHRvV2k1MEViVllTX0cxZGNqSWxlY2o4V2xuOUdYWVBTTlkwQ2NjVU5LajlWUlhhYXk1WS1yUG5DTDJfek0xNU43SzNmX01KQncyaw?oc=5 | https://www.cnbctv18.com/market/sensex-nifty-market-close-december-23-2026-nifty-reclaims-25500-jbm-auto-olectra-bosch-eternal-cipla-financial-stocks-solar-stocks-20059654.htm | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bb4864a014a39a7d5be3fe332bd18&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fsensex-nifty-market-close-december-23-2026-nifty-reclaims-25500-jbm-auto-olectra-bosch-eternal-cipla-financial-stocks-solar-stocks-20059654.htm&c=16106875046337552509&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex climbs 260 points to 83,126 as banks rally",
+  "telegram_media_ids": [
+    3399
+  ]
+}
