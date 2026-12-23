@@ -1,0 +1,73 @@
+{
+  "id": "12231304-761e6",
+  "kind": "news",
+  "created": "2026-12-23T13:04:51.404258+05:30",
+  "images": [
+    "media/2026-12-23/news-130451-0ddd_1.jpg"
+  ],
+  "caption": "Stock market news | Sillverton Industries lists at 1% discount after 7.48x subscription\n\nSillverton Industries' ₹425-crore IPO listed on the NSE at a discount of up to 1.5% to the ₹72 issue price. The issue was subscribed 7.48 times, with strong participation from non-institutional investors.\nDespite the high subscription, the shares opened with a modest decline, marking a tepid market debut. The discount signals cautious investor sentiment as the company begins trading.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #NSE #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Sillverton Industries lists at 1% discount after 7.48x subscription\n\nSillverton Industries' ₹425-crore IPO listed on the NSE at a discount of up to 1.5% to the ₹72 issue price. The issue was subscribed 7.48 times, with strong participation from non-institutional investors. Despite the high subscription, the shares opened with a modest decline, marking a tepid market debut.\n\n#StockMarketIndia #IPO #NSE #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: Business Standard, CNBC-TV18, Kotak Neo, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sillverton Industries\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/sillverton-industries-ipo-listing-share-price-debuts-at-discount-issue-subscription-20059280.htm | https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOGtWY3VEVWx4Z3dHM1hQbnQtTDVBN25jTTBrVFJNbW9xYlkyOXpzSWRuZjJOV1hwcTB6aC13VVBzbkNrMmlGQjNlWXFsQnpGeXZCNnlXcW1iWmxZNGI3ZjZncFBZb2k4VElMckhoWnF5blpGT2pMbnByS0d5S0h4UUVVNFBnM3llMEFWcDRtNUNnNjJjTmdKaGxoSHNxaF9hSm9IUDhEMHZtbDRWdUw4SGZDTmt2Y2gzUDE3QTlnTWh5NGhWTWRITXRrT3l0VTdnM0VpbmRuTnd2c2djWXF5ekJVNUM5emFGSV9WZw?oc=5 | https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html | https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVm1qeDVlV1RSM2VJX3c5aDBmLXppLUY0QXZLR0hLbGFQVDFqZFJhQ3QxLS1PVUhjNDYtWk9zV1dwc1RNNVJmZW9GRWs1RzZjeUx3d0ZrYWFMWG5ieU9pUC1tN0hib0o4VzVVaFVBYksteUxKUXBtQ3RjLXFjQ25ld0tJV0pFeXh1YlNlbTktRjFyR2tKYThtUG11TGhvSzJqZThSSUdSbXNWdFlKMUpLN2xQRHkxUDBUQko1cXdBUG4tU3BLWm85Z1JDdG9MaFZHbGdQYU9R0gHbAUFVX3lxTE02ODVNNUpNd2p6Y2d2QmxiYkxhUFFsUDFsWTFBYnA4NE1SVy03eG9yNjMtN1lkVTlXcy1udHhlZ0k1YXJmdlgzUlZmalgwalVYTU5VYklHeTc3dzUxV2ZONFRVQUxoX3JSWHFaUWNiSE14aVdPMUNMdHBmVHVLZzJITXVRSU1wTTFYd1dWRGlkUXlyT2ItdzRtdGRBR0tHSXd6SEdJYWlVVWpNRjRsVnl0NEpHcWJzX3N5X3pvSTFQdEdYcXlTZTdBWXRCMjY3eUNfcHJqX0VCS0ZySQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 23 Dec 2026",
+      "theme": "ipo",
+      "seed": "despite discount industries ipo list sillverton subscription times",
+      "tone": "down",
+      "quotes": [],
+      "label": "IPO LISTING",
+      "headline": "Sillverton Industries lists at *1%* discount after *7.48x* subscription",
+      "points": [
+        "IPO size was ₹425 crore.",
+        "Shares listed on NSE at up to *1.5%* discount to ₹72 price.",
+        "Overall subscription reached *7.48* times, led by non-institutional investors."
+      ],
+      "source": "Business Standard, CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A stock exchange display board showing a ticker symbol with a small downward arrow, indicating a modest price dip."
+  },
+  "telegram_message_id": 3379,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: Business Standard, CNBC-TV18, Kotak Neo, NDTV Profit\n✅ fresh: newest source 2.1 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Sillverton Industries\" - no price box for it\n✅ written by groq; sources: https://www.cnbctv18.com/market/sillverton-industries-ipo-listing-share-price-debuts-at-discount-issue-subscription-20059280.htm | https://news.google.com/rss/articles/CBMi7AFBVV95cUxQOGtWY3VEVWx4Z3dHM1hQbnQtTDVBN25jTTBrVFJNbW9xYlkyOXpzSWRuZjJOV1hwcTB6aC13VVBzbkNrMmlGQjNlWXFsQnpGeXZCNnlXcW1iWmxZNGI3ZjZncFBZb2k4VElMckhoWnF5blpGT2pMbnByS0d5S0h4UUVVNFBnM3llMEFWcDRtNUNnNjJjTmdKaGxoSHNxaF9hSm9IUDhEMHZtbDRWdUw4SGZDTmt2Y2gzUDE3QTlnTWh5NGhWTWRITXRrT3l0VTdnM0VpbmRuTnd2c2djWXF5ekJVNUM5emFGSV9WZw?oc=5 | https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html | https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVm1qeDVlV1RSM2VJX3c5aDBmLXppLUY0QXZLR0hLbGFQVDFqZFJhQ3QxLS1PVUhjNDYtWk9zV1dwc1RNNVJmZW9GRWs1RzZjeUx3d0ZrYWFMWG5ieU9pUC1tN0hib0o4VzVVaFVBYksteUxKUXBtQ3RjLXFjQ25ld0tJV0pFeXh1YlNlbTktRjFyR2tKYThtUG11TGhvSzJqZThSSUdSbXNWdFlKMUpLN2xQRHkxUDBUQko1cXdBUG4tU3BLWm85Z1JDdG9MaFZHbGdQYU9R0gHbAUFVX3lxTE02ODVNNUpNd2p6Y2d2QmxiYkxhUFFsUDFsWTFBYnA4NE1SVy03eG9yNjMtN1lkVTlXcy1udHhlZ0k1YXJmdlgzUlZmalgwalVYTU5VYklHeTc3dzUxV2ZONFRVQUxoX3JSWHFaUWNiSE14aVdPMUNMdHBmVHVLZzJITXVRSU1wTTFYd1dWRGlkUXlyT2ItdzRtdGRBR0tHSXd6SEdJYWlVVWpNRjRsVnl0NEpHcWJzX3N5X3pvSTFQdEdYcXlTZTdBWXRCMjY3eUNfcHJqX0VCS0ZySQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sillverton Industries lists at 1% discount after 7.48x subscription",
+  "telegram_media_ids": [
+    3378
+  ]
+}
