@@ -1,0 +1,85 @@
+{
+  "id": "12231617-3b0e6",
+  "kind": "cap_movers",
+  "created": "2026-12-23T16:17:02.597725+05:30",
+  "images": [
+    "media/2026-12-23/cap_movers-161702-e4b7_1.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_2.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_3.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_4.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_5.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_6.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_7.jpg",
+    "media/2026-12-23/cap_movers-161702-e4b7_8.jpg"
+  ],
+  "caption": "Top gainers and losers by market cap: 23 December 2026\n\nLarge Cap: top gainer Cipla (+3.38%), top loser Tech Mahindra (-2.80%).\nMid Cap: top gainer Bank of Maharashtra (+6.55%), top loser Blue Star (-3.58%).\nSmall Cap: top gainer JBM Auto (+19.99%), top loser Shipping Corporation Of India (-6.16%).\nMicro Cap: top gainer Shakti Pumps (+6.54%), top loser Thyrocare Technologies (-5.89%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "threads_text": "Top gainers and losers by market cap: 23 December 2026\n\nLarge Cap: top gainer Cipla (+3.38%), top loser Tech Mahindra (-2.80%).\nMid Cap: top gainer Bank of Maharashtra (+6.55%), top loser Blue Star (-3.58%).\nSmall Cap: top gainer JBM Auto (+19.99%), top loser Shipping Corporation Of India (-6.16%).\nMicro Cap: top gainer Shakti Pumps (+6.54%), top loser Thyrocare Technologies (-5.89%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "Large Cap: 1 stock(s) left out - % change did not match price data"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "warn",
+      "Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "ok",
+      "caption: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "awaiting_fii": "2026-12-23",
+    "allowed": [
+      23,
+      2026,
+      5,
+      3.38,
+      2.8,
+      6.55,
+      3.58,
+      19.992690058479536,
+      6.162501073606468,
+      6.537421100090171,
+      5.8942697279567735
+    ],
+    "headline": "Top gainers and losers by market cap: 23 December 2026",
+    "paras": [
+      "Large Cap: top gainer Cipla (+3.38%), top loser Tech Mahindra (-2.80%).\nMid Cap: top gainer Bank of Maharashtra (+6.55%), top loser Blue Star (-3.58%).\nSmall Cap: top gainer JBM Auto (+19.99%), top loser Shipping Corporation Of India (-6.16%).\nMicro Cap: top gainer Shakti Pumps (+6.54%), top loser Thyrocare Technologies (-5.89%).",
+      "Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group."
+    ],
+    "n_content": 6
+  },
+  "telegram_message_id": 3389,
+  "posted": {},
+  "report_text": "⚠️ Large Cap: 1 stock(s) left out - % change did not match price data\n✅ Large Cap (NIFTY 100): 99 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Top gainers and losers today",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 23 December 2026",
+  "telegram_media_ids": [
+    3381,
+    3382,
+    3383,
+    3384,
+    3385,
+    3386,
+    3387,
+    3388
+  ]
+}

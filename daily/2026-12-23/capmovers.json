@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "CIPLA",
+        "last": 1564.5,
+        "chg": 51.1,
+        "pct": 3.38,
+        "prev": 1513.4,
+        "year_high": 1594.9,
+        "year_low": 1165.7,
+        "day_high": 1564.5,
+        "day_low": 1511.1,
+        "name": "Cipla"
+      },
+      {
+        "symbol": "VAML",
+        "last": 354.9,
+        "chg": 11.05,
+        "pct": 3.21,
+        "prev": 343.85,
+        "year_high": 537.0,
+        "year_low": 334.0,
+        "day_high": 355.0,
+        "day_low": 341.5,
+        "name": "Vedanta Aluminium Metal"
+      },
+      {
+        "symbol": "ETERNAL",
+        "last": 410.5,
+        "chg": 12.55,
+        "pct": 3.15,
+        "prev": 397.95,
+        "year_high": 414.0,
+        "year_low": 212.6,
+        "day_high": 410.7,
+        "day_low": 396.0,
+        "name": "Eternal (Zomato)"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TECHM",
+        "last": 924.1,
+        "chg": -26.65,
+        "pct": -2.8,
+        "prev": 950.75,
+        "year_high": 978.9,
+        "year_low": 652.05,
+        "day_high": 949.1,
+        "day_low": 919.65,
+        "name": "Tech Mahindra"
+      },
+      {
+        "symbol": "ADANIENSOL",
+        "last": 1230.4,
+        "chg": -35.1,
+        "pct": -2.77,
+        "prev": 1265.5,
+        "year_high": 1789.0,
+        "year_low": 803.1,
+        "day_high": 1299.6,
+        "day_low": 1215.9,
+        "name": "Adani Energy"
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "last": 1109.0,
+        "chg": -21.0,
+        "pct": -1.86,
+        "prev": 1130.0,
+        "year_high": 1167.9,
+        "year_low": 797.0,
+        "day_high": 1134.3,
+        "day_low": 1098.9,
+        "name": "Max Healthcare"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "MAHABANK",
+        "last": 89.9,
+        "chg": 5.53,
+        "pct": 6.55,
+        "prev": 84.37,
+        "year_high": 107.56,
+        "year_low": 56.89,
+        "day_high": 89.96,
+        "day_low": 84.53,
+        "name": "Bank of Maharashtra"
+      },
+      {
+        "symbol": "IREDA",
+        "last": 115.86,
+        "chg": 6.08,
+        "pct": 5.54,
+        "prev": 109.78,
+        "year_high": 149.48,
+        "year_low": 98.78,
+        "day_high": 121.33,
+        "day_low": 109.5,
+        "name": "IREDA"
+      },
+      {
+        "symbol": "LLOYDSME",
+        "last": 1591.8,
+        "chg": 75.1,
+        "pct": 4.95,
+        "prev": 1516.7,
+        "year_high": 2125.0,
+        "year_low": 1042.9,
+        "day_high": 1600.4,
+        "day_low": 1538.0,
+        "name": "Lloyds Metals And Energy"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BLUESTARCO",
+        "last": 1637.2,
+        "chg": -60.8,
+        "pct": -3.58,
+        "prev": 1698.0,
+        "year_high": 2029.6,
+        "year_low": 1432.3,
+        "day_high": 1706.6,
+        "day_low": 1622.9,
+        "name": "Blue Star"
+      },
+      {
+        "symbol": "ASTERDM",
+        "last": 857.05,
+        "chg": -17.75,
+        "pct": -2.03,
+        "prev": 874.8,
+        "year_high": 901.3,
+        "year_low": 519.1,
+        "day_high": 884.9,
+        "day_low": 857.05,
+        "name": "Aster DM Quality Care"
+      },
+      {
+        "symbol": "TORNTPOWER",
+        "last": 1140.2,
+        "chg": -20.2,
+        "pct": -1.74,
+        "prev": 1160.4,
+        "year_high": 1824.1,
+        "year_low": 1131.7,
+        "day_high": 1163.9,
+        "day_low": 1139.5,
+        "name": "Torrent Power"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "JBMA",
+        "last": 492.45,
+        "prev": 410.4,
+        "chg": 82.05,
+        "pct": 19.992690058479536,
+        "day_high": 492.45001220703125,
+        "day_low": 406.1499938964844,
+        "year_high": 738.5,
+        "year_low": 406.1499938964844,
+        "name": "JBM Auto"
+      },
+      {
+        "symbol": "OLECTRA",
+        "last": 1029.4,
+        "prev": 896.7,
+        "chg": 132.7,
+        "pct": 14.798706367793024,
+        "day_high": 1062.1500244140625,
+        "day_low": 890.7999877929688,
+        "year_high": 1556.0,
+        "year_low": 866.5999755859375,
+        "name": "Olectra Greentech"
+      },
+      {
+        "symbol": "CGCL",
+        "last": 225.76,
+        "prev": 199.04,
+        "chg": 26.72,
+        "pct": 13.424437299035368,
+        "day_high": 229.5,
+        "day_low": 209.0,
+        "year_high": 287.45001220703125,
+        "year_low": 151.10000610351562,
+        "name": "Capri Global Capital"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SCI",
+        "last": 218.51,
+        "prev": 232.86,
+        "chg": -14.35,
+        "pct": -6.162501073606468,
+        "day_high": 232.4199981689453,
+        "day_low": 217.05999755859375,
+        "year_high": 368.75,
+        "year_low": 195.5500030517578,
+        "name": "Shipping Corporation Of India"
+      },
+      {
+        "symbol": "CONCORDBIO",
+        "last": 557.45,
+        "prev": 580.55,
+        "chg": -23.1,
+        "pct": -3.9789854448367774,
+        "day_high": 585.0499877929688,
+        "day_low": 554.4500122070312,
+        "year_high": 807.5,
+        "year_low": 493.5,
+        "name": "Concord Biotech"
+      },
+      {
+        "symbol": "CLEANMAX",
+        "last": 1289.8,
+        "prev": 1339.8,
+        "chg": -50.0,
+        "pct": -3.7319002836244217,
+        "day_high": 1336.9000244140625,
+        "day_low": 1285.0,
+        "year_high": 1536.0,
+        "year_low": 727.0999755859375,
+        "name": "CLEANMAX"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "SHAKTIPUMP",
+        "last": 354.45,
+        "prev": 332.7,
+        "chg": 21.75,
+        "pct": 6.537421100090171,
+        "day_high": 366.75,
+        "day_low": 330.70001220703125,
+        "year_high": 767.7000122070312,
+        "year_low": 330.1000061035156,
+        "name": "Shakti Pumps"
+      },
+      {
+        "symbol": "LUMAXTECH",
+        "last": 2580.5,
+        "prev": 2438.4,
+        "chg": 142.1,
+        "pct": 5.827591863517057,
+        "day_high": 2598.0,
+        "day_low": 2420.0,
+        "year_high": 2598.0,
+        "year_low": 1221.199951171875,
+        "name": "Lumax Auto Technologies"
+      },
+      {
+        "symbol": "VIYASH",
+        "last": 227.09,
+        "prev": 215.0,
+        "chg": 12.09,
+        "pct": 5.62325581395349,
+        "day_high": 228.6999969482422,
+        "day_low": 215.4499969482422,
+        "year_high": 298.0,
+        "year_low": 178.1300048828125,
+        "name": "Viyash Scientific"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "THYROCARE",
+        "last": 487.75,
+        "prev": 518.3,
+        "chg": -30.55,
+        "pct": -5.8942697279567735,
+        "day_high": 517.0,
+        "day_low": 480.29998779296875,
+        "year_high": 662.0,
+        "year_low": 342.54998779296875,
+        "name": "Thyrocare Technologies"
+      },
+      {
+        "symbol": "AURIONPRO",
+        "last": 524.45,
+        "prev": 556.75,
+        "chg": -32.3,
+        "pct": -5.801526717557244,
+        "day_high": 558.4000244140625,
+        "day_low": 521.0999755859375,
+        "year_high": 1184.9000244140625,
+        "year_low": 514.25,
+        "name": "Aurionpro Solutions"
+      },
+      {
+        "symbol": "VGUARD",
+        "last": 276.25,
+        "prev": 288.0,
+        "chg": -11.75,
+        "pct": -4.079861111111112,
+        "day_high": 286.6499938964844,
+        "day_low": 275.1000061035156,
+        "year_high": 356.45001220703125,
+        "year_low": 252.4499969482422,
+        "name": "V-Guard Industries"
+      }
+    ]
+  }
+}
