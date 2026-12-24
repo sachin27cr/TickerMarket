@@ -1,0 +1,77 @@
+{
+  "id": "12250015-c402b",
+  "kind": "news",
+  "created": "2026-12-25T00:15:36.199629+05:30",
+  "images": [
+    "media/2026-12-25/news-001536-6cd6_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI flags Sundaram-Clayton company secretary appointment\n\nSEBI flagged lapses in Sundaram-Clayton's appointment of PD Dev Kishan as company secretary, citing three listing-rule violations including his employment status and approval process.\nThe breach involves a secretary paid by TVS Motor, raising governance concerns in the ongoing TVS family feud; SEBI may order his removal, highlighting regulatory scrutiny.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #CorporateGovernance #TVSGroup #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI flags Sundaram-Clayton company secretary appointment\n\nSEBI flagged lapses in Sundaram-Clayton's appointment of PD Dev Kishan as company secretary, citing three listing-rule violations including his employment status and approval process.\n\n#StockMarketIndia #SEBI #CorporateGovernance #TVSGroup #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: CNBC-TV18, Livemint, Mint, Moneycontrol.com, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "SUNCLAY: NSE ₹920.00 vs Yahoo ₹932.90 - no price box"
+    ],
+    [
+      "warn",
+      "TVSMOTOR: NSE ₹4,240.00 vs Yahoo ₹4,282.50 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/sebi-questions-sundaram-claytons-appointment-of-company-secretary-amid-promoter-dispute-20060506.htm | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRXUzZGNWTXRHNy1laEdMTzVueGk2dHIxQ3RUa2ROOGh0al8yT3ZtTEhoVEw3LTZtY3pwc0hBRnRsVEpQNm5iTjdVOEUwS1RfTzJzOTZWOEhtZWh1N0Fzend1R0lqM2VYQlNiampnUDN3OTkyRW5aWXJ0UHZBOTE3Z2VnbF9xRWtxdGtDOU5jRUhvT2NXUk1FaHptV2MwZ3FOc2dUcklOYTliT3lZQm5XYnpEbVNfQmppLXJHcEZsRXTSAcYBQVVfeXFMTmN3NUhsRmNMWU9IZEZBaE9rQm1vdXQ4aFRDTEN0Q3NxT0FCaVRMWHZ3SWtlNTZqNi1DWHhISXhoakRRNkRxQ21nb2w1T2RnV3NKWGF4dHEzSEY3NFJTZ0Jnak91TXRzampid3lhWUVaWERPakZMNFAwVHAtRVpMUmk5ZzlYNTgwYU9TX2JPUTI3cWVuMTNfZDc4bVZpZEdNd3NaSGhwWXFBQVk1cDR3NmhYNmZqSHk0dnlPalNhRlJIR01UaFln?oc=5 | https://www.livemint.com/companies/firing-line-sebi-says-it-may-oust-sundaram-clayton-company-secretary-11798118847210.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjhYTzEyelJ3dzJkMVBOeWFrajgtekhDSjU4bUpZZU9ITkNsN0czR0VGZ2hCVWtqbk5fYkphT0pOc2VMS1ZVRm9lUnJWUjdrbmo5RnRfbFdNc2dkRmtnVldEc0tDalgyUWE1TjdhRWpJTW9WTTdCWlVGZURyTXRWTXZyMGptX29SajNma3lvY1lrQkFjaEtMbVdxSXRmTGVCSEh5bTk5R3VUT05JcHNOcnY3Tk1zY1BtVDIzY3dPd2hjVkl3OWJWS1UwVm5KbFM3?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "market_up",
+      "seed": "clayton company firing line oust sebi secretary sundaram",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY ACTION",
+      "headline": "*SEBI* flags *Sundaram-Clayton* *company* *secretary* appointment",
+      "points": [
+        "SEBI flagged three alleged listing-rule violations in appointing PD Dev Kishan.",
+        "The appointment breached rules by using a secretary paid by TVS Motor.",
+        "SEBI may remove the company secretary amid a TVS family governance dispute."
+      ],
+      "source": "CNBC-TV18, Livemint, Mint"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A sleek office building façade with a conference table and stacks of legal documents, no people visible."
+  },
+  "telegram_message_id": 3526,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: CNBC-TV18, Livemint, Mint, Moneycontrol.com, NDTV Profit\n✅ fresh: newest source 2.3 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ SUNCLAY: NSE ₹920.00 vs Yahoo ₹932.90 - no price box\n⚠️ TVSMOTOR: NSE ₹4,240.00 vs Yahoo ₹4,282.50 - no price box\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/sebi-questions-sundaram-claytons-appointment-of-company-secretary-amid-promoter-dispute-20060506.htm | https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRXUzZGNWTXRHNy1laEdMTzVueGk2dHIxQ3RUa2ROOGh0al8yT3ZtTEhoVEw3LTZtY3pwc0hBRnRsVEpQNm5iTjdVOEUwS1RfTzJzOTZWOEhtZWh1N0Fzend1R0lqM2VYQlNiampnUDN3OTkyRW5aWXJ0UHZBOTE3Z2VnbF9xRWtxdGtDOU5jRUhvT2NXUk1FaHptV2MwZ3FOc2dUcklOYTliT3lZQm5XYnpEbVNfQmppLXJHcEZsRXTSAcYBQVVfeXFMTmN3NUhsRmNMWU9IZEZBaE9rQm1vdXQ4aFRDTEN0Q3NxT0FCaVRMWHZ3SWtlNTZqNi1DWHhISXhoakRRNkRxQ21nb2w1T2RnV3NKWGF4dHEzSEY3NFJTZ0Jnak91TXRzampid3lhWUVaWERPakZMNFAwVHAtRVpMUmk5ZzlYNTgwYU9TX2JPUTI3cWVuMTNfZDc4bVZpZEdNd3NaSGhwWXFBQVk1cDR3NmhYNmZqSHk0dnlPalNhRlJIR01UaFln?oc=5 | https://www.livemint.com/companies/firing-line-sebi-says-it-may-oust-sundaram-clayton-company-secretary-11798118847210.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZjhYTzEyelJ3dzJkMVBOeWFrajgtekhDSjU4bUpZZU9ITkNsN0czR0VGZ2hCVWtqbk5fYkphT0pOc2VMS1ZVRm9lUnJWUjdrbmo5RnRfbFdNc2dkRmtnVldEc0tDalgyUWE1TjdhRWpJTW9WTTdCWlVGZURyTXRWTXZyMGptX29SajNma3lvY1lrQkFjaEtMbVdxSXRmTGVCSEh5bTk5R3VUT05JcHNOcnY3Tk1zY1BtVDIzY3dPd2hjVkl3OWJWS1UwVm5KbFM3?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI flags Sundaram-Clayton company secretary appointment",
+  "telegram_media_ids": [
+    3525
+  ]
+}

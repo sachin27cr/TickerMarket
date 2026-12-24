@@ -1,0 +1,69 @@
+{
+  "id": "12250015-66094",
+  "kind": "news",
+  "created": "2026-12-25T00:15:41.132241+05:30",
+  "images": [
+    "media/2026-12-25/news-001541-b156_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI proposes automated trading restrictions for all UPSI events\n\nOn 24 December 2026 SEBI announced a proposal to broaden automatic trading restrictions for designated persons of listed firms and their immediate relatives. The new rule would apply to any unpublished price-sensitive information, such as mergers, acquisitions, dividend announcements and fundraising plans.\n\nThe move aims to tighten insider-trading safeguards and promote market fairness. SEBI plans a phased rollout beginning April 2027, affecting all listed companies across India.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #InsiderTrading #UPSI #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI proposes automated trading restrictions for all UPSI events\n\nOn 24 December 2026 SEBI announced a proposal to broaden automatic trading restrictions for designated persons of listed firms and their immediate relatives. The new rule would apply to any unpublished price-sensitive information, such as mergers, acquisitions, dividend announcements and fundraising plans.\n\n#StockMarketIndia #SEBI #InsiderTrading #UPSI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Business Standard, Economic Times, The Policy Edge"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkJGajlwZW1pZ0V2b0JraHhLVEpHdFNLaUZrRlgxblhxVXRwYnByODlWdjRrb0RWSVdHZlg5eWZTbnFyNEVqeWxjSHAzSjBILUhZOG5wTVZxaVdIMFlKRXdKV3liZEc1WE1qLWpSZXR3V2NweVBEX0NIQTJfVlVJQ2xEeTI0YTdidjdfN1hPaWk1Q1Q0dE5aVDljUVR6ZDBKSEVsU3V0eWNEdW1tVlBPMW12b0hGdXdoTHNhSjV1ZklmQ2JuZ1E?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms | https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "market_up",
+      "seed": "all automated events extending proposes restrictions sebi trading",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY MOVE",
+      "headline": "SEBI proposes *automated* trading restrictions for all *UPSI* events",
+      "points": [
+        "SEBI will extend automatic trading windows to all unpublished price-sensitive information.",
+        "The rule covers mergers, acquisitions, dividend announcements and fundraising plans.",
+        "Implementation will roll out from April 2027 for listed companies."
+      ],
+      "source": "Business Standard, Economic Times, The Policy Edge"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A close‑up of a stock exchange trading screen showing scrolling market data in a modern office."
+  },
+  "telegram_message_id": 3528,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Business Standard, Economic Times, The Policy Edge\n✅ fresh: newest source 3.0 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkJGajlwZW1pZ0V2b0JraHhLVEpHdFNLaUZrRlgxblhxVXRwYnByODlWdjRrb0RWSVdHZlg5eWZTbnFyNEVqeWxjSHAzSjBILUhZOG5wTVZxaVdIMFlKRXdKV3liZEc1WE1qLWpSZXR3V2NweVBEX0NIQTJfVlVJQ2xEeTI0YTdidjdfN1hPaWk1Q1Q0dE5aVDljUVR6ZDBKSEVsU3V0eWNEdW1tVlBPMW12b0hGdXdoTHNhSjV1ZklmQ2JuZ1E?oc=5 | https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms | https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms | https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI proposes automated trading restrictions for all UPSI events",
+  "telegram_media_ids": [
+    3527
+  ]
+}

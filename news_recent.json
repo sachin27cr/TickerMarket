@@ -1,113 +1,5 @@
 [
   {
-    "when": "2026-12-22T20:28:41.143420+05:30",
-    "title": "SEBI resets SME IPO rules: ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
-    "bucket": null,
-    "lead": [
-      "application",
-      "changes",
-      "eligibility",
-      "investors",
-      "ipo",
-      "lakh",
-      "minimum",
-      "resets",
-      "rules",
-      "sebi",
-      "single",
-      "sme",
-      "trading",
-      "what"
-    ],
-    "tokens": [
-      "allows",
-      "application",
-      "entry",
-      "halves",
-      "ipo",
-      "lakh",
-      "minimum",
-      "sebi",
-      "single",
-      "size",
-      "sme",
-      "trading"
-    ]
-  },
-  {
-    "when": "2026-12-22T20:39:20.486337+05:30",
-    "title": "SEBI scraps additional ownership disclosure norms for FPIs; what changes under the new framework?",
-    "bucket": null,
-    "lead": [
-      "additional",
-      "changes",
-      "disclosure",
-      "fpis",
-      "framework",
-      "norms",
-      "ownership",
-      "scraps",
-      "sebi",
-      "what"
-    ],
-    "tokens": [
-      "additional",
-      "changes",
-      "disclosure",
-      "foreign",
-      "fpis",
-      "framework",
-      "investors",
-      "norms",
-      "ownership",
-      "rules",
-      "scraps",
-      "sebi",
-      "what"
-    ]
-  },
-  {
-    "when": "2026-12-22T20:42:21.634101+05:30",
-    "title": "SEBI begins probe into fund manager’s personal stakes in Sagar Defence IPO; focus on anchor book participants",
-    "bucket": null,
-    "lead": [
-      "anchor",
-      "begins",
-      "book",
-      "defence",
-      "focus",
-      "fund",
-      "ipo",
-      "manager",
-      "participants",
-      "personal",
-      "probe",
-      "sagar",
-      "sebi",
-      "stakes"
-    ],
-    "tokens": [
-      "anchor",
-      "begins",
-      "book",
-      "defence",
-      "fair",
-      "focus",
-      "fund",
-      "ipo",
-      "manager",
-      "managers",
-      "not",
-      "participants",
-      "personal",
-      "presuppose",
-      "probe",
-      "sagar",
-      "sebi",
-      "stakes"
-    ]
-  },
-  {
     "when": "2026-12-23T00:52:18.582680+05:30",
     "title": "SEBI scraps additional FPI disclosures, shifts focus to promoters",
     "bucket": "fii_flows",
@@ -1141,6 +1033,98 @@
       "sales",
       "scope",
       "suffer"
+    ]
+  },
+  {
+    "when": "2026-12-25T00:12:55.708811+05:30",
+    "title": "ER&D firm Quest Global files papers for ₹10,766-crore IPO",
+    "bucket": null,
+    "lead": [
+      "766",
+      "crore",
+      "er&d",
+      "files",
+      "firm",
+      "global",
+      "ipo",
+      "papers",
+      "quest"
+    ],
+    "tokens": [
+      "766",
+      "backed",
+      "billion",
+      "carlyle",
+      "draft",
+      "eyes",
+      "files",
+      "global",
+      "ipo",
+      "papers",
+      "quest",
+      "sebi"
+    ]
+  },
+  {
+    "when": "2026-12-25T00:15:38.603701+05:30",
+    "title": "Firing line: Sebi says it may oust Sundaram-Clayton company secretary",
+    "bucket": null,
+    "lead": [
+      "clayton",
+      "company",
+      "firing",
+      "line",
+      "oust",
+      "sebi",
+      "secretary",
+      "sundaram"
+    ],
+    "tokens": [
+      "appointment",
+      "clayton",
+      "company",
+      "concerns",
+      "echoing",
+      "firing",
+      "flags",
+      "lakshmi",
+      "line",
+      "oust",
+      "sebi",
+      "secretary",
+      "sundaram",
+      "venu"
+    ]
+  },
+  {
+    "when": "2026-12-25T00:15:43.413357+05:30",
+    "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+    "bucket": null,
+    "lead": [
+      "all",
+      "automated",
+      "events",
+      "extending",
+      "proposes",
+      "restrictions",
+      "sebi",
+      "trading",
+      "upsi"
+    ],
+    "tokens": [
+      "all",
+      "automated",
+      "events",
+      "extending",
+      "information",
+      "price",
+      "proposes",
+      "restrictions",
+      "sebi",
+      "sensitive",
+      "trading",
+      "unpublished",
+      "upsi"
     ]
   }
 ]
