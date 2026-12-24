@@ -1,0 +1,73 @@
+{
+  "id": "12241026-64669",
+  "kind": "news",
+  "created": "2026-12-24T10:26:55.469061+05:30",
+  "images": [
+    "media/2026-12-24/news-102655-6f42_1.jpg"
+  ],
+  "caption": "Stock market news | Hotel Polo Towers lists at 10.5% discount on debut\n\nHotel Polo Towers made its stock market debut on 24 December 2026. The shares listed at a 10.5% discount to their original IPO price after receiving a weak response from investors during the bidding period.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #HotelPoloTowers #IPO #IPONews #TickerMarketIndia",
+  "threads_text": "Stock market news | Hotel Polo Towers lists at 10.5% discount on debut\n\nHotel Polo Towers made its stock market debut on 24 December 2026. The shares listed at a 10.5% discount to their original IPO price after receiving a weak response from investors during the bidding period.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #HotelPoloTowers #IPO #IPONews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Moneycontrol.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Hotel Polo Towers\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.cnbctv18.com/market/hotel-polo-towers-share-price-listing-today-discount-versus-issue-price-retail-portion-undersubscribed-bids-valuation-reactions-20060028.htm | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGtCeE5memktLXdaZ0JFb1ZwTnJmbHdEazVrQU9NaGFwNk45NjQwYm9HTjhBeE1DQlRJVE9wdHVxVlVWSEJ2LUhfQWNBaEt6d3JFRGFPQWJKTU9pQXdkeEpiNlItQ1FnbEl5c2tPMzBqWVNob2xvajZpMGpQOWRQWlg3dG1UTG8yeHd1MC1SUnZTQlZhX1hyRUI4R3J1cG5aZ2ZJQnA5Q1FwUW1qUmhPTWR1ZThPbVhMdzlsVVRWajFRcEh0bndJNlRwWnc4Mk9OYXVpdk02WEl4YlXSAeABQVVfeXFMTXl0bnd0aS1CRWhFbE1IOUtYLTZFaFNpV1U2eE9TazdKOFV4azh4Z2NBcU1LVm4xcmRhMVNQSkttaHo0b2RDajhYbEd0WE9TSVNKOG5BSUlfTE1PQmpPZHZFdTJ4LTh4dkZqX3FGWDJWYXRRdjFUUGpacW5QclFwTGZFR29KWjFYV0dZMzBOV2NLMW5zNC1MVGo3dlhIcTdQWkhvblVub3REWmJjeTFlbWQ2VUxWUHZ5MGxHQll0QTVxdDNtY3lWLXg4RDVMOHZhSnZ5Q0VfN2FadDVfTWZGdlY?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "ipo",
+      "seed": "discount hotel list polo portion remains retail towers",
+      "tone": "down",
+      "quotes": [],
+      "label": "WEAK LISTING",
+      "headline": "Hotel Polo Towers lists at *10.5% discount* on debut",
+      "points": [
+        "Hotel Polo Towers shares made a weak debut on the stock market.",
+        "The stock listed at a 10.5% discount to its IPO price.",
+        "Retail investors bid for only 35% of the shares reserved for them."
+      ],
+      "source": "CNBC-TV18, Moneycontrol.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A view of the main entrance and facade of a luxury hotel building during the daytime."
+  },
+  "telegram_message_id": 3458,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Moneycontrol.com\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Hotel Polo Towers\" - no price box for it\n✅ written by gemini; sources: https://www.cnbctv18.com/market/hotel-polo-towers-share-price-listing-today-discount-versus-issue-price-retail-portion-undersubscribed-bids-valuation-reactions-20060028.htm | https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGtCeE5memktLXdaZ0JFb1ZwTnJmbHdEazVrQU9NaGFwNk45NjQwYm9HTjhBeE1DQlRJVE9wdHVxVlVWSEJ2LUhfQWNBaEt6d3JFRGFPQWJKTU9pQXdkeEpiNlItQ1FnbEl5c2tPMzBqWVNob2xvajZpMGpQOWRQWlg3dG1UTG8yeHd1MC1SUnZTQlZhX1hyRUI4R3J1cG5aZ2ZJQnA5Q1FwUW1qUmhPTWR1ZThPbVhMdzlsVVRWajFRcEh0bndJNlRwWnc4Mk9OYXVpdk02WEl4YlXSAeABQVVfeXFMTXl0bnd0aS1CRWhFbE1IOUtYLTZFaFNpV1U2eE9TazdKOFV4azh4Z2NBcU1LVm4xcmRhMVNQSkttaHo0b2RDajhYbEd0WE9TSVNKOG5BSUlfTE1PQmpPZHZFdTJ4LTh4dkZqX3FGWDJWYXRRdjFUUGpacW5QclFwTGZFR29KWjFYV0dZMzBOV2NLMW5zNC1MVGo3dlhIcTdQWkhvblVub3REWmJjeTFlbWQ2VUxWUHZ5MGxHQll0QTVxdDNtY3lWLXg4RDVMOHZhSnZ5Q0VfN2FadDVfTWZGdlY?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Hotel Polo Towers lists at 10.5% discount on debut",
+  "telegram_media_ids": [
+    3457
+  ]
+}
