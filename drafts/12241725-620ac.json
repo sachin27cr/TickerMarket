@@ -1,0 +1,82 @@
+{
+  "id": "12241725-620ac",
+  "kind": "news",
+  "created": "2026-12-24T17:25:43.895092+05:30",
+  "images": [
+    "media/2026-12-24/news-172543-ec32_1.jpg"
+  ],
+  "caption": "Stock market news | YES Bank shares jump 9% to cross ₹20\n\nOn 24 December 2026 YES Bank shares jumped about 9.5%, crossing the ₹20 mark for the first time in over two months.\n\nThe surge lifted weekly gains to around 8% and comes as investors watch a Supreme Court petition on an ₹8,415 crore AT1 bond write-off, highlighting renewed confidence in the bank.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #YESBank #StockRally #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | YES Bank shares jump 9% to cross ₹20\n\nOn 24 December 2026 YES Bank shares jumped about 9.5%, crossing the ₹20 mark for the first time in over two months.\n\nThe surge lifted weekly gains to around 8% and comes as investors watch a Supreme Court petition on an ₹8,415 crore AT1 bond write-off, highlighting renewed confidence in the bank.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #YESBank #StockRally #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC-TV18, Mint, NDTV"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "YESBANK ₹19.69 (+6.61%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWVZNUVMamxRc01xUEdwZzhWcVZqa3VFNHFkQS1sb1NJbXdhdWhnVzlPNG1UeVhzNDk0dHF1ak1YcnZHQTUzaVdsdFc4ckU1UEhrbWYwVEdvbTFjMElacjRkVXRfMzhnYVRKWjZkT0l2RVhHcXI0dGlBOHR0RU42bGhQQTlvUG9PTE0zbjhzb285eEFPNW1lWTVhVW9JeTNVaXpMaHpQUnFKdnlWdUotTXUzdzROZkVrVXY4Vnp3?oc=5 | https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html | https://www.cnbctv18.com/market/yes-bank-share-price-surge-sumitomo-stake-history-key-triggers-ahead-2026-returns-20060269.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "bank",
+      "seed": "bank behind cross high lows month october rally",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Yes Bank Ltd",
+          "symbol": "YESBANK",
+          "price": 19.69,
+          "chg": 1.22,
+          "pct": 6.61,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BANKING RALLY",
+      "headline": "YES Bank shares *jump 9%* to cross *₹20*",
+      "points": [
+        "Shares rose 9.5% on Thursday, topping ₹20 for first time in over two months.",
+        "Trading volumes surged during the rally.",
+        "Investors noted Supreme Court review of ₹8,415 crore AT1 bond write-off."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint, NDTV"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A bustling trading floor with large screens displaying rising stock charts and a green upward arrow."
+  },
+  "telegram_message_id": 3487,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC-TV18, Mint, NDTV\n✅ fresh: newest source 3.5 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ YESBANK ₹19.69 (+6.61%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWVZNUVMamxRc01xUEdwZzhWcVZqa3VFNHFkQS1sb1NJbXdhdWhnVzlPNG1UeVhzNDk0dHF1ak1YcnZHQTUzaVdsdFc4ckU1UEhrbWYwVEdvbTFjMElacjRkVXRfMzhnYVRKWjZkT0l2RVhHcXI0dGlBOHR0RU42bGhQQTlvUG9PTE0zbjhzb285eEFPNW1lWTVhVW9JeTNVaXpMaHpQUnFKdnlWdUotTXUzdzROZkVrVXY4Vnp3?oc=5 | https://www.livemint.com/market/stock-market-news/yes-bank-shares-surge-9-5-to-over-2-month-high-recover-34-from-october-lows-to-cross-rs-20-whats-behind-the-rally-11798097362899.html | https://www.cnbctv18.com/market/yes-bank-share-price-surge-sumitomo-stake-history-key-triggers-ahead-2026-returns-20060269.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - YES Bank shares jump 9% to cross ₹20",
+  "telegram_media_ids": [
+    3486
+  ]
+}

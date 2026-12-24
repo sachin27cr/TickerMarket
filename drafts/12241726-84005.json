@@ -1,0 +1,69 @@
+{
+  "id": "12241726-84005",
+  "kind": "news",
+  "created": "2026-12-24T17:26:04.960565+05:30",
+  "images": [
+    "media/2026-12-24/news-172604-6968_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex slides US Fed Rate Hike fears\n\nOn 24 December 2026 the Sensex and Nifty closed in the red, reflecting a broad market sell-off.\n\nInvestors reacted to fears of a US Federal Reserve rate increase and rising inflation, which pressured Indian equities.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex slides US Fed Rate Hike fears\n\nOn 24 December 2026 the Sensex and Nifty closed in the red, reflecting a broad market sell-off.\n\nInvestors reacted to fears of a US Federal Reserve rate increase and rising inflation, which pressured Indian equities.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Rediff Money, Rediff.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWtvazlZLVV6SVAybmh5bUFiellCa0JXUlVTQzVHeUFDZGo5T1NncTBQUGltcHZFaTIxSEZKUHZxa0JGWmRCdC0tTzRmbUFyQ3JOR25SZVVFYnlWVDAxM2VwQ2JEY2lJZk5EMlgtTUM3TmpIR0QtdU1ucHZ2Nm9RbjhTaFB4ZVliYzZiZEJFYWN5c0FibXRyZlJhbV9ua1M2UUtxWlZXNDBOSlNTbHJiWtIBswFBVV95cUxNSy02OU9yQUlzVUR4U211RFRMVHU0c0dQLTQ1SDVRcFBKaVB4QktZcVVueG42Q3h6cDBrbzB1T3UtU0lWX01kajNhZ1poazkyS2V3Q3phSjBvWlVWOU9PVkdJQU1JTkRYci1tX1ZleEZaUjdQUXc2OW5Cd2tpR2xmWGF5QnhiUDR6SDJZMzNQRnFvRVVudkJrNzB5eHE2YnRpQ2RPUWRXTHFJb3dXd1lDb3l4Yw?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "market_down",
+      "seed": "fears fed hike nifty rate red sensex",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET DROP",
+      "headline": "Sensex slides *US Fed Rate Hike* fears",
+      "points": [
+        "Sensex fell on 24 December 2026.",
+        "Nifty also moved lower the same day.",
+        "Decline linked to US Fed rate hike fears and inflation concerns."
+      ],
+      "source": "Rediff Money, Rediff.com"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with a glowing screen displaying red downward arrows."
+  },
+  "telegram_message_id": 3489,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Rediff Money, Rediff.com\n✅ fresh: newest source 6.9 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWtvazlZLVV6SVAybmh5bUFiellCa0JXUlVTQzVHeUFDZGo5T1NncTBQUGltcHZFaTIxSEZKUHZxa0JGWmRCdC0tTzRmbUFyQ3JOR25SZVVFYnlWVDAxM2VwQ2JEY2lJZk5EMlgtTUM3TmpIR0QtdU1ucHZ2Nm9RbjhTaFB4ZVliYzZiZEJFYWN5c0FibXRyZlJhbV9ua1M2UUtxWlZXNDBOSlNTbHJiWtIBswFBVV95cUxNSy02OU9yQUlzVUR4U211RFRMVHU0c0dQLTQ1SDVRcFBKaVB4QktZcVVueG42Q3h6cDBrbzB1T3UtU0lWX01kajNhZ1poazkyS2V3Q3phSjBvWlVWOU9PVkdJQU1JTkRYci1tX1ZleEZaUjdQUXc2OW5Cd2tpR2xmWGF5QnhiUDR6SDJZMzNQRnFvRVVudkJrNzB5eHE2YnRpQ2RPUWRXTHFJb3dXd1lDb3l4Yw?oc=5 | https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex slides US Fed Rate Hike fears",
+  "telegram_media_ids": [
+    3488
+  ]
+}

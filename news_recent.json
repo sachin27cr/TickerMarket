@@ -1,80 +1,5 @@
 [
   {
-    "when": "2026-12-22T12:52:54.853528+05:30",
-    "title": "Oswal Cables announces IPO price band for Rs 435 crore public offer. Check dates, other important details",
-    "bucket": null,
-    "lead": [
-      "435",
-      "announces",
-      "band",
-      "cables",
-      "check",
-      "crore",
-      "dates",
-      "details",
-      "important",
-      "ipo",
-      "offer",
-      "oswal",
-      "other",
-      "price",
-      "public"
-    ],
-    "tokens": [
-      "100",
-      "106",
-      "435",
-      "band",
-      "cables",
-      "crore",
-      "dec",
-      "december",
-      "ipo",
-      "launch",
-      "launches",
-      "oswal",
-      "price"
-    ]
-  },
-  {
-    "when": "2026-12-22T13:09:01.196510+05:30",
-    "title": "Turborg maker Carlsberg India IPO allotment today: How to check if you received shares on NSE, BSE and registrar?",
-    "bucket": null,
-    "lead": [
-      "allotment",
-      "bse",
-      "carlsberg",
-      "check",
-      "how",
-      "ipo",
-      "maker",
-      "nse",
-      "received",
-      "registrar",
-      "turborg",
-      "you"
-    ],
-    "tokens": [
-      "allotment",
-      "bse",
-      "carlsberg",
-      "check",
-      "here",
-      "how",
-      "ipo",
-      "maker",
-      "nse",
-      "pharma",
-      "received",
-      "reg",
-      "registrar",
-      "status",
-      "turborg",
-      "ujin",
-      "you"
-    ]
-  },
-  {
     "when": "2026-12-22T17:33:19.544583+05:30",
     "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
     "bucket": "rupee_forex",
@@ -1130,6 +1055,105 @@
       "sterlite",
       "tech",
       "top"
+    ]
+  },
+  {
+    "when": "2026-12-24T17:25:46.252165+05:30",
+    "title": "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross ₹20: What's behind the rally?",
+    "bucket": null,
+    "lead": [
+      "bank",
+      "behind",
+      "cross",
+      "high",
+      "lows",
+      "month",
+      "october",
+      "rally",
+      "recover",
+      "surge",
+      "what",
+      "yes"
+    ],
+    "tokens": [
+      "bank",
+      "behind",
+      "cross",
+      "down",
+      "driving",
+      "first",
+      "high",
+      "hit",
+      "ipo",
+      "jump",
+      "lows",
+      "month",
+      "months",
+      "october",
+      "oyo",
+      "rally",
+      "record",
+      "recover",
+      "still",
+      "surge",
+      "time",
+      "two",
+      "what",
+      "yes",
+      "ytd"
+    ]
+  },
+  {
+    "when": "2026-12-24T17:26:07.159534+05:30",
+    "title": "Stock Markets Today: Sensex, Nifty in Red Amid US Fed Rate Hike Fears",
+    "bucket": "global",
+    "lead": [
+      "fears",
+      "fed",
+      "hike",
+      "nifty",
+      "rate",
+      "red",
+      "sensex"
+    ],
+    "tokens": [
+      "concerns",
+      "decline",
+      "fears",
+      "fed",
+      "hike",
+      "inflation",
+      "nifty",
+      "rate",
+      "red",
+      "sensex"
+    ]
+  },
+  {
+    "when": "2026-12-24T17:27:00.338484+05:30",
+    "title": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+    "bucket": null,
+    "lead": [
+      "carlsberg",
+      "debut",
+      "ipo",
+      "liquor",
+      "makers",
+      "prepare",
+      "set",
+      "tap"
+    ],
+    "tokens": [
+      "398",
+      "carlsberg",
+      "debut",
+      "ipo",
+      "liquor",
+      "makers",
+      "million",
+      "set",
+      "tone",
+      "wave"
     ]
   }
 ]
