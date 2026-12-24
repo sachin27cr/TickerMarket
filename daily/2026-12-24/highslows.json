@@ -1,0 +1,185 @@
+{
+  "ath": 10,
+  "hi52": 17,
+  "lo52": 25,
+  "groups": {
+    "Large Cap": {
+      "ath": [],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Tata Power",
+          "pct": -0.63
+        }
+      ],
+      "ath_count": 0,
+      "hi52_count": 0,
+      "lo52_count": 1
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Laurus Labs",
+          "pct": 1.2
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": -1.1
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Astral",
+          "pct": -3.06
+        },
+        {
+          "name": "Supreme Industries",
+          "pct": -2.07
+        },
+        {
+          "name": "Tube Investments",
+          "pct": -1.41
+        },
+        {
+          "name": "KEI Industries",
+          "pct": -1.28
+        },
+        {
+          "name": "IRCTC",
+          "pct": -1.08
+        },
+        {
+          "name": "Page Industries",
+          "pct": -0.34
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 2,
+      "lo52_count": 7
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aether Industries",
+          "pct": 3.4896996773392996
+        },
+        {
+          "name": "Belrise Industries",
+          "pct": 3.4732221246707593
+        },
+        {
+          "name": "Engineers India",
+          "pct": 2.756390514320908
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": 1.4743676450696523
+        },
+        {
+          "name": "Aegis Logistics",
+          "pct": 0.15882091353789468
+        },
+        {
+          "name": "Data Patterns",
+          "pct": 0.1533272002453235
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Cohance Lifesciences",
+          "pct": 0.15828057314227453
+        },
+        {
+          "name": "Poly Medicure",
+          "pct": -1.5489931544496078
+        },
+        {
+          "name": "Poonawalla Fincorp",
+          "pct": -1.6538852443869414
+        }
+      ],
+      "lo52": [
+        {
+          "name": "India Cements",
+          "pct": -2.898550724637681
+        },
+        {
+          "name": "Creditaccess Grameen",
+          "pct": -1.8192122414281613
+        },
+        {
+          "name": "Ksb",
+          "pct": -1.6862586137008477
+        },
+        {
+          "name": "Zee Entertainment Enterprises",
+          "pct": -0.2687269062814857
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -0.07424298668928586
+        },
+        {
+          "name": "CHAMBLFERT",
+          "pct": 0.4342617550164856
+        }
+      ],
+      "ath_count": 8,
+      "hi52_count": 11,
+      "lo52_count": 8
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 0.5541561712846418
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": -0.31643927997095694
+        },
+        {
+          "name": "Chalet Hotels",
+          "pct": -1.2416071618885194
+        },
+        {
+          "name": "Indegene",
+          "pct": -2.5529565997378043
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Waaree Renewable Technologies",
+          "pct": -2.7282762971140304
+        },
+        {
+          "name": "Electrosteel Castings",
+          "pct": -1.9054340155257556
+        },
+        {
+          "name": "VIP Industries",
+          "pct": -1.4872904272579697
+        },
+        {
+          "name": "ABFRL",
+          "pct": -1.4644351464435206
+        },
+        {
+          "name": "Aurionpro Solutions",
+          "pct": -1.3251978262942217
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -1.3163196776359913
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 4,
+      "lo52_count": 9
+    }
+  }
+}
