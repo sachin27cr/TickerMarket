@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "ADANIENSOL",
+        "last": 1258.0,
+        "chg": 27.6,
+        "pct": 2.24,
+        "prev": 1230.4,
+        "year_high": 1789.0,
+        "year_low": 803.1,
+        "day_high": 1295.0,
+        "day_low": 1216.2,
+        "name": "Adani Energy"
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "last": 1072.2,
+        "chg": 17.7,
+        "pct": 1.68,
+        "prev": 1054.5,
+        "year_high": 1631.5,
+        "year_low": 765.0,
+        "day_high": 1099.0,
+        "day_low": 1040.9,
+        "name": "Adani Green"
+      },
+      {
+        "symbol": "ADANIENT",
+        "last": 2286.8,
+        "chg": 26.8,
+        "pct": 1.19,
+        "prev": 2260.0,
+        "year_high": 3245.0,
+        "year_low": 1753.0,
+        "day_high": 2322.5,
+        "day_low": 2249.0,
+        "name": "Adani Enterprises"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BOSCHLTD",
+        "last": 2900.0,
+        "chg": -370.0,
+        "pct": -11.31,
+        "prev": 3270.0,
+        "year_high": 3275.0,
+        "year_low": 1430.5,
+        "day_high": 3135.0,
+        "day_low": 2890.0,
+        "name": "Bosch"
+      },
+      {
+        "symbol": "TECHM",
+        "last": 890.7,
+        "chg": -33.4,
+        "pct": -3.61,
+        "prev": 924.1,
+        "year_high": 978.9,
+        "year_low": 652.05,
+        "day_high": 924.0,
+        "day_low": 886.85,
+        "name": "Tech Mahindra"
+      },
+      {
+        "symbol": "HINDUNILVR",
+        "last": 2125.0,
+        "chg": -64.0,
+        "pct": -2.92,
+        "prev": 2189.0,
+        "year_high": 2479.6,
+        "year_low": 1758.2,
+        "day_high": 2180.0,
+        "day_low": 2115.6,
+        "name": "HUL"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "YESBANK",
+        "last": 19.69,
+        "chg": 1.22,
+        "pct": 6.61,
+        "prev": 18.47,
+        "year_high": 25.78,
+        "year_low": 15.1,
+        "day_high": 20.24,
+        "day_low": 18.39,
+        "name": "Yes Bank"
+      },
+      {
+        "symbol": "LICHSGFIN",
+        "last": 572.0,
+        "chg": 31.5,
+        "pct": 5.83,
+        "prev": 540.5,
+        "year_high": 625.8,
+        "year_low": 458.9,
+        "day_high": 572.95,
+        "day_low": 540.0,
+        "name": "LIC Housing Finance"
+      },
+      {
+        "symbol": "LTF",
+        "last": 262.05,
+        "chg": 6.05,
+        "pct": 2.36,
+        "prev": 256.0,
+        "year_high": 338.6,
+        "year_low": 229.2,
+        "day_high": 262.9,
+        "day_low": 255.0,
+        "name": "L&T Finance"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "LODHA",
+        "last": 1187.0,
+        "chg": -61.0,
+        "pct": -4.89,
+        "prev": 1248.0,
+        "year_high": 1344.95,
+        "year_low": 650.8,
+        "day_high": 1255.7,
+        "day_low": 1185.0,
+        "name": "Lodha"
+      },
+      {
+        "symbol": "COFORGE",
+        "last": 2180.0,
+        "chg": -108.0,
+        "pct": -4.72,
+        "prev": 2288.0,
+        "year_high": 2353.0,
+        "year_low": 1008.1,
+        "day_high": 2286.7,
+        "day_low": 2178.5,
+        "name": "Coforge"
+      },
+      {
+        "symbol": "VOLTAS",
+        "last": 1125.5,
+        "chg": -51.8,
+        "pct": -4.4,
+        "prev": 1177.3,
+        "year_high": 1582.5,
+        "year_low": 930.5,
+        "day_high": 1177.0,
+        "day_low": 1125.5,
+        "name": "Voltas"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "JUBLINGREA",
+        "last": 662.4,
+        "prev": 576.55,
+        "chg": 85.85,
+        "pct": 14.890295724568558,
+        "day_high": 691.8499755859375,
+        "day_low": 620.9000244140625,
+        "year_high": 795.0,
+        "year_low": 537.2999877929688,
+        "name": "Jubilant Ingrevia"
+      },
+      {
+        "symbol": "GMDCLTD",
+        "last": 461.85,
+        "prev": 429.8,
+        "chg": 32.05,
+        "pct": 7.4569567240577035,
+        "day_high": 488.0,
+        "day_low": 427.3999938964844,
+        "year_high": 771.9000244140625,
+        "year_low": 394.54998779296875,
+        "name": "GMDCLTD"
+      },
+      {
+        "symbol": "HOMEFIRST",
+        "last": 963.0,
+        "prev": 905.45,
+        "chg": 57.55,
+        "pct": 6.355955602186753,
+        "day_high": 973.0,
+        "day_low": 900.0,
+        "year_high": 1317.699951171875,
+        "year_low": 888.25,
+        "name": "HOMEFIRST"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SJVN",
+        "last": 62.2,
+        "prev": 67.63,
+        "chg": -5.43,
+        "pct": -8.028981221351462,
+        "day_high": 66.26000213623047,
+        "day_low": 61.540000915527344,
+        "year_high": 88.80000305175781,
+        "year_low": 46.08000183105469,
+        "name": "SJVN"
+      },
+      {
+        "symbol": "OLECTRA",
+        "last": 969.35,
+        "prev": 1029.4,
+        "chg": -60.05,
+        "pct": -5.833495239945606,
+        "day_high": 1012.2999877929688,
+        "day_low": 963.0,
+        "year_high": 1556.0,
+        "year_low": 866.5999755859375,
+        "name": "Olectra Greentech"
+      },
+      {
+        "symbol": "BBOX",
+        "last": 1021.9,
+        "prev": 1083.6,
+        "chg": -61.7,
+        "pct": -5.693983019564409,
+        "day_high": 1083.300048828125,
+        "day_low": 1017.4000244140625,
+        "year_high": 1165.0,
+        "year_low": 444.29998779296875,
+        "name": "Black Box"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "PAISALO",
+        "last": 75.64,
+        "prev": 70.76,
+        "chg": 4.88,
+        "pct": 6.896551724137924,
+        "day_high": 76.5,
+        "day_low": 71.02999877929688,
+        "year_high": 94.87999725341797,
+        "year_low": 30.0,
+        "name": "Paisalo Digital"
+      },
+      {
+        "symbol": "NETWORK18",
+        "last": 24.4,
+        "prev": 22.87,
+        "chg": 1.53,
+        "pct": 6.689986882378651,
+        "day_high": 24.850000381469727,
+        "day_low": 23.100000381469727,
+        "year_high": 44.599998474121094,
+        "year_low": 22.219999313354492,
+        "name": "Network18 Media & Investments"
+      },
+      {
+        "symbol": "JSFB",
+        "last": 378.55,
+        "prev": 356.9,
+        "chg": 21.65,
+        "pct": 6.0661249649761935,
+        "day_high": 379.95001220703125,
+        "day_low": 357.04998779296875,
+        "year_high": 606.9500122070312,
+        "year_low": 330.0,
+        "name": "Jana Small Finance Bank"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TVSSCS",
+        "last": 107.38,
+        "prev": 114.67,
+        "chg": -7.29,
+        "pct": -6.3573733321705825,
+        "day_high": 121.23999786376953,
+        "day_low": 102.01000213623047,
+        "year_high": 149.89999389648438,
+        "year_low": 90.31999969482422,
+        "name": "TVS Supply Chain Solutions"
+      },
+      {
+        "symbol": "METROPOLIS",
+        "last": 631.8,
+        "prev": 662.0,
+        "chg": -30.2,
+        "pct": -4.5619335347432095,
+        "day_high": 659.8499755859375,
+        "day_low": 625.0499877929688,
+        "year_high": 673.9500122070312,
+        "year_low": 412.25,
+        "name": "Metropolis Healthcare"
+      },
+      {
+        "symbol": "AMAGI",
+        "last": 569.0,
+        "prev": 593.45,
+        "chg": -24.45,
+        "pct": -4.119976409133043,
+        "day_high": 598.5499877929688,
+        "day_low": 565.5,
+        "year_high": 727.4000244140625,
+        "year_low": 310.20001220703125,
+        "name": "Amagi Media Labs"
+      }
+    ]
+  }
+}
