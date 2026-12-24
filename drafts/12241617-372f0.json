@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-24T16:17:03.262843+05:30",
   "images": [
-    "media/2026-12-24/cap_movers-161703-d4a5_1.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_2.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_3.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_4.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_5.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_6.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_7.jpg",
-    "media/2026-12-24/cap_movers-161703-d4a5_8.jpg"
+    "media/2026-12-24/cap_movers-fii-202142-c587_1.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_2.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_3.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_4.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_5.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_6.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_7.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_8.jpg",
+    "media/2026-12-24/cap_movers-fii-202142-c587_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 24 December 2026\n\nLarge Cap: top gainer Adani Energy (+2.24%), top loser Bosch (-11.31%).\nMid Cap: top gainer Yes Bank (+6.61%), top loser Lodha (-4.89%).\nSmall Cap: top gainer Jubilant Ingrevia (+14.89%), top loser SJVN (-8.03%).\nMicro Cap: top gainer Paisalo Digital (+6.90%), top loser TVS Supply Chain Solutions (-6.36%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 24 December 2026\n\nLarge Cap: top gainer Adani Energy (+2.24%), top loser Bosch (-11.31%).\nMid Cap: top gainer Yes Bank (+6.61%), top loser Lodha (-4.89%).\nSmall Cap: top gainer Jubilant Ingrevia (+14.89%), top loser SJVN (-8.03%).\nMicro Cap: top gainer Paisalo Digital (+6.90%), top loser TVS Supply Chain Solutions (-6.36%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 24 December 2026\n\nLarge Cap: top gainer Adani Energy (+2.24%), top loser Bosch (-11.31%).\nMid Cap: top gainer Yes Bank (+6.61%), top loser Lodha (-4.89%).\nSmall Cap: top gainer Jubilant Ingrevia (+14.89%), top loser SJVN (-8.03%).\nMicro Cap: top gainer Paisalo Digital (+6.90%), top loser TVS Supply Chain Solutions (-6.36%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 24 December 2026, foreign institutional investors (FIIs) were net sellers of ₹1,855.15 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹2,211.20 crore.\n\nDecember so far (17 sessions): FIIs -3,568.63 crore, DIIs +38,145.63 crore.\n\nIn derivatives, FIIs held 23.4% of their index futures positions long (net -1,11,257 contracts, -4,671 from the previous session). Net index calls: -2,13,544; net index puts: +3,81,409 contracts.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 24 December 2026\n\nLarge Cap: top gainer Adani Energy (+2.24%), top loser Bosch (-11.31%).\nMid Cap: top gainer Yes Bank (+6.61%), top loser Lodha (-4.89%).\nSmall Cap: top gainer Jubilant Ingrevia (+14.89%), top loser SJVN (-8.03%).\nMicro Cap: top gainer Paisalo Digital (+6.90%), top loser TVS Supply Chain Solutions (-6.36%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "ok",
@@ -38,11 +39,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 24 December 2026: FII -1,855.15, DII +2,211.20 crore"
+    ],
+    [
+      "ok",
+      "FII index futures: long 49,073 / short 160,330 contracts (long 23.4%); NSE file totals add up"
+    ],
+    [
+      "ok",
+      "month FII total: total -3,568.63 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 23 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-24",
+    "awaiting_fii": null,
     "allowed": [
       24,
       2026,
@@ -63,19 +84,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 3475,
+  "telegram_message_id": 3502,
   "posted": {},
-  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 24 December 2026: FII -1,855.15, DII +2,211.20 crore\n✅ FII index futures: long 49,073 / short 160,330 contracts (long 23.4%); NSE file totals add up\n✅ month FII total: total -3,568.63 = sum of rows\n✅ caption: all 23 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 24 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 24 December 2026",
   "telegram_media_ids": [
-    3467,
-    3468,
-    3469,
-    3470,
-    3471,
-    3472,
-    3473,
-    3474
+    3493,
+    3494,
+    3495,
+    3496,
+    3497,
+    3498,
+    3499,
+    3500,
+    3501
   ]
 }
