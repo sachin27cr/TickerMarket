@@ -1,91 +1,5 @@
 [
   {
-    "when": "2026-12-23T00:52:18.582680+05:30",
-    "title": "SEBI scraps additional FPI disclosures, shifts focus to promoters",
-    "bucket": "fii_flows",
-    "lead": [
-      "additional",
-      "disclosures",
-      "focus",
-      "fpi",
-      "promoters",
-      "scraps",
-      "sebi",
-      "shifts"
-    ],
-    "tokens": [
-      "additional",
-      "disclosures",
-      "focus",
-      "fpi",
-      "ipo",
-      "norms",
-      "overhauls",
-      "promoters",
-      "scraps",
-      "sebi",
-      "shifts",
-      "sme"
-    ]
-  },
-  {
-    "when": "2026-12-23T00:56:13.512196+05:30",
-    "title": "Waaree Energies among 11 stocks that hit 52-week lows and slipped up to 22% in a month",
-    "bucket": null,
-    "lead": [
-      "among",
-      "energies",
-      "hit",
-      "lows",
-      "month",
-      "slipped",
-      "waaree"
-    ],
-    "tokens": [
-      "500",
-      "among",
-      "bse",
-      "energies",
-      "financial",
-      "hit",
-      "jio",
-      "lows",
-      "month",
-      "other",
-      "slipped",
-      "suzlon",
-      "tamo",
-      "waaree"
-    ]
-  },
-  {
-    "when": "2026-12-23T00:56:18.691663+05:30",
-    "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
-    "bucket": null,
-    "lead": [
-      "business",
-      "cyber",
-      "pressure",
-      "regulatory",
-      "reset",
-      "risks",
-      "sebi",
-      "stories",
-      "top"
-    ],
-    "tokens": [
-      "business",
-      "cyber",
-      "pressure",
-      "regulatory",
-      "reset",
-      "risks",
-      "sebi",
-      "stories",
-      "top"
-    ]
-  },
-  {
     "when": "2026-12-23T02:46:43.053994+05:30",
     "title": "AGI Infra share price crashes 20% to lower circuit, biggest fall since mainboard listing: Here's why",
     "bucket": null,
@@ -1125,6 +1039,123 @@
       "trading",
       "unpublished",
       "upsi"
+    ]
+  },
+  {
+    "when": "2026-12-25T02:23:59.601045+05:30",
+    "title": "RBI asks banks, non-banks to resolve failed digital transactions within prescribed turn around time; sets compensation at ₹100/ day to customers for delay",
+    "bucket": "rbi_rates",
+    "lead": [
+      "100",
+      "around",
+      "asks",
+      "banks",
+      "compensation",
+      "customers",
+      "delay",
+      "digital",
+      "failed",
+      "non",
+      "prescribed",
+      "rbi",
+      "resolve",
+      "sets",
+      "time",
+      "transactions",
+      "turn",
+      "within"
+    ],
+    "tokens": [
+      "100",
+      "atm",
+      "automatic",
+      "check",
+      "compensation",
+      "consolidates",
+      "daily",
+      "delay",
+      "delayed",
+      "details",
+      "digital",
+      "every",
+      "failed",
+      "imps",
+      "mandates",
+      "rbi",
+      "rules",
+      "standardises",
+      "timelines",
+      "transaction",
+      "transactions",
+      "upi"
+    ]
+  },
+  {
+    "when": "2026-12-25T02:41:04.878309+05:30",
+    "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+    "bucket": null,
+    "lead": [
+      "124",
+      "2026",
+      "behind",
+      "cautious",
+      "cuts",
+      "cyient",
+      "dlm",
+      "firm",
+      "fy27",
+      "growth",
+      "guidance",
+      "lowers",
+      "margin",
+      "outlook",
+      "stance",
+      "what"
+    ],
+    "tokens": [
+      "124",
+      "2026",
+      "behind",
+      "cautious",
+      "cuts",
+      "cyient",
+      "dlm",
+      "ebitda",
+      "firm",
+      "fy27",
+      "growth",
+      "guidance",
+      "lowers",
+      "margin",
+      "outlook",
+      "revenue",
+      "stance",
+      "what"
+    ]
+  },
+  {
+    "when": "2026-12-25T02:42:39.819599+05:30",
+    "title": "India bonds post first weekly loss in three on oil spike",
+    "bucket": null,
+    "lead": [
+      "bonds",
+      "first",
+      "loss",
+      "oil",
+      "post",
+      "spike",
+      "three",
+      "weekly"
+    ],
+    "tokens": [
+      "bonds",
+      "first",
+      "loss",
+      "oil",
+      "post",
+      "spike",
+      "three",
+      "weekly"
     ]
   }
 ]
