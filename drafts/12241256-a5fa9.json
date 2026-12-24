@@ -1,0 +1,106 @@
+{
+  "id": "12241256-a5fa9",
+  "kind": "news",
+  "created": "2026-12-24T12:56:13.562643+05:30",
+  "images": [
+    "media/2026-12-24/news-125613-5027_1.jpg"
+  ],
+  "caption": "Stock market news | NIFTY 500 Top 10 Returns in 2026\n\nIn calendar year 2026, Nifty 50 saw standout gains from a few stocks. Eternal led with a *40.22%* rise, followed by Apollo Hospitals Enterprise at *35.15%* and Sun Pharmaceutical Industries at *24.92%*.\n\nThe broader index struggled to stay in positive territory, highlighting that strong returns were limited to a handful of companies.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #StockMarket #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | NIFTY 500 Top 10 Returns in 2026\n\nIn calendar year 2026, Nifty 50 saw standout gains from a few stocks. Eternal led with a *40.22%* rise, followed by Apollo Hospitals Enterprise at *35.15%* and Sun Pharmaceutical Industries at *24.92%*.\n\nThe broader index struggled to stay in positive territory, highlighting that strong returns were limited to a handful of companies.\n\n#StockMarketIndia #Nifty50 #StockMarket #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ETERNAL ₹406.60 (-0.95%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "APOLLOHOSP ₹9,459.00 (-0.27%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "SUNPHARMA ₹2,140.50 (-0.63%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbE8tQjRyekRhekRjdi1MMDVDTzBNRUc2dnp0bTIwUS1wQUV0bkhHdnA1aFN1cnFFcDFaUVhJcGFhazVSdEszY2twM0xhVUlqeGRfR2pxVUFPWGtSZWpQc3YwZ1U3eXhCX0hSQXZmeHMtclZnNXdVWHBzaXZCdWxIZzV0S2tPRTZQWUkzbGNaTmV0MjdlMUNtZTJfMHlGTDRRS1F1UjI2WTdnVmxudXRJakdUY1VfZU9kR2pFdXM1eHlVUHJzTXJOaC1HM2E4ZzA2TklYR2pCMFdpMkVDZkE?oc=5 | https://www.thehindubusinessline.com/markets/top-10-stocks-that-delivered-highest-returns-in-2026/article71848304.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "market_down",
+      "seed": "2026 delivered highest returns top",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "ETERNAL LIMITED",
+          "symbol": "ETERNAL",
+          "price": 406.6,
+          "chg": -3.9,
+          "pct": -0.95,
+          "time_text": "24 Dec, 12:55 PM IST"
+        },
+        {
+          "name": "Apollo Hospitals Enterprise Ltd",
+          "symbol": "APOLLOHOSP",
+          "price": 9459.0,
+          "chg": -25.5,
+          "pct": -0.27,
+          "time_text": "24 Dec, 12:56 PM IST"
+        },
+        {
+          "name": "Sun Pharmaceutical Industries Ltd",
+          "symbol": "SUNPHARMA",
+          "price": 2140.5,
+          "chg": -13.5,
+          "pct": -0.63,
+          "time_text": "24 Dec, 12:55 PM IST"
+        }
+      ],
+      "label": "TOP GAINERS",
+      "headline": "NIFTY 500 *Top* *10* *Returns* in 2026",
+      "points": [
+        "Eternal posted *40.22%* gain in 2026.",
+        "Apollo Hospitals Enterprise gained *35.15%* in 2026.",
+        "Sun Pharmaceutical Industries rose *24.92%* in 2026."
+      ],
+      "source": "NSE prices, BusinessLine, Upstox"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A busy trading floor with large display boards showing upward moving graphs"
+  },
+  "telegram_message_id": 3464,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Upstox\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ ETERNAL ₹406.60 (-0.95%): NSE = Yahoo\n✅ APOLLOHOSP ₹9,459.00 (-0.27%): NSE = Yahoo\n✅ SUNPHARMA ₹2,140.50 (-0.63%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbE8tQjRyekRhekRjdi1MMDVDTzBNRUc2dnp0bTIwUS1wQUV0bkhHdnA1aFN1cnFFcDFaUVhJcGFhazVSdEszY2twM0xhVUlqeGRfR2pxVUFPWGtSZWpQc3YwZ1U3eXhCX0hSQXZmeHMtclZnNXdVWHBzaXZCdWxIZzV0S2tPRTZQWUkzbGNaTmV0MjdlMUNtZTJfMHlGTDRRS1F1UjI2WTdnVmxudXRJakdUY1VfZU9kR2pFdXM1eHlVUHJzTXJOaC1HM2E4ZzA2TklYR2pCMFdpMkVDZkE?oc=5 | https://www.thehindubusinessline.com/markets/top-10-stocks-that-delivered-highest-returns-in-2026/article71848304.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NIFTY 500 Top 10 Returns in 2026",
+  "telegram_media_ids": [
+    3463
+  ]
+}
