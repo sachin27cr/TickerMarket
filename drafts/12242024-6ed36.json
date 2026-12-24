@@ -1,0 +1,73 @@
+{
+  "id": "12242024-6ed36",
+  "kind": "news",
+  "created": "2026-12-24T20:24:09.135281+05:30",
+  "images": [
+    "media/2026-12-24/news-202409-ff57_1.jpg"
+  ],
+  "caption": "Stock market news | Sarvam AI posts ₹45 crore revenue, loss widens to ₹366 crore\n\nSarvam AI reported FY26 revenue of about ₹45 crore, a sharp increase from the previous year, while its net loss grew to ₹366 crore. Expenses rose to ₹535 crore, driven by a 550% surge in GPU costs, and the company received ₹104 crore in government grants.\nThe results highlight the high cost of scaling AI operations in India and the reliance on public funding, signalling challenges for investors tracking the tech sector's profitability.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SarvamAI #IndianTech #AIStartups #TickerMarketIndia",
+  "threads_text": "Stock market news | Sarvam AI posts ₹45 crore revenue, loss widens to ₹366 crore\n\nSarvam AI reported FY26 revenue of about ₹45 crore, a sharp increase from the previous year, while its net loss grew to ₹366 crore. Expenses rose to ₹535 crore, driven by a 550% surge in GPU costs, and the company received ₹104 crore in government grants.\n\n#StockMarketIndia #SarvamAI #IndianTech #AIStartups #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/sarvam-ais-fy26-net-loss-widens-to-366-crore-as-gpu-expenses-surge-550/article71852877.ece | https://www.cnbctv18.com/business/startup/sarvam-ai-revenue-rs-45-crore-fy26-loss-widens-20060247.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "tech",
+      "seed": "366 crore fold fy26 jumps loss revenue sarvam",
+      "tone": "down",
+      "quotes": [],
+      "label": "EARNINGS UPDATE",
+      "headline": "Sarvam AI posts *₹45 crore* revenue, loss widens to *₹366 crore*",
+      "points": [
+        "Revenue rose to ₹45.1 crore in FY26 from ₹1.5 crore in FY25.",
+        "Net loss expanded to ₹366 crore in FY26.",
+        "Expenses climbed to ₹535 crore, GPU costs up 550%; grants added ₹104 crore."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A server rack with glowing lights in a modern data centre"
+  },
+  "telegram_message_id": 3506,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.4 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/sarvam-ais-fy26-net-loss-widens-to-366-crore-as-gpu-expenses-surge-550/article71852877.ece | https://www.cnbctv18.com/business/startup/sarvam-ai-revenue-rs-45-crore-fy26-loss-widens-20060247.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sarvam AI posts ₹45 crore revenue, loss widens to ₹366 crore",
+  "telegram_media_ids": [
+    3505
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "12242022-09ed8",
+  "kind": "news",
+  "created": "2026-12-24T20:22:26.261572+05:30",
+  "images": [
+    "media/2026-12-24/news-202226-8b88_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI FPI rollback unlikely to reverse past forced exits\n\nOn 24 December 2026 SEBI announced a rollback of its mandatory foreign portfolio investor (FPI) disclosure rules. The move does not reverse earlier forced exits of foreign investors caused by the previous enforcement.\n\nFunds currently under compulsory liquidation may receive some relief, but SEBI has not clarified how invalid registrations will be restored or how past cases will be treated, leaving uncertainty for foreign capital flows.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #FPI #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI FPI rollback unlikely to reverse past forced exits\n\nOn 24 December 2026 SEBI announced a rollback of its mandatory foreign portfolio investor (FPI) disclosure rules. The move does not reverse earlier forced exits of foreign investors caused by the previous enforcement.\n\n#StockMarketIndia #SEBI #FPI #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/sebis-fpi-disclosure-rollback-unlikely-to-undo-past-forced-exits/article71852767.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGZEYS05MFE3NDV1c1JPRmRKQWFuTFZ2MG1GTlBiVDlxVDh1aG9nWUhIT2FsWHM4eEVybmQxUjRmcTlvYVIyMGkxMHlzVGdDS190aFBBbGtsOGl6WFNhdXRqeDBtdnVweHFUTGNKZWN4TUFnajI5OVR0X1ZTQ2RyamdZdXRjMG04Wkc1UGhKVnVpWW9JV3hacXJ4c1I0bU8tQ3BENXJZeEJGTGVDSml3b0Y2N3ZGS3RzRm1oc211NGFLZDRic3FlMNIBzwFBVV95cUxQZVg2THp5VnBJeFJWZGRoNGlTTmstR3luam83YTdZUV9nb24xVWdHcjFJVm9rRHhNMnZJTGhpQXJxcEZfQlpDM3pXU2ZVNGhhZUlGWGFFYUNjOEJsQzM3ZElBcy1Va1hOMUpMWk9lV1kxTGEzVm9WVXB6Z2sxdmdIQ1U0TWxFV25wTTBMOUFyOW9xX1E3a3hNX3lMQ0FpcWtYVE1CYzZ5Zmc3MC1oWU5HZFFSY182VWZMR1RZTkNRTVNLLVZWXzVYSkFSUjdMRWc?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 24 Dec 2026",
+      "theme": "market_up",
+      "seed": "disclosure exits forced fpi past rollback sebi undo",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY UPDATE",
+      "headline": "SEBI *FPI* *rollback* unlikely to reverse past forced exits",
+      "points": [
+        "SEBI rolled back FPI disclosure rules.",
+        "Past forced exits of foreign investors likely remain unchanged.",
+        "Funds facing compulsory liquidation could get relief, but registration restoration remains unclear."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A close‑up of a government building façade with Indian flag fluttering beside a stack of financial documents."
+  },
+  "telegram_message_id": 3504,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/sebis-fpi-disclosure-rollback-unlikely-to-undo-past-forced-exits/article71852767.ece | https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWGZEYS05MFE3NDV1c1JPRmRKQWFuTFZ2MG1GTlBiVDlxVDh1aG9nWUhIT2FsWHM4eEVybmQxUjRmcTlvYVIyMGkxMHlzVGdDS190aFBBbGtsOGl6WFNhdXRqeDBtdnVweHFUTGNKZWN4TUFnajI5OVR0X1ZTQ2RyamdZdXRjMG04Wkc1UGhKVnVpWW9JV3hacXJ4c1I0bU8tQ3BENXJZeEJGTGVDSml3b0Y2N3ZGS3RzRm1oc211NGFLZDRic3FlMNIBzwFBVV95cUxQZVg2THp5VnBJeFJWZGRoNGlTTmstR3luam83YTdZUV9nb24xVWdHcjFJVm9rRHhNMnZJTGhpQXJxcEZfQlpDM3pXU2ZVNGhhZUlGWGFFYUNjOEJsQzM3ZElBcy1Va1hOMUpMWk9lV1kxTGEzVm9WVXB6Z2sxdmdIQ1U0TWxFV25wTTBMOUFyOW9xX1E3a3hNX3lMQ0FpcWtYVE1CYzZ5Zmc3MC1oWU5HZFFSY182VWZMR1RZTkNRTVNLLVZWXzVYSkFSUjdMRWc?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI FPI rollback unlikely to reverse past forced exits",
+  "telegram_media_ids": [
+    3503
+  ]
+}
