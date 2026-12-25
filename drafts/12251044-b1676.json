@@ -1,0 +1,69 @@
+{
+  "id": "12251044-b1676",
+  "kind": "news",
+  "created": "2026-12-25T10:44:50.137269+05:30",
+  "images": [
+    "media/2026-12-25/news-104450-3dd8_1.jpg"
+  ],
+  "caption": "Stock market news | NSE closed on December 25 for Christmas\n\nThe National Stock Exchange and the Bombay Stock Exchange were closed on 25 December 2026 in observance of Christmas, with trading suspended for the whole day.\\nThis holiday ends the 2026 trading calendar, meaning investors cannot buy or sell shares on that date.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #NSE #BSE #StockMarketHoliday #TickerMarketIndia",
+  "threads_text": "Stock market news | NSE closed on December 25 for Christmas\n\nThe National Stock Exchange and the Bombay Stock Exchange were closed on 25 December 2026 in observance of Christmas, with trading suspended for the whole day.\\nThis holiday ends the 2026 trading calendar, meaning investors cannot buy or sell shares on that date.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #NSE #BSE #StockMarketHoliday #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2g4MnZYelp4NmFQNmtlLUNHYm4zTTZkZ2RYRHpuM21xOTF4bEw3UjRKSTMwWFN1NGU2ME53NmZIcG1oMTJyelVhT2NmcWlRQ1V2LWpaSmtsS0daMzVsQzYzVzN3Wkd0ZHBDLUNwNW1tajZzdjRTQTZ6NWxGelhrZUFEalg4aEdKOGZYX2ZlaW5SSC15aXdPVDZDNXoxYVNSNEY0eml3Vkh1VVBNdkdkVUFNeUpleXhRRlJ1YUYyU0dORmhPQ0FQVUo4S190eld30gHWAUFVX3lxTE56TWJjNHZTT1Z1ZHZIZUs3NFhmNXJyYjQweTV5cHdTaWFLU04yZmhFRGd0UExkWlRsWEF2M0hmQl9talgtVmNveGpLVTE0MG9QM2Q4WWN0cnNsQlJGNXQxSjJYbnFNR0FoQmhOdWlPdER1bWhxQzJxNGk1a3ZjVnF2YjRlZUtDaDRYOW0xS2hFUXZaVmN4bGhwN1N2ZDhHaUlGc0x1LXI2Mmt3bkJOX1doTEx2V1lwYjY4ZHZ3VC1VYVNVai1RQXVhR0FOYU1BcjVFV3lYNFE?oc=5 | https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "bse calendar christmas closed full here holiday nse",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET CLOSED",
+      "headline": "NSE *closed* on *December 25* for *Christmas*",
+      "points": [
+        "NSE and BSE will not trade on 25 December 2026.",
+        "The entire day is a trading suspension for both exchanges.",
+        "This is the final trading holiday of 2026."
+      ],
+      "source": "Business Standard, Mint"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A quiet trading floor with empty desks, dark monitors and subtle holiday decorations, showing no activity on the exchange."
+  },
+  "telegram_message_id": 3545,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Mint\n✅ fresh: newest source 3.3 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html | https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2g4MnZYelp4NmFQNmtlLUNHYm4zTTZkZ2RYRHpuM21xOTF4bEw3UjRKSTMwWFN1NGU2ME53NmZIcG1oMTJyelVhT2NmcWlRQ1V2LWpaSmtsS0daMzVsQzYzVzN3Wkd0ZHBDLUNwNW1tajZzdjRTQTZ6NWxGelhrZUFEalg4aEdKOGZYX2ZlaW5SSC15aXdPVDZDNXoxYVNSNEY0eml3Vkh1VVBNdkdkVUFNeUpleXhRRlJ1YUYyU0dORmhPQ0FQVUo4S190eld30gHWAUFVX3lxTE56TWJjNHZTT1Z1ZHZIZUs3NFhmNXJyYjQweTV5cHdTaWFLU04yZmhFRGd0UExkWlRsWEF2M0hmQl9talgtVmNveGpLVTE0MG9QM2Q4WWN0cnNsQlJGNXQxSjJYbnFNR0FoQmhOdWlPdER1bWhxQzJxNGk1a3ZjVnF2YjRlZUtDaDRYOW0xS2hFUXZaVmN4bGhwN1N2ZDhHaUlGc0x1LXI2Mmt3bkJOX1doTEx2V1lwYjY4ZHZ3VC1VYVNVai1RQXVhR0FOYU1BcjVFV3lYNFE?oc=5 | https://www.livemint.com/market/stock-market-news/stock-market-holiday-bse-nse-closed-today-for-christmas-heres-full-official-trade-holiday-calendar-11798159531621.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NSE closed on December 25 for Christmas",
+  "telegram_media_ids": [
+    3544
+  ]
+}
