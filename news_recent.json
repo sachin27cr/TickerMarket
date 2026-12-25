@@ -1,113 +1,5 @@
 [
   {
-    "when": "2026-12-24T00:36:05.588156+05:30",
-    "title": "Groww crosses five crore demat accounts",
-    "bucket": null,
-    "lead": [
-      "accounts",
-      "crore",
-      "crosses",
-      "demat",
-      "five",
-      "groww"
-    ],
-    "tokens": [
-      "account",
-      "accounts",
-      "captures",
-      "cdsl",
-      "crore",
-      "crosses",
-      "demat",
-      "five",
-      "groww",
-      "mark",
-      "milestone",
-      "nears",
-      "total"
-    ]
-  },
-  {
-    "when": "2026-12-24T00:36:59.301900+05:30",
-    "title": "SEBI widens investment options for clearing corporations, allows gilt funds and PSU bonds",
-    "bucket": null,
-    "lead": [
-      "allows",
-      "bonds",
-      "clearing",
-      "corporations",
-      "funds",
-      "gilt",
-      "investment",
-      "options",
-      "psu",
-      "sebi",
-      "widens"
-    ],
-    "tokens": [
-      "aaa",
-      "allows",
-      "bonds",
-      "clearing",
-      "corporations",
-      "expands",
-      "funds",
-      "gilt",
-      "invest",
-      "investment",
-      "limits",
-      "options",
-      "psu",
-      "rated",
-      "sebi",
-      "securities",
-      "sets",
-      "state",
-      "widens"
-    ]
-  },
-  {
-    "when": "2026-12-24T00:38:11.964249+05:30",
-    "title": "GIFT NIFTY futures signal moderate open on Dec 23 as crude oil rebounds 4% on West Asia stress; key things to track today",
-    "bucket": "crude_oil",
-    "lead": [
-      "asia",
-      "crude",
-      "dec",
-      "futures",
-      "gift",
-      "key",
-      "moderate",
-      "nifty",
-      "oil",
-      "open",
-      "rebounds",
-      "signal",
-      "stress",
-      "things",
-      "track",
-      "west"
-    ],
-    "tokens": [
-      "asia",
-      "crude",
-      "dec",
-      "futures",
-      "gift",
-      "key",
-      "moderate",
-      "nifty",
-      "oil",
-      "open",
-      "rebounds",
-      "signal",
-      "stress",
-      "things",
-      "track",
-      "west"
-    ]
-  },
-  {
     "when": "2026-12-24T02:35:11.314787+05:30",
     "title": "SEBI revises rules for clearing corporations: What changes for your money?",
     "bucket": null,
@@ -1169,6 +1061,87 @@
       "idfy",
       "post",
       "real"
+    ]
+  },
+  {
+    "when": "2026-12-26T02:45:36.265833+05:30",
+    "title": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+    "bucket": null,
+    "lead": [
+      "1st",
+      "accounts",
+      "becomes",
+      "crore",
+      "cross",
+      "demat",
+      "groww",
+      "investment",
+      "massive",
+      "months",
+      "platform"
+    ],
+    "tokens": [
+      "1st",
+      "accounts",
+      "becomes",
+      "crore",
+      "cross",
+      "demat",
+      "groww",
+      "investment",
+      "massive",
+      "months",
+      "platform"
+    ]
+  },
+  {
+    "when": "2026-12-26T02:51:43.320297+05:30",
+    "title": "Samsonite to ramp up exports from India as FTAs open up new opportunities",
+    "bucket": null,
+    "lead": [
+      "exports",
+      "ftas",
+      "open",
+      "opportunities",
+      "ramp",
+      "samsonite"
+    ],
+    "tokens": [
+      "exports",
+      "ftas",
+      "open",
+      "opportunities",
+      "ramp",
+      "samsonite"
+    ]
+  },
+  {
+    "when": "2026-12-26T02:51:55.140312+05:30",
+    "title": "Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth",
+    "bucket": null,
+    "lead": [
+      "000",
+      "2030",
+      "annual",
+      "core",
+      "cotton",
+      "crore",
+      "greaves",
+      "growth",
+      "revenue",
+      "targets"
+    ],
+    "tokens": [
+      "000",
+      "2030",
+      "annual",
+      "core",
+      "cotton",
+      "crore",
+      "greaves",
+      "growth",
+      "revenue",
+      "targets"
     ]
   }
 ]

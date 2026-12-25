@@ -1,0 +1,69 @@
+{
+  "id": "12260245-5196c",
+  "kind": "news",
+  "created": "2026-12-26T02:45:27.407247+05:30",
+  "images": [
+    "media/2026-12-26/news-024527-85d0_1.jpg"
+  ],
+  "caption": "Stock market news | Groww Becomes First Platform to Cross 5 Crore Demat Accounts\n\nGroww parent company Billionbrains Garage Ventures has become the first investment platform in India to cross five crore demat accounts. The milestone comes amid rising digital investing and market-share gains for the platform.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Groww #DematAccount #IndianShareMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Groww Becomes First Platform to Cross 5 Crore Demat Accounts\n\nGroww parent company Billionbrains Garage Ventures has become the first investment platform in India to cross five crore demat accounts. The milestone comes amid rising digital investing and market-share gains for the platform.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Groww #DematAccount #IndianShareMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 12.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "1st accounts becomes crore cross demat groww investment",
+      "tone": "up",
+      "quotes": [],
+      "label": "MILESTONE REACHED",
+      "headline": "*Groww* Becomes First Platform to Cross 5 Crore Demat Accounts",
+      "points": [
+        "Groww parent Billionbrains Garage Ventures reached five crore demat accounts.",
+        "It is India's first investment platform to cross this milestone.",
+        "Groww shares surged 22% in the past 3 months."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A smartphone sitting on a modern wooden desk displaying a colorful financial stock chart graphic."
+  },
+  "telegram_message_id": 3581,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 12.3 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://www.livemint.com/market/stock-market-news/groww-shares-up-22-up-in-3-months-becomes-1st-investment-platform-in-india-to-cross-massive-5-crore-demat-accounts-11798188397956.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Groww Becomes First Platform to Cross 5 Crore Demat Accounts",
+  "telegram_media_ids": [
+    3580
+  ]
+}

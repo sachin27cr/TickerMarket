@@ -1,0 +1,82 @@
+{
+  "id": "12260251-4eb27",
+  "kind": "news",
+  "created": "2026-12-26T02:51:52.861636+05:30",
+  "images": [
+    "media/2026-12-26/news-025152-dcb1_1.jpg"
+  ],
+  "caption": "Stock market news | Greaves Cotton aims ₹5,000 crore revenue by 2030 with 16-18% growth\n\nGreaves Cotton announced it aims to reach *₹5,000 crore* in core revenue by *2030*, targeting 16-18% annual growth. It said its energy solutions segment is expected to grow faster than 20%.\n\nThe plan includes expanding its international market share and staying open to acquisitions, indicating a strategic push beyond domestic auto products.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GreavesCotton #IndianStocks #RevenueGrowth #TickerMarketIndia",
+  "threads_text": "Stock market news | Greaves Cotton aims ₹5,000 crore revenue by 2030 with 16-18% growth\n\nGreaves Cotton announced it aims to reach *₹5,000 crore* in core revenue by *2030*, targeting 16-18% annual growth. It said its energy solutions segment is expected to grow faster than 20%.\n\n#StockMarketIndia #GreavesCotton #IndianStocks #RevenueGrowth #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 14.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 14 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "GREAVESCOT ₹372.00 (+0.28%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/greaves-cotton-targets-5000-crore-core-revenue-by-2030-with-16-18-annual-growth/article71855750.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "000 2030 annual core cotton crore greaves growth",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Greaves Cotton Ltd",
+          "symbol": "GREAVESCOT",
+          "price": 372.0,
+          "chg": 1.05,
+          "pct": 0.28,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "REVENUE TARGET",
+      "headline": "Greaves Cotton aims *₹5,000 crore* revenue by *2030* with *16-18%* growth",
+      "points": [
+        "Greaves Cotton targets *₹5,000 crore* core revenue by *2030*.",
+        "Plans 16-18% annual growth, with energy solutions growing over 20%.",
+        "Aims higher international share and stays open to acquisitions."
+      ],
+      "source": "NSE prices, BusinessLine"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A modern manufacturing plant with rows of industrial machines and solar panels on the roof."
+  },
+  "telegram_message_id": 3585,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 14.8 h old\n✅ headline/banner/points/body: all 14 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ GREAVESCOT ₹372.00 (+0.28%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/greaves-cotton-targets-5000-crore-core-revenue-by-2030-with-16-18-annual-growth/article71855750.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Greaves Cotton aims ₹5,000 crore revenue by 2030 with 16-18% growth",
+  "telegram_media_ids": [
+    3584
+  ]
+}
