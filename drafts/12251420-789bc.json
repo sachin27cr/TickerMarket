@@ -1,0 +1,79 @@
+{
+  "id": "12251420-789bc",
+  "kind": "reel_morning",
+  "created": "2026-12-25T14:20:15.542448+05:30",
+  "images": [
+    "media/2026-12-25/reel_morning-142015-6cd2_cover.jpg"
+  ],
+  "caption": "Stock market today | Morning Brief: 25 December 2026\n\nGlobal markets: Dow Jones 50,539.15 (+0.86%); S&P 500 7,430.93 (+0.71%); Nasdaq 25,187.15 (+0.63%); Nikkei 225 60,245.04 (-0.61%); Hang Seng 22,697.41 (+0.46%).\n\nCommodities and currency: Brent Crude $90.80 (+0.17%); Gold $3,646.70 (+0.78%); USD / INR 92.93 (+0.09%).\n\nLast close (the last session): Nifty 50 25,280.40 (-0.96%), Sensex 82,179.20 (-0.95%).\n\nWatch for the full brief before the bell.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Sensex #MorningBrief #TickerMarketIndia",
+  "threads_text": "Stock market today | Morning Brief: 25 December 2026\n\nGlobal markets: Dow Jones 50,539.15 (+0.86%); S&P 500 7,430.93 (+0.71%); Nasdaq 25,187.15 (+0.63%); Nikkei 225 60,245.04 (-0.61%); Hang Seng 22,697.41 (+0.46%).\n\nCommodities and currency: Brent Crude $90.80 (+0.17%); Gold $3,646.70 (+0.78%); USD / INR 92.93 (+0.09%).\n\nLast close (the last session): Nifty 50 25,280.40 (-0.96%), Sensex 82,179.20 (-0.95%).\n\n#StockMarketIndia #Nifty50 #Sensex #MorningBrief #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "NSE index feed unavailable - using Yahoo where possible"
+    ],
+    [
+      "warn",
+      "NIFTY 50 25,280.40: Yahoo only, single source - check before approving"
+    ],
+    [
+      "ok",
+      "SENSEX 82,179.20: BSE = Yahoo (gap 0.000%)"
+    ],
+    [
+      "warn",
+      "NIFTY BANK 62,977.10: Yahoo only, single source - check before approving"
+    ],
+    [
+      "warn",
+      "NIFTY MIDCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "NIFTY SMALLCAP 100: no source available - left out"
+    ],
+    [
+      "warn",
+      "INDIA VIX: no source available - left out"
+    ],
+    [
+      "warn",
+      "FII/DII unavailable (NSE /api/fiidiiTradeReact: HTTP 403) - scene left out"
+    ],
+    [
+      "ok",
+      "voice-over: en-IN-PrabhatNeural"
+    ],
+    [
+      "ok",
+      "reel: 5 scenes, 34 s, 2.7 MB"
+    ],
+    [
+      "ok",
+      "caption: all 22 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-25/reel_morning-142015-6cd2.mp4"
+  },
+  "telegram_message_id": 3554,
+  "posted": {},
+  "video": "media/2026-12-25/reel_morning-142015-6cd2.mp4",
+  "script": [
+    "1. Stock market today. Wall Street closed higher. Your 60-second brief before the bell.",
+    "2. The Dow Jones did the heavy lifting, up 0.86 percent. ",
+    "3. Gold is the big mover, up 0.78 percent.",
+    "4. Back home, the Nifty ended the last session down 0.96 percent at 25,280.",
+    "5. Follow for your brief every morning."
+  ],
+  "report_text": "⚠️ NSE index feed unavailable - using Yahoo where possible\n⚠️ NIFTY 50 25,280.40: Yahoo only, single source - check before approving\n✅ SENSEX 82,179.20: BSE = Yahoo (gap 0.000%)\n⚠️ NIFTY BANK 62,977.10: Yahoo only, single source - check before approving\n⚠️ NIFTY MIDCAP 100: no source available - left out\n⚠️ NIFTY SMALLCAP 100: no source available - left out\n⚠️ INDIA VIX: no source available - left out\n⚠️ FII/DII unavailable (NSE /api/fiidiiTradeReact: HTTP 403) - scene left out\n✅ voice-over: en-IN-PrabhatNeural\n✅ reel: 5 scenes, 34 s, 2.7 MB\n✅ caption: all 22 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "telegram_media_ids": [
+    3553
+  ]
+}
