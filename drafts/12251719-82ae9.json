@@ -1,0 +1,69 @@
+{
+  "id": "12251719-82ae9",
+  "kind": "news",
+  "created": "2026-12-25T17:19:36.371462+05:30",
+  "images": [
+    "media/2026-12-25/news-171936-e58c_1.jpg"
+  ],
+  "caption": "Stock market news | India's IPO market hits ₹96,944 crore fresh issue\n\nIn 2026, fresh equity issuance in Indian IPOs surged to a record ₹96,944 crore, a 50.5% increase, making up 49% of total IPO funds.\nShows shift from offers for sale to fresh capital, indicating companies aim to fund expansion and reduce debt, and signals a decade-high share of fresh issues in the market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndiaMarkets #FreshIssue #TickerMarketIndia",
+  "threads_text": "Stock market news | India's IPO market hits ₹96,944 crore fresh issue\n\nIn 2026, fresh equity issuance in Indian IPOs surged to a record ₹96,944 crore, a 50.5% increase, making up 49% of total IPO funds.\nShows shift from offers for sale to fresh capital, indicating companies aim to fund expansion and reduce debt, and signals a decade-high share of fresh issues in the market.\n\n#StockMarketIndia #IPO #IndiaMarkets #FreshIssue #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcW0tR3h3VXliSjNZWFV4TU1KUWMzR19qODJRX3RHR2JTQWlhal85Z2VhdHZyQ0dVMlRuMVBlMzg1MlhnZVA5UTlYeDZfZjVFVS0zUXJ0dU1UZHpFLW5OT21tZXpsNU1qcXRhbnh3VmRlc3RQQlFRQXNiNlkyLUc4MEsxZGtvNUpvWG1fQkk2ZmREOS1BbnU5X2lfX2hIN3loR1FScHR0MDNjU3RjaER3bXMybFlVTHVya3gxLVpCVi1SZUdyeGpnWjluX2tjaDVfd3NNbUx6Nk9oME5zU3FTLTQ1ZG94QVh1MXZvcmxCR1JHNGE2UFZnZ2FXMkk4Z9IBgwJBVV95cUxPbGQ0UVJnTDVIOW5YMS10S0NNUnhUb0JNQjNWMnZDcXNmQXhVSUJjYXZkcWdCanBLMVU4b3NGQW1nSVFpazFBeHo4Nng2M1RyTTVMdHdKYk5ObUVSMk42TzJodTQyT3JGZzhJa05mR3BSbUJHM3FjS2NCMHBpMnluQ3F4U3NObWFINHVES1VCdVRUdjh1VS0xcHlzYVV4ejBnZkprcnhBQnVabGpFZ3htNFc2aWdvOGkzdTF6U08tUUltOGR3SEIzaTBaUzdNdDNZXzZXMkVLMFZJaDFQcmZYQVJuN3pmWko1azBHelVXWXJkOElLaDJQRDdHT1k2NkQwVUpj?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "ipo",
+      "seed": "000 caught companies crore decade fresh how ipo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO SURGE",
+      "headline": "India's IPO market hits *₹96,944 crore* fresh issue",
+      "points": [
+        "Fresh equity issuance rose 50.5% to ₹96,944 crore in 2026.",
+        "Fresh issues accounted for 49% of total IPO fundraising, a decade-high share.",
+        "Companies favor fresh capital over offers for sale to fund expansion and cut debt."
+      ],
+      "source": "Economic Times, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A bustling stock exchange trading floor with screens showing IPO listings and charts."
+  },
+  "telegram_message_id": 3561,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, The Economic Times\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcW0tR3h3VXliSjNZWFV4TU1KUWMzR19qODJRX3RHR2JTQWlhal85Z2VhdHZyQ0dVMlRuMVBlMzg1MlhnZVA5UTlYeDZfZjVFVS0zUXJ0dU1UZHpFLW5OT21tZXpsNU1qcXRhbnh3VmRlc3RQQlFRQXNiNlkyLUc4MEsxZGtvNUpvWG1fQkk2ZmREOS1BbnU5X2lfX2hIN3loR1FScHR0MDNjU3RjaER3bXMybFlVTHVya3gxLVpCVi1SZUdyeGpnWjluX2tjaDVfd3NNbUx6Nk9oME5zU3FTLTQ1ZG94QVh1MXZvcmxCR1JHNGE2UFZnZ2FXMkk4Z9IBgwJBVV95cUxPbGQ0UVJnTDVIOW5YMS10S0NNUnhUb0JNQjNWMnZDcXNmQXhVSUJjYXZkcWdCanBLMVU4b3NGQW1nSVFpazFBeHo4Nng2M1RyTTVMdHdKYk5ObUVSMk42TzJodTQyT3JGZzhJa05mR3BSbUJHM3FjS2NCMHBpMnluQ3F4U3NObWFINHVES1VCdVRUdjh1VS0xcHlzYVV4ejBnZkprcnhBQnVabGpFZ3htNFc2aWdvOGkzdTF6U08tUUltOGR3SEIzaTBaUzdNdDNZXzZXMkVLMFZJaDFQcmZYQVJuN3pmWko1azBHelVXWXJkOElLaDJQRDdHT1k2NkQwVUpj?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/the-year-companies-kept-rs-97000-crore-how-india-incs-ipo-fresh-issues-matched-ofs-after-a-decade/articleshow/137036617.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - India's IPO market hits ₹96,944 crore fresh issue",
+  "telegram_media_ids": [
+    3560
+  ]
+}

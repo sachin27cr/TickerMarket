@@ -1,74 +1,5 @@
 [
   {
-    "when": "2026-12-23T12:50:45.814715+05:30",
-    "title": "Ananya Birla-led Svatantra Microfin makes muted stock market debut, lists at 2% premium",
-    "bucket": null,
-    "lead": [
-      "ananya",
-      "birla",
-      "debut",
-      "led",
-      "lists",
-      "makes",
-      "microfin",
-      "muted",
-      "premium",
-      "svatantra"
-    ],
-    "tokens": [
-      "ananya",
-      "birla",
-      "debut",
-      "industries",
-      "led",
-      "list",
-      "lists",
-      "makes",
-      "microfin",
-      "muted",
-      "nearly",
-      "premium",
-      "see",
-      "sees",
-      "sillverton",
-      "start",
-      "svatantra",
-      "tepid"
-    ]
-  },
-  {
-    "when": "2026-12-23T13:04:57.047782+05:30",
-    "title": "Sillverton Industries shares list at discount despite 7.48 times IPO subscription",
-    "bucket": null,
-    "lead": [
-      "despite",
-      "discount",
-      "industries",
-      "ipo",
-      "list",
-      "sillverton",
-      "subscription",
-      "times"
-    ],
-    "tokens": [
-      "48x",
-      "bidding",
-      "debut",
-      "despite",
-      "discount",
-      "during",
-      "exchanges",
-      "industries",
-      "ipo",
-      "list",
-      "price",
-      "sillverton",
-      "subscription",
-      "tepid",
-      "times"
-    ]
-  },
-  {
     "when": "2026-12-23T17:19:25.544117+05:30",
     "title": "Sensex, Nifty erase losses in final hour: 7 stocks that drove today's market action",
     "bucket": null,
@@ -1164,6 +1095,105 @@
       "rollback",
       "sebi",
       "transparency"
+    ]
+  },
+  {
+    "when": "2026-12-25T17:16:54.446377+05:30",
+    "title": "EQT-backed Straive files DRHP with Sebi for Rs 3,000 crore IPO; issue to be entirely OFS",
+    "bucket": null,
+    "lead": [
+      "000",
+      "backed",
+      "crore",
+      "drhp",
+      "entirely",
+      "eqt",
+      "files",
+      "ipo",
+      "issue",
+      "ofs",
+      "sebi",
+      "straive"
+    ],
+    "tokens": [
+      "000",
+      "backed",
+      "crore",
+      "drhp",
+      "entirely",
+      "eqt",
+      "files",
+      "ipo",
+      "issue",
+      "ofs",
+      "sebi",
+      "straive"
+    ]
+  },
+  {
+    "when": "2026-12-25T17:17:00.989983+05:30",
+    "title": "Diesel generator manufacturer Jakson Powergen files IPO papers via confidential route",
+    "bucket": null,
+    "lead": [
+      "confidential",
+      "diesel",
+      "files",
+      "generator",
+      "ipo",
+      "jakson",
+      "manufacturer",
+      "papers",
+      "powergen",
+      "route",
+      "via"
+    ],
+    "tokens": [
+      "confidential",
+      "confidentially",
+      "diesel",
+      "files",
+      "generator",
+      "ipo",
+      "jakson",
+      "manufacturer",
+      "papers",
+      "powergen",
+      "route",
+      "sebi",
+      "via"
+    ]
+  },
+  {
+    "when": "2026-12-25T17:19:39.009535+05:30",
+    "title": "The year companies kept Rs 97,000 crore: How India's IPO fresh issues caught up with OFS after a decade",
+    "bucket": null,
+    "lead": [
+      "000",
+      "caught",
+      "companies",
+      "crore",
+      "decade",
+      "fresh",
+      "how",
+      "ipo",
+      "issues",
+      "kept",
+      "ofs"
+    ],
+    "tokens": [
+      "000",
+      "caught",
+      "companies",
+      "crore",
+      "decade",
+      "fresh",
+      "how",
+      "inc",
+      "ipo",
+      "issues",
+      "kept",
+      "matched",
+      "ofs"
     ]
   }
 ]

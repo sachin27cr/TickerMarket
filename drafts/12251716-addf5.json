@@ -1,0 +1,73 @@
+{
+  "id": "12251716-addf5",
+  "kind": "news",
+  "created": "2026-12-25T17:16:51.391160+05:30",
+  "images": [
+    "media/2026-12-25/news-171651-5638_1.jpg"
+  ],
+  "caption": "Stock market news | Straive files draft papers for ₹3,000 crore IPO\n\nData and AI services company Straive has filed draft red herring prospectus with SEBI to raise up to ₹3,000 crore through an initial public offering. The entire issue comprises an offer for sale with no fresh issue of shares.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Straive #IPO #SEBI #TickerMarketIndia",
+  "threads_text": "Stock market news | Straive files draft papers for ₹3,000 crore IPO\n\nData and AI services company Straive has filed draft red herring prospectus with SEBI to raise up to ₹3,000 crore through an initial public offering. The entire issue comprises an offer for sale with no fresh issue of shares.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Straive #IPO #SEBI #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 12 outlets: BW Businessworld, Business Standard, BusinessLine, CNBC TV18, CNBC-TV18, Economic Times, Moneycontrol.com, NDTV Profit, Rediff Money, The Economic Times, The Financial Express, YourStory.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGFWWXZfSkpfbVBIRzhJc1pXTEZ2UjB4MDIzMnhlaVdSWHZCSHFhM0otTkpSdTVmQmtDOHczbl8xLVROamozbW0zMGlyb3RpekFjWDZFbVprcXVwMl9iLXdtLXdNMU9aX05Eb2oxdVB1cm5BR2ZBazN4Um9TalZVWm84VnB5ZTI0eFMtQ2xIU1A1S04ySUFtYnkyZFdNUUNLSHJkNlNDN05VdUNkemZ2UEYwa2t4VUs0VHQ0d1NhN1HSAcYBQVVfeXFMUGo5cDZWNTNfT2dab3h5bHFlWTY1aW9od2NGRUpxcV9CakZza2JEcy1VVzZfZVpsWURFcDRUTzQ0cWU5Y0Y3ci1Nd2lfQklnMThwVVRzQUVVTElCZmRCT2JVSFZVU1dvanJFYmpGMzh3M3JEUW8zdUxhX3FvRE9KOEI0aDgzeHA3U203NWxoNFBMU0x1S0trUlFaWG9KNmFpdU1oRTQxbzR0Zk5kWEVRWEJnNkJ2d3lLcTlrdjBwVThGSlRxcWJR?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-for-rs-3000-crore-ipo/articleshow/137038630.cms | https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3WWwyNjk5RkdnaXdXOVpJRkJXSWZEajQ4TjNjMXVDTzcxVWo5MzB5ODBBVmlrUlg2TUo1ZDI1RUw3QW8xY0hCSzN3TXkzS0luY2FmOTNDNlVqSm1jUWx5VWJDTkZnQkNsMWV3cFhCMGF3TkFkRHQzS29MWjMtR0VWN01MdXIyRUgyQ3R3YjlkRFMtbDQ2WWlqaXhQZ0U1NTB1cm1ENjVNa0UtRjBoaGFxLVF1OU41eGUzTHQtTzFVV2NxTEJkdW5ITkEtZHVscE9pbHV4VUYtd2xuWEUyMjJRUVoyV0xXQjdVZVZwQdIB9AFBVV95cUxPR3pSVVBXcjVZQzBtTVpWa21iNTNmV0g0NTE2T21RZ2xXbHZDaVNKMk4zcE5RT04xQ0VIZmxTVlNrbEhBa2N2aEZwY1VXMk5MbVNDUHZ4RVd5U1NWZWZIODVxSTdoSjJkOTVUWWFKU2FiS0otQ1dsV0ppTWJYY2NiNHlSZGdRQ1I3TWJER3QxazNEMXZpNU9HRDl1Y1dXMnJkNG5EUVZLcXkwUnBYSW1qaWxqdkZBajFNQmhPbDVZLUJBUGpKYWFmUnI0cHFQM3BvRk5iRjBUUVVSb3hlSGdZV2Vrc0RoTGk1TEhWWVU1MDBMQ25u?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-with-sebi-for-rs-3000-crore-ipo-issue-to-be-entirely-ofs/articleshow/137038313.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "ipo",
+      "seed": "000 backed crore drhp entirely eqt files ipo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO DRAFT PAPERS",
+      "headline": "Straive files draft papers for *₹3,000 crore IPO*",
+      "points": [
+        "Straive filed its DRHP with SEBI for a ₹3,000 crore IPO.",
+        "The entire issue is an offer for sale by private equity owner EQT.",
+        "The company reported FY26 revenue of ₹3,483 crore with 20.34% growth."
+      ],
+      "source": "BW Businessworld, Business Standard, BusinessLine"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern corporate office building featuring a high-tech server room with glowing blue computer servers and data cables."
+  },
+  "telegram_message_id": 3557,
+  "posted": {},
+  "report_text": "✅ confirmed by 12 outlets: BW Businessworld, Business Standard, BusinessLine, CNBC TV18, CNBC-TV18, Economic Times, Moneycontrol.com, NDTV Profit, Rediff Money, The Economic Times, The Financial Express, YourStory.com\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGFWWXZfSkpfbVBIRzhJc1pXTEZ2UjB4MDIzMnhlaVdSWHZCSHFhM0otTkpSdTVmQmtDOHczbl8xLVROamozbW0zMGlyb3RpekFjWDZFbVprcXVwMl9iLXdtLXdNMU9aX05Eb2oxdVB1cm5BR2ZBazN4Um9TalZVWm84VnB5ZTI0eFMtQ2xIU1A1S04ySUFtYnkyZFdNUUNLSHJkNlNDN05VdUNkemZ2UEYwa2t4VUs0VHQ0d1NhN1HSAcYBQVVfeXFMUGo5cDZWNTNfT2dab3h5bHFlWTY1aW9od2NGRUpxcV9CakZza2JEcy1VVzZfZVpsWURFcDRUTzQ0cWU5Y0Y3ci1Nd2lfQklnMThwVVRzQUVVTElCZmRCT2JVSFZVU1dvanJFYmpGMzh3M3JEUW8zdUxhX3FvRE9KOEI0aDgzeHA3U203NWxoNFBMU0x1S0trUlFaWG9KNmFpdU1oRTQxbzR0Zk5kWEVRWEJnNkJ2d3lLcTlrdjBwVThGSlRxcWJR?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-for-rs-3000-crore-ipo/articleshow/137038630.cms | https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3WWwyNjk5RkdnaXdXOVpJRkJXSWZEajQ4TjNjMXVDTzcxVWo5MzB5ODBBVmlrUlg2TUo1ZDI1RUw3QW8xY0hCSzN3TXkzS0luY2FmOTNDNlVqSm1jUWx5VWJDTkZnQkNsMWV3cFhCMGF3TkFkRHQzS29MWjMtR0VWN01MdXIyRUgyQ3R3YjlkRFMtbDQ2WWlqaXhQZ0U1NTB1cm1ENjVNa0UtRjBoaGFxLVF1OU41eGUzTHQtTzFVV2NxTEJkdW5ITkEtZHVscE9pbHV4VUYtd2xuWEUyMjJRUVoyV0xXQjdVZVZwQdIB9AFBVV95cUxPR3pSVVBXcjVZQzBtTVpWa21iNTNmV0g0NTE2T21RZ2xXbHZDaVNKMk4zcE5RT04xQ0VIZmxTVlNrbEhBa2N2aEZwY1VXMk5MbVNDUHZ4RVd5U1NWZWZIODVxSTdoSjJkOTVUWWFKU2FiS0otQ1dsV0ppTWJYY2NiNHlSZGdRQ1I3TWJER3QxazNEMXZpNU9HRDl1Y1dXMnJkNG5EUVZLcXkwUnBYSW1qaWxqdkZBajFNQmhPbDVZLUJBUGpKYWFmUnI0cHFQM3BvRk5iRjBUUVVSb3hlSGdZV2Vrc0RoTGk1TEhWWVU1MDBMQ25u?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-with-sebi-for-rs-3000-crore-ipo-issue-to-be-entirely-ofs/articleshow/137038313.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Straive files draft papers for ₹3,000 crore IPO",
+  "telegram_media_ids": [
+    3556
+  ]
+}
