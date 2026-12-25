@@ -1,99 +1,5 @@
 [
   {
-    "when": "2026-12-23T17:19:25.544117+05:30",
-    "title": "Sensex, Nifty erase losses in final hour: 7 stocks that drove today's market action",
-    "bucket": null,
-    "lead": [
-      "action",
-      "drove",
-      "erase",
-      "final",
-      "hour",
-      "losses",
-      "nifty",
-      "sensex"
-    ],
-    "tokens": [
-      "action",
-      "cnbc",
-      "drove",
-      "erase",
-      "final",
-      "hour",
-      "losses",
-      "nifty",
-      "sensex",
-      "tv18"
-    ]
-  },
-  {
-    "when": "2026-12-23T17:20:07.401393+05:30",
-    "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment",
-    "bucket": "crude_oil",
-    "lead": [
-      "crude",
-      "dents",
-      "flat",
-      "nifty",
-      "oil",
-      "opening",
-      "seen",
-      "sensex",
-      "sentiment"
-    ],
-    "tokens": [
-      "crude",
-      "dents",
-      "flat",
-      "nifty",
-      "oil",
-      "opening",
-      "seen",
-      "sensex",
-      "sentiment",
-      "surge"
-    ]
-  },
-  {
-    "when": "2026-12-23T17:20:27.519917+05:30",
-    "title": "Nayara Energy cuts petrol price by ₹5, diesel by ₹3 as global rates ease",
-    "bucket": null,
-    "lead": [
-      "cuts",
-      "diesel",
-      "ease",
-      "energy",
-      "global",
-      "nayara",
-      "petrol",
-      "price",
-      "rates"
-    ],
-    "tokens": [
-      "000",
-      "across",
-      "crude",
-      "cuts",
-      "diesel",
-      "ease",
-      "energy",
-      "global",
-      "higher",
-      "litre",
-      "nayara",
-      "oil",
-      "outlets",
-      "per",
-      "petrol",
-      "price",
-      "prices",
-      "psu",
-      "rates",
-      "remain",
-      "slashes"
-    ]
-  },
-  {
     "when": "2026-12-23T20:35:03.441918+05:30",
     "title": "Franklin Templeton debt fund case: SAT sets aside SEBI's ₹512 crore refund order, reduces penalty",
     "bucket": null,
@@ -1194,6 +1100,91 @@
       "kept",
       "matched",
       "ofs"
+    ]
+  },
+  {
+    "when": "2026-12-25T20:14:42.300133+05:30",
+    "title": "Bharat Forge-led consortium selected for India's indigenous fifth-generation fighter aircraft programme",
+    "bucket": null,
+    "lead": [
+      "aircraft",
+      "bharat",
+      "consortium",
+      "fifth",
+      "fighter",
+      "forge",
+      "generation",
+      "indigenous",
+      "led",
+      "programme",
+      "selected"
+    ],
+    "tokens": [
+      "aircraft",
+      "bharat",
+      "consortium",
+      "fifth",
+      "fighter",
+      "forge",
+      "generation",
+      "indigenous",
+      "led",
+      "programme",
+      "selected"
+    ]
+  },
+  {
+    "when": "2026-12-25T20:14:46.741391+05:30",
+    "title": "India's forex reserves fall $1.17 billion to $700.87 billion: RBI data",
+    "bucket": "rupee_forex",
+    "lead": [
+      "700",
+      "billion",
+      "data",
+      "fall",
+      "forex",
+      "rbi",
+      "reserves"
+    ],
+    "tokens": [
+      "700",
+      "billion",
+      "data",
+      "fall",
+      "forex",
+      "rbi",
+      "reserves"
+    ]
+  },
+  {
+    "when": "2026-12-25T20:17:27.364094+05:30",
+    "title": "GoI extends special operating arrangement for Tata Power’s Mundra plant for 3rd time",
+    "bucket": null,
+    "lead": [
+      "3rd",
+      "arrangement",
+      "extends",
+      "goi",
+      "mundra",
+      "operating",
+      "plant",
+      "power",
+      "special",
+      "tata",
+      "time"
+    ],
+    "tokens": [
+      "3rd",
+      "arrangement",
+      "extends",
+      "goi",
+      "mundra",
+      "operating",
+      "plant",
+      "power",
+      "special",
+      "tata",
+      "time"
     ]
   }
 ]

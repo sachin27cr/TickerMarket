@@ -1,0 +1,94 @@
+{
+  "id": "12252014-1459e",
+  "kind": "news",
+  "created": "2026-12-25T20:14:39.518996+05:30",
+  "images": [
+    "media/2026-12-25/news-201439-7fb0_1.jpg"
+  ],
+  "caption": "Stock market news | Bharat Forge lowest bidder for AMCA programme\n\nBharat Forge, BEML and Data Patterns have been chosen as the lowest-bid consortium for the Advanced Medium Combat Aircraft programme. The group will form a new company to work with the Aeronautical Development Agency.\n\nThe selection marks a milestone for private-sector participation in India's indigenous fighter aircraft development, boosting the domestic defence manufacturing ecosystem.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BharatForge #Defense #MakeInIndia #TickerMarketIndia",
+  "threads_text": "Stock market news | Bharat Forge lowest bidder for AMCA programme\n\nBharat Forge, BEML and Data Patterns have been chosen as the lowest-bid consortium for the Advanced Medium Combat Aircraft programme. The group will form a new company to work with the Aeronautical Development Agency.\n\n#StockMarketIndia #BharatForge #Defense #MakeInIndia #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "BHARATFORG ₹1,840.90 (-2.78%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "BEML ₹2,380.00 (-2.01%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/bharat-forge-led-consortium-selected-for-indias-indigenous-fifth-generation-fighter-aircraft-programme-20060788.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_down",
+      "seed": "aircraft bharat consortium fifth fighter forge generation indigenous",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Bharat Forge Ltd",
+          "symbol": "BHARATFORG",
+          "price": 1840.9,
+          "chg": -52.6,
+          "pct": -2.78,
+          "time_text": "24 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "BEML Ltd",
+          "symbol": "BEML",
+          "price": 2380.0,
+          "chg": -48.7,
+          "pct": -2.01,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DEFENSE WIN",
+      "headline": "Bharat Forge *lowest bidder* for *AMCA* programme",
+      "points": [
+        "Bharat Forge selected as lowest bidder for India's AMCA programme",
+        "Consortium includes BEML and Data Patterns",
+        "New company will execute project with Aeronautical Development Agency"
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern aircraft hangar with a sleek fighter jet under construction, surrounded by industrial equipment."
+  },
+  "telegram_message_id": 3564,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 1.9 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ BHARATFORG ₹1,840.90 (-2.78%): NSE = Yahoo\n✅ BEML ₹2,380.00 (-2.01%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/market/bharat-forge-led-consortium-selected-for-indias-indigenous-fifth-generation-fighter-aircraft-programme-20060788.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Bharat Forge lowest bidder for AMCA programme",
+  "telegram_media_ids": [
+    3563
+  ]
+}

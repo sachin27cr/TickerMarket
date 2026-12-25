@@ -1,0 +1,82 @@
+{
+  "id": "12252017-7bb96",
+  "kind": "news",
+  "created": "2026-12-25T20:17:24.806549+05:30",
+  "images": [
+    "media/2026-12-25/news-201724-6275_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Power Mundra plant gets 4,150-MW extension till May 31 2027\n\nThe Government of India has extended the special operating arrangement for Tata Power's Mundra power plant for the third time.\n\nThe 4,150-MW imported coal station can now operate under the framework until 31 May 2027, ensuring continued power supply and regulatory compliance.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataPower #MundraPlant #EnergyNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Power Mundra plant gets 4,150-MW extension till May 31 2027\n\nThe Government of India has extended the special operating arrangement for Tata Power's Mundra power plant for the third time.\n\nThe 4,150-MW imported coal station can now operate under the framework until 31 May 2027, ensuring continued power supply and regulatory compliance.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #TataPower #MundraPlant #EnergyNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TATAPOWER ₹316.90 (-0.63%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "solar",
+      "seed": "3rd arrangement extends goi mundra operating plant power",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Tata Power Company Ltd",
+          "symbol": "TATAPOWER",
+          "price": 316.9,
+          "chg": -2.0,
+          "pct": -0.63,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "POWER EXTENSION",
+      "headline": "Tata Power *Mundra* plant gets *4,150-MW* extension till *May 31 2027*",
+      "points": [
+        "Government extended special operating arrangement for Tata Power's Mundra plant.",
+        "The plant is a 4,150-MW imported coal power station.",
+        "Extension runs until May 31, 2027, marking the third such extension."
+      ],
+      "source": "NSE prices, BusinessLine"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "A view of a large coal‑fired power plant with smokestacks against a clear sky."
+  },
+  "telegram_message_id": 3568,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 6.8 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ TATAPOWER ₹316.90 (-0.63%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/goi-extends-special-operating-arrangement-for-tata-powers-mundra-plant-for-3rd-time/article71855845.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Power Mundra plant gets 4,150-MW extension till May 31 2027",
+  "telegram_media_ids": [
+    3567
+  ]
+}
