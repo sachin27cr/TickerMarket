@@ -1,0 +1,69 @@
+{
+  "id": "12260021-331b9",
+  "kind": "news",
+  "created": "2026-12-26T00:21:27.977942+05:30",
+  "images": [
+    "media/2026-12-26/news-002127-aeb5_1.jpg"
+  ],
+  "caption": "Stock market news | IDfy Privy platform gains 100+ adopters ahead of May 2027\n\nIDfy's privacy platform Privy is already adopted by more than 100 organisations, according to the company's COO.\n\nEarly adoption positions companies to meet the DPDP requirements that become effective after May 2027, reducing future compliance risk.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DPDP #DataPrivacy #Compliance #TickerMarketIndia",
+  "threads_text": "Stock market news | IDfy Privy platform gains 100+ adopters ahead of May 2027\n\nIDfy's privacy platform Privy is already adopted by more than 100 organisations, according to the company's COO.\n\nEarly adoption positions companies to meet the DPDP requirements that become effective after May 2027, reducing future compliance risk.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DPDP #DataPrivacy #Compliance #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 6.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "warn",
+      "second opinion (groq (backup)) only queried the date: The draft states that DPDP requirements 'become effective after May 2027', but the source only says the 'real game begins post-May 2027' and discusses the 'path to compliance'. The source does not explicitly state that the legal requirements become effective at that specific time, only that the significant phase of compliance starts then."
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/info-tech/dpdp-the-real-game-begins-post-may-2027-says-idfy-coo/article71856353.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "2027 begins coo dpdp game idfy post real",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION UPDATE",
+      "headline": "IDfy *Privy* platform gains *100+* adopters ahead of *May 2027*",
+      "points": [
+        "Over *100* organisations are using IDfy's *Privy* platform.",
+        "IDfy COO says DPDP impact starts after *May 2027*.",
+        "Privy helps firms move toward DPDP compliance."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A modern office server room with glowing screens displaying data protection icons."
+  },
+  "telegram_message_id": 3578,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 6.2 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n⚠️ second opinion (groq (backup)) only queried the date: The draft states that DPDP requirements 'become effective after May 2027', but the source only says the 'real game begins post-May 2027' and discusses the 'path to compliance'. The source does not explicitly state that the legal requirements become effective at that specific time, only that the significant phase of compliance starts then.\n✅ written by groq; sources: https://www.thehindubusinessline.com/info-tech/dpdp-the-real-game-begins-post-may-2027-says-idfy-coo/article71856353.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IDfy Privy platform gains 100+ adopters ahead of May 2027",
+  "telegram_media_ids": [
+    3577
+  ]
+}

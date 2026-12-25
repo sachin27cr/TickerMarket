@@ -1,0 +1,69 @@
+{
+  "id": "12260019-d568e",
+  "kind": "news",
+  "created": "2026-12-26T00:19:57.993149+05:30",
+  "images": [
+    "media/2026-12-26/news-001957-feba_1.jpg"
+  ],
+  "caption": "Stock market news | D-Street eyes Budget global FII flows next week\n\nThe Business Today preview notes that budget expectations, global cues and FII flows are key triggers for the Indian market next week.\n\nThese factors can shape investor sentiment and affect market direction, making them important for traders and investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #Budget2026 #FII #TickerMarketIndia",
+  "threads_text": "Stock market news | D-Street eyes Budget global FII flows next week\n\nThe Business Today preview notes that budget expectations, global cues and FII flows are key triggers for the Indian market next week.\n\nThese factors can shape investor sentiment and affect market direction, making them important for traders and investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #Budget2026 #FII #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Business Today"
+    ],
+    [
+      "ok",
+      "fresh: newest source 16.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZ0ZFpPLS1lcXEtUHFVTGZZWldUWm1xQmExLTVVRDRCaUpKRlU2WUEybTVlb3VfZnJzSm5oX3lSeFRYcTYtOVBGYVpyYnlvWjRTanRuSlRTX3dKajk1SHk5X0RlUnJsdnlvLU1sbUUwNU1ZTy15TUFiNTJFYzRJSzN0c0hfSFFpT3FENUtCNFNJNkY3Y0x6QWU0eXI0WGYyZFpBTmYxRmFFeUlicUJHRC1yTHFoVktNc3dMTEdrOGg4V01EbmcwS2pSc2RCQVFkSnBudmF5dGFfanlSeEgwcXU5NGVLeUZQRHVFZmZ5QlpIV0gzQmfSAfsBQVVfeXFMUFhVaUdaaE9IamNDUUxtN2EyUmlyOTdFM3o5SUxZSFYtaTlReHF3LUF3MFhWVnJKZ2RkUWNkcFZoQ1FkRWZfekpvRkNyZEtzd25RNG9iUEpiQjFVOXhkTDNmUFVjMVc4T1RUdnREeXBhTXhXc01wYWV0bi0tXzFsbnB3ek5LQzlHMDJuVFVuWGo5VlVtMFNvQ0hmamxnLU4tcUw0bWcwZ2dwRHJqUWhsWEkzdlhyZXdkdjhfMER4TGdweGdUczhEWDhSbUtLcklXYzQ2ZG9BZElHWkFYclZCREVaanZ2eUVfaE0zLW9pSWt3SENOc0xNX2JPeEE?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "among budget cues expectations fii flows global key",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET TRIGGERS",
+      "headline": "D-Street eyes *Budget* *global* *FII* flows next week",
+      "points": [
+        "Budget expectations will influence markets next week",
+        "Global cues are a key trigger for market moves",
+        "FII flows are among key triggers for the market"
+      ],
+      "source": "Business Today"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with large screens displaying market data, no faces or logos visible."
+  },
+  "telegram_message_id": 3576,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Business Today\n✅ fresh: newest source 16.2 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZUZ0ZFpPLS1lcXEtUHFVTGZZWldUWm1xQmExLTVVRDRCaUpKRlU2WUEybTVlb3VfZnJzSm5oX3lSeFRYcTYtOVBGYVpyYnlvWjRTanRuSlRTX3dKajk1SHk5X0RlUnJsdnlvLU1sbUUwNU1ZTy15TUFiNTJFYzRJSzN0c0hfSFFpT3FENUtCNFNJNkY3Y0x6QWU0eXI0WGYyZFpBTmYxRmFFeUlicUJHRC1yTHFoVktNc3dMTEdrOGg4V01EbmcwS2pSc2RCQVFkSnBudmF5dGFfanlSeEgwcXU5NGVLeUZQRHVFZmZ5QlpIV0gzQmfSAfsBQVVfeXFMUFhVaUdaaE9IamNDUUxtN2EyUmlyOTdFM3o5SUxZSFYtaTlReHF3LUF3MFhWVnJKZ2RkUWNkcFZoQ1FkRWZfekpvRkNyZEtzd25RNG9iUEpiQjFVOXhkTDNmUFVjMVc4T1RUdnREeXBhTXhXc01wYWV0bi0tXzFsbnB3ek5LQzlHMDJuVFVuWGo5VlVtMFNvQ0hmamxnLU4tcUw0bWcwZ2dwRHJqUWhsWEkzdlhyZXdkdjhfMER4TGdweGdUczhEWDhSbUtLcklXYzQ2ZG9BZElHWkFYclZCREVaanZ2eUVfaE0zLW9pSWt3SENOc0xNX2JPeEE?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - D-Street eyes Budget global FII flows next week",
+  "telegram_media_ids": [
+    3575
+  ]
+}

@@ -1114,5 +1114,61 @@
       "salary",
       "turned"
     ]
+  },
+  {
+    "when": "2026-12-26T00:20:00.426383+05:30",
+    "title": "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street",
+    "bucket": "fii_flows",
+    "lead": [
+      "among",
+      "budget",
+      "cues",
+      "expectations",
+      "fii",
+      "flows",
+      "global",
+      "key",
+      "next",
+      "street",
+      "triggers"
+    ],
+    "tokens": [
+      "among",
+      "budget",
+      "cues",
+      "expectations",
+      "fii",
+      "flows",
+      "global",
+      "key",
+      "next",
+      "street",
+      "triggers"
+    ]
+  },
+  {
+    "when": "2026-12-26T00:21:30.783854+05:30",
+    "title": "DPDP: The real game begins post-May 2027, says IDfy COO",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "begins",
+      "coo",
+      "dpdp",
+      "game",
+      "idfy",
+      "post",
+      "real"
+    ],
+    "tokens": [
+      "2027",
+      "begins",
+      "coo",
+      "dpdp",
+      "game",
+      "idfy",
+      "post",
+      "real"
+    ]
   }
 ]
