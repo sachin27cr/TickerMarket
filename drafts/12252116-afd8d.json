@@ -1,0 +1,69 @@
+{
+  "id": "12252116-afd8d",
+  "kind": "news",
+  "created": "2026-12-25T21:16:28.507420+05:30",
+  "images": [
+    "media/2026-12-25/news-211628-dc9f_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI 13% drop in SME IPO funds, 17% fewer issues\n\nSEBI introduced an overhaul of SME IPO regulations to make fundraising easier. However, data shows SME IPO fundraising fell 13% in 2026 and the number of issues dropped 17% to 210 from 254.\n\nThe decline signals ongoing liquidity concerns for small and medium enterprises, despite regulatory changes, and may limit their access to capital markets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #SMEIPO #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI 13% drop in SME IPO funds, 17% fewer issues\n\nSEBI introduced an overhaul of SME IPO regulations to make fundraising easier. However, data shows SME IPO fundraising fell 13% in 2026 and the number of issues dropped 17% to 210 from 254.\n\nThe decline signals ongoing liquidity concerns for small and medium enterprises, despite regulatory changes, and may limit their access to capital markets.\n\n#StockMarketIndia #SEBI #SMEIPO #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2Q2c29EVWdZblZKbmVOY0oxaXBPa3NfdlpRdGJJUlBKQTRpVWtPaEs3dnZDQzc4dUU0WGNZb3JUd2I5Qlh4RldhTzR2V2otNkdKMWlwTUc5X1NkTWNfTmVvUHgwM1A5QWpqXzhNcnZubUJKSTFfdUQ4UmpDU2psaVBzUnBsS0VFNmtzXzRRS3ZQRFNubnJnY0cwUVBabjdBZzd1OFVoZlRaYVRTWUFqMGxjNGxDMEFZUFJzUkkwVGRGMDNNdTJuTy1FR200ZDg0OXI4T3JzVjNVU2NFNlpmblk1eUJYd9IB7AFBVV95cUxNMzRlZkZKYVRkM1FaSXo4X3Y3QjJBN2kwU0t3TG5iUHUyZThDa2J3RWl0NEtmenJZSzFWWGV1YkF0VV9scWRRNlpNcEI4eGpyTUNNMHZ0Mno1UkZma3ViWDR6Rk5DVExKUm44TDkzU0p0dzBrTm4xYlpkTC14NFNuaHhoWEVqMXRQSXZhNk9lcDVqY1dURkFYaGFoVU1VeFhibFZZc2J6YWxSOGtRSHlBc3MxRWZEVWhjTGRZY3MzbFFWb09Dc2tubFRjQURsUW9PcmtoTjJXTm0xbmY0dUhkc0F4ZXRYX1dhZHRsQg?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "ipo",
+      "seed": "but concerns ease fundraising ipo liquidity overhaul remain",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATORY UPDATE",
+      "headline": "SEBI *13%* drop in SME IPO funds, *17%* fewer issues",
+      "points": [
+        "SME IPO fundraising fell 13% in 2026.",
+        "Number of SME IPO issues fell 17% year-on-year.",
+        "Total SME IPO issues in 2026 were 210, down from 254."
+      ],
+      "source": "BusinessLine"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close‑up of a stock exchange board showing SME listings on a digital screen."
+  },
+  "telegram_message_id": 3571,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/sebis-sme-ipo-overhaul-to-ease-fundraising-but-liquidity-concerns-remain/article71856590.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2Q2c29EVWdZblZKbmVOY0oxaXBPa3NfdlpRdGJJUlBKQTRpVWtPaEs3dnZDQzc4dUU0WGNZb3JUd2I5Qlh4RldhTzR2V2otNkdKMWlwTUc5X1NkTWNfTmVvUHgwM1A5QWpqXzhNcnZubUJKSTFfdUQ4UmpDU2psaVBzUnBsS0VFNmtzXzRRS3ZQRFNubnJnY0cwUVBabjdBZzd1OFVoZlRaYVRTWUFqMGxjNGxDMEFZUFJzUkkwVGRGMDNNdTJuTy1FR200ZDg0OXI4T3JzVjNVU2NFNlpmblk1eUJYd9IB7AFBVV95cUxNMzRlZkZKYVRkM1FaSXo4X3Y3QjJBN2kwU0t3TG5iUHUyZThDa2J3RWl0NEtmenJZSzFWWGV1YkF0VV9scWRRNlpNcEI4eGpyTUNNMHZ0Mno1UkZma3ViWDR6Rk5DVExKUm44TDkzU0p0dzBrTm4xYlpkTC14NFNuaHhoWEVqMXRQSXZhNk9lcDVqY1dURkFYaGFoVU1VeFhibFZZc2J6YWxSOGtRSHlBc3MxRWZEVWhjTGRZY3MzbFFWb09Dc2tubFRjQURsUW9PcmtoTjJXTm0xbmY0dUhkc0F4ZXRYX1dhZHRsQg?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI 13% drop in SME IPO funds, 17% fewer issues",
+  "telegram_media_ids": [
+    3570
+  ]
+}
