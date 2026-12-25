@@ -1,0 +1,73 @@
+{
+  "id": "12251243-64256",
+  "kind": "news",
+  "created": "2026-12-25T12:43:09.412674+05:30",
+  "images": [
+    "media/2026-12-25/news-124309-0b49_1.jpg"
+  ],
+  "caption": "Stock market news | Transline Technologies raises ₹129 crore in IPO, 48.57 lakh shares allotted\n\nOn 25 December 2026, Transline Technologies completed its IPO, raising roughly ₹129 crore from 12 anchor investors, including two Samsung India investment entities.\nThe firm allotted 48.57 lakh shares at the top of its price band, ₹265, signalling strong demand and providing capital for growth, while domestic mutual funds ITI and Taurus also participated.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStocks #Transline #TickerMarketIndia",
+  "threads_text": "Stock market news | Transline Technologies raises ₹129 crore in IPO, 48.57 lakh shares allotted\n\nOn 25 December 2026, Transline Technologies completed its IPO, raising roughly ₹129 crore from 12 anchor investors, including two Samsung India investment entities.\n\n#StockMarketIndia #IPO #IndianStocks #Transline #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Economic Times, Kotak Neo, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Transline Technologies\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVGNTYjBiaVU2X0M4Z2NacTF1elRfUTJSamRWblRMcEVRWFQyZXhuRmU3T24wSEZPLU9CN1hRZHFUUHlpZ3pwOTM1TE9iQ1lIanVvaGswb2dNbS1sdndPY2FlSVpacmZHZFBqUGpxclJBR2ZCMTN0bEoyb3hoXzhkZmtkMUhGekwtSG40U1pjRzZ4ZDJlaXZYeF9lYXpkdmIzdWIwSGZIZ09KbXBVcF9vUXlYRkkxTklZTHY4SFBwV2pIVjNNVzB2a1ZldEJEVVZlamFyUl81LWs?oc=5 | https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW5jd2NMVl8tM250eEIzMjZvVnpzdlp2MERpTFVJMHlWQWJvb0pzY29OOHZNcndVbS1Za0xRVFllMVNlOFNjcTNkZWxQTHFvWlFVR2xCTGlUdHhnMUN0MzNGYVZNaTByRTZfeTNTVGprX0ZHbG9Fdl9lakw2M1EyTWdMX003RjN3a0d0R0Q3bnlFaHNPRDV6RmlsVHBRaXpyR21xSFI5SXItR1lqcUE2ZkJWSlVoV1YwNDg5cHF3aEM4REpWcFYyaWdEcDJwSG1kUU5CU2ZDUVVPZmlCMjAwOXJwWjU4Nzg2OUhfWVZKRlZwVTJ1TGs1OGJ1bkhpd9IBgwJBVV95cUxNdktZOU9QMzR3TmJuRjJoV3Y0S3ZoTjY3WU5oQWozTDhhb0pULUZZSjVoVnZ5eHFFSUltXzg0WXExTjZ1Vi1fYnBoQmlpRHFjQ3E3eUFyUlVQMlRyRFdheUFlUnlHMmMwX3hVRG10b2xjYUNiNUxMYWxvQ0w0eUVZbGJ0dm9NS01IT2pNSFVLVWkxemcxTFlBakpkdmJFVzE0dFM4NkhnQU5ZMVR3c1MtYlZhRnVvclR2VXhJeGJQUXUzbGhRd1JvMnFqYng0MURpMVFCdWpCS0t5TXp2NlZfSWFFdk9keTdnTTdadm9vWHllR2xOSE1IRnlyVGhKZ2d4WmdF?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "ipo",
+      "seed": "129 among anchor crore entities firm investors ipo",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO FUNDING",
+      "headline": "Transline Technologies raises *₹129 crore* in IPO, *48.57 lakh shares* allotted",
+      "points": [
+        "Transline Technologies raised about ₹129 crore from 12 anchor investors.",
+        "Two Samsung India investment entities were major participants in the anchor allocation.",
+        "Company allotted 48.57 lakh shares at ₹265, the top of its price band."
+      ],
+      "source": "Economic Times, Kotak Neo, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office building with a construction crane beside a tech park, symbolizing growth."
+  },
+  "telegram_message_id": 3549,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Economic Times, Kotak Neo, The Economic Times\n✅ fresh: newest source 1.0 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Transline Technologies\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVGNTYjBiaVU2X0M4Z2NacTF1elRfUTJSamRWblRMcEVRWFQyZXhuRmU3T24wSEZPLU9CN1hRZHFUUHlpZ3pwOTM1TE9iQ1lIanVvaGswb2dNbS1sdndPY2FlSVpacmZHZFBqUGpxclJBR2ZCMTN0bEoyb3hoXzhkZmtkMUhGekwtSG40U1pjRzZ4ZDJlaXZYeF9lYXpkdmIzdWIwSGZIZ09KbXBVcF9vUXlYRkkxTklZTHY4SFBwV2pIVjNNVzB2a1ZldEJEVVZlamFyUl81LWs?oc=5 | https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLW5jd2NMVl8tM250eEIzMjZvVnpzdlp2MERpTFVJMHlWQWJvb0pzY29OOHZNcndVbS1Za0xRVFllMVNlOFNjcTNkZWxQTHFvWlFVR2xCTGlUdHhnMUN0MzNGYVZNaTByRTZfeTNTVGprX0ZHbG9Fdl9lakw2M1EyTWdMX003RjN3a0d0R0Q3bnlFaHNPRDV6RmlsVHBRaXpyR21xSFI5SXItR1lqcUE2ZkJWSlVoV1YwNDg5cHF3aEM4REpWcFYyaWdEcDJwSG1kUU5CU2ZDUVVPZmlCMjAwOXJwWjU4Nzg2OUhfWVZKRlZwVTJ1TGs1OGJ1bkhpd9IBgwJBVV95cUxNdktZOU9QMzR3TmJuRjJoV3Y0S3ZoTjY3WU5oQWozTDhhb0pULUZZSjVoVnZ5eHFFSUltXzg0WXExTjZ1Vi1fYnBoQmlpRHFjQ3E3eUFyUlVQMlRyRFdheUFlUnlHMmMwX3hVRG10b2xjYUNiNUxMYWxvQ0w0eUVZbGJ0dm9NS01IT2pNSFVLVWkxemcxTFlBakpkdmJFVzE0dFM4NkhnQU5ZMVR3c1MtYlZhRnVvclR2VXhJeGJQUXUzbGhRd1JvMnFqYng0MURpMVFCdWpCS0t5TXp2NlZfSWFFdk9keTdnTTdadm9vWHllR2xOSE1IRnlyVGhKZ2d4WmdF?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Transline Technologies raises ₹129 crore in IPO, 48.57 lakh shares allotted",
+  "telegram_media_ids": [
+    3548
+  ]
+}

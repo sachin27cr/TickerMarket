@@ -1,0 +1,69 @@
+{
+  "id": "12251244-07548",
+  "kind": "news",
+  "created": "2026-12-25T12:44:20.315412+05:30",
+  "images": [
+    "media/2026-12-25/news-124420-1285_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI disclosure rollback raises transparency concerns\n\nSEBI announced a rollback of disclosure rules, removing some reporting obligations for companies.\n\nThe move aims to ease investment, but regulators and analysts fear it may weaken market transparency.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI disclosure rollback raises transparency concerns\n\nSEBI announced a rollback of disclosure rules, removing some reporting obligations for companies.\n\nThe move aims to ease investment, but regulators and analysts fear it may weaken market transparency.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: The Hindu"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXJsSXZWUjd4VTc1a2g1b2hjU05UeS1MMWh2NU1KRmw0ZGxOYUh1Zm1nQ3V3N3F0M0ZRWUpRckxwY0p3MWxGcllRQk5ncEJaWmVZYVc3eFBsdzc3Yk14Q1dzTVdwN3hiNmgxcmdFenNUcUVobzEyTFRsZXVZLUIwczFzSElSbWxldWpSY3JKN0swWGlnbTRZOEZ5WGRKN25hN3EwWXEyazQ3UmJ2eXNZQW9FQ19hVUllNEd0TFN1bTBaRDFEMnM5Y3Q4NFcxMjFwU3RHM0R4OELSAd8BQVVfeXFMTnlVV3dnTnc0eWdFcnV6OHktS2VoVzdwNV8wejI1QWM2Ym4tN1RDMlF5UDRwemRaaFNYVGlLMnRzM3RETnNWaDRqN1BfTXNLUEk5YzFjSGdLVlZZbWZCcHI2eVlIQkJKdkxrZWtoQmtnLUlsRnc1NWppTUdrTEtyRmxpb3Nvenk3S1dLQlhQakQ2QkpfZ1h1SDhWcFNVNElFREFOd1pkMmNFTzRRdVNWekdkQVJyT241Q0w1TGR3Zm9idllPOXVzd2RYNTRaNEVhUFA2WmxmcklxSFFDbGY0SQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 25 Dec 2026",
+      "theme": "market_up",
+      "seed": "cost disclosure ease investment rollback sebi transparency",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION SHIFT",
+      "headline": "SEBI *disclosure* *rollback* raises *transparency* concerns",
+      "points": [
+        "SEBI rolled back certain disclosure requirements for listed companies.",
+        "The rollback is intended to make investing easier for retail participants.",
+        "Critics warn the change could reduce market transparency."
+      ],
+      "source": "The Hindu"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A tidy office desk with financial reports, a laptop and a coffee mug, suggesting regulatory work"
+  },
+  "telegram_message_id": 3551,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: The Hindu\n✅ fresh: newest source 3.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVXJsSXZWUjd4VTc1a2g1b2hjU05UeS1MMWh2NU1KRmw0ZGxOYUh1Zm1nQ3V3N3F0M0ZRWUpRckxwY0p3MWxGcllRQk5ncEJaWmVZYVc3eFBsdzc3Yk14Q1dzTVdwN3hiNmgxcmdFenNUcUVobzEyTFRsZXVZLUIwczFzSElSbWxldWpSY3JKN0swWGlnbTRZOEZ5WGRKN25hN3EwWXEyazQ3UmJ2eXNZQW9FQ19hVUllNEd0TFN1bTBaRDFEMnM5Y3Q4NFcxMjFwU3RHM0R4OELSAd8BQVVfeXFMTnlVV3dnTnc0eWdFcnV6OHktS2VoVzdwNV8wejI1QWM2Ym4tN1RDMlF5UDRwemRaaFNYVGlLMnRzM3RETnNWaDRqN1BfTXNLUEk5YzFjSGdLVlZZbWZCcHI2eVlIQkJKdkxrZWtoQmtnLUlsRnc1NWppTUdrTEtyRmxpb3Nvenk3S1dLQlhQakQ2QkpfZ1h1SDhWcFNVNElFREFOd1pkMmNFTzRRdVNWekdkQVJyT241Q0w1TGR3Zm9idllPOXVzd2RYNTRaNEVhUFA2WmxmcklxSFFDbGY0SQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI disclosure rollback raises transparency concerns",
+  "telegram_media_ids": [
+    3550
+  ]
+}

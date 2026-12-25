@@ -1,51 +1,5 @@
 [
   {
-    "when": "2026-12-23T10:35:48.854147+05:30",
-    "title": "Vedanta Aluminium ₹3,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date",
-    "bucket": null,
-    "lead": [
-      "400",
-      "agarwal",
-      "aluminium",
-      "anil",
-      "buyback",
-      "date",
-      "fall",
-      "firm",
-      "high",
-      "led",
-      "offer",
-      "price",
-      "record",
-      "vedanta"
-    ],
-    "tokens": [
-      "400",
-      "425",
-      "agarwal",
-      "aluminium",
-      "anil",
-      "announces",
-      "apiece",
-      "approves",
-      "buyback",
-      "check",
-      "crore",
-      "date",
-      "dec",
-      "fall",
-      "firm",
-      "high",
-      "led",
-      "offer",
-      "per",
-      "plan",
-      "price",
-      "record",
-      "vedanta"
-    ]
-  },
-  {
     "when": "2026-12-23T12:50:45.814715+05:30",
     "title": "Ananya Birla-led Svatantra Microfin makes muted stock market debut, lists at 2% premium",
     "bucket": null,
@@ -1112,6 +1066,104 @@
       "nse",
       "official",
       "trade"
+    ]
+  },
+  {
+    "when": "2026-12-25T12:38:13.388079+05:30",
+    "title": "Crude price volatility to push Indian OMCs’ FY27 funding needs to ₹1.4 lakh crore: CareEdge",
+    "bucket": "crude_oil",
+    "lead": [
+      "careedge",
+      "crore",
+      "crude",
+      "funding",
+      "fy27",
+      "lakh",
+      "needs",
+      "omcs",
+      "price",
+      "push",
+      "volatility"
+    ],
+    "tokens": [
+      "capex",
+      "careedge",
+      "companies",
+      "costs",
+      "crore",
+      "crude",
+      "debt",
+      "face",
+      "funding",
+      "fy27",
+      "gap",
+      "lakh",
+      "marketing",
+      "need",
+      "oil",
+      "omcs",
+      "push",
+      "report",
+      "rise"
+    ]
+  },
+  {
+    "when": "2026-12-25T12:43:12.533394+05:30",
+    "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
+    "bucket": null,
+    "lead": [
+      "129",
+      "among",
+      "anchor",
+      "crore",
+      "entities",
+      "firm",
+      "investors",
+      "ipo",
+      "raises",
+      "samsung",
+      "technologies",
+      "transline"
+    ],
+    "tokens": [
+      "128",
+      "129",
+      "among",
+      "anchor",
+      "company",
+      "crore",
+      "entities",
+      "firm",
+      "investors",
+      "ipo",
+      "raises",
+      "samsung",
+      "sees",
+      "technologies",
+      "transline"
+    ]
+  },
+  {
+    "when": "2026-12-25T12:44:23.099321+05:30",
+    "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+    "bucket": null,
+    "lead": [
+      "cost",
+      "disclosure",
+      "ease",
+      "investment",
+      "rollback",
+      "sebi",
+      "transparency"
+    ],
+    "tokens": [
+      "cost",
+      "disclosure",
+      "ease",
+      "investment",
+      "rollback",
+      "sebi",
+      "transparency"
     ]
   }
 ]
