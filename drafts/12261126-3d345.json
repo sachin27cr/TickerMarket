@@ -1,0 +1,98 @@
+{
+  "id": "12261126-3d345",
+  "kind": "reel_ath",
+  "created": "2026-12-26T11:26:06.010821+05:30",
+  "images": [
+    "media/2026-12-26/reel_ath-112605-2366_cover.jpg"
+  ],
+  "caption": "Stocks at all-time high | 33 all-time highs, 86 52-week lows this week\n\nAll-time highs this week (33):\n\nLarge Cap (4): Divi's Labs (+2.17%), HAL (+2.09%), Eicher Motors (-0.90%), Sun Pharma (-1.86%)\n\nMid Cap (5): Laurus Labs (+7.22%), Glenmark Pharmaceuticals (+1.43%), Aurobindo Pharma (-0.05%), Billionbrains Garage Ventures (-2.56%), Coforge (-6.44%)\n\nSmall Cap (15): Belrise Industries (+21.64%), Engineers India (+9.97%), Aegis Logistics (+7.35%), Acutaas Chemicals (+6.73%), Sai Life Sciences (+6.55%), Force Motors (+4.82%) and 9 more in the reel\n\nMicro Cap (9): Lumax Auto Technologies (+6.31%), PARAS (+6.02%), Pearl Global Industries (+1.90%), Shaily Engineering Plastics (+1.81%), Centum Electronics (+1.50%), UNIMECH (-0.26%) and 3 more in the reel\n\n52-week lows this week (86):\n\nLarge Cap (6): Ambuja Cements (-3.84%), Vedanta (-3.79%), Jio Financial (-3.34%), PFC (-3.33%), Tata Power (-1.87%), Coal India (-1.33%)\n\nMid Cap (24): Waaree Energies (-9.20%), Suzlon (-7.35%), Astral (-7.31%), Tube Investments (-5.76%), Indian Overseas Bank (-5.32%), Patanjali Foods (-4.51%) and 18 more in the reel\n\nSmall Cap (29): Tega Industries (-8.94%), Creditaccess Grameen (-6.75%), Zee Entertainment Enterprises (-6.68%), Jaiprakash Power Ventures (-6.59%), Intellect Design Arena (-6.37%), India Cements (-5.88%) and 23 more in the reel\n\nMicro Cap (27): Waaree Renewable Technologies (-10.75%), Aurionpro Solutions (-9.55%), Borosil Renewables (-7.93%), Electrosteel Castings (-7.24%), ABFRL (-6.49%), Newgen Software Technologies (-6.38%) and 21 more in the reel\n\nWeekly % change in brackets.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time high | 33 all-time highs, 86 52-week lows this week\n\nAll-time highs this week (33):\n\nLarge Cap (4): Divi's Labs (+2.17%), HAL (+2.09%), Eicher Motors (-0.90%), Sun Pharma (-1.86%)\n\nMid Cap (5): Laurus Labs (+7.22%), Glenmark Pharmaceuticals (+1.43%), Aurobindo Pharma (-0.05%), Billionbrains Garage Ventures (-2.56%), Coforge (-6.44%)\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (18 Dec -> 24 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 97 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 24 52-week lows"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 248 stocks checked; 15 all-time highs, 29 52-week lows; 7 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 9 all-time highs, 27 52-week lows; 9 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "3 stock(s) left out - Yahoo history does not match NSE closes: BOSCHLTD, TMPV, USHAMART"
+    ],
+    [
+      "ok",
+      "voice-over: en-IN-PrabhatNeural"
+    ],
+    [
+      "ok",
+      "reel: 24 scenes, 111 s, 10.8 MB"
+    ],
+    [
+      "ok",
+      "caption: all 64 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2026-12-26/reel_ath-112605-2366.mp4"
+  },
+  "telegram_message_id": 3599,
+  "posted": {},
+  "video": "media/2026-12-26/reel_ath-112605-2366.mp4",
+  "script": [
+    "1. Stocks at all-time high. This week, 33 stocks hit an all-time high, and 86 sank to a 52-week low. Here are all the names.",
+    "2. First, all-time highs. In large caps, 4 stocks hit an all-time high.",
+    "3. In mid caps, 5 stocks hit an all-time high.",
+    "4. In small caps, 15 stocks hit an all-time high.",
+    "5. (on-screen list, no voice)",
+    "6. (on-screen list, no voice)",
+    "7. In micro caps, 9 stocks hit an all-time high.",
+    "8. (on-screen list, no voice)",
+    "9. Now the 52-week lows. In large caps, 6 stocks fell to a 52-week low.",
+    "10. In mid caps, 24 stocks fell to a 52-week low.",
+    "11. (on-screen list, no voice)",
+    "12. (on-screen list, no voice)",
+    "13. (on-screen list, no voice)",
+    "14. In small caps, 29 stocks fell to a 52-week low.",
+    "15. (on-screen list, no voice)",
+    "16. (on-screen list, no voice)",
+    "17. (on-screen list, no voice)",
+    "18. (on-screen list, no voice)",
+    "19. In micro caps, 27 stocks fell to a 52-week low.",
+    "20. (on-screen list, no voice)",
+    "21. (on-screen list, no voice)",
+    "22. (on-screen list, no voice)",
+    "23. (on-screen list, no voice)",
+    "24. For more market data, visit our page and follow Ticker Market India."
+  ],
+  "report_text": "✅ weekly % from NSE bhavcopy closes (18 Dec -> 24 Dec); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 97 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 24 52-week lows\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 248 stocks checked; 15 all-time highs, 29 52-week lows; 7 listed < 1 year skipped, 1 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 9 all-time highs, 27 52-week lows; 9 listed < 1 year skipped, 1 without data for this week\n✅ 3 stock(s) left out - Yahoo history does not match NSE closes: BOSCHLTD, TMPV, USHAMART\n✅ voice-over: en-IN-PrabhatNeural\n✅ reel: 24 scenes, 111 s, 10.8 MB\n✅ caption: all 64 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high",
+  "telegram_media_ids": [
+    3598
+  ]
+}
