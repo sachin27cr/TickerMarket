@@ -1,0 +1,69 @@
+{
+  "id": "12261009-025f6",
+  "kind": "news",
+  "created": "2026-12-26T10:09:52.039101+05:30",
+  "images": [
+    "media/2026-12-26/news-100952-3346_1.jpg"
+  ],
+  "caption": "Stock market news | India's IPO bankers earned ₹11,427 crore in fees over three years\n\nIndia's IPO bankers earned ₹3,812 crore in 2026 even as fee percentages declined during stronger fundraising. Between 2024 and 2026, 322 offerings generated ₹11,427 crore in total banker fees.\n\nRising competition and large deal sizes compressed percentage fees, while smaller issues carried minimum fees. Technology issuers paid 3% to 4% for research, marketing, and investor education.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStockMarket #InvestmentBanking #TickerMarketIndia",
+  "threads_text": "Stock market news | India's IPO bankers earned ₹11,427 crore in fees over three years\n\nIndia's IPO bankers earned ₹3,812 crore in 2026 even as fee percentages declined during stronger fundraising. Between 2024 and 2026, 322 offerings generated ₹11,427 crore in total banker fees.\n\nRising competition and large deal sizes compressed percentage fees, while smaller issues carried minimum fees.\n\n#StockMarketIndia #IPO #IndianStockMarket #InvestmentBanking #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 17 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWYVRTejI1VFB6RF9LSm91bW5sVzNMVFFhSmwyOElnc01PaG91ODBQbWMyZHk0ODMxVkhqR1pQLWN0Q2ZMTU5RSXN1MTBFY1dhU2ZYbE81SGJzdFFJanM5MXYwNmZDakJxMWg0bzJRUGtCZ2dkRU9xNUdGWXJxQXB5YjFPT01YeG1PM1RWYlpjd0VqbG5YUnBQOE0?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/rs-11400-crore-in-3-years-how-indias-ipo-boom-minted-a-billion-dollar-fortune-for-investment-bankers/articleshow/137053166.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Sat, 26 Dec 2026",
+      "theme": "ipo",
+      "seed": "400 bankers billion boom crore dollar fortune how",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO BOOM FEES",
+      "headline": "India's IPO bankers earned *₹11,427 crore* in fees over three years",
+      "points": [
+        "India's IPO bankers earned ₹3,812 crore in fees in 2026.",
+        "Across 2024 to 2026, 322 offerings generated ₹11,427 crore in banker fees.",
+        "Technology issuers paid 3% to 4% for research, investor education and marketing."
+      ],
+      "source": "Economic Times, The Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern glass high-rise office building viewed from below against a clear sky during daytime."
+  },
+  "telegram_message_id": 3588,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, The Economic Times\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 17 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiggJBVV95cUxNZkpjU3hGd0hsQ01MT0FoQU9uZjd0eEU0by1fc1BENVdtZzkxOXdjWlRtNndQaGJnZ3gxbzdsdkpEaEhNVFBnT19BWVlCQy1qWjAwWG0xU2o2Z1VvdVJfRXJaZFhaUGlYd3JLRDFnaFUzR3ZzemFJS2xJOEFXNmc0TnVuR2prMzZrYml4eWN5azN4OVZLOTVvbkVPVDlGNkJPWWwwUmpzYVVRRk8yMWdGaU9lM2xQYy14NXlHU0hVVVNXVlNsTlF0eHBrNldFTlJYLU4tSEg0MXNDOV9UeTF4YUVMSl93M01OaXc2WDdacXZkYXNfUmE1QmNGRVVXOENXQnfSAYcCQVVfeXFMTlFkX3NtdXNOWjBFSVNDQV80Yl96RnRYcnNwQzI1dURWMmVKdXJYUmxXYzRUZGNkZFdLQ2ZRY2M3bHd3bHB5TS1uckhNaUFWZmpJZmgtd0V4WERTak0wYVB1M0UzTzBNelUwYlhqT1FicHo1a0lWYVRTejI1VFB6RF9LSm91bW5sVzNMVFFhSmwyOElnc01PaG91ODBQbWMyZHk0ODMxVkhqR1pQLWN0Q2ZMTU5RSXN1MTBFY1dhU2ZYbE81SGJzdFFJanM5MXYwNmZDakJxMWg0bzJRUGtCZ2dkRU9xNUdGWXJxQXB5YjFPT01YeG1PM1RWYlpjd0VqbG5YUnBQOE0?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/rs-11400-crore-in-3-years-how-indias-ipo-boom-minted-a-billion-dollar-fortune-for-investment-bankers/articleshow/137053166.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - India's IPO bankers earned ₹11,427 crore in fees over three years",
+  "telegram_media_ids": [
+    3587
+  ]
+}
