@@ -1,0 +1,322 @@
+{
+  "Large Cap": {
+    "index": "NIFTY 100",
+    "gainers": [
+      {
+        "symbol": "TITAN",
+        "name": "Titan",
+        "start": 4662.6,
+        "end": 4776.0,
+        "pct": 2.432119418350269
+      },
+      {
+        "symbol": "DIVISLAB",
+        "name": "Divi's Labs",
+        "start": 12655.0,
+        "end": 12929.0,
+        "pct": 2.165152113789016
+      },
+      {
+        "symbol": "HAL",
+        "name": "HAL",
+        "start": 5561.5,
+        "end": 5678.0,
+        "pct": 2.0947586082891307
+      },
+      {
+        "symbol": "MAZDOCK",
+        "name": "Mazagon Dock",
+        "start": 1850.0,
+        "end": 1873.3,
+        "pct": 1.259459459459457
+      },
+      {
+        "symbol": "IOC",
+        "name": "Indian Oil",
+        "start": 145.0,
+        "end": 146.69,
+        "pct": 1.165517241379309
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TECHM",
+        "name": "Tech Mahindra",
+        "start": 960.8,
+        "end": 890.7,
+        "pct": -7.29600333055786
+      },
+      {
+        "symbol": "TMCV",
+        "name": "Tata Motors",
+        "start": 425.95,
+        "end": 401.1,
+        "pct": -5.834018077239104
+      },
+      {
+        "symbol": "INDIGO",
+        "name": "IndiGo",
+        "start": 5582.0,
+        "end": 5300.0,
+        "pct": -5.051952705123611
+      },
+      {
+        "symbol": "UNIONBANK",
+        "name": "Union Bank",
+        "start": 206.5,
+        "end": 196.44,
+        "pct": -4.871670702179178
+      },
+      {
+        "symbol": "GODREJCP",
+        "name": "Godrej Consumer",
+        "start": 889.6,
+        "end": 847.0,
+        "pct": -4.788669064748204
+      }
+    ],
+    "count": 99,
+    "last_day": "2026-12-24",
+    "prev_day": "2026-12-18"
+  },
+  "Mid Cap": {
+    "index": "NIFTY MIDCAP 150",
+    "gainers": [
+      {
+        "symbol": "LAURUSLABS",
+        "name": "Laurus Labs",
+        "start": 2719.7,
+        "end": 2916.0,
+        "pct": 7.217707835423032
+      },
+      {
+        "symbol": "YESBANK",
+        "name": "Yes Bank",
+        "start": 18.58,
+        "end": 19.69,
+        "pct": 5.974165769644796
+      },
+      {
+        "symbol": "PHOENIXLTD",
+        "name": "Phoenix Mills",
+        "start": 2201.4,
+        "end": 2296.9,
+        "pct": 4.338148450985736
+      },
+      {
+        "symbol": "ICICIAMC",
+        "name": "ICICIAMC",
+        "start": 2897.1,
+        "end": 2960.0,
+        "pct": 2.1711366538952777
+      },
+      {
+        "symbol": "EXIDEIND",
+        "name": "Exide Industries",
+        "start": 401.8,
+        "end": 409.75,
+        "pct": 1.9785963165754077
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BLUESTARCO",
+        "name": "Blue Star",
+        "start": 1780.2,
+        "end": 1615.0,
+        "pct": -9.279856195933043
+      },
+      {
+        "symbol": "WAAREEENER",
+        "name": "Waaree Energies",
+        "start": 2119.0,
+        "end": 1924.0,
+        "pct": -9.202453987730062
+      },
+      {
+        "symbol": "SRF",
+        "name": "SRF",
+        "start": 2666.5,
+        "end": 2430.9,
+        "pct": -8.835552222013872
+      },
+      {
+        "symbol": "SUZLON",
+        "name": "Suzlon",
+        "start": 33.46,
+        "end": 31.0,
+        "pct": -7.3520621637776475
+      },
+      {
+        "symbol": "ASTRAL",
+        "name": "Astral",
+        "start": 1221.3,
+        "end": 1132.0,
+        "pct": -7.311880782772453
+      }
+    ],
+    "count": 149,
+    "last_day": "2026-12-24",
+    "prev_day": "2026-12-18"
+  },
+  "Small Cap": {
+    "index": "NIFTY SMALLCAP 250",
+    "gainers": [
+      {
+        "symbol": "BELRISE",
+        "name": "Belrise Industries",
+        "start": 242.23,
+        "end": 294.64,
+        "pct": 21.636461214548156
+      },
+      {
+        "symbol": "SJVN",
+        "name": "SJVN",
+        "start": 53.54,
+        "end": 62.2,
+        "pct": 16.17482256257005
+      },
+      {
+        "symbol": "JUBLINGREA",
+        "name": "Jubilant Ingrevia",
+        "start": 576.7,
+        "end": 662.4,
+        "pct": 14.860412692907913
+      },
+      {
+        "symbol": "JBMA",
+        "name": "JBM Auto",
+        "start": 429.2,
+        "end": 480.45,
+        "pct": 11.940820130475304
+      },
+      {
+        "symbol": "ENGINERSIN",
+        "name": "Engineers India",
+        "start": 303.4,
+        "end": 333.65,
+        "pct": 9.970336189848386
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CGCL",
+        "name": "Capri Global Capital",
+        "start": 257.74,
+        "end": 216.1,
+        "pct": -16.155815938542723
+      },
+      {
+        "symbol": "VOGL",
+        "name": "Vedanta Oil and Gas",
+        "start": 26.68,
+        "end": 23.52,
+        "pct": -11.84407796101949
+      },
+      {
+        "symbol": "DOMS",
+        "name": "DOMS Industries",
+        "start": 2518.4,
+        "end": 2237.3,
+        "pct": -11.161848792884367
+      },
+      {
+        "symbol": "HEGAM",
+        "name": "HEG Advanced Materials",
+        "start": 362.1,
+        "end": 323.25,
+        "pct": -10.729080364540188
+      },
+      {
+        "symbol": "CARTRADE",
+        "name": "Cartrade Tech",
+        "start": 2600.3,
+        "end": 2338.3,
+        "pct": -10.075760489174325
+      }
+    ],
+    "count": 248,
+    "last_day": "2026-12-24",
+    "prev_day": "2026-12-18"
+  },
+  "Micro Cap": {
+    "index": "NIFTY MICROCAP 250",
+    "gainers": [
+      {
+        "symbol": "KSCL",
+        "name": "Kaveri Seed Company",
+        "start": 700.0,
+        "end": 781.3,
+        "pct": 11.614285714285707
+      },
+      {
+        "symbol": "HCG",
+        "name": "Healthcare Global Enterprises",
+        "start": 589.65,
+        "end": 656.55,
+        "pct": 11.345713558890864
+      },
+      {
+        "symbol": "OMNI",
+        "name": "Omnitech Engineering",
+        "start": 602.55,
+        "end": 660.85,
+        "pct": 9.675545597875706
+      },
+      {
+        "symbol": "LUMAXIND",
+        "name": "Lumax Industries",
+        "start": 5260.0,
+        "end": 5693.5,
+        "pct": 8.241444866920151
+      },
+      {
+        "symbol": "KMEW",
+        "name": "KMEW",
+        "start": 710.95,
+        "end": 762.0,
+        "pct": 7.180533089528089
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SOUTHBANK",
+        "name": "South Indian Bank",
+        "start": 54.84,
+        "end": 46.94,
+        "pct": -14.405543398978857
+      },
+      {
+        "symbol": "KTKBANK",
+        "name": "Karnataka Bank",
+        "start": 305.6,
+        "end": 272.15,
+        "pct": -10.945680628272266
+      },
+      {
+        "symbol": "WAAREERTL",
+        "name": "Waaree Renewable Technologies",
+        "start": 691.1,
+        "end": 616.8,
+        "pct": -10.750976703805538
+      },
+      {
+        "symbol": "RATEGAIN",
+        "name": "Rategain Travel Technologies",
+        "start": 560.05,
+        "end": 503.15,
+        "pct": -10.15980716007499
+      },
+      {
+        "symbol": "RENUKA",
+        "name": "Shree Renuka Sugars",
+        "start": 20.32,
+        "end": 18.33,
+        "pct": -9.793307086614183
+      }
+    ],
+    "count": 250,
+    "last_day": "2026-12-24",
+    "prev_day": "2026-12-18"
+  }
+}
