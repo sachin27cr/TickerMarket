@@ -1,0 +1,69 @@
+{
+  "id": "12261648-a385f",
+  "kind": "news",
+  "created": "2026-12-26T16:48:28.545618+05:30",
+  "images": [
+    "media/2026-12-26/news-164828-15b1_1.jpg"
+  ],
+  "caption": "Stock market news | Rupee under Sustained Pressure from crude oil rise\n\nThe Indian rupee faced sustained pressure during the week ending 26 December 2026, as crude oil prices rose and foreign investors pulled money from Indian markets.\n\nHigher oil costs increase import bills, while fund outflows reduce demand for the rupee, potentially weakening the currency and affecting inflation and external balances.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #Forex #CrudeOil #TickerMarketIndia",
+  "threads_text": "Stock market news | Rupee under Sustained Pressure from crude oil rise\n\nThe Indian rupee faced sustained pressure during the week ending 26 December 2026, as crude oil prices rose and foreign investors pulled money from Indian markets.\n\nHigher oil costs increase import bills, while fund outflows reduce demand for the rupee, potentially weakening the currency and affecting inflation and external balances.\n\n#StockMarketIndia #Rupee #Forex #CrudeOil #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Hindusthan Samachar English, www.thehawk.in"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmo5QllodjZoRGJhbEZZVzd4YkNDVkpXcWdvM2ZaUF9fNkk2WThoeTBpelFpRmRmdzBZRkJWSWJXQURJekFmRFJuNHlQWWF6UVpWNERFZHRlM1VkTFlGU2hoOGtHbUNYam9LY3R3SGgtMy1fS1p3M0w0cldPUDY1TmlIZmFxdUlTVnRKTU5PWkZOQTJGdEVoNlVCbEQxb3BsdGMtSzNCeFhnQ3VrWW44NjhncldwMmhYaU9iakdacTNjMzRuM3ZIcmJVdTBSQ2JkeFdmaGhPYlE5R1c0NTk5S3FDNno1dGlZZGhOWFdoYVdMMDhqWkJV?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2dERktUaHpfVmZSWm54VmRyc1lWZ1hTOFJBWFRrWlMyZDM2amJOS3dhV3ZsY054VTRHaExRWTdxV2daWlBYNUljQkZ3YmdDUjVtNkZQQUFoc0ZmM1VtUUZLbzA5VWQ2bkVGSlJWcldPci1HWGJ2TU5kU21URjdSWWhJVnEyLUQ0clhjZTFB?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Sat, 26 Dec 2026",
+      "theme": "market_down",
+      "seed": "crude currency faces foreign fund oil outflows pressure",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY PRESSURE",
+      "headline": "Rupee under *Sustained* *Pressure* from crude oil rise",
+      "points": [
+        "Rupee under sustained pressure this week.",
+        "Crude oil prices have risen, adding pressure on the rupee.",
+        "Foreign fund outflows continue, weighing on the currency."
+      ],
+      "source": "Hindusthan Samachar English, www.thehawk.in"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A close‑up of Indian rupee notes stacked beside a barrel of crude oil on a trading desk."
+  },
+  "telegram_message_id": 3605,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Hindusthan Samachar English, www.thehawk.in\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMmo5QllodjZoRGJhbEZZVzd4YkNDVkpXcWdvM2ZaUF9fNkk2WThoeTBpelFpRmRmdzBZRkJWSWJXQURJekFmRFJuNHlQWWF6UVpWNERFZHRlM1VkTFlGU2hoOGtHbUNYam9LY3R3SGgtMy1fS1p3M0w0cldPUDY1TmlIZmFxdUlTVnRKTU5PWkZOQTJGdEVoNlVCbEQxb3BsdGMtSzNCeFhnQ3VrWW44NjhncldwMmhYaU9iakdacTNjMzRuM3ZIcmJVdTBSQ2JkeFdmaGhPYlE5R1c0NTk5S3FDNno1dGlZZGhOWFdoYVdMMDhqWkJV?oc=5 | https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2dERktUaHpfVmZSWm54VmRyc1lWZ1hTOFJBWFRrWlMyZDM2amJOS3dhV3ZsY054VTRHaExRWTdxV2daWlBYNUljQkZ3YmdDUjVtNkZQQUFoc0ZmM1VtUUZLbzA5VWQ2bkVGSlJWcldPci1HWGJ2TU5kU21URjdSWWhJVnEyLUQ0clhjZTFB?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rupee under Sustained Pressure from crude oil rise",
+  "telegram_media_ids": [
+    3604
+  ]
+}

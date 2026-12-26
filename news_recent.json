@@ -1,152 +1,5 @@
 [
   {
-    "when": "2026-12-24T10:12:54.456069+05:30",
-    "title": "Indian banking sector in 2026: RBI reforms, big bank deals and PSU lenders' strong run",
-    "bucket": "rbi_rates",
-    "lead": [
-      "2026",
-      "bank",
-      "banking",
-      "big",
-      "deals",
-      "lenders",
-      "psu",
-      "rbi",
-      "reforms",
-      "run",
-      "sector",
-      "strong"
-    ],
-    "tokens": [
-      "2026",
-      "bank",
-      "banking",
-      "big",
-      "deals",
-      "dec",
-      "lenders",
-      "nifty",
-      "psu",
-      "rbi",
-      "reforms",
-      "run",
-      "sector",
-      "strong"
-    ]
-  },
-  {
-    "when": "2026-12-24T10:26:58.087787+05:30",
-    "title": "Hotel Polo Towers shares list at discount of over 10% after retail portion remains undersubscribed",
-    "bucket": null,
-    "lead": [
-      "discount",
-      "hotel",
-      "list",
-      "polo",
-      "portion",
-      "remains",
-      "retail",
-      "towers",
-      "undersubscribed"
-    ],
-    "tokens": [
-      "debut",
-      "discount",
-      "hotel",
-      "ipo",
-      "list",
-      "make",
-      "polo",
-      "portion",
-      "price",
-      "remains",
-      "retail",
-      "towers",
-      "undersubscribed",
-      "weak"
-    ]
-  },
-  {
-    "when": "2026-12-24T12:42:19.827176+05:30",
-    "title": "Bengaluru-based Scripbox Wealth Managers confidentially files IPO papers with Sebi",
-    "bucket": null,
-    "lead": [
-      "based",
-      "bengaluru",
-      "confidentially",
-      "files",
-      "ipo",
-      "managers",
-      "papers",
-      "scripbox",
-      "sebi",
-      "wealth"
-    ],
-    "tokens": [
-      "accel",
-      "backed",
-      "based",
-      "bengaluru",
-      "confidentially",
-      "files",
-      "ipo",
-      "managers",
-      "papers",
-      "scripbox",
-      "sebi",
-      "wealth"
-    ]
-  },
-  {
-    "when": "2026-12-24T12:51:34.862240+05:30",
-    "title": "APPL Containers shares list at decent 6% premium after 8.5x bids for IPO",
-    "bucket": null,
-    "lead": [
-      "appl",
-      "bids",
-      "containers",
-      "decent",
-      "ipo",
-      "list",
-      "premium"
-    ],
-    "tokens": [
-      "appl",
-      "bids",
-      "containers",
-      "debut",
-      "decent",
-      "ipo",
-      "list",
-      "premium"
-    ]
-  },
-  {
-    "when": "2026-12-24T12:56:15.854636+05:30",
-    "title": "Top 10 stocks that delivered highest returns in 2026",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "delivered",
-      "highest",
-      "returns",
-      "top"
-    ],
-    "tokens": [
-      "2026",
-      "500",
-      "cupid",
-      "delivered",
-      "highest",
-      "nifty",
-      "returns",
-      "standout",
-      "sterlite",
-      "tech",
-      "top"
-    ]
-  },
-  {
     "when": "2026-12-24T17:25:46.252165+05:30",
     "title": "YES Bank shares surge 9.5% to over 2-month high, recover 34% from October lows to cross ₹20: What's behind the rally?",
     "bucket": null,
@@ -1126,6 +979,114 @@
       "investment",
       "ipo",
       "minted",
+      "years"
+    ]
+  },
+  {
+    "when": "2026-12-26T16:48:22.135852+05:30",
+    "title": "RBI opens new route for bad loan recovery: How foreign litigation funders can help Indian banks",
+    "bucket": "rbi_rates",
+    "lead": [
+      "bad",
+      "banks",
+      "foreign",
+      "funders",
+      "help",
+      "how",
+      "litigation",
+      "loan",
+      "opens",
+      "rbi",
+      "recovery",
+      "route"
+    ],
+    "tokens": [
+      "allows",
+      "bad",
+      "banks",
+      "debt",
+      "door",
+      "foreign",
+      "funders",
+      "help",
+      "how",
+      "litigation",
+      "loan",
+      "opens",
+      "overseas",
+      "rbi",
+      "recovery",
+      "route",
+      "use"
+    ]
+  },
+  {
+    "when": "2026-12-26T16:48:31.274319+05:30",
+    "title": "Weekly Currency Review: Rupee Faces Sustained Pressure from Rising Crude Oil Prices and Foreign Fund Outflows",
+    "bucket": "rupee_forex",
+    "lead": [
+      "crude",
+      "currency",
+      "faces",
+      "foreign",
+      "fund",
+      "oil",
+      "outflows",
+      "pressure",
+      "prices",
+      "review",
+      "rising",
+      "rupee",
+      "sustained",
+      "weekly"
+    ],
+    "tokens": [
+      "crude",
+      "currency",
+      "faces",
+      "foreign",
+      "fund",
+      "oil",
+      "outflows",
+      "pressure",
+      "prices",
+      "review",
+      "rising",
+      "rupee",
+      "sustained",
+      "weekly"
+    ]
+  },
+  {
+    "when": "2026-12-26T16:49:02.563606+05:30",
+    "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
+    "bucket": null,
+    "lead": [
+      "coal",
+      "darlings",
+      "dividend",
+      "haven",
+      "itc",
+      "missed",
+      "ntpc",
+      "ongc",
+      "payout",
+      "street",
+      "tcs",
+      "years"
+    ],
+    "tokens": [
+      "coal",
+      "darlings",
+      "dividend",
+      "haven",
+      "itc",
+      "missed",
+      "ntpc",
+      "ongc",
+      "payout",
+      "street",
+      "tcs",
       "years"
     ]
   }

@@ -1,0 +1,106 @@
+{
+  "id": "12261648-19bf8",
+  "kind": "news",
+  "created": "2026-12-26T16:48:59.932071+05:30",
+  "images": [
+    "media/2026-12-26/news-164859-5846_1.jpg"
+  ],
+  "caption": "Stock market news | TCS joins 10-year dividend darlings list\n\nMint reported on 26 December 2026 that ten Indian stocks - TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL - have paid dividends every year for the past decade.\n\nRegular payouts show strong cash generation and appeal to income-focused investors, even as the stocks showed mixed performance over the last year.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Dividends #IndianStocks #Investing #TickerMarketIndia",
+  "threads_text": "Stock market news | TCS joins 10-year dividend darlings list\n\nMint reported on 26 December 2026 that ten Indian stocks - TCS, Infosys, HCLTech, ITC, NTPC, ONGC, Power Grid, Coal India, Indian Oil and CRISIL - have paid dividends every year for the past decade.\n\nRegular payouts show strong cash generation and appeal to income-focused investors, even as the stocks showed mixed performance over the last year.\n\n#StockMarketIndia #Dividends #IndianStocks #Investing #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TCS ₹2,474.90 (-1.00%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "INFY ₹1,083.50 (-2.03%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "HCLTECH ₹1,394.00 (-2.18%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 26 Dec 2026",
+      "theme": "market_down",
+      "seed": "coal darlings dividend haven itc missed ntpc ongc",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Tata Consultancy Services Ltd",
+          "symbol": "TCS",
+          "price": 2474.9,
+          "chg": -25.1,
+          "pct": -1.0,
+          "time_text": "24 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Infosys Ltd",
+          "symbol": "INFY",
+          "price": 1083.5,
+          "chg": -22.5,
+          "pct": -2.03,
+          "time_text": "24 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "HCL Technologies Ltd",
+          "symbol": "HCLTECH",
+          "price": 1394.0,
+          "chg": -31.0,
+          "pct": -2.18,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND Darlings",
+      "headline": "TCS joins *10-year* *dividend* darlings list",
+      "points": [
+        "TCS, Infosys, HCLTech and nine others paid dividends each year for ten years.",
+        "State-run firms like NTPC and ONGC issued dividends multiple times annually.",
+        "One-year stock performance varied across the ten dividend darlings."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A close‑up of a corporate annual report opened on a desk beside a pen, with a backdrop of a stock market ticker board."
+  },
+  "telegram_message_id": 3607,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ TCS ₹2,474.90 (-1.00%): NSE = Yahoo\n✅ INFY ₹1,083.50 (-2.03%): NSE = Yahoo\n✅ HCLTECH ₹1,394.00 (-2.18%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - TCS joins 10-year dividend darlings list",
+  "telegram_media_ids": [
+    3606
+  ]
+}
