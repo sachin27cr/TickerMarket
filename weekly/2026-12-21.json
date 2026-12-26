@@ -1,0 +1,911 @@
+{
+  "groups": {
+    "Large Cap": {
+      "index": "NIFTY 100",
+      "ath": [
+        {
+          "symbol": "DIVISLAB",
+          "name": "Divi's Labs",
+          "close": 12929.0,
+          "week_pct": 2.165152113789016,
+          "level": 13040.0
+        },
+        {
+          "symbol": "HAL",
+          "name": "HAL",
+          "close": 5678.0,
+          "week_pct": 2.0947586082891307,
+          "level": 5965.0
+        },
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "close": 8335.0,
+          "week_pct": -0.9035786470098681,
+          "level": 8530.0
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharma",
+          "close": 2130.5,
+          "week_pct": -1.8564584484982576,
+          "level": 2182.199951171875
+        }
+      ],
+      "low": [
+        {
+          "symbol": "AMBUJACEM",
+          "name": "Ambuja Cements",
+          "close": 327.9,
+          "week_pct": -3.8416422287390097,
+          "level": 315.5
+        },
+        {
+          "symbol": "VEDL",
+          "name": "Vedanta",
+          "close": 222.0,
+          "week_pct": -3.7878131229955834,
+          "level": 221.1199951171875
+        },
+        {
+          "symbol": "JIOFIN",
+          "name": "Jio Financial",
+          "close": 203.1,
+          "week_pct": -3.3409480296973206,
+          "level": 200.32000732421875
+        },
+        {
+          "symbol": "PFC",
+          "name": "PFC",
+          "close": 304.8,
+          "week_pct": -3.3301617507136063,
+          "level": 299.0
+        },
+        {
+          "symbol": "TATAPOWER",
+          "name": "Tata Power",
+          "close": 316.9,
+          "week_pct": -1.8733550085152535,
+          "level": 314.6000061035156
+        },
+        {
+          "symbol": "COALINDIA",
+          "name": "Coal India",
+          "close": 383.0,
+          "week_pct": -1.3268066469148467,
+          "level": 380.04998779296875
+        }
+      ],
+      "ath_count": 4,
+      "low_count": 6,
+      "checked": 97
+    },
+    "Mid Cap": {
+      "index": "NIFTY MIDCAP 150",
+      "ath": [
+        {
+          "symbol": "LAURUSLABS",
+          "name": "Laurus Labs",
+          "close": 2916.0,
+          "week_pct": 7.217707835423032,
+          "level": 2931.300048828125
+        },
+        {
+          "symbol": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals",
+          "close": 3292.8,
+          "week_pct": 1.4261512397967098,
+          "level": 3355.199951171875
+        },
+        {
+          "symbol": "AUROPHARMA",
+          "name": "Aurobindo Pharma",
+          "close": 1928.5,
+          "week_pct": -0.04664662589406504,
+          "level": 1978.0
+        },
+        {
+          "symbol": "GROWW",
+          "name": "Billionbrains Garage Ventures",
+          "close": 239.82,
+          "week_pct": -2.559726962457342,
+          "level": 247.63999938964844
+        },
+        {
+          "symbol": "COFORGE",
+          "name": "Coforge",
+          "close": 2180.0,
+          "week_pct": -6.437768240343347,
+          "level": 2353.0
+        }
+      ],
+      "low": [
+        {
+          "symbol": "WAAREEENER",
+          "name": "Waaree Energies",
+          "close": 1924.0,
+          "week_pct": -9.202453987730062,
+          "level": 1892.0
+        },
+        {
+          "symbol": "SUZLON",
+          "name": "Suzlon",
+          "close": 31.0,
+          "week_pct": -7.3520621637776475,
+          "level": 30.530000686645508
+        },
+        {
+          "symbol": "ASTRAL",
+          "name": "Astral",
+          "close": 1132.0,
+          "week_pct": -7.311880782772453,
+          "level": 1120.199951171875
+        },
+        {
+          "symbol": "TIINDIA",
+          "name": "Tube Investments",
+          "close": 1985.7,
+          "week_pct": -5.7570004746084456,
+          "level": 1980.4000244140625
+        },
+        {
+          "symbol": "IOB",
+          "name": "Indian Overseas Bank",
+          "close": 27.79,
+          "week_pct": -5.3151618398637215,
+          "level": 27.0
+        },
+        {
+          "symbol": "PATANJALI",
+          "name": "Patanjali Foods",
+          "close": 297.35,
+          "week_pct": -4.511881824020538,
+          "level": 294.8999938964844
+        },
+        {
+          "symbol": "NLCINDIA",
+          "name": "NLC India",
+          "close": 219.59,
+          "week_pct": -4.434676647227782,
+          "level": 212.75
+        },
+        {
+          "symbol": "SUPREMEIND",
+          "name": "Supreme Industries",
+          "close": 2891.9,
+          "week_pct": -3.8501180303886597,
+          "level": 2872.800048828125
+        },
+        {
+          "symbol": "PIIND",
+          "name": "PI Industries",
+          "close": 1278.0,
+          "week_pct": -3.750564844103024,
+          "level": 1270.0
+        },
+        {
+          "symbol": "KEI",
+          "name": "KEI Industries",
+          "close": 3522.4,
+          "week_pct": -3.2732864674868143,
+          "level": 3510.60009765625
+        },
+        {
+          "symbol": "M&MFIN",
+          "name": "M&MFIN",
+          "close": 255.3,
+          "week_pct": -3.1670775649535243,
+          "level": 245.8000030517578
+        },
+        {
+          "symbol": "IRCTC",
+          "name": "IRCTC",
+          "close": 425.35,
+          "week_pct": -2.854858969966884,
+          "level": 424.20001220703125
+        },
+        {
+          "symbol": "NMDC",
+          "name": "NMDC",
+          "close": 65.1,
+          "week_pct": -2.7632561613144264,
+          "level": 64.48999786376953
+        },
+        {
+          "symbol": "COCHINSHIP",
+          "name": "Cochin Shipyard",
+          "close": 1065.0,
+          "week_pct": -2.69529465509365,
+          "level": 1058.5
+        },
+        {
+          "symbol": "PAGEIND",
+          "name": "Page Industries",
+          "close": 29500.0,
+          "week_pct": -2.495455296645183,
+          "level": 28800.0
+        },
+        {
+          "symbol": "RECLTD",
+          "name": "REC",
+          "close": 279.85,
+          "week_pct": -2.3211169284467634,
+          "level": 274.3500061035156
+        },
+        {
+          "symbol": "GODFRYPHLP",
+          "name": "Godfrey Phillips India",
+          "close": 1622.0,
+          "week_pct": -2.0531400966183577,
+          "level": 1595.0
+        },
+        {
+          "symbol": "HINDCOPPER",
+          "name": "Hindustan Copper",
+          "close": 377.5,
+          "week_pct": -1.6799062377913763,
+          "level": 371.1000061035156
+        },
+        {
+          "symbol": "RVNL",
+          "name": "RVNL",
+          "close": 183.5,
+          "week_pct": -1.1314655172413763,
+          "level": 176.8000030517578
+        },
+        {
+          "symbol": "CONCOR",
+          "name": "Container Corporation of India",
+          "close": 400.0,
+          "week_pct": -0.5840685969926737,
+          "level": 393.8500061035156
+        },
+        {
+          "symbol": "AIAENG",
+          "name": "AIA Engineering",
+          "close": 3117.5,
+          "week_pct": -0.5137860607607834,
+          "level": 3082.0
+        },
+        {
+          "symbol": "NTPCGREEN",
+          "name": "NTPC Green",
+          "close": 79.02,
+          "week_pct": -0.16424510423248218,
+          "level": 78.1500015258789
+        },
+        {
+          "symbol": "DALBHARAT",
+          "name": "Dalmia Bharat",
+          "close": 1304.9,
+          "week_pct": 0.08436876821599451,
+          "level": 1279.199951171875
+        },
+        {
+          "symbol": "ESCORTS",
+          "name": "Escorts Kubota",
+          "close": 2409.3,
+          "week_pct": 0.8666164280331689,
+          "level": 2310.0
+        }
+      ],
+      "ath_count": 5,
+      "low_count": 24,
+      "checked": 150
+    },
+    "Small Cap": {
+      "index": "NIFTY SMALLCAP 250",
+      "ath": [
+        {
+          "symbol": "BELRISE",
+          "name": "Belrise Industries",
+          "close": 294.64,
+          "week_pct": 21.636461214548156,
+          "level": 298.0
+        },
+        {
+          "symbol": "ENGINERSIN",
+          "name": "Engineers India",
+          "close": 333.65,
+          "week_pct": 9.970336189848386,
+          "level": 342.79998779296875
+        },
+        {
+          "symbol": "AEGISLOG",
+          "name": "Aegis Logistics",
+          "close": 1576.6,
+          "week_pct": 7.353942530300968,
+          "level": 1593.5
+        },
+        {
+          "symbol": "ACUTAAS",
+          "name": "Acutaas Chemicals",
+          "close": 4540.0,
+          "week_pct": 6.733120180552935,
+          "level": 4568.0
+        },
+        {
+          "symbol": "SAILIFE",
+          "name": "Sai Life Sciences",
+          "close": 2250.6,
+          "week_pct": 6.547365431046713,
+          "level": 2258.0
+        },
+        {
+          "symbol": "FORCEMOT",
+          "name": "Force Motors",
+          "close": 26525.0,
+          "week_pct": 4.8211815846670625,
+          "level": 27100.0
+        },
+        {
+          "symbol": "AETHER",
+          "name": "Aether Industries",
+          "close": 2084.8,
+          "week_pct": 3.4332208771581803,
+          "level": 2112.300048828125
+        },
+        {
+          "symbol": "PRIVISCL",
+          "name": "Privi Speciality Chemicals",
+          "close": 4116.5,
+          "week_pct": 3.343961037330852,
+          "level": 4209.0
+        },
+        {
+          "symbol": "DATAPATTNS",
+          "name": "Data Patterns",
+          "close": 5225.6,
+          "week_pct": 2.5632973503434813,
+          "level": 5390.0
+        },
+        {
+          "symbol": "AEGISVOPAK",
+          "name": "Aegis Vopak Terminals",
+          "close": 318.9,
+          "week_pct": 2.0970065631502974,
+          "level": 332.8500061035156
+        },
+        {
+          "symbol": "HONASA",
+          "name": "Honasa Consumer",
+          "close": 575.35,
+          "week_pct": 0.532937270662252,
+          "level": 584.2000122070312
+        },
+        {
+          "symbol": "INOXINDIA",
+          "name": "INOX India",
+          "close": 2686.8,
+          "week_pct": 0.4261045077371642,
+          "level": 2783.89990234375
+        },
+        {
+          "symbol": "MINDACORP",
+          "name": "Minda Corporation",
+          "close": 815.9,
+          "week_pct": -1.6276826621654208,
+          "level": 835.0999755859375
+        },
+        {
+          "symbol": "URBANCO",
+          "name": "Urban Company",
+          "close": 200.67,
+          "week_pct": -2.7054545454545513,
+          "level": 208.89999389648438
+        },
+        {
+          "symbol": "ANURAS",
+          "name": "Anupam Rasayan India",
+          "close": 1331.3,
+          "week_pct": -7.0256302814442435,
+          "level": 1451.5
+        }
+      ],
+      "low": [
+        {
+          "symbol": "TEGA",
+          "name": "Tega Industries",
+          "close": 1372.1,
+          "week_pct": -8.939474382797986,
+          "level": 1345.5999755859375
+        },
+        {
+          "symbol": "CREDITACC",
+          "name": "Creditaccess Grameen",
+          "close": 866.2,
+          "week_pct": -6.749919259338996,
+          "level": 864.2999877929688
+        },
+        {
+          "symbol": "ZEEL",
+          "name": "Zee Entertainment Enterprises",
+          "close": 59.38,
+          "week_pct": -6.679239352506679,
+          "level": 58.72999954223633
+        },
+        {
+          "symbol": "JPPOWER",
+          "name": "Jaiprakash Power Ventures",
+          "close": 10.92,
+          "week_pct": -6.586826347305386,
+          "level": 10.739999771118164
+        },
+        {
+          "symbol": "INTELLECT",
+          "name": "Intellect Design Arena",
+          "close": 480.5,
+          "week_pct": -6.371784879189408,
+          "level": 475.0
+        },
+        {
+          "symbol": "INDIACEM",
+          "name": "India Cements",
+          "close": 251.25,
+          "week_pct": -5.8812511706312005,
+          "level": 250.10000610351562
+        },
+        {
+          "symbol": "ZFCVINDIA",
+          "name": "ZFCVINDIA",
+          "close": 1951.0,
+          "week_pct": -4.493831995300566,
+          "level": 1913.0999755859375
+        },
+        {
+          "symbol": "INDIAMART",
+          "name": "Indiamart Intermesh",
+          "close": 1446.0,
+          "week_pct": -4.47879508521601,
+          "level": 1424.4000244140625
+        },
+        {
+          "symbol": "ATUL",
+          "name": "Atul",
+          "close": 4840.0,
+          "week_pct": -4.3667259434894286,
+          "level": 4811.5
+        },
+        {
+          "symbol": "RPOWER",
+          "name": "Reliance Power",
+          "close": 15.28,
+          "week_pct": -4.080351537978659,
+          "level": 15.109999656677246
+        },
+        {
+          "symbol": "TTML",
+          "name": "TTML",
+          "close": 29.48,
+          "week_pct": -3.597122302158266,
+          "level": 28.959999084472656
+        },
+        {
+          "symbol": "IRB",
+          "name": "IRB Infrastructure Developers",
+          "close": 15.63,
+          "week_pct": -3.0998140111593195,
+          "level": 15.5600004196167
+        },
+        {
+          "symbol": "NCC",
+          "name": "NCC",
+          "close": 112.81,
+          "week_pct": -2.9841761265909863,
+          "level": 109.80000305175781
+        },
+        {
+          "symbol": "BATAINDIA",
+          "name": "Bata India",
+          "close": 583.05,
+          "week_pct": -2.889740173217859,
+          "level": 581.0999755859375
+        },
+        {
+          "symbol": "AFCONS",
+          "name": "Afcons Infrastructure",
+          "close": 188.43,
+          "week_pct": -2.7909616178291357,
+          "level": 187.8800048828125
+        },
+        {
+          "symbol": "AWL",
+          "name": "AWL Agri Business",
+          "close": 152.83,
+          "week_pct": -2.724205970339253,
+          "level": 152.25999450683594
+        },
+        {
+          "symbol": "ACC",
+          "name": "ACC",
+          "close": 1048.8,
+          "week_pct": -2.6545387042881132,
+          "level": 1017.0999755859375
+        },
+        {
+          "symbol": "KSB",
+          "name": "Ksb",
+          "close": 606.35,
+          "week_pct": -2.429801271220536,
+          "level": 601.0999755859375
+        },
+        {
+          "symbol": "BSOFT",
+          "name": "Birlasoft",
+          "close": 265.25,
+          "week_pct": -1.136787178531499,
+          "level": 262.6499938964844
+        },
+        {
+          "symbol": "CHAMBLFERT",
+          "name": "CHAMBLFERT",
+          "close": 335.35,
+          "week_pct": -1.018299881936242,
+          "level": 332.70001220703125
+        },
+        {
+          "symbol": "CLEAN",
+          "name": "Clean Science and Technology",
+          "close": 626.0,
+          "week_pct": -0.8552423186569492,
+          "level": 604.0999755859375
+        },
+        {
+          "symbol": "ANANTRAJ",
+          "name": "Anant Raj",
+          "close": 411.55,
+          "week_pct": 0.09728809436945983,
+          "level": 381.54998779296875
+        },
+        {
+          "symbol": "APTUS",
+          "name": "APTUS",
+          "close": 165.1,
+          "week_pct": 0.5481120584652898,
+          "level": 152.5
+        },
+        {
+          "symbol": "AADHARHFC",
+          "name": "Aadhar Housing Finance",
+          "close": 402.75,
+          "week_pct": 1.2316199572703221,
+          "level": 389.45001220703125
+        },
+        {
+          "symbol": "FIVESTAR",
+          "name": "Five-Star Business Finance",
+          "close": 349.15,
+          "week_pct": 1.2909776617348385,
+          "level": 333.79998779296875
+        },
+        {
+          "symbol": "MANAPPURAM",
+          "name": "Manappuram Finance",
+          "close": 260.0,
+          "week_pct": 1.9607843137254901,
+          "level": 236.35000610351562
+        },
+        {
+          "symbol": "MMTC",
+          "name": "MMTC",
+          "close": 51.33,
+          "week_pct": 2.8451212181927503,
+          "level": 47.599998474121094
+        },
+        {
+          "symbol": "INOXWIND",
+          "name": "Inox Wind",
+          "close": 52.83,
+          "week_pct": 7.816326530612241,
+          "level": 47.66999816894531
+        },
+        {
+          "symbol": "JBMA",
+          "name": "JBM Auto",
+          "close": 480.45,
+          "week_pct": 11.940820130475304,
+          "level": 406.1499938964844
+        }
+      ],
+      "ath_count": 15,
+      "low_count": 29,
+      "checked": 248
+    },
+    "Micro Cap": {
+      "index": "NIFTY MICROCAP 250",
+      "ath": [
+        {
+          "symbol": "LUMAXTECH",
+          "name": "Lumax Auto Technologies",
+          "close": 2594.8,
+          "week_pct": 6.305051415461514,
+          "level": 2624.89990234375
+        },
+        {
+          "symbol": "PARAS",
+          "name": "PARAS",
+          "close": 1577.0,
+          "week_pct": 6.023934382143331,
+          "level": 1662.0
+        },
+        {
+          "symbol": "PGIL",
+          "name": "Pearl Global Industries",
+          "close": 1729.7,
+          "week_pct": 1.8969072164948482,
+          "level": 1774.4000244140625
+        },
+        {
+          "symbol": "SHAILY",
+          "name": "Shaily Engineering Plastics",
+          "close": 3868.3,
+          "week_pct": 1.8107645742860952,
+          "level": 3925.0
+        },
+        {
+          "symbol": "CENTUM",
+          "name": "Centum Electronics",
+          "close": 5343.4,
+          "week_pct": 1.49871782695412,
+          "level": 5472.2001953125
+        },
+        {
+          "symbol": "UNIMECH",
+          "name": "UNIMECH",
+          "close": 2001.7,
+          "week_pct": -0.2591060840101672,
+          "level": 2126.0
+        },
+        {
+          "symbol": "DYNAMATECH",
+          "name": "Dynamatic Technologies",
+          "close": 14758.0,
+          "week_pct": -0.45193929173693087,
+          "level": 15380.0
+        },
+        {
+          "symbol": "SHREEJISPG",
+          "name": "Shreeji Shipping Global",
+          "close": 938.3,
+          "week_pct": -2.087029114056141,
+          "level": 971.0
+        },
+        {
+          "symbol": "THELEELA",
+          "name": "Leela Palaces Hotels & Resorts",
+          "close": 745.7,
+          "week_pct": -5.976547724120537,
+          "level": 805.0
+        }
+      ],
+      "low": [
+        {
+          "symbol": "WAAREERTL",
+          "name": "Waaree Renewable Technologies",
+          "close": 616.8,
+          "week_pct": -10.750976703805538,
+          "level": 614.0499877929688
+        },
+        {
+          "symbol": "AURIONPRO",
+          "name": "Aurionpro Solutions",
+          "close": 517.5,
+          "week_pct": -9.551690990124964,
+          "level": 509.3999938964844
+        },
+        {
+          "symbol": "BORORENEW",
+          "name": "Borosil Renewables",
+          "close": 351.1,
+          "week_pct": -7.93234561426511,
+          "level": 343.3500061035156
+        },
+        {
+          "symbol": "ELECTCAST",
+          "name": "Electrosteel Castings",
+          "close": 55.6,
+          "week_pct": -7.2405739072405675,
+          "level": 55.349998474121094
+        },
+        {
+          "symbol": "ABFRL",
+          "name": "ABFRL",
+          "close": 32.97,
+          "week_pct": -6.494611457742483,
+          "level": 32.900001525878906
+        },
+        {
+          "symbol": "NEWGEN",
+          "name": "Newgen Software Technologies",
+          "close": 367.35,
+          "week_pct": -6.383792048929653,
+          "level": 366.0
+        },
+        {
+          "symbol": "TRANSRAILL",
+          "name": "Transrail Lighting",
+          "close": 381.45,
+          "week_pct": -6.289153666625727,
+          "level": 380.0
+        },
+        {
+          "symbol": "ARVINDFASN",
+          "name": "Arvind Fashions",
+          "close": 303.6,
+          "week_pct": -5.228656157327922,
+          "level": 272.3999938964844
+        },
+        {
+          "symbol": "DBL",
+          "name": "Dilip Buildcon",
+          "close": 352.55,
+          "week_pct": -4.677571988644048,
+          "level": 346.5
+        },
+        {
+          "symbol": "FINPIPE",
+          "name": "Finolex Industries",
+          "close": 130.74,
+          "week_pct": -4.17063695668108,
+          "level": 130.5500030517578
+        },
+        {
+          "symbol": "VIPIND",
+          "name": "VIP Industries",
+          "close": 218.58,
+          "week_pct": -3.1288778585357093,
+          "level": 215.8699951171875
+        },
+        {
+          "symbol": "SHARDACROP",
+          "name": "Sharda Cropchem",
+          "close": 625.2,
+          "week_pct": -2.926791398183357,
+          "level": 620.0999755859375
+        },
+        {
+          "symbol": "KNRCON",
+          "name": "KNR Constructions",
+          "close": 95.13,
+          "week_pct": -2.6902618657937905,
+          "level": 92.66000366210938
+        },
+        {
+          "symbol": "GMRP&UI",
+          "name": "GMR Power and Urban Infra",
+          "close": 85.27,
+          "week_pct": -2.548571428571433,
+          "level": 83.72000122070312
+        },
+        {
+          "symbol": "PICCADIL",
+          "name": "Piccadily Agro Industries",
+          "close": 428.2,
+          "week_pct": -1.788990825688076,
+          "level": 415.0
+        },
+        {
+          "symbol": "GSFC",
+          "name": "GSFC",
+          "close": 131.44,
+          "week_pct": -1.5283188492658017,
+          "level": 129.5500030517578
+        },
+        {
+          "symbol": "LATENTVIEW",
+          "name": "Latent View Analytics",
+          "close": 180.9,
+          "week_pct": -1.4705882352941115,
+          "level": 176.14999389648438
+        },
+        {
+          "symbol": "SANDUMA",
+          "name": "Sandur Manganese & Iron Ores",
+          "close": 152.15,
+          "week_pct": -1.2782247599273286,
+          "level": 146.6999969482422
+        },
+        {
+          "symbol": "SENCO",
+          "name": "Senco Gold",
+          "close": 276.95,
+          "week_pct": -0.8946144211844695,
+          "level": 267.04998779296875
+        },
+        {
+          "symbol": "HGINFRA",
+          "name": "H.G. Infra Engineering",
+          "close": 361.15,
+          "week_pct": -0.8102169733589798,
+          "level": 354.0
+        },
+        {
+          "symbol": "PRAJIND",
+          "name": "Praj Industries",
+          "close": 230.37,
+          "week_pct": -0.4408142097756956,
+          "level": 222.14999389648438
+        },
+        {
+          "symbol": "SHAKTIPUMP",
+          "name": "Shakti Pumps",
+          "close": 345.45,
+          "week_pct": 0.27576197387517815,
+          "level": 330.1000061035156
+        },
+        {
+          "symbol": "RALLIS",
+          "name": "Rallis India",
+          "close": 179.11,
+          "week_pct": 0.6518685023883255,
+          "level": 174.9499969482422
+        },
+        {
+          "symbol": "IONEXCHANG",
+          "name": "ION Exchange",
+          "close": 255.95,
+          "week_pct": 2.977268155300735,
+          "level": 241.5500030517578
+        },
+        {
+          "symbol": "CSBBANK",
+          "name": "CSB Bank",
+          "close": 280.15,
+          "week_pct": 3.167004234947511,
+          "level": 256.6000061035156
+        },
+        {
+          "symbol": "EQUITASBNK",
+          "name": "Equitas Small Finance Bank",
+          "close": 49.91,
+          "week_pct": 3.8277511961722412,
+          "level": 45.93000030517578
+        },
+        {
+          "symbol": "NETWORK18",
+          "name": "Network18 Media & Investments",
+          "close": 24.4,
+          "week_pct": 4.139991463935122,
+          "level": 22.219999313354492
+        }
+      ],
+      "ath_count": 9,
+      "low_count": 27,
+      "checked": 250
+    }
+  },
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (18 Dec -> 24 Dec); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 97 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 24 52-week lows"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 248 stocks checked; 15 all-time highs, 29 52-week lows; 7 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 9 all-time highs, 27 52-week lows; 9 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "3 stock(s) left out - Yahoo history does not match NSE closes: BOSCHLTD, TMPV, USHAMART"
+    ]
+  ]
+}
