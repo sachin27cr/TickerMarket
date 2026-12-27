@@ -1,0 +1,73 @@
+{
+  "id": "12271812-7b8f4",
+  "kind": "news",
+  "created": "2026-12-27T18:12:45.327403+05:30",
+  "images": [
+    "media/2026-12-27/news-181245-1106_1.jpg"
+  ],
+  "caption": "Stock market news | Olectra Greentech wins ₹800 crore order for 700 electric buses\n\nOlectra Greentech secured an order from Bengaluru Metropolitan Transport Corporation, via its subsidiary Evey Trans, to supply 700 electric buses. The contract is valued at about ₹800 crore and calls for delivery within 20 months.\n\nThe deal includes 12-year maintenance and will see the buses used for intra-city routes in Bengaluru under a Gross Cost Contract, highlighting growing demand for electric public transport in India.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #OlectraGreentech #ElectricBuses #BMTC #TickerMarketIndia",
+  "threads_text": "Stock market news | Olectra Greentech wins ₹800 crore order for 700 electric buses\n\nOlectra Greentech secured an order from Bengaluru Metropolitan Transport Corporation, via its subsidiary Evey Trans, to supply 700 electric buses. The contract is valued at about ₹800 crore and calls for delivery within 20 months.\n\n#StockMarketIndia #OlectraGreentech #ElectricBuses #BMTC #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "OLECTRA: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/olectra-greentech-share-price-automaker-bags-rs-800-crore-order-to-supply-700-electric-buses-to-bmtc-20061062.htm | https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sun, 27 Dec 2026",
+      "theme": "market_up",
+      "seed": "800 bmtc bus crore electric focus greentech olectra",
+      "tone": null,
+      "quotes": [],
+      "label": "BIG ORDER WIN",
+      "headline": "Olectra Greentech wins *₹800 crore* order for *700* electric buses",
+      "points": [
+        "Olectra Greentech will deliver 700 buses over 20 months.",
+        "The contract is worth approximately ₹800 crore and includes 12-year maintenance.",
+        "Buses will run intra-city in Bengaluru under a Gross Cost Contract model."
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A line of electric buses parked at a Bengaluru bus depot under a clear sky."
+  },
+  "telegram_message_id": 3624,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 2.0 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ OLECTRA: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/olectra-greentech-share-price-automaker-bags-rs-800-crore-order-to-supply-700-electric-buses-to-bmtc-20061062.htm | https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Olectra Greentech wins ₹800 crore order for 700 electric buses",
+  "telegram_media_ids": [
+    3623
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "12271809-3129e",
+  "kind": "news",
+  "created": "2026-12-27T18:09:56.039344+05:30",
+  "images": [
+    "media/2026-12-27/news-180956-3162_1.jpg"
+  ],
+  "caption": "Stock market news | Eternal logs ₹500 crore orders on Christmas\n\nOn Christmas Day, Eternal's platforms Blinkit, Zomato and District together generated net order value exceeding ₹500 crore, with over one crore customers placing orders. This marks a significant volume milestone for the company.\n\nThe strong demand highlights the platform's reach and consumer appetite, especially compared with its prior record of ₹700 crore on Dhanteras, indicating seasonal spikes in order activity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Eternal #IndiaStocks #OrderMilestone #TickerMarketIndia",
+  "threads_text": "Stock market news | Eternal logs ₹500 crore orders on Christmas\n\nOn Christmas Day, Eternal's platforms Blinkit, Zomato and District together generated net order value exceeding ₹500 crore, with over one crore customers placing orders. This marks a significant volume milestone for the company.\n\n#StockMarketIndia #Eternal #IndiaStocks #OrderMilestone #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 6 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "ETERNAL: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Zomato\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html | https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Sun, 27 Dec 2026",
+      "theme": "market_up",
+      "seed": "500 across blinkit christmas district eternal focus hitting",
+      "tone": null,
+      "quotes": [],
+      "label": "BIG ORDER WIN",
+      "headline": "Eternal logs *₹500 crore* orders on *Christmas*",
+      "points": [
+        "Eternal recorded net order value above *₹500 crore* on Christmas across Blinkit, Zomato, District.",
+        "More than *one crore* customers placed orders on that day.",
+        "Previous highest single-day order value was *₹700 crore* on 6 November Dhanteras."
+      ],
+      "source": "BusinessLine, Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A busy warehouse with rows of parcels, delivery scooters lined up, and a large screen displaying order statistics."
+  },
+  "telegram_message_id": 3620,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Mint\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 6 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ ETERNAL: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n⚠️ no NSE listing matched \"Zomato\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html | https://www.thehindubusinessline.com/companies/eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/article71861668.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Eternal logs ₹500 crore orders on Christmas",
+  "telegram_media_ids": [
+    3619
+  ]
+}
