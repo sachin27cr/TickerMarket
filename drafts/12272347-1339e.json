@@ -1,0 +1,69 @@
+{
+  "id": "12272347-1339e",
+  "kind": "news",
+  "created": "2026-12-27T23:47:06.088955+05:30",
+  "images": [
+    "media/2026-12-27/news-234706-7282_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty faces first loss as gold rush fades\n\nOn 27 December 2026 the market data showed the government leading all 2026 IPO issuers. At the same time gold-related buying slowed, and the Nifty index was on track for its first loss of the year.\n\nThe drop ends a ten-year winning streak for Nifty and Sensex, indicating a shift in investor sentiment and could affect future market direction.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #Sensex #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty faces first loss as gold rush fades\n\nOn 27 December 2026 the market data showed the government leading all 2026 IPO issuers. At the same time gold-related buying slowed, and the Nifty index was on track for its first loss of the year.\n\nThe drop ends a ten-year winning streak for Nifty and Sensex, indicating a shift in investor sentiment and could affect future market direction.\n\n#StockMarketIndia #Nifty #Sensex #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, The Siasat Daily"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdm04dEh4WkhQYjNJNzRoXzRkcVZ0eGFlRTB2ajlqSGZnd3l3SThyanRFYlh6MmJ5MUNrQUt4VWs4TmFSN3Q2Nl9xbDBCSnF4TERya1RiSkNSMllJa1NzWDBYT3F1c3JDUmdMQzFiZU01VzJuNlZSZWRJWThEUkRFU1lTTEVCNVd0eHB4VHNEaDI3elFrMG5OTS1qTEVFYzVobjROaXYxOUNwSW1VWWk0OHFRc1phYmFvTVRfLTVRRDYyZGxxSThWSEtCUDR2N2ZTSDc1c9IB2gFBVV95cUxQY21HTHkya2xGQzhTQ1RPaUZKdHJaSEdJQ2hXN1hISmhzS1VIZGNXenBkX0R5WmhBN3hjWHE0VHRBZGN4X242SmctSkF1cEEzNTU0Ri1qZURHQkdqRHJ5RHlHcGlCdVhJZXVyN0ZBTjZqVEFtRk81eXJaSTM4cFJWUzU4TlZ1R2hGODdjWkU0ZXRQWkh4WVNxR3l5UlY5WXRrUllreEhKamNQaFNaSGpEN1BPdzZDNGs4YkZackhhUjQ1MXducTY2XzVHc3pDSVM2WTVWV01oMkdxZw?oc=5 | https://news.google.com/rss/articles/CBMingFBVV95cUxQc1I0S2tfNWYwZUdzVUJkVVQtLWE0NG1WMVRMd1dIRVdzUUE0Y1pUWmNVRG9ITHFUbFNWNV9COElVYlZQeWVQb3QxX2pmZ1FjRmdmVDhQTUhHYjJGQ19CZ25Venc1LWRKM1lRR2F5T0g5WDNUYnFRM1dwbkZCXzV5Nm0xcUMyZjVnVXM5RlQ3NFo2R3RTVHM5bmNNcDVRUdIBowFBVV95cUxOYUM0dGFzNWxzcjJKVF9JQkhUcEJub1BDcExNUEpiN3dFUy1GbTlJenBCbER5bG1DQXVvc2JSTzVMMUM2dVgxSGNDSEhSR0xzRWNFa29Rc2wzbnZSVWdiMEdLY0NNbElzWURzSjZjWExud3FtcDdRUElXc2NkLTIxMG1fMDJlbHYwbmhpUGtUN1RuRVczYnhid1IxTDh4RG1mN3Jn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Sun, 27 Dec 2026",
+      "theme": "market_down",
+      "seed": "1st 2026 fades gold govt ipos loss nifty",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET TURN",
+      "headline": "Nifty faces *first* loss as *gold* rush fades",
+      "points": [
+        "Government leads 2026 IPO listings, topping all issuers.",
+        "Nifty poised for its first loss, ending a decade-long rally.",
+        "Gold-related investments lose momentum as market sentiment shifts."
+      ],
+      "source": "Business Standard, The Siasat Daily"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large screens displaying falling market charts and a dimmed gold bar silhouette in the background."
+  },
+  "telegram_message_id": 3635,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, The Siasat Daily\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdm04dEh4WkhQYjNJNzRoXzRkcVZ0eGFlRTB2ajlqSGZnd3l3SThyanRFYlh6MmJ5MUNrQUt4VWs4TmFSN3Q2Nl9xbDBCSnF4TERya1RiSkNSMllJa1NzWDBYT3F1c3JDUmdMQzFiZU01VzJuNlZSZWRJWThEUkRFU1lTTEVCNVd0eHB4VHNEaDI3elFrMG5OTS1qTEVFYzVobjROaXYxOUNwSW1VWWk0OHFRc1phYmFvTVRfLTVRRDYyZGxxSThWSEtCUDR2N2ZTSDc1c9IB2gFBVV95cUxQY21HTHkya2xGQzhTQ1RPaUZKdHJaSEdJQ2hXN1hISmhzS1VIZGNXenBkX0R5WmhBN3hjWHE0VHRBZGN4X242SmctSkF1cEEzNTU0Ri1qZURHQkdqRHJ5RHlHcGlCdVhJZXVyN0ZBTjZqVEFtRk81eXJaSTM4cFJWUzU4TlZ1R2hGODdjWkU0ZXRQWkh4WVNxR3l5UlY5WXRrUllreEhKamNQaFNaSGpEN1BPdzZDNGs4YkZackhhUjQ1MXducTY2XzVHc3pDSVM2WTVWV01oMkdxZw?oc=5 | https://news.google.com/rss/articles/CBMingFBVV95cUxQc1I0S2tfNWYwZUdzVUJkVVQtLWE0NG1WMVRMd1dIRVdzUUE0Y1pUWmNVRG9ITHFUbFNWNV9COElVYlZQeWVQb3QxX2pmZ1FjRmdmVDhQTUhHYjJGQ19CZ25Venc1LWRKM1lRR2F5T0g5WDNUYnFRM1dwbkZCXzV5Nm0xcUMyZjVnVXM5RlQ3NFo2R3RTVHM5bmNNcDVRUdIBowFBVV95cUxOYUM0dGFzNWxzcjJKVF9JQkhUcEJub1BDcExNUEpiN3dFUy1GbTlJenBCbER5bG1DQXVvc2JSTzVMMUM2dVgxSGNDSEhSR0xzRWNFa29Rc2wzbnZSVWdiMEdLY0NNbElzWURzSjZjWExud3FtcDdRUElXc2NkLTIxMG1fMDJlbHYwbmhpUGtUN1RuRVczYnhid1IxTDh4RG1mN3Jn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty faces first loss as gold rush fades",
+  "telegram_media_ids": [
+    3634
+  ]
+}

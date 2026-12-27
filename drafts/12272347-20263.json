@@ -1,0 +1,106 @@
+{
+  "id": "12272347-20263",
+  "kind": "news",
+  "created": "2026-12-27T23:47:40.501053+05:30",
+  "images": [
+    "media/2026-12-27/news-234740-1b7a_1.jpg"
+  ],
+  "caption": "Stock market news | ONGC raises dividend, PFC raises payout, Coal India steady\n\nONGC and PFC raised dividend payouts while Coal India kept its payout steady, according to the latest dividend review.\n\nInvestors may weigh the appeal of high dividend yields against the benefit of rising payouts when choosing PSU stocks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DividendStocks #PSU #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | ONGC raises dividend, PFC raises payout, Coal India steady\n\nONGC and PFC raised dividend payouts while Coal India kept its payout steady, according to the latest dividend review.\n\nInvestors may weigh the appeal of high dividend yields against the benefit of rising payouts when choosing PSU stocks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DividendStocks #PSU #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "ONGC ₹216.54 (-0.62%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "PFC ₹304.80 (-0.05%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "COALINDIA ₹383.00 (+0.16%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sun, 27 Dec 2026",
+      "theme": "oil",
+      "seed": "coal dividend high matters more nmdc ongc payouts",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Oil & Natural Gas Corporation Ltd",
+          "symbol": "ONGC",
+          "price": 216.54,
+          "chg": -1.35,
+          "pct": -0.62,
+          "time_text": "24 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Power Finance Corporation Ltd",
+          "symbol": "PFC",
+          "price": 304.8,
+          "chg": -0.15,
+          "pct": -0.05,
+          "time_text": "24 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Coal India Ltd",
+          "symbol": "COALINDIA",
+          "price": 383.0,
+          "chg": 0.6,
+          "pct": 0.16,
+          "time_text": "24 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND UPDATE",
+      "headline": "ONGC *raises* dividend, PFC *raises* payout, Coal India steady",
+      "points": [
+        "ONGC increased its dividend payout",
+        "PFC increased its dividend payout",
+        "Coal India kept its dividend payout unchanged"
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A refinery with smokestacks against a clear sky, showing industrial infrastructure."
+  },
+  "telegram_message_id": 3637,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 4.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ ONGC ₹216.54 (-0.62%): NSE = Yahoo\n✅ PFC ₹304.80 (-0.05%): NSE = Yahoo\n✅ COALINDIA ₹383.00 (+0.16%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/psu-dividend-stocks-ongc-pfc-coal-india-nmdc-high-yield-or-rising-payouts-what-matters-more-11798376414263.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - ONGC raises dividend, PFC raises payout, Coal India steady",
+  "telegram_media_ids": [
+    3636
+  ]
+}
