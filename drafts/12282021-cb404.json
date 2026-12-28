@@ -1,0 +1,48 @@
+{
+  "id": "12282021-cb404",
+  "kind": "fii_dii",
+  "created": "2026-12-28T20:21:31.955342+05:30",
+  "images": [
+    "media/2026-12-28/fii_dii-202131-c791_1.jpg",
+    "media/2026-12-28/fii_dii-202131-c791_2.jpg",
+    "media/2026-12-28/fii_dii-202131-c791_3.jpg",
+    "media/2026-12-28/fii_dii-202131-c791_4.jpg"
+  ],
+  "caption": "FII DII data today | FIIs net buyers at ₹1,297.94 crore on 28 Dec\n\nOn 28 December 2026, foreign institutional investors (FIIs) were net buyers of ₹1,297.94 crore in the cash market, while domestic institutional investors (DIIs) were net sellers of ₹441.85 crore.\n\nDecember so far (18 sessions): FIIs -2,270.69 crore, DIIs +37,703.78 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FII #DII #Nifty50 #TickerMarketIndia",
+  "threads_text": "FII DII data today | FIIs net buyers at ₹1,297.94 crore on 28 Dec\n\nOn 28 December 2026, foreign institutional investors (FIIs) were net buyers of ₹1,297.94 crore in the cash market, while domestic institutional investors (DIIs) were net sellers of ₹441.85 crore.\n\nDecember so far (18 sessions): FIIs -2,270.69 crore, DIIs +37,703.78 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #FII #DII #Nifty50 #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "NSE provisional data for 28 December 2026: FII +1,297.94, DII -441.85 crore"
+    ],
+    [
+      "warn",
+      "F&O file does not add up (opt_idx_call_long: 6138612 vs 6138613) - section left out"
+    ],
+    [
+      "ok",
+      "month FII total: total -2,270.69 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 3723,
+  "posted": {},
+  "report_text": "✅ NSE provisional data for 28 December 2026: FII +1,297.94, DII -441.85 crore\n⚠️ F&O file does not add up (opt_idx_call_long: 6138612 vs 6138613) - section left out\n✅ month FII total: total -2,270.69 = sum of rows\n✅ caption: all 9 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "FII DII data today",
+  "alt_text": "FII DII data today: Ticker Market India carousel - FIIs net buyers at ₹1,297.94 crore on 28 Dec",
+  "telegram_media_ids": [
+    3719,
+    3720,
+    3721,
+    3722
+  ]
+}
