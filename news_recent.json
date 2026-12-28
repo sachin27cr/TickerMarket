@@ -1,142 +1,5 @@
 [
   {
-    "when": "2026-12-26T00:20:00.426383+05:30",
-    "title": "Markets Next Week: Budget expectations, global cues and FII flows among key triggers for D-Street",
-    "bucket": "fii_flows",
-    "lead": [
-      "among",
-      "budget",
-      "cues",
-      "expectations",
-      "fii",
-      "flows",
-      "global",
-      "key",
-      "next",
-      "street",
-      "triggers"
-    ],
-    "tokens": [
-      "among",
-      "budget",
-      "cues",
-      "expectations",
-      "fii",
-      "flows",
-      "global",
-      "key",
-      "next",
-      "street",
-      "triggers"
-    ]
-  },
-  {
-    "when": "2026-12-26T00:21:30.783854+05:30",
-    "title": "DPDP: The real game begins post-May 2027, says IDfy COO",
-    "bucket": null,
-    "lead": [
-      "2027",
-      "begins",
-      "coo",
-      "dpdp",
-      "game",
-      "idfy",
-      "post",
-      "real"
-    ],
-    "tokens": [
-      "2027",
-      "begins",
-      "coo",
-      "dpdp",
-      "game",
-      "idfy",
-      "post",
-      "real"
-    ]
-  },
-  {
-    "when": "2026-12-26T02:45:36.265833+05:30",
-    "title": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
-    "bucket": null,
-    "lead": [
-      "1st",
-      "accounts",
-      "becomes",
-      "crore",
-      "cross",
-      "demat",
-      "groww",
-      "investment",
-      "massive",
-      "months",
-      "platform"
-    ],
-    "tokens": [
-      "1st",
-      "accounts",
-      "becomes",
-      "crore",
-      "cross",
-      "demat",
-      "groww",
-      "investment",
-      "massive",
-      "months",
-      "platform"
-    ]
-  },
-  {
-    "when": "2026-12-26T02:51:43.320297+05:30",
-    "title": "Samsonite to ramp up exports from India as FTAs open up new opportunities",
-    "bucket": null,
-    "lead": [
-      "exports",
-      "ftas",
-      "open",
-      "opportunities",
-      "ramp",
-      "samsonite"
-    ],
-    "tokens": [
-      "exports",
-      "ftas",
-      "open",
-      "opportunities",
-      "ramp",
-      "samsonite"
-    ]
-  },
-  {
-    "when": "2026-12-26T02:51:55.140312+05:30",
-    "title": "Greaves Cotton targets ₹5,000 crore ‘core’ revenue by 2030 with 16-18% annual growth",
-    "bucket": null,
-    "lead": [
-      "000",
-      "2030",
-      "annual",
-      "core",
-      "cotton",
-      "crore",
-      "greaves",
-      "growth",
-      "revenue",
-      "targets"
-    ],
-    "tokens": [
-      "000",
-      "2030",
-      "annual",
-      "core",
-      "cotton",
-      "crore",
-      "greaves",
-      "growth",
-      "revenue",
-      "targets"
-    ]
-  },
-  {
     "when": "2026-12-26T10:09:55.074370+05:30",
     "title": "Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers",
     "bucket": null,
@@ -504,6 +367,112 @@
       "rising",
       "what",
       "yield"
+    ]
+  },
+  {
+    "when": "2026-12-28T10:12:19.353751+05:30",
+    "title": "28 December, 2026 Stock Market Updates: Sensex, Nifty open flat amid persistent FII selling",
+    "bucket": "fii_flows",
+    "lead": [
+      "2026",
+      "december",
+      "fii",
+      "flat",
+      "nifty",
+      "open",
+      "persistent",
+      "selling",
+      "sensex"
+    ],
+    "tokens": [
+      "dec",
+      "december",
+      "drive",
+      "factors",
+      "five",
+      "futures",
+      "gap",
+      "gift",
+      "gold",
+      "key",
+      "nifty",
+      "oil",
+      "open",
+      "prices",
+      "rates",
+      "sensex",
+      "signal",
+      "start",
+      "strong",
+      "things",
+      "track"
+    ]
+  },
+  {
+    "when": "2026-12-28T10:12:28.349590+05:30",
+    "title": "Oswal Cables IPO opens today: Should you subscribe? Check price band, objectives and brokerage reviews",
+    "bucket": null,
+    "lead": [
+      "band",
+      "brokerage",
+      "cables",
+      "check",
+      "ipo",
+      "objectives",
+      "opens",
+      "oswal",
+      "price",
+      "reviews",
+      "should",
+      "subscribe",
+      "you"
+    ],
+    "tokens": [
+      "band",
+      "brokerage",
+      "cables",
+      "check",
+      "ipo",
+      "objectives",
+      "opens",
+      "oswal",
+      "othe",
+      "price",
+      "recommendations",
+      "reviews",
+      "should",
+      "status",
+      "subscribe",
+      "subscription",
+      "you"
+    ]
+  },
+  {
+    "when": "2026-12-28T10:12:50.479202+05:30",
+    "title": "Anjali Labtech share price & IPO listing live: Stock market debut, listing price and more",
+    "bucket": null,
+    "lead": [
+      "anjali",
+      "debut",
+      "ipo",
+      "labtech",
+      "listing",
+      "more",
+      "price"
+    ],
+    "tokens": [
+      "anjali",
+      "bse",
+      "debut",
+      "december",
+      "ipo",
+      "labtech",
+      "list",
+      "listing",
+      "more",
+      "nse",
+      "premium",
+      "price"
     ]
   }
 ]

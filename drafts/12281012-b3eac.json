@@ -1,0 +1,73 @@
+{
+  "id": "12281012-b3eac",
+  "kind": "news",
+  "created": "2026-12-28T10:12:47.710962+05:30",
+  "images": [
+    "media/2026-12-28/news-101247-bbc9_1.jpg"
+  ],
+  "caption": "Stock market news | Anjali Labtech lists at 50% premium, 103.27 times subscribed\n\nAnjali Labtech Limited made its debut on the BSE and NSE on 28 December 2026 after completing a ₹1,100-crore IPO. The issue attracted more than 65 lakh applications and was heavily subscribed.\n\nThe strong subscription and a 50% premium on listing show robust investor interest, signalling confidence in the company and adding momentum to the Indian market.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AnjaliLabtech #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Anjali Labtech lists at 50% premium, 103.27 times subscribed\n\nAnjali Labtech Limited made its debut on the BSE and NSE on 28 December 2026 after completing a ₹1,100-crore IPO. The issue attracted more than 65 lakh applications and was heavily subscribed.\n\n#StockMarketIndia #AnjaliLabtech #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Moneycontrol.com"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Anjali Labtech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece | https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTVZ4eU1IanFnVUN6dFc4OUFsSWxqN0thTVJTX2xTVUhlM2xBQWQ0enZ4anJPbU9IdlpFbFAwcThTa2s4LThoaFBCNW5xMXF3Q2FwbXBDNG1aSnV6MFpaVUdob3NIcjJxMHZ5bDd3aURWZWJoOWkyNUZyVHZ4b19wa2kwZ1RtaE1qOUFhcWZIYW5aTl9WN1VkRHFTMzdFbGRTeE00ZGEyc3R5d3ktdEdUQjJidzZCYmk1cnB6SjFFWmJNSjZsQlZ0aDZIdWNpVTB3S0VWTS1JZHJpZDJ2MEE5SGZFa3hGdk1KUkFn0gHwAUFVX3lxTE5maDV2Tjk0N2cwTl9WMFdNUzNHN2QxTVF2UkZmYTBraWJpbDdULUVCT0FHb01qLVRRdjllTmI2LXZnbzJobElKYXdRWE90NW1kT29wemxEaW9TUFhxOFU3WmhkLUxaQ3M5RXVIbVNIdzNCY0I3aFZWWEprZmZCekZNelYyVDk5QzQyNlM1YVFINXhobXM5ZzAwUDlHX2NyUDI2TWJQUEVSamFUOGVxMVozTVhvem5ic1dqZ3dUUFNlWGc3TFBHd0x2emZCQVpMWUFUaXpmWi1TZUhoSEp0SlpYRkRJZDE3OUhCRzN3TzRqOA?oc=5 | https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOWp1X1BYU1RqdmEydDBIZXl4a2R3VndyR2FhSk5aUmRmRVFmaVhISHdUWWcwdVU1YUVLNnc0cmozZXZ2Z2JiSXc5RldwcmZFVVEwWkFxZkotMlI2WmpwVFRKd2hjTl9ETlVpcE5GQjAxRmNOTC1xRGtYTkpVTXpsckpRQjA1MGI1ZXAtbXhkNmFKUm9LWEVTSFNUc3BQR1ZFLWZHSmhnREpWN3FKTG9Na28xZEpJbEVXUWU1MzMxYndXY2VianBMamlBdG9QR2hUZGNKZtIB2wFBVV95cUxOZmZlTHFlZEIxalVEcTRLQnA3cWwxSjljVTcwbkVLQzN4dG0xZUZfclRKRFhtZmZBRy1TYjQ5YkhTREFZZVNqNGZjcXAzbHBTZ2VVY0dJNzk1RTN2ZjVoaU9mbnN4QXFTYlZYSUVwdmV6RUtwd05HYlBXamU2WGttaTRSdWFYZXhBYjFPWFUxOWZRYTRuS18wRTI0Q2JBUkxEQ2ZJdkxhNGhla1lCUFUya2RGU21VNm9Eb1hVOW1NdjRCNkxTdXUtOERNbTR0OFgzMGdnSHBMTlFQaWM?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "ipo",
+      "seed": "anjali debut ipo labtech listing more price",
+      "tone": "up",
+      "quotes": [],
+      "label": "IPO LISTING",
+      "headline": "Anjali Labtech lists at *50%* premium, *103.27* times subscribed",
+      "points": [
+        "IPO size was ₹1,100 crore",
+        "Overall subscription was 103.27 times",
+        "Shares listed at 50% premium over IPO price"
+      ],
+      "source": "BusinessLine, Moneycontrol.com"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A busy trading floor with large display boards showing rising stock charts and ticker symbols"
+  },
+  "telegram_message_id": 3684,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Moneycontrol.com\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Anjali Labtech\" - no price box for it\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece | https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTVZ4eU1IanFnVUN6dFc4OUFsSWxqN0thTVJTX2xTVUhlM2xBQWQ0enZ4anJPbU9IdlpFbFAwcThTa2s4LThoaFBCNW5xMXF3Q2FwbXBDNG1aSnV6MFpaVUdob3NIcjJxMHZ5bDd3aURWZWJoOWkyNUZyVHZ4b19wa2kwZ1RtaE1qOUFhcWZIYW5aTl9WN1VkRHFTMzdFbGRTeE00ZGEyc3R5d3ktdEdUQjJidzZCYmk1cnB6SjFFWmJNSjZsQlZ0aDZIdWNpVTB3S0VWTS1JZHJpZDJ2MEE5SGZFa3hGdk1KUkFn0gHwAUFVX3lxTE5maDV2Tjk0N2cwTl9WMFdNUzNHN2QxTVF2UkZmYTBraWJpbDdULUVCT0FHb01qLVRRdjllTmI2LXZnbzJobElKYXdRWE90NW1kT29wemxEaW9TUFhxOFU3WmhkLUxaQ3M5RXVIbVNIdzNCY0I3aFZWWEprZmZCekZNelYyVDk5QzQyNlM1YVFINXhobXM5ZzAwUDlHX2NyUDI2TWJQUEVSamFUOGVxMVozTVhvem5ic1dqZ3dUUFNlWGc3TFBHd0x2emZCQVpMWUFUaXpmWi1TZUhoSEp0SlpYRkRJZDE3OUhCRzN3TzRqOA?oc=5 | https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOWp1X1BYU1RqdmEydDBIZXl4a2R3VndyR2FhSk5aUmRmRVFmaVhISHdUWWcwdVU1YUVLNnc0cmozZXZ2Z2JiSXc5RldwcmZFVVEwWkFxZkotMlI2WmpwVFRKd2hjTl9ETlVpcE5GQjAxRmNOTC1xRGtYTkpVTXpsckpRQjA1MGI1ZXAtbXhkNmFKUm9LWEVTSFNUc3BQR1ZFLWZHSmhnREpWN3FKTG9Na28xZEpJbEVXUWU1MzMxYndXY2VianBMamlBdG9QR2hUZGNKZtIB2wFBVV95cUxOZmZlTHFlZEIxalVEcTRLQnA3cWwxSjljVTcwbkVLQzN4dG0xZUZfclRKRFhtZmZBRy1TYjQ5YkhTREFZZVNqNGZjcXAzbHBTZ2VVY0dJNzk1RTN2ZjVoaU9mbnN4QXFTYlZYSUVwdmV6RUtwd05HYlBXamU2WGttaTRSdWFYZXhBYjFPWFUxOWZRYTRuS18wRTI0Q2JBUkxEQ2ZJdkxhNGhla1lCUFUya2RGU21VNm9Eb1hVOW1NdjRCNkxTdXUtOERNbTR0OFgzMGdnSHBMTlFQaWM?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Anjali Labtech lists at 50% premium, 103.27 times subscribed",
+  "telegram_media_ids": [
+    3683
+  ]
+}
