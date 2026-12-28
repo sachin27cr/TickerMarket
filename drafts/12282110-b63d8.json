@@ -1,0 +1,82 @@
+{
+  "id": "12282110-b63d8",
+  "kind": "news",
+  "created": "2026-12-28T21:10:50.993644+05:30",
+  "images": [
+    "media/2026-12-28/news-211050-aea9_1.jpg"
+  ],
+  "caption": "Stock market news | Sundaram Clayton SEBI Notice Over Company Secretary Appointment\n\nSundaram Clayton confirmed receipt of a notice from SEBI concerning the appointment of its company secretary. The regulator highlighted observations that the company must address. \nThe firm stated it is examining the observations and will act in line with applicable law. This regulatory focus underscores the importance of compliance in corporate governance.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #CorporateGovernance #SundaramClayton #TickerMarketIndia",
+  "threads_text": "Stock market news | Sundaram Clayton SEBI Notice Over Company Secretary Appointment\n\nSundaram Clayton confirmed receipt of a notice from SEBI concerning the appointment of its company secretary. The regulator highlighted observations that the company must address. The firm stated it is examining the observations and will act in line with applicable law.\n\n#StockMarketIndia #SEBI #CorporateGovernance #SundaramClayton #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, NDTV Profit"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "SUNCLAY ₹837.00 (-9.55%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/sundaram-clayton-confirms-receipt-of-sebi-notice-over-company-secretarys-appointment/article71865475.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLWlid0NucV8wQmRVb3hFQjlJalpQUDh3Z000b0Jhejg5blIxYkRrY0FXbWRob0k4dFg4WHJra0RpV1A2SEdiNzhFWktvM3BXTnU4czdQeG5ZM21MaEVQOUxlTVRtVlEzUHZ5VEhMRk5nVEJIVFNFVUtnc1A2aktIYUpOUDM2RWdlX0tfRDdKQUZKbW5TbWxVbHNyQTZUUXhaQXI3TTZKS1ZuOHNHalhOREFZLXc1aFoxdWlvdWVWTURSZmF4STMzMkxIWlNENTFHVE1Yb0tTN1p5OWJMYTN2bXBzOXFNUdIB7AFBVV95cUxOTXQycXFfX3R2SmNvQjdRMmxQbmJRZTN6Q0tEZmNZcFFuWU40NEVjOVUzNGRfalpfWk5NZVN6Wl9OUkN3VGlGRXhmc2pxc0I5UTlldEZ0LXRaSlYyXzdtZUg4aWxQc1EwRVl5eFoxWHZfYk8wUV9HTzFEVWV2b3NaQl8xTm5OQjdJN3NTSmRDcU9mdGtBcEd2WGZmYV9CbHFpOVItU25Nd2hKUy16bkItQ2EyMHNTdmJiMUpMWmcteEhVX2d5M0JMZUhNOTlFTGFvNjhXa3A4SEp1Vl9JeUZLdVdYdjJRRDRDaUw3cA?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlpVMFNNa01EbWtoQnhnVDBoNFpRSEJGRHFGU0pFX1lsX092N3lzemhfZXhRZXVCM1lra1V5QTJzejdKdTdsaWllaTBmSXFaREgyc05mcEV2NXBMdEZtYzg3Q3IwRVFOZkZob0lGZ2swSTFfdGxteVZ0OTRvd0J3WlF5aWFab0g1WjlRaHpsWkdTYjFlZWpPZ0hfb2IwUERHa3Mwa1pFVUhqaGZqVUJDdzV5MFJmc1pYUjJkOG1BR3Zla2VLNTRRUUthS3ByR1XSAdcBQVVfeXFMT0RfYkJtUU1xdmVSSVN3SjVNWkFQTjgtdVlwckN1TVFNYVRWQ2Z0Njc3SFdoSy1IcXZKTWtqeXNpRHg3dElwcG81Vk1valZVaFJMNFJFOFlCcjRWbFdOdVpGem1mTWVqZXhQU1gzRWRFeDBhRXBHSlRZMGRaSzVScG9KN3g4MldIeURhN0t6b2FFemFXNjZNRldRMnZLaDdDNU1GbklDZFJtQjhueWtVZmVwV2x3X1YtZ0ZwWlV5MGl5SGZmUnByS0drUThtakRPTUFnTDYydzg?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "market_down",
+      "seed": "appointment clayton company confirms notice receipt sebi secretary",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Sundaram Clayton Ltd",
+          "symbol": "SUNCLAY",
+          "price": 837.0,
+          "chg": -88.4,
+          "pct": -9.55,
+          "time_text": "28 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "REGULATORY NOTICE",
+      "headline": "Sundaram Clayton *SEBI* Notice Over *Company Secretary* Appointment",
+      "points": [
+        "Sundaram Clayton received a SEBI notice on its company secretary appointment",
+        "Company says it is reviewing observations in the notice",
+        "Notice is not a removal order, according to the firm"
+      ],
+      "source": "NSE prices, BusinessLine, NDTV Profit"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A close‑up of a formal notice document on a wooden desk beside a pen"
+  },
+  "telegram_message_id": 3730,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, NDTV Profit\n✅ fresh: newest source 1.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ SUNCLAY ₹837.00 (-9.55%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/sundaram-clayton-confirms-receipt-of-sebi-notice-over-company-secretarys-appointment/article71865475.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLWlid0NucV8wQmRVb3hFQjlJalpQUDh3Z000b0Jhejg5blIxYkRrY0FXbWRob0k4dFg4WHJra0RpV1A2SEdiNzhFWktvM3BXTnU4czdQeG5ZM21MaEVQOUxlTVRtVlEzUHZ5VEhMRk5nVEJIVFNFVUtnc1A2aktIYUpOUDM2RWdlX0tfRDdKQUZKbW5TbWxVbHNyQTZUUXhaQXI3TTZKS1ZuOHNHalhOREFZLXc1aFoxdWlvdWVWTURSZmF4STMzMkxIWlNENTFHVE1Yb0tTN1p5OWJMYTN2bXBzOXFNUdIB7AFBVV95cUxOTXQycXFfX3R2SmNvQjdRMmxQbmJRZTN6Q0tEZmNZcFFuWU40NEVjOVUzNGRfalpfWk5NZVN6Wl9OUkN3VGlGRXhmc2pxc0I5UTlldEZ0LXRaSlYyXzdtZUg4aWxQc1EwRVl5eFoxWHZfYk8wUV9HTzFEVWV2b3NaQl8xTm5OQjdJN3NTSmRDcU9mdGtBcEd2WGZmYV9CbHFpOVItU25Nd2hKUy16bkItQ2EyMHNTdmJiMUpMWmcteEhVX2d5M0JMZUhNOTlFTGFvNjhXa3A4SEp1Vl9JeUZLdVdYdjJRRDRDaUw3cA?oc=5 | https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlpVMFNNa01EbWtoQnhnVDBoNFpRSEJGRHFGU0pFX1lsX092N3lzemhfZXhRZXVCM1lra1V5QTJzejdKdTdsaWllaTBmSXFaREgyc05mcEV2NXBMdEZtYzg3Q3IwRVFOZkZob0lGZ2swSTFfdGxteVZ0OTRvd0J3WlF5aWFab0g1WjlRaHpsWkdTYjFlZWpPZ0hfb2IwUERHa3Mwa1pFVUhqaGZqVUJDdzV5MFJmc1pYUjJkOG1BR3Zla2VLNTRRUUthS3ByR1XSAdcBQVVfeXFMT0RfYkJtUU1xdmVSSVN3SjVNWkFQTjgtdVlwckN1TVFNYVRWQ2Z0Njc3SFdoSy1IcXZKTWtqeXNpRHg3dElwcG81Vk1valZVaFJMNFJFOFlCcjRWbFdOdVpGem1mTWVqZXhQU1gzRWRFeDBhRXBHSlRZMGRaSzVScG9KN3g4MldIeURhN0t6b2FFemFXNjZNRldRMnZLaDdDNU1GbklDZFJtQjhueWtVZmVwV2x3X1YtZ0ZwWlV5MGl5SGZmUnByS0drUThtakRPTUFnTDYydzg?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sundaram Clayton SEBI Notice Over Company Secretary Appointment",
+  "telegram_media_ids": [
+    3729
+  ]
+}

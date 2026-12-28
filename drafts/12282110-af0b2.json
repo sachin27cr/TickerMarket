@@ -1,0 +1,82 @@
+{
+  "id": "12282110-af0b2",
+  "kind": "news",
+  "created": "2026-12-28T21:10:43.643408+05:30",
+  "images": [
+    "media/2026-12-28/news-211043-325b_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Oil record date set for ₹3 dividend\n\nIndian Oil Corporation announced an interim dividend of ₹3 per share with a record date of December 30, 2026. Investors must purchase the shares by December 29, 2026 to be eligible for the payout.\n\nThe dividend provides a cash return to shareholders and may influence short-term trading activity as investors seek eligibility before the deadline.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianOil #Dividend #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Oil record date set for ₹3 dividend\n\nIndian Oil Corporation announced an interim dividend of ₹3 per share with a record date of December 30, 2026. Investors must purchase the shares by December 29, 2026 to be eligible for the payout.\n\nThe dividend provides a cash return to shareholders and may influence short-term trading activity as investors seek eligibility before the deadline.\n\n#StockMarketIndia #IndianOil #Dividend #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "IOC ₹146.98 (+0.20%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html | https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHlabzRVcFpJVVN2TXlUN1ZFSTVVOU5mdGdmOVNWeFg3VFA0ZXlZNUJEVmlTYjRQdHZNZGdmNEgxRlRJOVJkUGRRd0RCMjh4ZHJJUVhac19UZ3ZmUDJwSm5xenREcWFpM01NbEtMdy1weERBOUJlbmRRdmpmTTNPSC1ZRkVPYXBTN0hNT3JqYTQ2Z0k5VWxNZnNSV1hpQmNTLTAzaUEyWmNKbXpMaGU2VHZaT3hWbEZrZENzczFVTG5kd2tWZ2dfZWVBRFJFY3FiVU1VZzJrLW0zWXFIdXFMRDVySktDNG1MNnN5LTNVY2hiSlRGa0Z0NzRLSUp6eS1NLWh4cWREQQ?oc=5 | https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "oil",
+      "seed": "2026 amount buy check date deadline dividend eligibility",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "symbol": "IOC",
+          "price": 146.98,
+          "chg": 0.29,
+          "pct": 0.2,
+          "time_text": "28 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "DIVIDEND ALERT",
+      "headline": "Indian Oil *record date* set for *₹3* dividend",
+      "points": [
+        "Record date is December 30, 2026.",
+        "Dividend amount is ₹3 per share.",
+        "Buy shares by December 29, 2026 to qualify."
+      ],
+      "source": "NSE prices, Livemint, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A large refinery complex with towering storage tanks and pipelines against a clear sky."
+  },
+  "telegram_message_id": 3728,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ IOC ₹146.98 (+0.20%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-record-date-soon-check-amount-stock-returns-deadline-to-buy-share-for-eligibility-11798468592533.html | https://news.google.com/rss/articles/CBMihwJBVV95cUxQZHlabzRVcFpJVVN2TXlUN1ZFSTVVOU5mdGdmOVNWeFg3VFA0ZXlZNUJEVmlTYjRQdHZNZGdmNEgxRlRJOVJkUGRRd0RCMjh4ZHJJUVhac19UZ3ZmUDJwSm5xenREcWFpM01NbEtMdy1weERBOUJlbmRRdmpmTTNPSC1ZRkVPYXBTN0hNT3JqYTQ2Z0k5VWxNZnNSV1hpQmNTLTAzaUEyWmNKbXpMaGU2VHZaT3hWbEZrZENzczFVTG5kd2tWZ2dfZWVBRFJFY3FiVU1VZzJrLW0zWXFIdXFMRDVySktDNG1MNnN5LTNVY2hiSlRGa0Z0NzRLSUp6eS1NLWh4cWREQQ?oc=5 | https://www.livemint.com/market/stock-market-news/irctc-dividend-2026-railway-psu-declares-highest-ever-payout-of-rs-6-since-stock-split-record-date-payment-date-fixed-11798462345464.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Oil record date set for ₹3 dividend",
+  "telegram_media_ids": [
+    3727
+  ]
+}

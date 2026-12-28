@@ -1,0 +1,82 @@
+{
+  "id": "12282111-ed9c3",
+  "kind": "news",
+  "created": "2026-12-28T21:11:54.103404+05:30",
+  "images": [
+    "media/2026-12-28/news-211154-fa23_1.jpg"
+  ],
+  "caption": "Stock market news | Rail Vikas Nigam Limited lowest bidder ₹144 crore project\n\nRail Vikas Nigam Limited (RVNL) was selected as the lowest bidder for a North Eastern Railway contract covering overhead equipment and feeder wire works in the Varanasi division.\nThe contract is valued at ₹144 crore, indicating significant infrastructure spending and potential revenue for RVNL.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Railway #Infrastructure #RVNL #TickerMarketIndia",
+  "threads_text": "Stock market news | Rail Vikas Nigam Limited lowest bidder ₹144 crore project\n\nRail Vikas Nigam Limited (RVNL) was selected as the lowest bidder for a North Eastern Railway contract covering overhead equipment and feeder wire works in the Varanasi division.\nThe contract is valued at ₹144 crore, indicating significant infrastructure spending and potential revenue for RVNL.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Railway #Infrastructure #RVNL #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "RVNL ₹182.75 (-0.41%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/rvnl-emerges-as-lowest-bidder-for-rs-144-crore-north-eastern-railway-project-20061698.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "market_down",
+      "seed": "144 bidder crore eastern emerges lowest north project",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Rail Vikas Nigam Ltd",
+          "symbol": "RVNL",
+          "price": 182.75,
+          "chg": -0.75,
+          "pct": -0.41,
+          "time_text": "28 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BIG ORDER WIN",
+      "headline": "Rail Vikas Nigam Limited *lowest* *bidder* *₹144 crore* project",
+      "points": [
+        "RVNL is the lowest bidder for a North Eastern Railway project.",
+        "Project involves overhead equipment and feeder wire works in Varanasi division.",
+        "Contract value is ₹144 crore."
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A stretch of railway tracks with overhead electric lines under construction in a rural Indian landscape."
+  },
+  "telegram_message_id": 3732,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ RVNL ₹182.75 (-0.41%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/rvnl-emerges-as-lowest-bidder-for-rs-144-crore-north-eastern-railway-project-20061698.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rail Vikas Nigam Limited lowest bidder ₹144 crore project",
+  "telegram_media_ids": [
+    3731
+  ]
+}
