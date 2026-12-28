@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3659,
-  "posted": {},
+  "posted": {
+    "instagram": "18119157311576228",
+    "facebook": "1374383985767580_122123448633544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: OSWALCABLE\n✅ caption: all 6 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Oswal Cables IPO opens today",
@@ -36,5 +39,6 @@
     3656,
     3657,
     3658
-  ]
+  ],
+  "posted_at": "2026-12-28T09:27:02.587113+05:30"
 }

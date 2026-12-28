@@ -24,10 +24,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3674,
-  "posted": {},
+  "posted": {
+    "instagram": "17929724685449752",
+    "facebook": "1374383985767580_122123450451544503"
+  },
   "report_text": "✅ IPO details from NSE issue page: CONCEPTIA\n✅ caption: all 6 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "IPO news",
   "alt_text": "IPO news: Ticker Market India carousel - Conceptia Technologies IPO opens today",
@@ -36,5 +39,6 @@
     3671,
     3672,
     3673
-  ]
+  ],
+  "posted_at": "2026-12-28T09:29:14.479952+05:30"
 }
