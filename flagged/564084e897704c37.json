@@ -1,0 +1,5 @@
+{
+  "kind": "cap_movers",
+  "title": "capmovers:2026-12-28",
+  "report": "❌ Large Cap (NIFTY 100): NSE data unavailable (NIFTY 100: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY 100: member list file unavailable)\n❌ Mid Cap (NIFTY MIDCAP 150): NSE data unavailable (NIFTY MIDCAP 150: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY MIDCAP 150: member list file unavailable)\n❌ Small Cap (NIFTY SMALLCAP 250): NSE data unavailable (NIFTY SMALLCAP 250: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY SMALLCAP 250: member list file unavailable)\n❌ Micro Cap (NIFTY MICROCAP 250): NSE data unavailable (NIFTY MICROCAP 250: marketWatchApi: HTTP 403; marketWatchApi: HTTP 403; indexTrackerApi: HTTP 403; equity-stockIndices: HTTP 403; member list + Yahoo: NIFTY MICROCAP 250: member list file unavailable)\n❌ need all 4 market-cap groups for this post\n✅ no advice, prediction or rumour language"
+}
