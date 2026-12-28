@@ -831,5 +831,47 @@
       "oil",
       "risks"
     ]
+  },
+  {
+    "when": "2026-12-29T04:00:06.413133+05:30",
+    "title": "RBI steps up digital lending oversight, blocks 674 fraudulent loan apps and cancels registration certificat...",
+    "bucket": "rbi_rates",
+    "lead": [
+      "674",
+      "apps",
+      "blocks",
+      "cancels",
+      "certificat",
+      "digital",
+      "fraudulent",
+      "lending",
+      "loan",
+      "oversight",
+      "rbi",
+      "registration",
+      "steps"
+    ],
+    "tokens": [
+      "207",
+      "674",
+      "apps",
+      "blocked",
+      "blocks",
+      "cancels",
+      "certificat",
+      "digital",
+      "directory",
+      "fake",
+      "fraudulent",
+      "govt",
+      "lending",
+      "listed",
+      "lists",
+      "loan",
+      "oversight",
+      "rbi",
+      "registration",
+      "steps"
+    ]
   }
 ]
