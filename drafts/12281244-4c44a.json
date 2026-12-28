@@ -1,0 +1,86 @@
+{
+  "id": "12281244-4c44a",
+  "kind": "news",
+  "created": "2026-12-28T12:44:33.821468+05:30",
+  "images": [
+    "media/2026-12-28/news-124433-8025_1.jpg"
+  ],
+  "caption": "Stock market news | India's primary market raises record ₹1.97 lakh crore in 2026\n\nIndia's primary market set a new record in 2026 by raising ₹1.97 lakh crore through 138 IPOs. Jio Platforms and NSE accounted for ₹52,782 crore. This marked the third consecutive year that IPO mobilisation crossed ₹1.5 lakh crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianEconomy #NSE #TickerMarketIndia",
+  "threads_text": "Stock market news | India's primary market raises record ₹1.97 lakh crore in 2026\n\nIndia's primary market set a new record in 2026 by raising ₹1.97 lakh crore through 138 IPOs. Jio Platforms and NSE accounted for ₹52,782 crore. This marked the third consecutive year that IPO mobilisation crossed ₹1.5 lakh crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianEconomy #NSE #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: Business Standard, BusinessLine, Economic Times, The Times of India, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "JPL ₹1,367.70 (+0.43%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"NSE\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYjN2aTd4akYwYlByUHZvVzFLelpQbTUxU0x0VU1FZGJDSWYtbTYwRmZoUFd2UDFGUFZ3WVp1MzZEaHA2dDg2R0pTbVNyczVHUmRST3JoQTNmcmdRMUZUbnI0b29fd1l6S2tuZV9mTmQtTVdYMXQ0T3dkWFNydDlVQzZBWWs5VEhYN251b0JTM2t4bThab2NSbGdFb1pFUVo4TzZ0SlEtdEtEQmlGM0dsTFl6MmhrYWtibFIwTUNLSFV0U0lBUnRGUWhxclE3Q0xVaWZ3c3c0RHhJSW1aaTFzakJfc0RRVzVyTzllRk9xWjFRd2l5VFpv0gH8AUFVX3lxTE9Zc0VTNU1RSTZzYl81Z2tsMnNYLUJ5LTBMaDNPMDI5MWI2cm16NURHRVM4QmFSbkZJRlNJYUNKX012RWcydHBZVnVreDktMVllWDFObTV1ck8zYUxScUJvd082WW5WUDd0QU1NWVh3bkdWQlZSYXB1Vjk3ekc4WmQ5enpjWDdpT3Y1MnROWUZJallXM1dFNnBDTkwzM2MxU1NFWlRzMDJxMkFnY3p5MDNzLXVZSzl2VGgxZmg1RTRJOHp3REtKaFVDeTJWRWZ4WXdDRzEtUXNYYUx0Vkh3Qk1QSTJwNjdaVlNQSUMyM0tuSUVQOWlHYzhyM3YzZA?oc=5 | https://news.google.com/rss/articles/CBMigwJBVV95cUxPOUxETHNCaW5jbDY4eFl4YUpzQjE3Nm5uVEdKMDZ0enl4ZTYyeXV4eGF0cTVQc0hBMXBaNTIzTW8yNjZRcEUzZ3lEa1Y0Z1BrR0FhRVk3VWo4NXF5QlhqWmgyWWFjY21KQzhaZmRsOFN1dlNxSjE0NmFwR2xqT09WYUVfUnNyeXhNbXBGX0hFOFJhU2JXcjlPZDRaQlVBbGw2YVZ0UzBtLTFfUy16OVZmU1RDRzl5WkNDLTBFRk1lSFNVUnduNWZtMEJFbVN1TS1Kam0wY2VYeDM2MU1kbC1lT09tUlZ5Yzhza2VtZlBPcTdreXF6YXpuZW4zTTNOYlZUWHBN?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "ipo",
+      "seed": "2026 2027 hits ipo mobilisation pipeline trn",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Jio Platforms Ltd",
+          "symbol": "JPL",
+          "price": 1367.7,
+          "chg": 5.8,
+          "pct": 0.43,
+          "time_text": "28 Dec, 12:44 PM IST"
+        }
+      ],
+      "label": "RECORD IPO MARKET",
+      "headline": "India's primary market raises *record ₹1.97 lakh crore* in 2026",
+      "points": [
+        "India's primary market raised ₹1.97 lakh crore through 138 IPOs in 2026.",
+        "Jio Platforms and NSE accounted for ₹52,782 crore of total funds raised.",
+        "Average mainboard listing gains stood at 14.25 per cent during the year."
+      ],
+      "source": "NSE prices, Business Standard, BusinessLine, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A close-up view of a glowing digital display trading desk showing stock charts and primary market data graphics."
+  },
+  "telegram_message_id": 3687,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: Business Standard, BusinessLine, Economic Times, The Times of India, Upstox\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ JPL ₹1,367.70 (+0.43%): NSE = Yahoo\n⚠️ no NSE listing matched \"NSE\" - no price box for it\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYjN2aTd4akYwYlByUHZvVzFLelpQbTUxU0x0VU1FZGJDSWYtbTYwRmZoUFd2UDFGUFZ3WVp1MzZEaHA2dDg2R0pTbVNyczVHUmRST3JoQTNmcmdRMUZUbnI0b29fd1l6S2tuZV9mTmQtTVdYMXQ0T3dkWFNydDlVQzZBWWs5VEhYN251b0JTM2t4bThab2NSbGdFb1pFUVo4TzZ0SlEtdEtEQmlGM0dsTFl6MmhrYWtibFIwTUNLSFV0U0lBUnRGUWhxclE3Q0xVaWZ3c3c0RHhJSW1aaTFzakJfc0RRVzVyTzllRk9xWjFRd2l5VFpv0gH8AUFVX3lxTE9Zc0VTNU1RSTZzYl81Z2tsMnNYLUJ5LTBMaDNPMDI5MWI2cm16NURHRVM4QmFSbkZJRlNJYUNKX012RWcydHBZVnVreDktMVllWDFObTV1ck8zYUxScUJvd082WW5WUDd0QU1NWVh3bkdWQlZSYXB1Vjk3ekc4WmQ5enpjWDdpT3Y1MnROWUZJallXM1dFNnBDTkwzM2MxU1NFWlRzMDJxMkFnY3p5MDNzLXVZSzl2VGgxZmg1RTRJOHp3REtKaFVDeTJWRWZ4WXdDRzEtUXNYYUx0Vkh3Qk1QSTJwNjdaVlNQSUMyM0tuSUVQOWlHYzhyM3YzZA?oc=5 | https://news.google.com/rss/articles/CBMigwJBVV95cUxPOUxETHNCaW5jbDY4eFl4YUpzQjE3Nm5uVEdKMDZ0enl4ZTYyeXV4eGF0cTVQc0hBMXBaNTIzTW8yNjZRcEUzZ3lEa1Y0Z1BrR0FhRVk3VWo4NXF5QlhqWmgyWWFjY21KQzhaZmRsOFN1dlNxSjE0NmFwR2xqT09WYUVfUnNyeXhNbXBGX0hFOFJhU2JXcjlPZDRaQlVBbGw2YVZ0UzBtLTFfUy16OVZmU1RDRzl5WkNDLTBFRk1lSFNVUnduNWZtMEJFbVN1TS1Kam0wY2VYeDM2MU1kbC1lT09tUlZ5Yzhza2VtZlBPcTdreXF6YXpuZW4zTTNOYlZUWHBN?oc=5 | https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms | https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - India's primary market raises record ₹1.97 lakh crore in 2026",
+  "telegram_media_ids": [
+    3686
+  ]
+}

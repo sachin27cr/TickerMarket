@@ -1,38 +1,5 @@
 [
   {
-    "when": "2026-12-26T10:09:55.074370+05:30",
-    "title": "Rs 11,400 crore in 3 years! How India's IPO boom minted a billion dollar fortune for investment bankers",
-    "bucket": null,
-    "lead": [
-      "400",
-      "bankers",
-      "billion",
-      "boom",
-      "crore",
-      "dollar",
-      "fortune",
-      "how",
-      "investment",
-      "ipo",
-      "minted",
-      "years"
-    ],
-    "tokens": [
-      "400",
-      "bankers",
-      "billion",
-      "boom",
-      "crore",
-      "dollar",
-      "fortune",
-      "how",
-      "investment",
-      "ipo",
-      "minted",
-      "years"
-    ]
-  },
-  {
     "when": "2026-12-26T16:48:22.135852+05:30",
     "title": "RBI opens new route for bad loan recovery: How foreign litigation funders can help Indian banks",
     "bucket": "rbi_rates",
@@ -473,6 +440,105 @@
       "nse",
       "premium",
       "price"
+    ]
+  },
+  {
+    "when": "2026-12-28T12:44:36.822588+05:30",
+    "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "2027",
+      "hits",
+      "ipo",
+      "mobilisation",
+      "pipeline",
+      "trn"
+    ],
+    "tokens": [
+      "2026",
+      "2027",
+      "bonanza",
+      "crore",
+      "high",
+      "hits",
+      "ipo",
+      "lakh",
+      "lined",
+      "mobilisation",
+      "offer",
+      "pipeline",
+      "public",
+      "record"
+    ]
+  },
+  {
+    "when": "2026-12-28T13:10:33.602458+05:30",
+    "title": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
+    "bucket": null,
+    "lead": [
+      "2nd",
+      "circuit",
+      "company",
+      "cyient",
+      "defence",
+      "dlm",
+      "falling",
+      "falls",
+      "hits",
+      "lower",
+      "price",
+      "why"
+    ],
+    "tokens": [
+      "2nd",
+      "circuit",
+      "company",
+      "cut",
+      "cyient",
+      "defence",
+      "dlm",
+      "falling",
+      "falls",
+      "fy27",
+      "guidance",
+      "hits",
+      "lower",
+      "price",
+      "tanks",
+      "why"
+    ]
+  },
+  {
+    "when": "2026-12-28T13:18:58.370955+05:30",
+    "title": "Oswal Cables IPO: Brokerages mixed on ₹435-cr issue; check key details",
+    "bucket": null,
+    "lead": [
+      "435",
+      "brokerages",
+      "cables",
+      "check",
+      "details",
+      "ipo",
+      "issue",
+      "key",
+      "mixed",
+      "oswal"
+    ],
+    "tokens": [
+      "435",
+      "brokerages",
+      "cables",
+      "check",
+      "details",
+      "ipo",
+      "issue",
+      "key",
+      "mixed",
+      "objectives",
+      "oswal",
+      "risks",
+      "size"
     ]
   }
 ]

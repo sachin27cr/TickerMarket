@@ -1,0 +1,73 @@
+{
+  "id": "12281318-06403",
+  "kind": "news",
+  "created": "2026-12-28T13:18:55.464535+05:30",
+  "images": [
+    "media/2026-12-28/news-131855-63cf_1.jpg"
+  ],
+  "caption": "Stock market news | Oswal Cables IPO ₹435-cr Issue Details and Risks\n\nOswal Cables launched an IPO comprising a fresh issue of 2.83 crore shares worth ₹300 crore and an offer for sale of 1.27 crore shares totaling ₹135 crore, making the total issue size ₹435 crore.\n\nThe size shows significant market interest, while mixed brokerage sentiment may influence subscription levels.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #OswalCables #IPO #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Oswal Cables IPO ₹435-cr Issue Details and Risks\n\nOswal Cables launched an IPO comprising a fresh issue of 2.83 crore shares worth ₹300 crore and an offer for sale of 1.27 crore shares totaling ₹135 crore, making the total issue size ₹435 crore.\n\nThe size shows significant market interest, while mixed brokerage sentiment may influence subscription levels.\n\n#StockMarketIndia #OswalCables #IPO #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, The Financial Express"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Oswal Cables\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUdDc2ItTTR1bEptaFdDd2RCQXJ3XzcwWldIZzZULUNnQmhMUHpCWlZXUm5sVGE4Q1ZJYUtjc1lBS3Y4TFNtSnVjS1l1WEo4bWhGaVloTXBGVmVkb0xHYk5oRTJyVnVkQUluRFVQa01oRmRXTlNIcWY4WjB4bWl5Q3dOUVJUalV6T19TY29PclRPN1dOXzR0M1pPUUNCUk5lSFY5dGZCeEdyaUNhU1BCdF9jdExFV0HSAb4BQVVfeXFMTVVZUHl6cE16Y3Z3TTNCYURqeS1lY0VvdWliS2c4VlZFUVZtSnU2dkFEVmpWREYzSXBKS09zUERRTTdmeEltcHdsRjFKRk5ySHc1MFp5M2x3VVVXX1p3Sm5wTUpqRzgzQjEtYk9MOEdEMlV2NTQ1SElFU2ZhbDYxY2RKR0hUbFdTQXM2TFlSS1ZmTEE0NTh0akJ5S09NYktCbF9sSVc5Q3dKcWlELWtJeHE3dTI1QXUwNWluMmZYZw?oc=5 | https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html | https://news.google.com/rss/articles/CBMizwFBVV95cUxQcU54NVBJNWhicjR5ZE4yN2VEZUx4MVgwbU9NaUpXQXVGVU5nVXJkaHpVZlRKSEZKMWtXNUpvNElLZWpyTkpETHFseUxHaXRwSVN6LVRlMVB3eFFQZE1VOXdMSndocGdGR0hFVU1SS2ZicFdCNzJqYmdvaXNVYkdWdTFjbHZDRnNDNlg2c0xvQ0JBZVY5Y3lKMnB2RE5yb1laM19IOVpWYWUwSkRFY2N1dC10eVZfclZKa0tNSEtEMDlKZGdNa2I5Mnl3TmdOQzjSAdQBQVVfeXFMT2V2U3VUZkxqWU9HX3p6UE9VNmd6TWVOUDcxVGVqR240WVlxS2ZKR0YyaHF5VzNYTDRzeFNhelRCNWFSY1RjdHg4dTZuYWV2SVprbmlUSUlUX1hrb2hBYVY5Q2ZDdFNYZ1hNRnBQd3pVaEFrMW1DZEVkS3dCX09iU2laekpqWENmOGEtR0ROeFhUZFdNZGc5dmZ0aXVGVHFTcS1NRHpIZ24zWTVSVklackFfN2ZiR2ZzTDRVcUJZSE5FRjluanVid1p4d1htOWJuNmVtVkI?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "ipo",
+      "seed": "435 brokerages cables check details ipo issue key",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO LAUNCH",
+      "headline": "Oswal Cables IPO *₹435-cr* Issue Details and Risks",
+      "points": [
+        "Fresh issue of 2.83 crore shares valued at *₹300 crore*.",
+        "Offer for sale of 1.27 crore shares worth *₹135 crore*.",
+        "Total IPO size is *₹435 crore*; brokerages have mixed views."
+      ],
+      "source": "Business Standard, The Financial Express"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A warehouse with coiled copper cables stacked on pallets under bright lighting"
+  },
+  "telegram_message_id": 3691,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, The Financial Express\n✅ fresh: newest source 1.2 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Oswal Cables\" - no price box for it\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUdDc2ItTTR1bEptaFdDd2RCQXJ3XzcwWldIZzZULUNnQmhMUHpCWlZXUm5sVGE4Q1ZJYUtjc1lBS3Y4TFNtSnVjS1l1WEo4bWhGaVloTXBGVmVkb0xHYk5oRTJyVnVkQUluRFVQa01oRmRXTlNIcWY4WjB4bWl5Q3dOUVJUalV6T19TY29PclRPN1dOXzR0M1pPUUNCUk5lSFY5dGZCeEdyaUNhU1BCdF9jdExFV0HSAb4BQVVfeXFMTVVZUHl6cE16Y3Z3TTNCYURqeS1lY0VvdWliS2c4VlZFUVZtSnU2dkFEVmpWREYzSXBKS09zUERRTTdmeEltcHdsRjFKRk5ySHc1MFp5M2x3VVVXX1p3Sm5wTUpqRzgzQjEtYk9MOEdEMlV2NTQ1SElFU2ZhbDYxY2RKR0hUbFdTQXM2TFlSS1ZmTEE0NTh0akJ5S09NYktCbF9sSVc5Q3dKcWlELWtJeHE3dTI1QXUwNWluMmZYZw?oc=5 | https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html | https://news.google.com/rss/articles/CBMizwFBVV95cUxQcU54NVBJNWhicjR5ZE4yN2VEZUx4MVgwbU9NaUpXQXVGVU5nVXJkaHpVZlRKSEZKMWtXNUpvNElLZWpyTkpETHFseUxHaXRwSVN6LVRlMVB3eFFQZE1VOXdMSndocGdGR0hFVU1SS2ZicFdCNzJqYmdvaXNVYkdWdTFjbHZDRnNDNlg2c0xvQ0JBZVY5Y3lKMnB2RE5yb1laM19IOVpWYWUwSkRFY2N1dC10eVZfclZKa0tNSEtEMDlKZGdNa2I5Mnl3TmdOQzjSAdQBQVVfeXFMT2V2U3VUZkxqWU9HX3p6UE9VNmd6TWVOUDcxVGVqR240WVlxS2ZKR0YyaHF5VzNYTDRzeFNhelRCNWFSY1RjdHg4dTZuYWV2SVprbmlUSUlUX1hrb2hBYVY5Q2ZDdFNYZ1hNRnBQd3pVaEFrMW1DZEVkS3dCX09iU2laekpqWENmOGEtR0ROeFhUZFdNZGc5dmZ0aXVGVHFTcS1NRHpIZ24zWTVSVklackFfN2ZiR2ZzTDRVcUJZSE5FRjluanVid1p4d1htOWJuNmVtVkI?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Oswal Cables IPO ₹435-cr Issue Details and Risks",
+  "telegram_media_ids": [
+    3690
+  ]
+}
