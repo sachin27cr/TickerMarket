@@ -1,0 +1,155 @@
+{
+  "ath": 3,
+  "hi52": 6,
+  "lo52": 41,
+  "groups": {
+    "Large Cap": {
+      "ath": [],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Vedanta",
+          "pct": 0.18
+        },
+        {
+          "name": "ONGC",
+          "pct": 0.21
+        },
+        {
+          "name": "Tata Power",
+          "pct": 0.25
+        }
+      ],
+      "ath_count": 0,
+      "hi52_count": 0,
+      "lo52_count": 3
+    },
+    "Mid Cap": {
+      "ath": [],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "KEI Industries",
+          "pct": -1.49
+        },
+        {
+          "name": "Ashok Leyland",
+          "pct": -1.15
+        },
+        {
+          "name": "Patanjali Foods",
+          "pct": -0.81
+        },
+        {
+          "name": "IRCTC",
+          "pct": -0.65
+        },
+        {
+          "name": "HDB Financial Services",
+          "pct": -0.33
+        },
+        {
+          "name": "Astral",
+          "pct": -0.09
+        }
+      ],
+      "ath_count": 0,
+      "hi52_count": 0,
+      "lo52_count": 9
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Engineers India",
+          "pct": 2.2478645286977375
+        },
+        {
+          "name": "Privi Speciality Chemicals",
+          "pct": 1.5668650552653953
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Star Health",
+          "pct": 1.3989839781164588
+        },
+        {
+          "name": "Navin Fluorine International",
+          "pct": -0.807996668054977
+        }
+      ],
+      "lo52": [
+        {
+          "name": "TTML",
+          "pct": -4.274084124830399
+        },
+        {
+          "name": "Zee Entertainment Enterprises",
+          "pct": -2.6103065005052275
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -2.579207132622201
+        },
+        {
+          "name": "Tega Industries",
+          "pct": -2.339479629764588
+        },
+        {
+          "name": "Intellect Design Arena",
+          "pct": -2.133194588969823
+        },
+        {
+          "name": "Reliance Power",
+          "pct": -1.308900523560205
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 4,
+      "lo52_count": 16
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 4.786496069061192
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": -2.7216902581182327
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Aurionpro Solutions",
+          "pct": -2.502415458937196
+        },
+        {
+          "name": "Borosil Renewables",
+          "pct": -2.3355169467388337
+        },
+        {
+          "name": "Electrosteel Castings",
+          "pct": -2.320143884892085
+        },
+        {
+          "name": "Waaree Renewable Technologies",
+          "pct": -2.2130350194552495
+        },
+        {
+          "name": "ABFRL",
+          "pct": -1.8501668183196829
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -1.7149857084524327
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 2,
+      "lo52_count": 13
+    }
+  }
+}
