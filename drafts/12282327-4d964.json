@@ -1,0 +1,69 @@
+{
+  "id": "12282327-4d964",
+  "kind": "news",
+  "created": "2026-12-28T23:27:38.673786+05:30",
+  "images": [
+    "media/2026-12-28/news-232738-864e_1.jpg"
+  ],
+  "caption": "Stock market news | Indian government bonds 7.2736% yield amid $90 oil, 50-bp RBI hike\n\nOn Monday Indian government bonds showed little price change while the 2036 bond yield rose to *7.2736%*. At the same time Brent crude traded above *$90* a barrel and the banking system faced a *3.53* trillion rupee liquidity deficit.\n\nInvestors remained cautious due to oil price risks, a cash squeeze and expectations of tighter policy after the RBI's *50-basis-point* rate hike, raising concerns over upcoming state borrowing and Treasury bill supply.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndiaBonds #RBI #OilPrices #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian government bonds 7.2736% yield amid $90 oil, 50-bp RBI hike\n\nOn Monday Indian government bonds showed little price change while the 2036 bond yield rose to *7.2736%*. At the same time Brent crude traded above *$90* a barrel and the banking system faced a *3.53* trillion rupee liquidity deficit.\n\n#StockMarketIndia #IndiaBonds #RBI #OilPrices #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Economic Times, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms | https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWwzRnN6Z3pqeUpiSV8xTW5uQm94bFhqcGhhNjBuOTY0NHJmbVgxMVFYUWF1N2NhN05OY0F1VldrSklGQkxHZVNhaHZxM09ya0RKdWIwQzVZOEFBY1h4aWtKbnhnRnktQnRLT1IwZnVaS2V6d3VkdEtGSWE5WTFEOWxTczhrcjVzX05OWjFnREhuLThTQTVDdGpnTzMtejFPMDJTLTVFNWhPNG1TNmRWV0Uydk7SAboBQVVfeXFMT0pwSzRNT3BINE55QlAwSzhtelFFNDBsM0xJd0Z3bHUyckhtLVllYnRYczNVY0NqNkU3cWgzaHlfMnhpckFScnktbEtWdTVCV0JhRzBJUFJCaDF5NGtyNy1kSzVHOEdCTmI1ekxxbUpPakh1dlVTbjhyZUk4NV9JZ2U2dTIzRUhxR2h1bVZHb2dWWlZtbzVHUTN3OTUzaVh2UEJ1QlRXcVlmQld0cUp5UHZCNWI3SHdPajJB?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "market_up",
+      "seed": "bonds cash crunch hemmed oil risks",
+      "tone": null,
+      "quotes": [],
+      "label": "BOND YIELD MOVE",
+      "headline": "Indian government bonds *7.2736%* yield amid *$90* oil, *50-bp* RBI hike",
+      "points": [
+        "Indian government bond yields rose, 2036 bond at *7.2736%*.",
+        "Brent crude stayed above *$90* per barrel, pressuring markets.",
+        "RBI raised rates by *50 basis points*, tightening liquidity."
+      ],
+      "source": "Economic Times, The Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A close‑up of a trading floor screen showing bond yields and oil price tickers, with blurred monitors in the background."
+  },
+  "telegram_message_id": 3737,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Economic Times, The Economic Times\n✅ fresh: newest source 4.5 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms | https://news.google.com/rss/articles/CBMitAFBVV95cUxQRWwzRnN6Z3pqeUpiSV8xTW5uQm94bFhqcGhhNjBuOTY0NHJmbVgxMVFYUWF1N2NhN05OY0F1VldrSklGQkxHZVNhaHZxM09ya0RKdWIwQzVZOEFBY1h4aWtKbnhnRnktQnRLT1IwZnVaS2V6d3VkdEtGSWE5WTFEOWxTczhrcjVzX05OWjFnREhuLThTQTVDdGpnTzMtejFPMDJTLTVFNWhPNG1TNmRWV0Uydk7SAboBQVVfeXFMT0pwSzRNT3BINE55QlAwSzhtelFFNDBsM0xJd0Z3bHUyckhtLVllYnRYczNVY0NqNkU3cWgzaHlfMnhpckFScnktbEtWdTVCV0JhRzBJUFJCaDF5NGtyNy1kSzVHOEdCTmI1ekxxbUpPakh1dlVTbjhyZUk4NV9JZ2U2dTIzRUhxR2h1bVZHb2dWWlZtbzVHUTN3OTUzaVh2UEJ1QlRXcVlmQld0cUp5UHZCNWI3SHdPajJB?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian government bonds 7.2736% yield amid $90 oil, 50-bp RBI hike",
+  "telegram_media_ids": [
+    3736
+  ]
+}

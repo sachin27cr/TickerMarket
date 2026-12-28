@@ -773,5 +773,63 @@
       "railway",
       "rvnl"
     ]
+  },
+  {
+    "when": "2026-12-28T23:19:26.675357+05:30",
+    "title": "Pre-Market 28 December 2026: Indian Markets Enter Final Week of Year After Sharp Sell-Off; GIFT Nifty Points to a Negative Opening",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "december",
+      "enter",
+      "final",
+      "gift",
+      "negative",
+      "nifty",
+      "off",
+      "opening",
+      "points",
+      "pre",
+      "sell",
+      "sharp"
+    ],
+    "tokens": [
+      "200",
+      "2026",
+      "250",
+      "below",
+      "december",
+      "early",
+      "falls",
+      "fell",
+      "nifty",
+      "points",
+      "pts",
+      "sensex",
+      "slips",
+      "trade",
+      "trading"
+    ]
+  },
+  {
+    "when": "2026-12-28T23:27:41.437791+05:30",
+    "title": "India bonds hemmed in by oil risks, cash crunch",
+    "bucket": null,
+    "lead": [
+      "bonds",
+      "cash",
+      "crunch",
+      "hemmed",
+      "oil",
+      "risks"
+    ],
+    "tokens": [
+      "bonds",
+      "cash",
+      "crunch",
+      "hemmed",
+      "oil",
+      "risks"
+    ]
   }
 ]
