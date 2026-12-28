@@ -1,0 +1,69 @@
+{
+  "id": "12281911-7a993",
+  "kind": "news",
+  "created": "2026-12-28T19:11:06.876560+05:30",
+  "images": [
+    "media/2026-12-28/news-191106-4bf2_1.jpg"
+  ],
+  "caption": "Stock market news | Palm Oil Prices Rise in India\n\nOn 28 Dec 2026 CMB News reported that palm oil prices rose in India. The increase was highlighted as notable market activity.\nInvestors track such commodity price changes as they can affect related market segments and pricing trends.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PalmOil #IndiaMarkets #CommodityNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Palm Oil Prices Rise in India\n\nOn 28 Dec 2026 CMB News reported that palm oil prices rose in India. The increase was highlighted as notable market activity.\nInvestors track such commodity price changes as they can affect related market segments and pricing trends.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PalmOil #IndiaMarkets #CommodityNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CMB News, News9live, Univest"
+    ],
+    [
+      "ok",
+      "fresh: newest source 7.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMihgFBVV95cUxNODNZX2o1SVhaNFpxMnpsYWU4ektFX29tdnY3M3FPZk5XSF9BdFl6eUh5ZlN6elM0aFgtT1BoNm1UYkFVMVdrdG83ZlFmeW5TclhqX2hHNVlwdzRweW9QWXR4T1ZzVmhTc2ZQMEp4UFhSU2RISW1xd0pXRVJtUHVQMXQwT1gyQQ?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxOalFDZ3RLZlI5aTM3a242QXlkS3pKZWxNQ21FSlhMSEZYMmVNWTJ1OEpGR2l5ZV9ZcEFubEtzQThGNzNNWXdWbG0yUHVreG5RTmdGZzhoYlhWYzdQR0I5bDZPRkUzSE0weWNZUTRsUmlEMzRvWGVWN3FaNjk1dFM1M1VzYWYzUQ?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "oil",
+      "seed": "2026 crude data eye factors iip keep last",
+      "tone": "up",
+      "quotes": [],
+      "label": "COMMODITY MOVE",
+      "headline": "Palm Oil *Prices* *Rise* in India",
+      "points": [
+        "CMB News reported palm oil prices rose on 28 Dec 2026.",
+        "The price increase was noted for the Indian market.",
+        "Rise reported by a reputable Indian news outlet."
+      ],
+      "source": "CMB News, News9live, Univest"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A storage yard with stacked palm oil drums under a cloudy sky."
+  },
+  "telegram_message_id": 3715,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CMB News, News9live, Univest\n✅ fresh: newest source 7.6 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMihgFBVV95cUxNODNZX2o1SVhaNFpxMnpsYWU4ektFX29tdnY3M3FPZk5XSF9BdFl6eUh5ZlN6elM0aFgtT1BoNm1UYkFVMVdrdG83ZlFmeW5TclhqX2hHNVlwdzRweW9QWXR4T1ZzVmhTc2ZQMEp4UFhSU2RISW1xd0pXRVJtUHVQMXQwT1gyQQ?oc=5 | https://news.google.com/rss/articles/CBMihgFBVV95cUxOalFDZ3RLZlI5aTM3a242QXlkS3pKZWxNQ21FSlhMSEZYMmVNWTJ1OEpGR2l5ZV9ZcEFubEtzQThGNzNNWXdWbG0yUHVreG5RTmdGZzhoYlhWYzdQR0I5bDZPRkUzSE0weWNZUTRsUmlEMzRvWGVWN3FaNjk1dFM1M1VzYWYzUQ?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLWpWR0cwLVVpQ1ZVX20xbmhySW42ZS1sVjBOdThOSk5vYy10UWNkNnFYT2MtcnJ0Wi00WExDM1FpTlZJNFJSVWxhSDloY0VhblRYV2YwQXZlSTZtU25UZ0JGNWthYzhWdFNwZnZ6Y2lPSDFnNWNkbUZpRWZZTE1IQmp5QjRsOXlPQzJsVXZSMG5MM2dzV1hfOGlFSjhJMGRxVE0wQmRBNU5vWFJweS1fZG0xdUJSeEttdnBIWnpqQXBFalppSzlkOU5WOXF0VXJNNFV0SS1Ed9IB3AFBVV95cUxNRGEtVUNBVm5RcUlIWDJwQ1FtLTlfOXZVXzlreC1HNVRja1FwZWt1U2lNMFNzZ0ViSkF6MXNZS1BFMndtNU1XSk9FZE9lY1dWV2Fla2FqWWJCcDdqRF9ESVkzajlLRGZIYzFOdXk0dUNMcVRMRkhqOXBPWnV2dXNCUHpYaGNpaUU1OWljUmxEQ3JzR2U0dzJhMG8tZE1UY1AyQlF1aTVJaHlFVFFVaEtfdTFnSXpyMjJaU01iREdoaC00akF6dlplS0UwN2FxYi1WWHJFQjFDUDV4RU9s?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Palm Oil Prices Rise in India",
+  "telegram_media_ids": [
+    3714
+  ]
+}

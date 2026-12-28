@@ -1,0 +1,82 @@
+{
+  "id": "12281912-58f7d",
+  "kind": "news",
+  "created": "2026-12-28T19:12:20.709350+05:30",
+  "images": [
+    "media/2026-12-28/news-191220-f542_1.jpg"
+  ],
+  "caption": "Stock market news | HDFC Bank down 13% as 12-year streak ends\n\nHDFC Bank shares fell 13% year-to-date in 2026, breaking a 12-year run of annual gains. The decline followed a 26% rebound from the year's low in November but was outweighed by concerns.\n\nAnalysts note leadership uncertainty, governance issues and doubts over growth and profitability as key risks. They remain cautiously optimistic for 2027, expecting focus on sustainable earnings growth.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #HDFCBank #IndianStocks #MarketUpdate #TickerMarketIndia",
+  "threads_text": "Stock market news | HDFC Bank down 13% as 12-year streak ends\n\nHDFC Bank shares fell 13% year-to-date in 2026, breaking a 12-year run of annual gains. The decline followed a 26% rebound from the year's low in November but was outweighed by concerns.\n\nAnalysts note leadership uncertainty, governance issues and doubts over growth and profitability as key risks.\n\n#StockMarketIndia #HDFCBank #IndianStocks #MarketUpdate #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "HDFCBANK ₹857.55 (-0.26%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html | https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Mon, 28 Dec 2026",
+      "theme": "bank",
+      "seed": "2026 bank despite end hdfc low rebound set",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "HDFC Bank Ltd",
+          "symbol": "HDFCBANK",
+          "price": 857.55,
+          "chg": -2.25,
+          "pct": -0.26,
+          "time_text": "28 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "BANK STOCK SLUMP",
+      "headline": "HDFC Bank *down* *13%* as *12-year* streak ends",
+      "points": [
+        "HDFC Bank shares down 13% YTD in 2026.",
+        "The stock ended a 12-year streak of annual gains.",
+        "Leadership uncertainty and governance concerns weighed on growth outlook."
+      ],
+      "source": "NSE prices, Business Standard, Mint"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A close‑up of a bustling bank lobby with teller counters and digital screens showing stock tickers."
+  },
+  "telegram_message_id": 3717,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Mint\n✅ fresh: newest source 3.9 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ HDFCBANK ₹857.55 (-0.26%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html | https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - HDFC Bank down 13% as 12-year streak ends",
+  "telegram_media_ids": [
+    3716
+  ]
+}
