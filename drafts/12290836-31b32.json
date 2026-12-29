@@ -33,10 +33,13 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {},
   "telegram_message_id": 3766,
-  "posted": {},
+  "posted": {
+    "instagram": "18670109242006490",
+    "facebook": "1374383985767580_122123827755544503"
+  },
   "report_text": "✅ NSE holiday list checked: market open today\n✅ 0 result announcements on NSE event calendar\n✅ 2 corporate actions with ex-date today\n✅ results calendar: 5 companies in the next 6 days\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Stock market today",
   "alt_text": "Stock market today: Ticker Market India carousel - What is on for the market on 29 Dec",
@@ -46,5 +49,6 @@
     3763,
     3764,
     3765
-  ]
+  ],
+  "posted_at": "2026-12-29T08:52:10.848921+05:30"
 }
