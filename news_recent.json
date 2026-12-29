@@ -873,5 +873,103 @@
       "registration",
       "steps"
     ]
+  },
+  {
+    "when": "2026-12-29T10:10:58.226535+05:30",
+    "title": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
+    "bucket": null,
+    "lead": [
+      "among",
+      "enter",
+      "f&o",
+      "futures",
+      "jan",
+      "list",
+      "meesho",
+      "motors",
+      "nse",
+      "ola",
+      "options",
+      "segment",
+      "tata"
+    ],
+    "tokens": [
+      "among",
+      "announces",
+      "electric",
+      "enter",
+      "entry",
+      "f&o",
+      "futures",
+      "jan",
+      "january",
+      "jump",
+      "list",
+      "meesho",
+      "mobility",
+      "motors",
+      "nearly",
+      "nse",
+      "ola",
+      "options",
+      "segment",
+      "tata"
+    ]
+  },
+  {
+    "when": "2026-12-29T10:12:27.035582+05:30",
+    "title": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
+    "bucket": null,
+    "lead": [
+      "aluminium",
+      "buyback",
+      "date",
+      "details",
+      "dividend",
+      "fin",
+      "homes",
+      "metal",
+      "record",
+      "vedanta"
+    ],
+    "tokens": [
+      "aluminium",
+      "buyback",
+      "date",
+      "details",
+      "dividend",
+      "fin",
+      "homes",
+      "metal",
+      "record",
+      "vedanta"
+    ]
+  },
+  {
+    "when": "2026-12-29T10:12:58.383656+05:30",
+    "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
+    "bucket": null,
+    "lead": [
+      "bank",
+      "bankers",
+      "billion",
+      "bond",
+      "eyes",
+      "infrastructure",
+      "sale",
+      "say",
+      "union"
+    ],
+    "tokens": [
+      "bank",
+      "bankers",
+      "billion",
+      "bond",
+      "eyes",
+      "infrastructure",
+      "sale",
+      "say",
+      "union"
+    ]
   }
 ]

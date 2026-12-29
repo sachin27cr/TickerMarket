@@ -1,0 +1,81 @@
+{
+  "id": "12291012-d1fcd",
+  "kind": "news",
+  "created": "2026-12-29T10:12:55.790327+05:30",
+  "images": [
+    "media/2026-12-29/news-101255-c422_1.jpg"
+  ],
+  "caption": "Stock market news | Union Bank of India plans 100 billion rupees infrastructure bond\n\nUnion Bank of India announced plans to raise 100 billion rupees through infrastructure bonds next month, following its earlier 70-billion-rupee issue that carried a 7.94% coupon. The move adds to a growing bond market, with Indian Bank and State Bank of India also active this fiscal year, and lenders see total issuance topping last year's 330 billion rupees despite tighter liquidity.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #BankingNews #InfrastructureBonds #TickerMarketIndia",
+  "threads_text": "Stock market news | Union Bank of India plans 100 billion rupees infrastructure bond\n\nUnion Bank of India announced plans to raise 100 billion rupees through infrastructure bonds next month, following its earlier 70-billion-rupee issue that carried a 7.94% coupon.\n\n#StockMarketIndia #IndianMarkets #BankingNews #InfrastructureBonds #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 9 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "UNIONBANK: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "warn",
+      "INDIANB: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "warn",
+      "SBIN: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 29 Dec 2026",
+      "theme": "bank",
+      "seed": "bank bankers billion bond eyes infrastructure sale say",
+      "tone": null,
+      "quotes": [],
+      "label": "BOND ISSUE",
+      "headline": "Union Bank of India plans *100 billion rupees* infrastructure bond",
+      "points": [
+        "Union Bank of India to raise *100 billion rupees* via infrastructure bonds next month.",
+        "Previous issue was *70 billion rupees* with a *7.94%* annual coupon.",
+        "Lenders expect issuance to exceed *330 billion rupees* from last year despite higher rates."
+      ],
+      "source": "Economic Times"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A close‑up of a stack of government bond certificates on a wooden desk beside a calculator."
+  },
+  "telegram_message_id": 3773,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Economic Times\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 9 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ UNIONBANK: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n⚠️ INDIANB: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n⚠️ SBIN: quote unavailable (NSE /api/NextApi/apiClient/GetQuoteApi: HTTP 403)\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Union Bank of India plans 100 billion rupees infrastructure bond",
+  "telegram_media_ids": [
+    3772
+  ]
+}
