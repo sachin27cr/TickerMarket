@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "DIVISLAB",
+        "last": 13253.0,
+        "chg": 299.0,
+        "pct": 2.31,
+        "prev": 12954.0,
+        "year_high": 13280.0,
+        "year_low": 5647.5,
+        "day_high": 13280.0,
+        "day_low": 12894.0,
+        "name": "Divi's Labs"
+      },
+      {
+        "symbol": "TRENT",
+        "last": 3264.0,
+        "chg": 53.0,
+        "pct": 1.65,
+        "prev": 3211.0,
+        "year_high": 3465.0,
+        "year_low": 2183.67,
+        "day_high": 3264.0,
+        "day_low": 3201.5,
+        "name": "Trent"
+      },
+      {
+        "symbol": "BRITANNIA",
+        "last": 4713.8,
+        "chg": 73.8,
+        "pct": 1.59,
+        "prev": 4640.0,
+        "year_high": 6271.0,
+        "year_low": 4499.9,
+        "day_high": 4716.6,
+        "day_low": 4601.4,
+        "name": "Britannia"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "HAL",
+        "last": 5452.0,
+        "chg": -193.0,
+        "pct": -3.42,
+        "prev": 5645.0,
+        "year_high": 5965.0,
+        "year_low": 3479.1,
+        "day_high": 5598.0,
+        "day_low": 5384.5,
+        "name": "HAL"
+      },
+      {
+        "symbol": "BEL",
+        "last": 400.0,
+        "chg": -13.8,
+        "pct": -3.33,
+        "prev": 413.8,
+        "year_high": 473.45,
+        "year_low": 354.55,
+        "day_high": 413.0,
+        "day_low": 397.85,
+        "name": "BEL"
+      },
+      {
+        "symbol": "TATACONSUM",
+        "last": 1095.8,
+        "chg": -29.0,
+        "pct": -2.58,
+        "prev": 1124.8,
+        "year_high": 1282.7,
+        "year_low": 916.0,
+        "day_high": 1105.0,
+        "day_low": 1063.0,
+        "name": "Tata Consumer"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "HUDCO",
+        "last": 154.23,
+        "chg": 8.48,
+        "pct": 5.82,
+        "prev": 145.75,
+        "year_high": 235.5,
+        "year_low": 141.81,
+        "day_high": 156.0,
+        "day_low": 145.75,
+        "name": "HUDCO"
+      },
+      {
+        "symbol": "PIRAMALFIN",
+        "last": 1801.0,
+        "chg": 52.9,
+        "pct": 3.03,
+        "prev": 1748.1,
+        "year_high": 2326.4,
+        "year_low": 1580.3,
+        "day_high": 1816.9,
+        "day_low": 1745.0,
+        "name": "Piramal Finance"
+      },
+      {
+        "symbol": "IREDA",
+        "last": 117.34,
+        "chg": 3.42,
+        "pct": 3.0,
+        "prev": 113.92,
+        "year_high": 149.48,
+        "year_low": 98.78,
+        "day_high": 119.9,
+        "day_low": 113.34,
+        "name": "IREDA"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "FLUOROCHEM",
+        "last": 5259.0,
+        "chg": -260.9,
+        "pct": -4.73,
+        "prev": 5519.9,
+        "year_high": 5750.0,
+        "year_low": 2916.6,
+        "day_high": 5531.0,
+        "day_low": 5198.8,
+        "name": "Gujarat Fluorochemicals"
+      },
+      {
+        "symbol": "ASHOKLEY",
+        "last": 134.25,
+        "chg": -4.65,
+        "pct": -3.35,
+        "prev": 138.9,
+        "year_high": 215.42,
+        "year_low": 134.25,
+        "day_high": 139.7,
+        "day_low": 134.25,
+        "name": "Ashok Leyland"
+      },
+      {
+        "symbol": "BDL",
+        "last": 1073.8,
+        "chg": -30.2,
+        "pct": -2.74,
+        "prev": 1104.0,
+        "year_high": 1593.9,
+        "year_low": 974.0,
+        "day_high": 1103.1,
+        "day_low": 1070.0,
+        "name": "Bharat Dynamics"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "EMAMILTD",
+        "last": 432.8,
+        "prev": 407.2,
+        "chg": 25.6,
+        "pct": 6.286836935166999,
+        "day_high": 444.3999938964844,
+        "day_low": 404.6499938964844,
+        "year_high": 540.0,
+        "year_low": 357.0,
+        "name": "Emami"
+      },
+      {
+        "symbol": "FRACTAL",
+        "last": 851.5,
+        "prev": 802.15,
+        "chg": 49.35,
+        "pct": 6.1522159197157675,
+        "day_high": 856.7999877929688,
+        "day_low": 798.0,
+        "year_high": 1118.0,
+        "year_low": 696.2999877929688,
+        "name": "Fractal Analytics"
+      },
+      {
+        "symbol": "VEDPOWER",
+        "last": 32.59,
+        "prev": 31.09,
+        "chg": 1.5,
+        "pct": 4.824702476680616,
+        "day_high": 32.91999816894531,
+        "day_low": 30.799999237060547,
+        "year_high": 49.880001068115234,
+        "year_low": 27.5,
+        "name": "Vedanta Power"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "INOXWIND",
+        "last": 49.5,
+        "prev": 53.9,
+        "chg": -4.4,
+        "pct": -8.163265306122447,
+        "day_high": 53.93000030517578,
+        "day_low": 49.5,
+        "year_high": 129.22999572753906,
+        "year_low": 47.66999816894531,
+        "name": "Inox Wind"
+      },
+      {
+        "symbol": "KAYNES",
+        "last": 2584.9,
+        "prev": 2724.0,
+        "chg": -139.1,
+        "pct": -5.106461086637295,
+        "day_high": 2725.89990234375,
+        "day_low": 2577.300048828125,
+        "year_high": 4538.60009765625,
+        "year_low": 2565.0,
+        "name": "Kaynes Technology India"
+      },
+      {
+        "symbol": "ECLERX",
+        "last": 1596.1,
+        "prev": 1675.8,
+        "chg": -79.7,
+        "pct": -4.755937462704383,
+        "day_high": 1709.300048828125,
+        "day_low": 1581.0999755859375,
+        "year_high": 2497.5,
+        "year_low": 1320.0,
+        "name": "eClerx Services"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "SEDEMAC",
+        "last": 3817.6,
+        "prev": 3568.5,
+        "chg": 249.1,
+        "pct": 6.9805240297043545,
+        "day_high": 3869.199951171875,
+        "day_low": 3573.39990234375,
+        "year_high": 3869.199951171875,
+        "year_low": 1413.0999755859375,
+        "name": "Sedemac Mechatronics"
+      },
+      {
+        "symbol": "KWIL",
+        "last": 43.22,
+        "prev": 40.86,
+        "chg": 2.36,
+        "pct": 5.775819872736171,
+        "day_high": 44.0,
+        "day_low": 40.88999938964844,
+        "year_high": 50.68000030517578,
+        "year_low": 22.239999771118164,
+        "name": "Kwality Wall's"
+      },
+      {
+        "symbol": "TIMEX",
+        "last": 757.95,
+        "prev": 721.7,
+        "chg": 36.25,
+        "pct": 5.022862685326313,
+        "day_high": 759.0,
+        "day_low": 726.5499877929688,
+        "year_high": 808.2000122070312,
+        "year_low": 323.0,
+        "name": "Timex Group India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SHREEJISPG",
+        "last": 760.05,
+        "prev": 844.5,
+        "chg": -84.45,
+        "pct": -10.000000000000005,
+        "day_high": 845.0,
+        "day_low": 760.0499877929688,
+        "year_high": 971.0,
+        "year_low": 303.5,
+        "name": "Shreeji Shipping Global"
+      },
+      {
+        "symbol": "JAYNECOIND",
+        "last": 89.58,
+        "prev": 94.39,
+        "chg": -4.81,
+        "pct": -5.095878800720418,
+        "day_high": 94.61000061035156,
+        "day_low": 88.58999633789062,
+        "year_high": 117.0,
+        "year_low": 68.4000015258789,
+        "name": "Jayaswal Neco Industries"
+      },
+      {
+        "symbol": "SUDEEPPHRM",
+        "last": 1522.8,
+        "prev": 1601.0,
+        "chg": -78.2,
+        "pct": -4.884447220487198,
+        "day_high": 1600.0,
+        "day_low": 1514.4000244140625,
+        "year_high": 1650.0999755859375,
+        "year_low": 524.0499877929688,
+        "name": "Sudeep Pharma"
+      }
+    ]
+  }
+}
