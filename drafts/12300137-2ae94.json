@@ -1,0 +1,73 @@
+{
+  "id": "12300137-2ae94",
+  "kind": "news",
+  "created": "2026-12-30T01:37:34.646562+05:30",
+  "images": [
+    "media/2026-12-30/news-013734-eb56_1.jpg"
+  ],
+  "caption": "Stock market news | Assetz plans ₹1,200 crore IPO in Q2 2027\n\nBengaluru-based real estate developer Assetz plans to file updated papers for a ₹1,200 crore IPO in January 2027. The company is aiming for a Q2FY27 listing as part of its public offer plans.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Assetz #IPO #RealEstate #TickerMarketIndia",
+  "threads_text": "Stock market news | Assetz plans ₹1,200 crore IPO in Q2 2027\n\nBengaluru-based real estate developer Assetz plans to file updated papers for a ₹1,200 crore IPO in January 2027. The company is aiming for a Q2FY27 listing as part of its public offer plans.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Assetz #IPO #RealEstate #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, TradingView"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEVSMzlURktNVkhXTkJ5cFZ4bWlCeTFGRnl2aGEyMWczd0hvdGxlX2htY3hVT3Z2a1p4NFdTcTlVc19BaklTMG1BMzBuVU4yTUE0M2NCQkY3RnVWOV96T0gwNGFDUmk0UmgzYWFtbFpkdHZoTDhOYi13X2J2S28zQTgyLVNxdFUxU3F6d215OGwwc1dUYjV4alA5THNIY04tVmloNWJLd25UWTdXLW5mSEJhalhVSklwSUZMaWxYcmVZLWo1N1YyYnplOURnTGY4RDU0?oc=5 | https://www.thehindubusinessline.com/markets/assetz-plans-to-file-updated-papers-for-1200-crore-ipo-in-jan-2027-eyes-q2fy27-listing/article71867993.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbFg1WmN6S2hjU1pja3FqanRORmVNUm8wUjVyY3ozME5yZUdHLUo3YUdHTFphN0xKUncxU3M1X24tWEx5MG1QSVRjLV93TFlmWTV1aUFSLUpuTUc4UUw3eDJyRzYtazU4NW1MUDZwMEdORDdDMzlQUW1ELWp4ak5teVY5RVRJRlVyYVlfWUdERFRMQ3E3QXhORlFOS0plYVFWTTZqU2hpLVJKUmpjbDdVZ3dWNlIyTENacEpBRTM5bk9DcnJiVEgyYlczeXRUUjJJcTBSQkJXRkdxSF9RdmREa1pPQl9PQdIB7AFBVV95cUxOT2xlN0dPbWJjX1g5cWNubkprWWZ6VWRoMEFwSTgwRVU1OEdXaDFOcGFQWXo0VHBEZlVuY0V2MExHVGtId3pzT3FkN3lHNTk1YTZXbjVkMFdMNnJtbWxXbkQwMWtOTEJUT3FxMmRjSE9qMTJvc1BXTk5RWVI4c0dOUHpqMjd4a0tLc0dOeVNFc2dPQ3Z6NkNGVmpESTVJNUFtX3BJbU1nY3BnSUhWMFUxRDZnT21QZVQ2bnBjRjZVZWVYMmVlcjc0RmdWTmF4ZWMtWlUyUUpOdFJtcGdIeUs4emVwWnB2LTRlZkdXMQ?oc=5 | https://www.thehindubusinessline.com/markets/assetz-plans-1200-crore-ipo-in-q2-2027-eyes-expansion-in-maharashtra-tamil-nadu/article71867473.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "market_up",
+      "seed": "200 2027 assetz crore expansion eyes ipo maharashtra",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO PLANS",
+      "headline": "Assetz plans *₹1,200 crore* IPO in Q2 2027",
+      "points": [
+        "Assetz plans a ₹1,200 crore IPO in Q2 2027.",
+        "The Bengaluru-based developer plans to file updated papers in January 2027.",
+        "Assetz aims to expand beyond Karnataka into Tamil Nadu and Maharashtra."
+      ],
+      "source": "BusinessLine, TradingView"
+    },
+    "news_sector": "realty",
+    "photo_prompt": "A modern high-rise residential building under construction with architectural blueprints laying on a wooden table in the foreground."
+  },
+  "telegram_message_id": 3816,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, TradingView\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEVSMzlURktNVkhXTkJ5cFZ4bWlCeTFGRnl2aGEyMWczd0hvdGxlX2htY3hVT3Z2a1p4NFdTcTlVc19BaklTMG1BMzBuVU4yTUE0M2NCQkY3RnVWOV96T0gwNGFDUmk0UmgzYWFtbFpkdHZoTDhOYi13X2J2S28zQTgyLVNxdFUxU3F6d215OGwwc1dUYjV4alA5THNIY04tVmloNWJLd25UWTdXLW5mSEJhalhVSklwSUZMaWxYcmVZLWo1N1YyYnplOURnTGY4RDU0?oc=5 | https://www.thehindubusinessline.com/markets/assetz-plans-to-file-updated-papers-for-1200-crore-ipo-in-jan-2027-eyes-q2fy27-listing/article71867993.ece | https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbFg1WmN6S2hjU1pja3FqanRORmVNUm8wUjVyY3ozME5yZUdHLUo3YUdHTFphN0xKUncxU3M1X24tWEx5MG1QSVRjLV93TFlmWTV1aUFSLUpuTUc4UUw3eDJyRzYtazU4NW1MUDZwMEdORDdDMzlQUW1ELWp4ak5teVY5RVRJRlVyYVlfWUdERFRMQ3E3QXhORlFOS0plYVFWTTZqU2hpLVJKUmpjbDdVZ3dWNlIyTENacEpBRTM5bk9DcnJiVEgyYlczeXRUUjJJcTBSQkJXRkdxSF9RdmREa1pPQl9PQdIB7AFBVV95cUxOT2xlN0dPbWJjX1g5cWNubkprWWZ6VWRoMEFwSTgwRVU1OEdXaDFOcGFQWXo0VHBEZlVuY0V2MExHVGtId3pzT3FkN3lHNTk1YTZXbjVkMFdMNnJtbWxXbkQwMWtOTEJUT3FxMmRjSE9qMTJvc1BXTk5RWVI4c0dOUHpqMjd4a0tLc0dOeVNFc2dPQ3Z6NkNGVmpESTVJNUFtX3BJbU1nY3BnSUhWMFUxRDZnT21QZVQ2bnBjRjZVZWVYMmVlcjc0RmdWTmF4ZWMtWlUyUUpOdFJtcGdIeUs4emVwWnB2LTRlZkdXMQ?oc=5 | https://www.thehindubusinessline.com/markets/assetz-plans-1200-crore-ipo-in-q2-2027-eyes-expansion-in-maharashtra-tamil-nadu/article71867473.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Assetz plans ₹1,200 crore IPO in Q2 2027",
+  "telegram_media_ids": [
+    3815
+  ]
+}
