@@ -1,0 +1,69 @@
+{
+  "id": "12291749-6b709",
+  "kind": "news",
+  "created": "2026-12-29T17:49:55.179546+05:30",
+  "images": [
+    "media/2026-12-29/news-174955-af47_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty 50 below 25,200 as Bank Nifty slips\n\nOn 29 Dec 2026 the Nifty 50 fell below 25,200 while the Bank Nifty stayed vulnerable under 62,400. The Sensex also fell 337 points.\n\nThe moves signal intensified selling pressure across major indices and highlight weakness in PSU banks, realty and media sectors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #BankNifty #Sensex #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty 50 below 25,200 as Bank Nifty slips\n\nOn 29 Dec 2026 the Nifty 50 fell below 25,200 while the Bank Nifty stayed vulnerable under 62,400. The Sensex also fell 337 points.\n\nThe moves signal intensified selling pressure across major indices and highlight weakness in PSU banks, realty and media sectors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #BankNifty #Sensex #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Liquide Blog, Moneycontrol.com, Upstox"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa1lKNFpDc2pkdEJUd3RLY19LNmNuM2dkN3FoTVl0X3pZVG15MjNWMUZWaDh1cUZWN1haZXd2WWJGaDZzLUtfMXBwNEFFckZJc0lpcl9JUUptS2dUZmgzRTFuQTl5YnYyVjhNUXVxZFNtRm5NUVZ0V09nSkVPTm5sZ1dCVHRDVExxb0xWUjdqWEpkaDNPSjdtSjZIZXdTNEtueHh4Um56ZTRzTldsb1NKdTlhLVhSNEFtUTBqdTJVVnJRQUpuZnlIUDAwdmRnV3l0Y2pRb3FrQ1FvdllOdk5nd20wSi1OdGJEajRNREs4MjJBR29VTkl1Q0w2QXZFZ9IBgwJBVV95cUxQeEVwRnF2NVV1T2wzYWZtZGtMZjlwWlFzaHJTaGh4WXppZDhtajB6RG9GQjJBcjJodnd0VEdCZ21TT2NUNnJoS3l0OU1fcUt0RGcyX18yV0xMLWg3QS0zMVhfT2MwaW51Tkp2UC1mcHE3Qk9fWTBjNnJubUhZQnRBcWRQbzFYUTZpUlNHYzVqMlJ6d0M1RTM3MHE0b0tUYWRDUVVrYnZWUmdLYmNGcmotX2Z6UE1BUmlReXBTaTJVV3lyMnRJRUJQMVpRSEdXeWtPT3o5eU4za1lQVHFjX2Frd2I3ZkYzRXhWQWlDMVBxYm5yNUREN0xSTWZ2Z1JtOVBTakc4?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGlucU1PQTJrQTlFb2R1UmJQT2Q4a1FEZHZheHZOQnd6VzcwcUVSQ2VXU2NqMmpvamZRd1hEY004NWkwaUNYaTFtZ3VRZ2F4X2ZycTBUU2pfTXQwSXU2RGxaVEIwcFViTWNZSkEyeVVvUHlqWWFrSE9CSGFYbzNCMzdKamZzWHJTaDVmLTVPUUFlano2Qlk2RU44R0Zvc2FPVEF1YWF1UHNIRy1XUHRINXN4OGhlNHMyWnJQYm1wMjQ3OWhoNld1OXQzNXVYWktMeWtCZ2ZDaw?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcEdjZGRhV2FGRUNfLThnV3hVMXEwdDdlSDYyNzlWbDRGb25yQl9DVXRTWUFkU0hQNVpXZmFBam1qUG1wWS1ocWYybjcybktKdFNFRVRzWlpNblJRcU9PV1dSTGI5d2JLSVBuOVV2Sk1sWUNWaHpValJyUGhPcjhCS0Y3LW0wM2NVZDN0X1I1dG0ySS1RWmhDRkhNM0k2enp6T2Fnc3c3bk5lbFkwLU9ROHRKZDNSdDNTUkRMMDVlcTJWNW1ERnc1X2JNeXZDRjZfWDhqaWJybU04eFZFNEpFcmJYQnNXdHZyd05HUDgwWDFYY3c?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Tue, 29 Dec 2026",
+      "theme": "market_down",
+      "seed": "200 400 bank below break intensify nifty selling",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET SLUMP",
+      "headline": "Nifty 50 *below 25,200* as *Bank Nifty* slips",
+      "points": [
+        "Nifty 50 slipped under *25,200* on 29 Dec 2026.",
+        "Bank Nifty faces pressure below *62,400* level.",
+        "Sensex dropped 337 points, PSU banks, realty and media lagged."
+      ],
+      "source": "Liquide Blog, Moneycontrol.com, Upstox"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A large digital display with red downward arrows on a stock chart in a busy trading floor"
+  },
+  "telegram_message_id": 3803,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Liquide Blog, Moneycontrol.com, Upstox\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi_gFBVV95cUxOa1lKNFpDc2pkdEJUd3RLY19LNmNuM2dkN3FoTVl0X3pZVG15MjNWMUZWaDh1cUZWN1haZXd2WWJGaDZzLUtfMXBwNEFFckZJc0lpcl9JUUptS2dUZmgzRTFuQTl5YnYyVjhNUXVxZFNtRm5NUVZ0V09nSkVPTm5sZ1dCVHRDVExxb0xWUjdqWEpkaDNPSjdtSjZIZXdTNEtueHh4Um56ZTRzTldsb1NKdTlhLVhSNEFtUTBqdTJVVnJRQUpuZnlIUDAwdmRnV3l0Y2pRb3FrQ1FvdllOdk5nd20wSi1OdGJEajRNREs4MjJBR29VTkl1Q0w2QXZFZ9IBgwJBVV95cUxQeEVwRnF2NVV1T2wzYWZtZGtMZjlwWlFzaHJTaGh4WXppZDhtajB6RG9GQjJBcjJodnd0VEdCZ21TT2NUNnJoS3l0OU1fcUt0RGcyX18yV0xMLWg3QS0zMVhfT2MwaW51Tkp2UC1mcHE3Qk9fWTBjNnJubUhZQnRBcWRQbzFYUTZpUlNHYzVqMlJ6d0M1RTM3MHE0b0tUYWRDUVVrYnZWUmdLYmNGcmotX2Z6UE1BUmlReXBTaTJVV3lyMnRJRUJQMVpRSEdXeWtPT3o5eU4za1lQVHFjX2Frd2I3ZkYzRXhWQWlDMVBxYm5yNUREN0xSTWZ2Z1JtOVBTakc4?oc=5 | https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcGlucU1PQTJrQTlFb2R1UmJQT2Q4a1FEZHZheHZOQnd6VzcwcUVSQ2VXU2NqMmpvamZRd1hEY004NWkwaUNYaTFtZ3VRZ2F4X2ZycTBUU2pfTXQwSXU2RGxaVEIwcFViTWNZSkEyeVVvUHlqWWFrSE9CSGFYbzNCMzdKamZzWHJTaDVmLTVPUUFlano2Qlk2RU44R0Zvc2FPVEF1YWF1UHNIRy1XUHRINXN4OGhlNHMyWnJQYm1wMjQ3OWhoNld1OXQzNXVYWktMeWtCZ2ZDaw?oc=5 | https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcEdjZGRhV2FGRUNfLThnV3hVMXEwdDdlSDYyNzlWbDRGb25yQl9DVXRTWUFkU0hQNVpXZmFBam1qUG1wWS1ocWYybjcybktKdFNFRVRzWlpNblJRcU9PV1dSTGI5d2JLSVBuOVV2Sk1sWUNWaHpValJyUGhPcjhCS0Y3LW0wM2NVZDN0X1I1dG0ySS1RWmhDRkhNM0k2enp6T2Fnc3c3bk5lbFkwLU9ROHRKZDNSdDNTUkRMMDVlcTJWNW1ERnc1X2JNeXZDRjZfWDhqaWJybU04eFZFNEpFcmJYQnNXdHZyd05HUDgwWDFYY3c?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty 50 below 25,200 as Bank Nifty slips",
+  "telegram_media_ids": [
+    3802
+  ]
+}

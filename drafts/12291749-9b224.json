@@ -1,0 +1,98 @@
+{
+  "id": "12291749-9b224",
+  "kind": "news",
+  "created": "2026-12-29T17:49:49.830294+05:30",
+  "images": [
+    "media/2026-12-29/news-174949-f457_1.jpg"
+  ],
+  "caption": "Stock market news | BSE adds 15% margin on 22 stocks from January 1\n\nBSE announced that from January 1, 2027 it will levy an additional 15% exposure margin on 22 futures and options stocks. The move follows a notice that targets securities with high concentration among top clients.\nThis extra margin raises trading costs for those stocks, potentially affecting liquidity and investor strategies across sectors such as insurance, telecom and energy.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #BSE #Futures #Options #TickerMarketIndia",
+  "threads_text": "Stock market news | BSE adds 15% margin on 22 stocks from January 1\n\nBSE announced that from January 1, 2027 it will levy an additional 15% exposure margin on 22 futures and options stocks. The move follows a notice that targets securities with high concentration among top clients.\n\n#StockMarketIndia #BSE #Futures #Options #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: BusinessLine, CNBC-TV18, Kotak Neo, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"LIC\" - no price box for it"
+    ],
+    [
+      "ok",
+      "IDEA ₹10.54 (-1.86%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "ADANIENSOL ₹1,258.50 (+0.70%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdjFZYlF5RFRQcEEtWVl5YjMtR3RZQjloZHhsQi1iNWtyV25lX0lLM0dlSkctUXNPZlpFRzZpQkZTQTR6cTRCTnQ1QTFpbXJmRzdXZzdLczM2QUtLTVBZYk1tbzkzMV8tRzJKVjZvX0xPdGZSZFdvWFNEa2xRUjktdjAyR3p0VVAwZTRaeGFRQ1NXZFlSSlhUZTZwREFHR2VCdFZlTzdUUG1jUTlQemhaREotM1J3di1SaXI1ZmVVY0x2ZUM4dnViMkhfdGNlSkpEVWs2ZHRWYjhEblhFRHRQXzBjS3ZJOEJpWmVuWVRyemg?oc=5 | https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece | https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html | https://www.cnbctv18.com/market/vodafone-idea-lic-among-22-stocks-to-be-hit-with-15-margin-hike-from-january-1-check-full-list-20062121.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Tue, 29 Dec 2026",
+      "theme": "market_down",
+      "seed": "among check full hike hit idea january lic",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Vodafone Idea Ltd",
+          "symbol": "IDEA",
+          "price": 10.54,
+          "chg": -0.2,
+          "pct": -1.86,
+          "time_text": "29 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Adani Energy Solutions Ltd",
+          "symbol": "ADANIENSOL",
+          "price": 1258.5,
+          "chg": 8.8,
+          "pct": 0.7,
+          "time_text": "29 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "MARGIN HIKE",
+      "headline": "BSE adds *15%* margin on *22* stocks from *January 1*",
+      "points": [
+        "BSE Clearing will charge *15%* extra exposure margin on 22 F&O stocks from Jan 1 2027.",
+        "Applies to securities where top ten clients hold over *20%* of MWPL.",
+        "Affected names include LIC, Vodafone Idea, Adani Energy Solutions, Ambuja Cements, Canara Bank."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A view of a bustling trading floor with rows of computers and glowing market tickers."
+  },
+  "telegram_message_id": 3801,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: BusinessLine, CNBC-TV18, Kotak Neo, Mint\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"LIC\" - no price box for it\n✅ IDEA ₹10.54 (-1.86%): NSE = Yahoo\n✅ ADANIENSOL ₹1,258.50 (+0.70%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdjFZYlF5RFRQcEEtWVl5YjMtR3RZQjloZHhsQi1iNWtyV25lX0lLM0dlSkctUXNPZlpFRzZpQkZTQTR6cTRCTnQ1QTFpbXJmRzdXZzdLczM2QUtLTVBZYk1tbzkzMV8tRzJKVjZvX0xPdGZSZFdvWFNEa2xRUjktdjAyR3p0VVAwZTRaeGFRQ1NXZFlSSlhUZTZwREFHR2VCdFZlTzdUUG1jUTlQemhaREotM1J3di1SaXI1ZmVVY0x2ZUM4dnViMkhfdGNlSkpEVWs2ZHRWYjhEblhFRHRQXzBjS3ZJOEJpWmVuWVRyemg?oc=5 | https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-select-equity-derivatives-from-january-1/article71868173.ece | https://www.livemint.com/market/stock-market-news/fo-trading-bse-to-charge-15-additional-exposure-margin-on-22-futures-and-options-stocks-from-january-1-list-11798535162376.html | https://www.cnbctv18.com/market/vodafone-idea-lic-among-22-stocks-to-be-hit-with-15-margin-hike-from-january-1-check-full-list-20062121.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - BSE adds 15% margin on 22 stocks from January 1",
+  "telegram_media_ids": [
+    3800
+  ]
+}
