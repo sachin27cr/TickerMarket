@@ -971,5 +971,47 @@
       "say",
       "union"
     ]
+  },
+  {
+    "when": "2026-12-29T13:03:14.234155+05:30",
+    "title": "Stock Market Today: Sensex, Nifty 50 Trade Flat On F&O Expiry Day; Tata Consumer, Max Healthcare, BEL Top Losers",
+    "bucket": null,
+    "lead": [
+      "bel",
+      "consumer",
+      "expiry",
+      "f&o",
+      "flat",
+      "healthcare",
+      "losers",
+      "max",
+      "nifty",
+      "sensex",
+      "tata",
+      "top",
+      "trade"
+    ],
+    "tokens": [
+      "200",
+      "400",
+      "bank",
+      "bel",
+      "consumer",
+      "defend",
+      "expiry",
+      "f&o",
+      "flat",
+      "healthcare",
+      "losers",
+      "max",
+      "nifty",
+      "plan",
+      "reclaim",
+      "sensex",
+      "tata",
+      "top",
+      "trade",
+      "trading"
+    ]
   }
 ]
