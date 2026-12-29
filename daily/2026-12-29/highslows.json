@@ -1,0 +1,202 @@
+{
+  "ath": 11,
+  "hi52": 17,
+  "lo52": 43,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Divi's Labs",
+          "pct": 2.31
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 0.05
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jio Financial",
+          "pct": -1.07
+        },
+        {
+          "name": "Tata Motors Passenger Vehicles",
+          "pct": -0.92
+        },
+        {
+          "name": "Coal India",
+          "pct": -0.66
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 2,
+      "lo52_count": 3
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Endurance Technologies",
+          "pct": 2.32
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Ashok Leyland",
+          "pct": -3.35
+        },
+        {
+          "name": "PI Industries",
+          "pct": -1.64
+        },
+        {
+          "name": "Godfrey Phillips India",
+          "pct": -1.49
+        },
+        {
+          "name": "Cochin Shipyard",
+          "pct": -1.38
+        },
+        {
+          "name": "HDB Financial Services",
+          "pct": -1.27
+        },
+        {
+          "name": "Container Corporation of India",
+          "pct": -0.98
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 1,
+      "lo52_count": 12
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aegis Logistics",
+          "pct": 1.1406351263771815
+        },
+        {
+          "name": "Sai Life Sciences",
+          "pct": 0.9918845807033363
+        },
+        {
+          "name": "Engineers India",
+          "pct": 0.5862523816503005
+        },
+        {
+          "name": "Sona BLW Precision Forgings",
+          "pct": 0.4975124378109453
+        },
+        {
+          "name": "Minda Corporation",
+          "pct": -0.43284764982014934
+        },
+        {
+          "name": "Belrise Industries",
+          "pct": -0.6319933692498909
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Star Health",
+          "pct": 0.18498535532602617
+        }
+      ],
+      "lo52": [
+        {
+          "name": "India Cements",
+          "pct": -2.468644236512051
+        },
+        {
+          "name": "Afcons Infrastructure",
+          "pct": -1.9828948085199034
+        },
+        {
+          "name": "IRB Infrastructure Developers",
+          "pct": -1.2210796915167177
+        },
+        {
+          "name": "Atul",
+          "pct": -1.1846617478956667
+        },
+        {
+          "name": "Reliance Power",
+          "pct": -0.7294429708222774
+        },
+        {
+          "name": "Indiamart Intermesh",
+          "pct": -0.7048642612883059
+        }
+      ],
+      "ath_count": 6,
+      "hi52_count": 7,
+      "lo52_count": 8
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Pearl Global Industries",
+          "pct": 4.314899612539627
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": 3.562193255580769
+        },
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 1.015079073188669
+        }
+      ],
+      "hi52": [
+        {
+          "name": "AKUMS",
+          "pct": 2.380570266944846
+        },
+        {
+          "name": "Indegene",
+          "pct": 1.8634413894944097
+        },
+        {
+          "name": "Metropolis Healthcare",
+          "pct": 0.7627822672003729
+        },
+        {
+          "name": "Chalet Hotels",
+          "pct": 0.6064474944143042
+        }
+      ],
+      "lo52": [
+        {
+          "name": "V2 Retail",
+          "pct": -4.792831305491614
+        },
+        {
+          "name": "Jeena Sikho Lifecare",
+          "pct": -4.205199790612462
+        },
+        {
+          "name": "Refex Industries",
+          "pct": -2.42853396275898
+        },
+        {
+          "name": "Borosil Renewables",
+          "pct": -2.4205307669874467
+        },
+        {
+          "name": "Dilip Buildcon",
+          "pct": -1.7932787348206785
+        },
+        {
+          "name": "Newgen Software Technologies",
+          "pct": -1.7033651848774503
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 7,
+      "lo52_count": 20
+    }
+  }
+}
