@@ -1,111 +1,5 @@
 [
   {
-    "when": "2026-12-28T10:12:19.353751+05:30",
-    "title": "28 December, 2026 Stock Market Updates: Sensex, Nifty open flat amid persistent FII selling",
-    "bucket": "fii_flows",
-    "lead": [
-      "2026",
-      "december",
-      "fii",
-      "flat",
-      "nifty",
-      "open",
-      "persistent",
-      "selling",
-      "sensex"
-    ],
-    "tokens": [
-      "dec",
-      "december",
-      "drive",
-      "factors",
-      "five",
-      "futures",
-      "gap",
-      "gift",
-      "gold",
-      "key",
-      "nifty",
-      "oil",
-      "open",
-      "prices",
-      "rates",
-      "sensex",
-      "signal",
-      "start",
-      "strong",
-      "things",
-      "track"
-    ]
-  },
-  {
-    "when": "2026-12-28T10:12:28.349590+05:30",
-    "title": "Oswal Cables IPO opens today: Should you subscribe? Check price band, objectives and brokerage reviews",
-    "bucket": null,
-    "lead": [
-      "band",
-      "brokerage",
-      "cables",
-      "check",
-      "ipo",
-      "objectives",
-      "opens",
-      "oswal",
-      "price",
-      "reviews",
-      "should",
-      "subscribe",
-      "you"
-    ],
-    "tokens": [
-      "band",
-      "brokerage",
-      "cables",
-      "check",
-      "ipo",
-      "objectives",
-      "opens",
-      "oswal",
-      "othe",
-      "price",
-      "recommendations",
-      "reviews",
-      "should",
-      "status",
-      "subscribe",
-      "subscription",
-      "you"
-    ]
-  },
-  {
-    "when": "2026-12-28T10:12:50.479202+05:30",
-    "title": "Anjali Labtech share price & IPO listing live: Stock market debut, listing price and more",
-    "bucket": null,
-    "lead": [
-      "anjali",
-      "debut",
-      "ipo",
-      "labtech",
-      "listing",
-      "more",
-      "price"
-    ],
-    "tokens": [
-      "anjali",
-      "bse",
-      "debut",
-      "december",
-      "ipo",
-      "labtech",
-      "list",
-      "listing",
-      "more",
-      "nse",
-      "premium",
-      "price"
-    ]
-  },
-  {
     "when": "2026-12-28T12:44:36.822588+05:30",
     "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
     "bucket": null,
@@ -1205,6 +1099,35 @@
       "scrapping",
       "tank",
       "tech"
+    ]
+  },
+  {
+    "when": "2026-12-30T12:42:32.343826+05:30",
+    "title": "Supreet Chemicals shares gain as much as 14% on listing after IPO gets healthy subscription",
+    "bucket": null,
+    "lead": [
+      "chemicals",
+      "gain",
+      "gets",
+      "healthy",
+      "ipo",
+      "listing",
+      "much",
+      "subscription",
+      "supreet"
+    ],
+    "tokens": [
+      "chemicals",
+      "cnbc",
+      "gain",
+      "gets",
+      "healthy",
+      "ipo",
+      "listing",
+      "much",
+      "subscription",
+      "supreet",
+      "tv18"
     ]
   }
 ]
