@@ -1,0 +1,102 @@
+{
+  "id": "12301016-945ea",
+  "kind": "news",
+  "created": "2026-12-30T10:16:14.956968+05:30",
+  "images": [
+    "media/2026-12-30/news-101614-41a5_1.jpg"
+  ],
+  "caption": "Stock market news | IDBI Bank sale key test for disinvestment\n\nThe government announced plans for larger disinvestment deals in FY27, with the proposed sale of IDBI Bank highlighted as a crucial test case. This move follows a sharp rebound in the fiscal year.\n\nEvaluating additional PSU stakes such as RVNL, Mazagon Dock, GRSE and RailTel signals a broader strategy to raise funds and improve efficiency in the public sector.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Disinvestment #PSU #IndianEconomy #TickerMarketIndia",
+  "threads_text": "Stock market news | IDBI Bank sale key test for disinvestment\n\nThe government announced plans for larger disinvestment deals in FY27, with the proposed sale of IDBI Bank highlighted as a crucial test case. This move follows a sharp rebound in the fiscal year.\n\nEvaluating additional PSU stakes such as RVNL, Mazagon Dock, GRSE and RailTel signals a broader strategy to raise funds and improve efficiency in the public sector.\n\n#StockMarketIndia #Disinvestment #PSU #IndianEconomy #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Business Standard, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 0 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "IDBI ₹72.23 (+0.11%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "RVNL ₹178.73 (-0.60%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Mazagon Dock\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html | https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnozckhNcjFCZVk4ZW5adDF4b3NfNDN5OHRZcW1ZYktBcGlpcTlPMDQydmxWLTRPdW84S29udlFCMVNBUDMyZEdPQlVoSGhSbDdmMTBnb1ppV2xXaGV6M0x5Y3NaQ3JwcGlYSTFiV0xVbjlwRzVNWW9mVXREZ0dESXlHWjgwTGRpV2E0UDB6aGF1cV81RXZDM1JvOFRPRkFvMl9mSC1VNnNQejd5dkE2MGJ5VjY1YTJtdjBYWTN1M3liN0VpaGEwVk1QTlJFMDdYb2oyVDF5VHJtUQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "bank",
+      "seed": "2027 bigger deals disinvestment eyes government",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "IDBI Bank Ltd",
+          "symbol": "IDBI",
+          "price": 72.23,
+          "chg": 0.08,
+          "pct": 0.11,
+          "time_text": "30 Dec, 10:15 AM IST"
+        },
+        {
+          "name": "Rail Vikas Nigam Ltd",
+          "symbol": "RVNL",
+          "price": 178.73,
+          "chg": -1.07,
+          "pct": -0.6,
+          "time_text": "30 Dec, 10:15 AM IST"
+        }
+      ],
+      "label": "THE SELLOFF",
+      "headline": "*IDBI Bank* sale *key test* for disinvestment",
+      "points": [
+        "Government preparing new round of PSU stake sales for FY27",
+        "IDBI Bank sale identified as key test for the disinvestment push",
+        "Officials also evaluating stakes in RVNL, Mazagon Dock, GRSE and RailTel"
+      ],
+      "source": "NSE prices, Business Standard, Mint"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A government office building with an Indian flag flying, overlooking a modern bank headquarters in the background"
+  },
+  "telegram_message_id": 3839,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Business Standard, Mint\n✅ fresh: newest source 1.7 h old\n✅ headline/banner/points/body: all 0 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ IDBI ₹72.23 (+0.11%): NSE = Yahoo\n✅ RVNL ₹178.73 (-0.60%): NSE = Yahoo\n⚠️ no NSE listing matched \"Mazagon Dock\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html | https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZnozckhNcjFCZVk4ZW5adDF4b3NfNDN5OHRZcW1ZYktBcGlpcTlPMDQydmxWLTRPdW84S29udlFCMVNBUDMyZEdPQlVoSGhSbDdmMTBnb1ppV2xXaGV6M0x5Y3NaQ3JwcGlYSTFiV0xVbjlwRzVNWW9mVXREZ0dESXlHWjgwTGRpV2E0UDB6aGF1cV81RXZDM1JvOFRPRkFvMl9mSC1VNnNQejd5dkE2MGJ5VjY1YTJtdjBYWTN1M3liN0VpaGEwVk1QTlJFMDdYb2oyVDF5VHJtUQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IDBI Bank sale key test for disinvestment",
+  "telegram_media_ids": [
+    3838
+  ]
+}

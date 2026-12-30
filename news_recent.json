@@ -1101,5 +1101,110 @@
       "they",
       "why"
     ]
+  },
+  {
+    "when": "2026-12-30T10:12:59.279167+05:30",
+    "title": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
+    "bucket": null,
+    "lead": [
+      "000",
+      "2027",
+      "397",
+      "budget",
+      "buy",
+      "crore",
+      "cut",
+      "demand",
+      "gst",
+      "hold",
+      "irfc",
+      "notice",
+      "rises",
+      "sell",
+      "tax"
+    ],
+    "tokens": [
+      "000",
+      "2027",
+      "397",
+      "budget",
+      "buy",
+      "crore",
+      "cut",
+      "demand",
+      "gets",
+      "gst",
+      "hold",
+      "irfc",
+      "notice",
+      "rises",
+      "sell",
+      "tax"
+    ]
+  },
+  {
+    "when": "2026-12-30T10:16:17.808490+05:30",
+    "title": "Government eyes bigger disinvestment deals in 2027",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "bigger",
+      "deals",
+      "disinvestment",
+      "eyes",
+      "government"
+    ],
+    "tokens": [
+      "000",
+      "2027",
+      "analysts",
+      "bigger",
+      "cross",
+      "deals",
+      "disinvestment",
+      "eyes",
+      "government",
+      "milestone",
+      "nifty",
+      "sensex"
+    ]
+  },
+  {
+    "when": "2026-12-30T10:17:29.183154+05:30",
+    "title": "Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?",
+    "bucket": null,
+    "lead": [
+      "ahead",
+      "circuit",
+      "crashes",
+      "dixon",
+      "down",
+      "hkc",
+      "lower",
+      "more",
+      "pain",
+      "price",
+      "scrapping",
+      "tech"
+    ],
+    "tokens": [
+      "ahead",
+      "called",
+      "circuit",
+      "crashes",
+      "dixon",
+      "down",
+      "hkc",
+      "investor",
+      "lower",
+      "meet",
+      "more",
+      "off",
+      "pain",
+      "price",
+      "scrapping",
+      "tank",
+      "tech"
+    ]
   }
 ]

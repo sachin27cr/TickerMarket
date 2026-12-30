@@ -1,0 +1,73 @@
+{
+  "id": "12301017-44ba5",
+  "kind": "news",
+  "created": "2026-12-30T10:17:26.476877+05:30",
+  "images": [
+    "media/2026-12-30/news-101726-11b9_1.jpg"
+  ],
+  "caption": "Stock market news | Dixon Technologies shares down 12% after JV termination\n\nDixon Technologies announced on 30 Dec 2026 that it has mutually terminated its proposed joint venture with HKC Overseas, citing unmet conditions by the deadline. Following the news, the stock fell sharply, dropping around 10% to 12%.\n\nThe company said it will continue display-module and device-assembly production through its wholly owned subsidiary, with no expected financial impact. An investor meet is scheduled for 10 am the same day.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #DixonTech #StockMarket #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Dixon Technologies shares down 12% after JV termination\n\nDixon Technologies announced on 30 Dec 2026 that it has mutually terminated its proposed joint venture with HKC Overseas, citing unmet conditions by the deadline. Following the news, the stock fell sharply, dropping around 10% to 12%.\n\n#StockMarketIndia #DixonTech #StockMarket #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "DIXON: NSE ₹11,218.00 vs Yahoo ₹11,278.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html | https://www.cnbctv18.com/market/dixon-technologies-share-price-hkc-jv-called-off-going-solo-on-display-modules-factors-implications-20062421.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "tech",
+      "seed": "ahead circuit crashes dixon down hkc lower more",
+      "tone": "down",
+      "quotes": [],
+      "label": "JV TERMINATION",
+      "headline": "Dixon Technologies shares down *12%* after JV termination",
+      "points": [
+        "Dixon Technologies terminated proposed JV with HKC Overseas on deadline condition",
+        "Shares fell about 10% to 12% after the announcement",
+        "Company will pursue display-module and device-assembly businesses via its wholly owned subsidiary"
+      ],
+      "source": "CNBC-TV18, Mint"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A factory floor with assembly lines of electronic display modules and devices, machines operating under bright lights."
+  },
+  "telegram_message_id": 3841,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ DIXON: NSE ₹11,218.00 vs Yahoo ₹11,278.00 - no price box\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/dixon-tech-share-price-crashes-to-lower-circuit-after-scrapping-hkc-jv-shares-down-12-in-a-week-is-more-pain-ahead-11798603100701.html | https://www.cnbctv18.com/market/dixon-technologies-share-price-hkc-jv-called-off-going-solo-on-display-modules-factors-implications-20062421.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Dixon Technologies shares down 12% after JV termination",
+  "telegram_media_ids": [
+    3840
+  ]
+}
