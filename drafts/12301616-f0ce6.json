@@ -3,17 +3,18 @@
   "kind": "cap_movers",
   "created": "2026-12-30T16:16:37.315676+05:30",
   "images": [
-    "media/2026-12-30/cap_movers-161637-fef3_1.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_2.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_3.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_4.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_5.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_6.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_7.jpg",
-    "media/2026-12-30/cap_movers-161637-fef3_8.jpg"
+    "media/2026-12-30/cap_movers-fii-202118-4263_1.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_2.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_3.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_4.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_5.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_6.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_7.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_8.jpg",
+    "media/2026-12-30/cap_movers-fii-202118-4263_9.jpg"
   ],
-  "caption": "Top gainers and losers by market cap: 30 December 2026\n\nLarge Cap: top gainer DMart (+3.24%), top loser BSE (-6.30%).\nMid Cap: top gainer Gujarat Fluorochemicals (+6.56%), top loser Patanjali Foods (-23.08%).\nSmall Cap: top gainer Aditya Infotech (+7.26%), top loser Cupid (-23.00%).\nMicro Cap: top gainer Axiscades Technologies (+9.44%), top loser Jeena Sikho Lifecare (-19.34%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
-  "threads_text": "Top gainers and losers by market cap: 30 December 2026\n\nLarge Cap: top gainer DMart (+3.24%), top loser BSE (-6.30%).\nMid Cap: top gainer Gujarat Fluorochemicals (+6.56%), top loser Patanjali Foods (-23.08%).\nSmall Cap: top gainer Aditya Infotech (+7.26%), top loser Cupid (-23.00%).\nMicro Cap: top gainer Axiscades Technologies (+9.44%), top loser Jeena Sikho Lifecare (-19.34%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "caption": "Top gainers and losers today by market cap + FII/DII data: 30 December 2026\n\nLarge Cap: top gainer DMart (+3.24%), top loser BSE (-6.30%).\nMid Cap: top gainer Gujarat Fluorochemicals (+6.56%), top loser Patanjali Foods (-23.08%).\nSmall Cap: top gainer Aditya Infotech (+7.26%), top loser Cupid (-23.00%).\nMicro Cap: top gainer Axiscades Technologies (+9.44%), top loser Jeena Sikho Lifecare (-19.34%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nOn 30 December 2026, foreign institutional investors (FIIs) were net sellers of ₹369.08 crore in the cash market, while domestic institutional investors (DIIs) were net buyers of ₹2,479.38 crore.\n\nDecember so far (19 sessions): FIIs -2,639.77 crore, DIIs +40,183.16 crore.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
+  "threads_text": "Top gainers and losers today by market cap + FII/DII data: 30 December 2026\n\nLarge Cap: top gainer DMart (+3.24%), top loser BSE (-6.30%).\nMid Cap: top gainer Gujarat Fluorochemicals (+6.56%), top loser Patanjali Foods (-23.08%).\nSmall Cap: top gainer Aditya Infotech (+7.26%), top loser Cupid (-23.00%).\nMicro Cap: top gainer Axiscades Technologies (+9.44%), top loser Jeena Sikho Lifecare (-19.34%).\n\n#StockMarketIndia #TopGainers #TopLosers #FII #TickerMarketIndia",
   "report": [
     [
       "warn",
@@ -42,11 +43,31 @@
     [
       "ok",
       "no advice, prediction or rumour language"
+    ],
+    [
+      "ok",
+      "NSE provisional data for 30 December 2026: FII -369.08, DII +2,479.38 crore"
+    ],
+    [
+      "warn",
+      "F&O positions not published yet (participant OI 2026-12-30: HTTP 404)"
+    ],
+    [
+      "ok",
+      "month FII total: total -2,639.77 = sum of rows"
+    ],
+    [
+      "ok",
+      "caption: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
     ]
   ],
   "status": "pending",
   "meta": {
-    "awaiting_fii": "2026-12-30",
+    "awaiting_fii": null,
     "allowed": [
       30,
       2026,
@@ -67,19 +88,20 @@
     ],
     "n_content": 6
   },
-  "telegram_message_id": 3854,
+  "telegram_message_id": 3881,
   "posted": {},
-  "report_text": "⚠️ Large Cap: 1 stock(s) left out - % change did not match price data\n✅ Large Cap (NIFTY 100): 99 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "report_text": "⚠️ Large Cap: 1 stock(s) left out - % change did not match price data\n✅ Large Cap (NIFTY 100): 99 stocks, NSE prices, % re-computed\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language\n✅ NSE provisional data for 30 December 2026: FII -369.08, DII +2,479.38 crore\n⚠️ F&O positions not published yet (participant OI 2026-12-30: HTTP 404)\n✅ month FII total: total -2,639.77 = sum of rows\n✅ caption: all 18 numbers match source data\n✅ no advice, prediction or rumour language",
   "topic_keyword": "Top gainers and losers today",
-  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 30 December 2026",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers today by market cap + FII/DII data: 30 December 2026",
   "telegram_media_ids": [
-    3846,
-    3847,
-    3848,
-    3849,
-    3850,
-    3851,
-    3852,
-    3853
+    3872,
+    3873,
+    3874,
+    3875,
+    3876,
+    3877,
+    3878,
+    3879,
+    3880
   ]
 }
