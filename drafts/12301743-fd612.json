@@ -1,0 +1,81 @@
+{
+  "id": "12301743-fd612",
+  "kind": "news",
+  "created": "2026-12-30T17:43:54.647435+05:30",
+  "images": [
+    "media/2026-12-30/news-174354-1d3b_1.jpg"
+  ],
+  "caption": "Stock market news | Supreet Chemicals 9.15% gain on debut, tops IPO peers\n\nOn 30 December 2026, Supreet Chemicals, Sagar Defence Engineering and Krishna Buildspace listed on the NSE. Supreet closed above its IPO issue price with a *9.15%* BSE gain, while Sagar Defence and Krishna Buildspace fell back below their issue prices.\nThe mixed outcomes highlight varied investor sentiment toward new IPOs. A strong debut for Supreet suggests demand, but the pull-backs for Sagar Defence and Krishna Buildspace underline post-listing volatility, prompting analysts to stress fundamentals.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianStocks #MarketWatch #TickerMarketIndia",
+  "threads_text": "Stock market news | Supreet Chemicals 9.15% gain on debut, tops IPO peers\n\nOn 30 December 2026, Supreet Chemicals, Sagar Defence Engineering and Krishna Buildspace listed on the NSE. Supreet closed above its IPO issue price with a *9.15%* BSE gain, while Sagar Defence and Krishna Buildspace fell back below their issue prices. The mixed outcomes highlight varied investor sentiment toward new IPOs.\n\n#StockMarketIndia #IPO #IndianStocks #MarketWatch #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Supreet Chemicals\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Sagar Defence Engineering\" - no price box for it"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Krishna Buildspace\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece | https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html | https://news.google.com/rss/articles/CBMilAJBVV95cUxOSWFJMGp3S1ZERXJtSk1WT1pxSjZaLVU5bklETXdXV0FVSnRoYXlxOGVicW9uTTBheW1IQzRHVi1sS0ZRSFRjbHhGSnowZ0tFbEtmUXN0cjBXZXpXcWlPZEplMmR1aUNDRU13NWc2bDIwRXlpa1BKUDUwUnhqV2J0VjM0ejBhbmgxYUNmVU1TczY4cEFUV3V1VFNCcVRmcXlmRlJDN0VDRkdhYlBDRThzMHNxMTlja19sWnJRWWc1eXczS3ZMZ2lCc0VQT2k5cnFVTERSdVRNVTVEWk0yUExxY3VDeUZHcGptMndWeDJpSW14eTFfdXpWeGFxR1lub1dCelBSZ1VOMUFYNnMtMGtHMU5pVFHSAZoCQVVfeXFMUEFfZ1dzV3dVa0lnMThadHFKS3VXcW5XRjZzUzdtYVV2ZHdreVNJTDJGUnd1S2M3ODVYemtaZzFIcnlvMkxfcVdyX0VhaVR3SEViY2p6Z01ua1lhdmJYcUJMeFdoRmlCU1pnQVUzNmtycFRWUURDNnQyQzYyN1M4QVhETFh0NUtqQ2JXSWprM1lyeUtRdU1pUWNsRks0NTZZUlBRbkRqRXdibks3aDVJY2d4Zjc4Mi1yV1pLWTBKM1VhUFJZT0c1TmFvYWx2S3JWNHJ6bUJ4aF9UVHB5UERremU5SGNWMDl2eXk1NjRJanY2QXlUS2owN3pDY2d1QmpHNE1sd3RxRkZYZUdPRE1wMFJfenQ5Ynl5OWJR?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "ipo",
+      "seed": "buildspace chemicals defence end highlights ipo krishna levels",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO DEBUT",
+      "headline": "Supreet Chemicals *9.15%* gain on debut, tops IPO peers",
+      "points": [
+        "Supreet Chemicals closed above its IPO issue price on listing day.",
+        "Supreet posted a *9.15%* BSE gain, the highest among the three IPOs.",
+        "Sagar Defence Engineering and Krishna Buildspace ended below their issue prices after initial gains."
+      ],
+      "source": "BusinessLine, Livemint, Mint"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A bustling stock exchange trading floor with electronic boards displaying rising and falling numbers."
+  },
+  "telegram_message_id": 3871,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Livemint, Mint\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Supreet Chemicals\" - no price box for it\n⚠️ no NSE listing matched \"Sagar Defence Engineering\" - no price box for it\n⚠️ no NSE listing matched \"Krishna Buildspace\" - no price box for it\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece | https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html | https://news.google.com/rss/articles/CBMilAJBVV95cUxOSWFJMGp3S1ZERXJtSk1WT1pxSjZaLVU5bklETXdXV0FVSnRoYXlxOGVicW9uTTBheW1IQzRHVi1sS0ZRSFRjbHhGSnowZ0tFbEtmUXN0cjBXZXpXcWlPZEplMmR1aUNDRU13NWc2bDIwRXlpa1BKUDUwUnhqV2J0VjM0ejBhbmgxYUNmVU1TczY4cEFUV3V1VFNCcVRmcXlmRlJDN0VDRkdhYlBDRThzMHNxMTlja19sWnJRWWc1eXczS3ZMZ2lCc0VQT2k5cnFVTERSdVRNVTVEWk0yUExxY3VDeUZHcGptMndWeDJpSW14eTFfdXpWeGFxR1lub1dCelBSZ1VOMUFYNnMtMGtHMU5pVFHSAZoCQVVfeXFMUEFfZ1dzV3dVa0lnMThadHFKS3VXcW5XRjZzUzdtYVV2ZHdreVNJTDJGUnd1S2M3ODVYemtaZzFIcnlvMkxfcVdyX0VhaVR3SEViY2p6Z01ua1lhdmJYcUJMeFdoRmlCU1pnQVUzNmtycFRWUURDNnQyQzYyN1M4QVhETFh0NUtqQ2JXSWprM1lyeUtRdU1pUWNsRks0NTZZUlBRbkRqRXdibks3aDVJY2d4Zjc4Mi1yV1pLWTBKM1VhUFJZT0c1TmFvYWx2S3JWNHJ6bUJ4aF9UVHB5UERremU5SGNWMDl2eXk1NjRJanY2QXlUS2owN3pDY2d1QmpHNE1sd3RxRkZYZUdPRE1wMFJfenQ5Ynl5OWJR?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Supreet Chemicals 9.15% gain on debut, tops IPO peers",
+  "telegram_media_ids": [
+    3870
+  ]
+}

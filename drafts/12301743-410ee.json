@@ -1,0 +1,69 @@
+{
+  "id": "12301743-410ee",
+  "kind": "news",
+  "created": "2026-12-30T17:43:48.008424+05:30",
+  "images": [
+    "media/2026-12-30/news-174348-4505_1.jpg"
+  ],
+  "caption": "Stock market news | Rupee falls 5 paise to 93.68 against dollar\n\nThe Indian rupee slipped to *93.68* per US dollar on 30 Dec 2026, after trading around *93.65* earlier in the day. The move came amid a stronger greenback and heightened geopolitical tensions.\nThe rise in the dollar index and safe-haven buying pressured the rupee, while foreign equity inflows provided some support. Currency weakness can raise import costs and affect investor sentiment in Indian markets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Rupee falls 5 paise to 93.68 against dollar\n\nThe Indian rupee slipped to *93.68* per US dollar on 30 Dec 2026, after trading around *93.65* earlier in the day. The move came amid a stronger greenback and heightened geopolitical tensions. The rise in the dollar index and safe-haven buying pressured the rupee, while foreign equity inflows provided some support.\n\n#StockMarketIndia #Rupee #Forex #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 4 outlets: BusinessLine, CNBC-TV18, Economic Times, The Hindu"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/rupee-falls-5-paise-to-close-at-93-68-against-us-dollar-20062941.htm | https://www.thehindubusinessline.com/markets/forex/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872415.ece | https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms | https://www.thehindubusinessline.com/markets/forex/rupee-falls-2-paise-to-9365-against-dollar-as-geopolitical-tensions-weigh/article71871312.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "market_down",
+      "seed": "against dips dollar early paise rupee trade",
+      "tone": "down",
+      "quotes": [],
+      "label": "CURRENCY MOVE",
+      "headline": "*Rupee* falls *5* paise to *93.68* against dollar",
+      "points": [
+        "Rupee settled at *93.68* per US dollar on 30 Dec 2026.",
+        "Dollar index climbed to *106.8* as safe-haven demand rose.",
+        "FIIs were net buyers of *₹4,731.02 crore* on Tuesday."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Economic Times"
+    },
+    "news_sector": "global",
+    "photo_prompt": "A close‑up of Indian rupee notes stacked beside a US dollar bill on a wooden desk."
+  },
+  "telegram_message_id": 3869,
+  "posted": {},
+  "report_text": "✅ confirmed by 4 outlets: BusinessLine, CNBC-TV18, Economic Times, The Hindu\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.cnbctv18.com/market/rupee-falls-5-paise-to-close-at-93-68-against-us-dollar-20062941.htm | https://www.thehindubusinessline.com/markets/forex/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872415.ece | https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms | https://www.thehindubusinessline.com/markets/forex/rupee-falls-2-paise-to-9365-against-dollar-as-geopolitical-tensions-weigh/article71871312.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Rupee falls 5 paise to 93.68 against dollar",
+  "telegram_media_ids": [
+    3868
+  ]
+}

@@ -1,104 +1,5 @@
 [
   {
-    "when": "2026-12-28T12:44:36.822588+05:30",
-    "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "2027",
-      "hits",
-      "ipo",
-      "mobilisation",
-      "pipeline",
-      "trn"
-    ],
-    "tokens": [
-      "2026",
-      "2027",
-      "bonanza",
-      "crore",
-      "high",
-      "hits",
-      "ipo",
-      "lakh",
-      "lined",
-      "mobilisation",
-      "offer",
-      "pipeline",
-      "public",
-      "record"
-    ]
-  },
-  {
-    "when": "2026-12-28T13:10:33.602458+05:30",
-    "title": "Cyient DLM share price falls for 2nd day, hits 20% lower circuit; why is defence company's stock falling today?",
-    "bucket": null,
-    "lead": [
-      "2nd",
-      "circuit",
-      "company",
-      "cyient",
-      "defence",
-      "dlm",
-      "falling",
-      "falls",
-      "hits",
-      "lower",
-      "price",
-      "why"
-    ],
-    "tokens": [
-      "2nd",
-      "circuit",
-      "company",
-      "cut",
-      "cyient",
-      "defence",
-      "dlm",
-      "falling",
-      "falls",
-      "fy27",
-      "guidance",
-      "hits",
-      "lower",
-      "price",
-      "tanks",
-      "why"
-    ]
-  },
-  {
-    "when": "2026-12-28T13:18:58.370955+05:30",
-    "title": "Oswal Cables IPO: Brokerages mixed on ₹435-cr issue; check key details",
-    "bucket": null,
-    "lead": [
-      "435",
-      "brokerages",
-      "cables",
-      "check",
-      "details",
-      "ipo",
-      "issue",
-      "key",
-      "mixed",
-      "oswal"
-    ],
-    "tokens": [
-      "435",
-      "brokerages",
-      "cables",
-      "check",
-      "details",
-      "ipo",
-      "issue",
-      "key",
-      "mixed",
-      "objectives",
-      "oswal",
-      "risks",
-      "size"
-    ]
-  },
-  {
     "when": "2026-12-28T17:50:13.541482+05:30",
     "title": "Sagar Defence IPO Allotment Today - Here is how you can check your status",
     "bucket": null,
@@ -1128,6 +1029,104 @@
       "subscription",
       "supreet",
       "tv18"
+    ]
+  },
+  {
+    "when": "2026-12-30T17:41:49.881965+05:30",
+    "title": "MoveInSync Technology Solutions files DRHP with SEBI for IPO; plans ₹320 crore fresh issue",
+    "bucket": null,
+    "lead": [
+      "320",
+      "crore",
+      "drhp",
+      "files",
+      "fresh",
+      "ipo",
+      "issue",
+      "moveinsync",
+      "plans",
+      "sebi",
+      "solutions",
+      "technology"
+    ],
+    "tokens": [
+      "320",
+      "crore",
+      "drhp",
+      "files",
+      "fresh",
+      "ipo",
+      "issue",
+      "moveinsync",
+      "ofs",
+      "plans",
+      "sebi",
+      "solutions",
+      "technology"
+    ]
+  },
+  {
+    "when": "2026-12-30T17:43:50.275417+05:30",
+    "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+    "bucket": "rupee_forex",
+    "lead": [
+      "against",
+      "dips",
+      "dollar",
+      "early",
+      "paise",
+      "rupee",
+      "trade"
+    ],
+    "tokens": [
+      "against",
+      "close",
+      "dips",
+      "dollar",
+      "early",
+      "falls",
+      "paise",
+      "rupee",
+      "trade"
+    ]
+  },
+  {
+    "when": "2026-12-30T17:43:56.552456+05:30",
+    "title": "IPO listing highlights: Supreet Chemicals, Sagar Defence, Krishna Buildspace shares end listing day at mixed levels",
+    "bucket": null,
+    "lead": [
+      "buildspace",
+      "chemicals",
+      "defence",
+      "end",
+      "highlights",
+      "ipo",
+      "krishna",
+      "levels",
+      "listing",
+      "mixed",
+      "sagar",
+      "supreet"
+    ],
+    "tokens": [
+      "band",
+      "buildspace",
+      "check",
+      "chemicals",
+      "defence",
+      "discount",
+      "end",
+      "gains",
+      "highlights",
+      "ipo",
+      "krishna",
+      "levels",
+      "listing",
+      "listings",
+      "mixed",
+      "price",
+      "sagar",
+      "supreet"
     ]
   }
 ]
