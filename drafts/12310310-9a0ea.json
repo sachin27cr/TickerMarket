@@ -1,0 +1,73 @@
+{
+  "id": "12310310-9a0ea",
+  "kind": "news",
+  "created": "2026-12-31T03:10:28.895998+05:30",
+  "images": [
+    "media/2026-12-31/news-031028-b52a_1.jpg"
+  ],
+  "caption": "Stock market news | RBI sees private capex envisaged spending rise to ₹3.2 lakh crore\n\nRBI stated that it sees signs of revival in private capex. Envisaged spending has risen to ₹3.2 lakh crore in FY27.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBI #IndianEconomy #Capex #TickerMarketIndia",
+  "threads_text": "Stock market news | RBI sees private capex envisaged spending rise to ₹3.2 lakh crore\n\nRBI stated that it sees signs of revival in private capex. Envisaged spending has risen to ₹3.2 lakh crore in FY27.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #RBI #IndianEconomy #Capex #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 5.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMihAJBVV95cUxPTnJQVmRMY3VUS3BVTy05czBZSEJEb2h5TVQ1UkRld0RSRlk4eHA2OHRKN2VFY2lHVG5jNVJMeFFjMWU5SVlUSzktWDlHbmUwVmdkUTQ1Y2wydjVIM3hiOTVoUVN5Tm9YeGFRU2tOcUp6VC00UHdqajlUSmFsdnRJcl81c2Y0dm1aSExzbjllQ0d4MnAtd0drMGNoNkIxbElhdUJULVlJeGkzSUY2eXctS21LZTktMW1DdUtXd1B0dU13eVVxZ1ZkUnlWbWctQUhidVAwdVYzVUxQM19TaEdGa05INDJTUWRNYmExWmZsQm9GX1dYMjhsQTBzS3A4cmdkdEM5T9IBigJBVV95cUxOYWRwM1FNX1VMQk5uWkhPUG5oVmlxWVRPWUJrUkM5d1pJRnVDUUZSYXVOcU4xUklSRjIwZzZscFZzVW5tTUh0bEtjQ2ZfMEFzRVJtNkdHOEhPTGhMLURTQUpiSmxabFFrVjM2XzcwLXRLODBrZU00cjhDYUpLaWplMHRwLXhHLXFtT29EeU82eUE2cGlCcjlVMVFuRmZWWjRFNUFhdW1ueEt5aExsWEF5VGkxQUhQc2lWRDVDZGFlck5taDFoRWNkUXdLZ0xiNXRpWW1Uc1lNVEdJWlpmZTBTc2p3YW5nNWhVdi1tZ0tWdnk2NVpRb0d1dEpieFphaVlhbm45UVdfSk9MUQ?oc=5 | https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Economy",
+      "date_text": "Wed, 30 Dec 2026",
+      "theme": "market_up",
+      "seed": "capex crore envisaged fy27 lakh private rbi revival",
+      "tone": "up",
+      "quotes": [],
+      "label": "CAPEX REVIVAL",
+      "headline": "*RBI* sees private capex envisaged spending rise to *₹3.2 lakh crore*",
+      "points": [
+        "RBI sees signs of revival in private capex.",
+        "Envisaged spending rises to ₹3.2 lakh crore in FY27.",
+        "Report highlights liquidity risks in mid-cap and small-cap equity MF schemes."
+      ],
+      "source": "BusinessLine, The Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A large industrial manufacturing plant with heavy machinery and steel pipes under bright factory lighting."
+  },
+  "telegram_message_id": 3892,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, The Economic Times\n✅ fresh: newest source 5.4 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMihAJBVV95cUxPTnJQVmRMY3VUS3BVTy05czBZSEJEb2h5TVQ1UkRld0RSRlk4eHA2OHRKN2VFY2lHVG5jNVJMeFFjMWU5SVlUSzktWDlHbmUwVmdkUTQ1Y2wydjVIM3hiOTVoUVN5Tm9YeGFRU2tOcUp6VC00UHdqajlUSmFsdnRJcl81c2Y0dm1aSExzbjllQ0d4MnAtd0drMGNoNkIxbElhdUJULVlJeGkzSUY2eXctS21LZTktMW1DdUtXd1B0dU13eVVxZ1ZkUnlWbWctQUhidVAwdVYzVUxQM19TaEdGa05INDJTUWRNYmExWmZsQm9GX1dYMjhsQTBzS3A4cmdkdEM5T9IBigJBVV95cUxOYWRwM1FNX1VMQk5uWkhPUG5oVmlxWVRPWUJrUkM5d1pJRnVDUUZSYXVOcU4xUklSRjIwZzZscFZzVW5tTUh0bEtjQ2ZfMEFzRVJtNkdHOEhPTGhMLURTQUpiSmxabFFrVjM2XzcwLXRLODBrZU00cjhDYUpLaWplMHRwLXhHLXFtT29EeU82eUE2cGlCcjlVMVFuRmZWWjRFNUFhdW1ueEt5aExsWEF5VGkxQUhQc2lWRDVDZGFlck5taDFoRWNkUXdLZ0xiNXRpWW1Uc1lNVEdJWlpmZTBTc2p3YW5nNWhVdi1tZ0tWdnk2NVpRb0d1dEpieFphaVlhbm45UVdfSk9MUQ?oc=5 | https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - RBI sees private capex envisaged spending rise to ₹3.2 lakh crore",
+  "telegram_media_ids": [
+    3891
+  ]
+}

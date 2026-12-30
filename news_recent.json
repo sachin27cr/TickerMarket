@@ -828,5 +828,87 @@
       "reins",
       "sebi"
     ]
+  },
+  {
+    "when": "2026-12-31T03:10:31.744079+05:30",
+    "title": "RBI sees signs of revival in private capex, envisaged spending rises to Rs 3.2 lakh crore in FY27",
+    "bucket": "rbi_rates",
+    "lead": [
+      "capex",
+      "crore",
+      "envisaged",
+      "fy27",
+      "lakh",
+      "private",
+      "rbi",
+      "revival",
+      "rises",
+      "sees",
+      "signs",
+      "spending"
+    ],
+    "tokens": [
+      "aum",
+      "breach",
+      "capex",
+      "crore",
+      "debt",
+      "envisaged",
+      "fund",
+      "fy27",
+      "lakh",
+      "mutual",
+      "private",
+      "rbi",
+      "revival",
+      "rises",
+      "risk",
+      "schemes",
+      "sees",
+      "signs",
+      "spending",
+      "thresholds"
+    ]
+  },
+  {
+    "when": "2026-12-31T03:16:21.816667+05:30",
+    "title": "Closing Bell, 30 December 2026: BSE Sensex and Nifty 50 End in the Red After Witnessing Volatile Trade",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "bell",
+      "bse",
+      "closing",
+      "december",
+      "end",
+      "nifty",
+      "red",
+      "sensex",
+      "trade",
+      "volatile",
+      "witnessing"
+    ],
+    "tokens": [
+      "2026",
+      "2027",
+      "annual",
+      "bell",
+      "bse",
+      "closing",
+      "december",
+      "end",
+      "global",
+      "nifty",
+      "outlook",
+      "performance",
+      "positive",
+      "red",
+      "sensex",
+      "shocks",
+      "trade",
+      "volatile",
+      "weigh",
+      "witnessing"
+    ]
   }
 ]
