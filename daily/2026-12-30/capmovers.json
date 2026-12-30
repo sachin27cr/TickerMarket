@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "DMART",
+        "last": 3520.0,
+        "chg": 110.5,
+        "pct": 3.24,
+        "prev": 3409.5,
+        "year_high": 4644.0,
+        "year_low": 3102.3,
+        "day_high": 3520.0,
+        "day_low": 3396.0,
+        "name": "DMart"
+      },
+      {
+        "symbol": "TATAPOWER",
+        "last": 326.0,
+        "chg": 9.85,
+        "pct": 3.12,
+        "prev": 316.15,
+        "year_high": 464.9,
+        "year_low": 313.5,
+        "day_high": 326.0,
+        "day_low": 315.5,
+        "name": "Tata Power"
+      },
+      {
+        "symbol": "POWERGRID",
+        "last": 273.7,
+        "chg": 7.0,
+        "pct": 2.62,
+        "prev": 266.7,
+        "year_high": 324.95,
+        "year_low": 242.3,
+        "day_high": 273.7,
+        "day_low": 264.55,
+        "name": "Power Grid"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "BSE",
+        "last": 3966.0,
+        "chg": -266.7,
+        "pct": -6.3,
+        "prev": 4232.7,
+        "year_high": 4446.8,
+        "year_low": 2377.4,
+        "day_high": 4235.0,
+        "day_low": 3966.0,
+        "name": "BSE"
+      },
+      {
+        "symbol": "POWERINDIA",
+        "last": 28910.0,
+        "chg": -1690.0,
+        "pct": -5.52,
+        "prev": 30600.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 30915.0,
+        "day_low": 28910.0,
+        "name": "Hitachi Energy India"
+      },
+      {
+        "symbol": "IDEA",
+        "last": 9.97,
+        "chg": -0.57,
+        "pct": -5.41,
+        "prev": 10.54,
+        "year_high": 15.79,
+        "year_low": 8.13,
+        "day_high": 10.64,
+        "day_low": 9.73,
+        "name": "Vodafone Idea"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "FLUOROCHEM",
+        "last": 5599.0,
+        "chg": 344.9,
+        "pct": 6.56,
+        "prev": 5254.1,
+        "year_high": 5750.0,
+        "year_low": 2916.6,
+        "day_high": 5667.0,
+        "day_low": 5232.5,
+        "name": "Gujarat Fluorochemicals"
+      },
+      {
+        "symbol": "PAYTM",
+        "last": 1700.0,
+        "chg": 75.2,
+        "pct": 4.63,
+        "prev": 1624.8,
+        "year_high": 1960.0,
+        "year_low": 930.6,
+        "day_high": 1700.0,
+        "day_low": 1622.5,
+        "name": "Paytm"
+      },
+      {
+        "symbol": "LENSKART",
+        "last": 745.0,
+        "chg": 29.5,
+        "pct": 4.12,
+        "prev": 715.5,
+        "year_high": 762.75,
+        "year_low": 418.0,
+        "day_high": 745.0,
+        "day_low": 716.75,
+        "name": "Lenskart Solutions"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "PATANJALI",
+        "last": 228.45,
+        "chg": -68.55,
+        "pct": -23.08,
+        "prev": 297.0,
+        "year_high": 582.35,
+        "year_low": 219.1,
+        "day_high": 298.0,
+        "day_low": 219.1,
+        "name": "Patanjali Foods"
+      },
+      {
+        "symbol": "LAURUSLABS",
+        "last": 2631.3,
+        "chg": -240.4,
+        "pct": -8.37,
+        "prev": 2871.7,
+        "year_high": 2931.3,
+        "year_low": 917.95,
+        "day_high": 2839.5,
+        "day_low": 2596.0,
+        "name": "Laurus Labs"
+      },
+      {
+        "symbol": "ATGL",
+        "last": 447.0,
+        "chg": -34.6,
+        "pct": -7.18,
+        "prev": 481.6,
+        "year_high": 859.85,
+        "year_low": 436.25,
+        "day_high": 486.15,
+        "day_low": 436.25,
+        "name": "Adani Total Gas"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "CPPLUS",
+        "last": 4720.5,
+        "prev": 4401.0,
+        "chg": 319.5,
+        "pct": 7.259713701431493,
+        "day_high": 4848.5,
+        "day_low": 4380.0,
+        "year_high": 4848.5,
+        "year_low": 1348.300048828125,
+        "name": "Aditya Infotech"
+      },
+      {
+        "symbol": "TBOTEK",
+        "last": 1577.7,
+        "prev": 1477.6,
+        "chg": 100.1,
+        "pct": 6.774499187872235,
+        "day_high": 1648.4000244140625,
+        "day_low": 1465.699951171875,
+        "year_high": 1772.5,
+        "year_low": 1004.2000122070312,
+        "name": "TBO Tek"
+      },
+      {
+        "symbol": "SUMICHEM",
+        "last": 354.7,
+        "prev": 333.85,
+        "chg": 20.85,
+        "pct": 6.2453197543806995,
+        "day_high": 363.70001220703125,
+        "day_low": 331.5,
+        "year_high": 572.0499877929688,
+        "year_low": 310.8500061035156,
+        "name": "Sumitomo Chemical India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CUPID",
+        "last": 292.05,
+        "prev": 379.3,
+        "chg": -87.25,
+        "pct": -23.002900079093067,
+        "day_high": 381.8500061035156,
+        "day_low": 273.0,
+        "year_high": 475.0,
+        "year_low": 67.41999816894531,
+        "name": "Cupid"
+      },
+      {
+        "symbol": "KAYNES",
+        "last": 2328.0,
+        "prev": 2584.9,
+        "chg": -256.9,
+        "pct": -9.938488916399091,
+        "day_high": 2580.0,
+        "day_low": 2301.0,
+        "year_high": 4538.60009765625,
+        "year_low": 2301.0,
+        "name": "Kaynes Technology India"
+      },
+      {
+        "symbol": "RAILTEL",
+        "last": 208.51,
+        "prev": 231.03,
+        "chg": -22.52,
+        "pct": -9.747651820109947,
+        "day_high": 234.5500030517578,
+        "day_low": 205.99000549316406,
+        "year_high": 381.0,
+        "year_low": 205.99000549316406,
+        "name": "Railtel Corporation Of India"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "AXISCADES",
+        "last": 1862.7,
+        "prev": 1702.0,
+        "chg": 160.7,
+        "pct": 9.441833137485315,
+        "day_high": 1914.4000244140625,
+        "day_low": 1702.0,
+        "year_high": 2360.0,
+        "year_low": 1063.300048828125,
+        "name": "Axiscades Technologies"
+      },
+      {
+        "symbol": "AEQUS",
+        "last": 239.94,
+        "prev": 230.18,
+        "chg": 9.76,
+        "pct": 4.240159874880524,
+        "day_high": 245.24000549316406,
+        "day_low": 231.0,
+        "year_high": 294.70001220703125,
+        "year_low": 113.30000305175781,
+        "name": "Aequs"
+      },
+      {
+        "symbol": "DYNAMATECH",
+        "last": 14900.0,
+        "prev": 14326.0,
+        "chg": 574.0,
+        "pct": 4.006701102889851,
+        "day_high": 14971.0,
+        "day_low": 14322.0,
+        "year_high": 15380.0,
+        "year_low": 7673.0,
+        "name": "Dynamatic Technologies"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "JSLL",
+        "last": 221.4,
+        "prev": 274.5,
+        "chg": -53.1,
+        "pct": -19.344262295081965,
+        "day_high": 276.0,
+        "day_low": 219.60000610351562,
+        "year_high": 809.0,
+        "year_low": 219.60000610351562,
+        "name": "Jeena Sikho Lifecare"
+      },
+      {
+        "symbol": "LOTUSDEV",
+        "last": 179.34,
+        "prev": 199.26,
+        "chg": -19.92,
+        "pct": -9.99698885877747,
+        "day_high": 201.39999389648438,
+        "day_low": 179.33999633789062,
+        "year_high": 252.39999389648438,
+        "year_low": 102.19999694824219,
+        "name": "LOTUSDEV"
+      },
+      {
+        "symbol": "SONATSOFTW",
+        "last": 190.54,
+        "prev": 206.77,
+        "chg": -16.23,
+        "pct": -7.849301155873685,
+        "day_high": 210.1300048828125,
+        "day_low": 189.0,
+        "year_high": 374.5,
+        "year_low": 189.0,
+        "name": "Sonata Software"
+      }
+    ]
+  }
+}
