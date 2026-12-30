@@ -1,0 +1,229 @@
+{
+  "ath": 17,
+  "hi52": 25,
+  "lo52": 96,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Sun Pharma",
+          "pct": 1.79
+        },
+        {
+          "name": "Divi's Labs",
+          "pct": 0.28
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 0.28
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Vedanta",
+          "pct": -2.52
+        },
+        {
+          "name": "Jio Financial",
+          "pct": -2.11
+        },
+        {
+          "name": "Tata Steel",
+          "pct": -1.82
+        },
+        {
+          "name": "Coal India",
+          "pct": 0.73
+        },
+        {
+          "name": "Tata Motors Passenger Vehicles",
+          "pct": 0.87
+        },
+        {
+          "name": "ONGC",
+          "pct": 1.64
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 3,
+      "lo52_count": 6
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Billionbrains Garage Ventures",
+          "pct": 3.49
+        },
+        {
+          "name": "Glenmark Pharmaceuticals",
+          "pct": 3.01
+        },
+        {
+          "name": "Endurance Technologies",
+          "pct": 0.31
+        },
+        {
+          "name": "Global Health",
+          "pct": -0.07
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Biocon",
+          "pct": 3.8
+        },
+        {
+          "name": "MOTILALOFS",
+          "pct": 0.0
+        },
+        {
+          "name": "360 ONE WAM",
+          "pct": -2.39
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Patanjali Foods",
+          "pct": -23.08
+        },
+        {
+          "name": "Adani Total Gas",
+          "pct": -7.18
+        },
+        {
+          "name": "NALCO",
+          "pct": -5.84
+        },
+        {
+          "name": "Thermax",
+          "pct": -5.51
+        },
+        {
+          "name": "Hindustan Copper",
+          "pct": -5.44
+        },
+        {
+          "name": "NLC India",
+          "pct": -5.09
+        }
+      ],
+      "ath_count": 4,
+      "hi52_count": 7,
+      "lo52_count": 28
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aditya Infotech",
+          "pct": 7.259713701431493
+        },
+        {
+          "name": "Sansera Engineering",
+          "pct": 4.656020355847555
+        },
+        {
+          "name": "Craftsman Automation",
+          "pct": 4.0466241477897515
+        },
+        {
+          "name": "Aegis Logistics",
+          "pct": 3.7165192874535435
+        },
+        {
+          "name": "Rubicon Research",
+          "pct": 3.0940712981647014
+        },
+        {
+          "name": "Aether Industries",
+          "pct": 2.527420123986648
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Jyoti CNC Automation",
+          "pct": 1.7314189189189189
+        },
+        {
+          "name": "Star Health",
+          "pct": -4.631481766425607
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Kaynes Technology India",
+          "pct": -9.938488916399091
+        },
+        {
+          "name": "Railtel Corporation Of India",
+          "pct": -9.747651820109947
+        },
+        {
+          "name": "Zee Entertainment Enterprises",
+          "pct": -6.690934304038827
+        },
+        {
+          "name": "IRB Infrastructure Developers",
+          "pct": -6.5712426805465185
+        },
+        {
+          "name": "Inox Wind",
+          "pct": -6.14141414141414
+        },
+        {
+          "name": "Manappuram Finance",
+          "pct": -6.053946053946056
+        }
+      ],
+      "ath_count": 10,
+      "hi52_count": 12,
+      "lo52_count": 27
+    },
+    "Micro Cap": {
+      "ath": [],
+      "hi52": [
+        {
+          "name": "Chalet Hotels",
+          "pct": -0.04758883248731446
+        },
+        {
+          "name": "Indegene",
+          "pct": -1.8086428275576292
+        },
+        {
+          "name": "Shaily Engineering Plastics",
+          "pct": -3.080411740725644
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jeena Sikho Lifecare",
+          "pct": -19.344262295081965
+        },
+        {
+          "name": "Sonata Software",
+          "pct": -7.849301155873685
+        },
+        {
+          "name": "Refex Industries",
+          "pct": -6.32190087087411
+        },
+        {
+          "name": "Latent View Analytics",
+          "pct": -6.194234728894997
+        },
+        {
+          "name": "V2 Retail",
+          "pct": -6.113461704516016
+        },
+        {
+          "name": "KPI Green Energy",
+          "pct": -6.05124477557695
+        }
+      ],
+      "ath_count": 0,
+      "hi52_count": 3,
+      "lo52_count": 35
+    }
+  }
+}
