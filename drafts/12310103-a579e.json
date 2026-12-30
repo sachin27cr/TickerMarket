@@ -1,0 +1,73 @@
+{
+  "id": "12310103-a579e",
+  "kind": "news",
+  "created": "2026-12-31T01:03:58.544117+05:30",
+  "images": [
+    "media/2026-12-31/news-010358-047f_1.jpg"
+  ],
+  "caption": "Stock market news | RBI flags AI debt, cyber threats, and gold loan stress\n\nOn 31 December 2026, MillenniumPost reported that the RBI flagged artificial intelligence debt, cyber threats, and gold loan stress as financial stability risks. CNBC TV18 and LinkedIn also reported on the RBI flagging these risks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #R #B #TickerMarketIndia",
+  "threads_text": "Stock market news | RBI flags AI debt, cyber threats, and gold loan stress\n\nOn 31 December 2026, MillenniumPost reported that the RBI flagged artificial intelligence debt, cyber threats, and gold loan stress as financial stability risks. CNBC TV18 and LinkedIn also reported on the RBI flagging these risks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia # #R #B #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: CNBC TV18, LinkedIn, MillenniumPost"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "YESBANK: NSE ₹22.02 vs Yahoo ₹21.21 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVhCRlBwaDVrdUFiTVpLa2wyTDg0TW9JU3NZMndPYmZSWG1MQmszNElHOGl5VnViazN3djVhZmJVOHBINXJfZGpXUUdVSzgtWmw5WldyMnF6Z3Aybm01STZsZGxUczk4ZXA2QTZNYmtwWHpQMHNrY05wUUw0eUZnWVF3VmJlX1BwcFlZOTJtYjhoZzVoUFJHQl9COXR2WGd4Yk1DOU5HVGd2TGR3cy1QR0pSWWlscG0ybWl1QVNZZknSAcYBQVVfeXFMTjBOcTFqOVI1YUhUVWd6TE1xbXZmLU5pZlA1c2NmZ2VmaVdPRHJTRHYtYk5uRm1qYVdGSWNMSmdwMzRIS3lLN0hMSXNkYVcwX3NGQ1VjMndDTDFHLUVrTkpSTndNUVJwS1lvUG1ZOWZrQmhIWlJBQ3preHBkWEJFV0ZKN2dwaHhBa3hiMmdSQzhxc2cyZWw3elNNRlRwbUdzX3lYcWRlVE5pU2pjVjczaGU4ODAzRlp5NWhuZ1RDVUhoZVdqMm13?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXA3LVJGbWtkZ3V4Z3JHVjlab3JmYjRPdVRYQ0R5WENnZEVUbGhKZ2xyMW85UWM5bHNXVnpTVklwczdIRkFiRXB2RTFhYkV0bU9CVXlvNVQ5TnBSRUVQWUxNaVg0LXpzX2E4amZBN2sybjNyNkJ2STFtMHFIdlZGMklueGF0NTg0YkdqR0k0emE3Ykp2dFpmQkFzUm9WU1FUZkRtcXVBeXBRSFZFVEJZQ1ZhTnhTZVhicDFCTTJ2enpzbVp3RUF2dDBn0gHPAUFVX3lxTE1qbTVzd19wUzRzSnRLaUhTOUwwMFZzNFB6LXlhdlNCVVVXRmwxMlhISTBhdkpyQmZsWmxOdWVRUlh1Qjhab0pzVmpKMTNFWWFNNlpxYmRPQlpkSDlQUkJrYVRsejhCMHBiR1p3Z0dHbVB2Yk9PdTdOdzdOam9RTGRCTE9Za25ldmtfZnJlZXFpYWZ2U2thanFNb0QzaE1oRmtkdXJSWUtYdDZ6MjM3a1lacmw5QlVPUEFVdnc2Q3ZXU2lSU0MtVjZVMzBhZUtwVQ?oc=5 | https://news.google.com/rss/articles/CBMingFBVV95cUxOY1ZBYVhKQVNheWxsQ05ZaEVac0xFTFcySzVDOE5JREFUQTdPRzMtc3JRMUdJd25iVFdjaVJuX09aZElhdTlGY0htc2V1cy0yRVI4ZVYweEdRMGFlNmcybjc2M2lTNmJETFB2NVZjMkpmQ0lXY1ZjYWpwaHotUWRMMzhNYjJPY05iTXpGdGxPdF8tc2tKQnBYRklYLTFOZw?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGlNNDZ0RDNhRE51WUVPVVhQM0l2bUtWWWVJWVRhdTI1Qk50SzlVa0dkZG5XR00xTlRTSkotV1R3RXE5T1J1SGJNTGl3aVlaSmdjcTZhd3pfUHNTTm42VzNXc29sQ0RRaGZqSHFPMlR0WU14bHRZTWhyMGZYWDBmc2dJY0lFS1lJWWxEcjlaS3UzZG9DbzlFR3IxeE1XRmpkWThjblo0OG55cWU1OG8yWTMySm14QQ?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "bank",
+      "seed": "alarm bank cyber deal flags gold loan raise",
+      "tone": null,
+      "quotes": [],
+      "label": "FINANCIAL RISK WARN",
+      "headline": "*RBI* flags AI debt, cyber threats, and gold loan stress",
+      "points": [
+        "RBI flagged AI debt as a financial stability risk.",
+        "Cyber threats were highlighted as a key financial risk by RBI.",
+        "RBI flagged stress in gold loans as a financial risk."
+      ],
+      "source": "CNBC TV18, LinkedIn, MillenniumPost"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A modern bank vault with gold bars stacked alongside secure server racks with glowing network lights."
+  },
+  "telegram_message_id": 3888,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: CNBC TV18, LinkedIn, MillenniumPost\n✅ fresh: newest source 0.9 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ YESBANK: NSE ₹22.02 vs Yahoo ₹21.21 - no price box\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaVhCRlBwaDVrdUFiTVpLa2wyTDg0TW9JU3NZMndPYmZSWG1MQmszNElHOGl5VnViazN3djVhZmJVOHBINXJfZGpXUUdVSzgtWmw5WldyMnF6Z3Aybm01STZsZGxUczk4ZXA2QTZNYmtwWHpQMHNrY05wUUw0eUZnWVF3VmJlX1BwcFlZOTJtYjhoZzVoUFJHQl9COXR2WGd4Yk1DOU5HVGd2TGR3cy1QR0pSWWlscG0ybWl1QVNZZknSAcYBQVVfeXFMTjBOcTFqOVI1YUhUVWd6TE1xbXZmLU5pZlA1c2NmZ2VmaVdPRHJTRHYtYk5uRm1qYVdGSWNMSmdwMzRIS3lLN0hMSXNkYVcwX3NGQ1VjMndDTDFHLUVrTkpSTndNUVJwS1lvUG1ZOWZrQmhIWlJBQ3preHBkWEJFV0ZKN2dwaHhBa3hiMmdSQzhxc2cyZWw3elNNRlRwbUdzX3lYcWRlVE5pU2pjVjczaGU4ODAzRlp5NWhuZ1RDVUhoZVdqMm13?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxQOXA3LVJGbWtkZ3V4Z3JHVjlab3JmYjRPdVRYQ0R5WENnZEVUbGhKZ2xyMW85UWM5bHNXVnpTVklwczdIRkFiRXB2RTFhYkV0bU9CVXlvNVQ5TnBSRUVQWUxNaVg0LXpzX2E4amZBN2sybjNyNkJ2STFtMHFIdlZGMklueGF0NTg0YkdqR0k0emE3Ykp2dFpmQkFzUm9WU1FUZkRtcXVBeXBRSFZFVEJZQ1ZhTnhTZVhicDFCTTJ2enpzbVp3RUF2dDBn0gHPAUFVX3lxTE1qbTVzd19wUzRzSnRLaUhTOUwwMFZzNFB6LXlhdlNCVVVXRmwxMlhISTBhdkpyQmZsWmxOdWVRUlh1Qjhab0pzVmpKMTNFWWFNNlpxYmRPQlpkSDlQUkJrYVRsejhCMHBiR1p3Z0dHbVB2Yk9PdTdOdzdOam9RTGRCTE9Za25ldmtfZnJlZXFpYWZ2U2thanFNb0QzaE1oRmtkdXJSWUtYdDZ6MjM3a1lacmw5QlVPUEFVdnc2Q3ZXU2lSU0MtVjZVMzBhZUtwVQ?oc=5 | https://news.google.com/rss/articles/CBMingFBVV95cUxOY1ZBYVhKQVNheWxsQ05ZaEVac0xFTFcySzVDOE5JREFUQTdPRzMtc3JRMUdJd25iVFdjaVJuX09aZElhdTlGY0htc2V1cy0yRVI4ZVYweEdRMGFlNmcybjc2M2lTNmJETFB2NVZjMkpmQ0lXY1ZjYWpwaHotUWRMMzhNYjJPY05iTXpGdGxPdF8tc2tKQnBYRklYLTFOZw?oc=5 | https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGlNNDZ0RDNhRE51WUVPVVhQM0l2bUtWWWVJWVRhdTI1Qk50SzlVa0dkZG5XR00xTlRTSkotV1R3RXE5T1J1SGJNTGl3aVlaSmdjcTZhd3pfUHNTTm42VzNXc29sQ0RRaGZqSHFPMlR0WU14bHRZTWhyMGZYWDBmc2dJY0lFS1lJWWxEcjlaS3UzZG9DbzlFR3IxeE1XRmpkWThjblo0OG55cWU1OG8yWTMySm14QQ?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - RBI flags AI debt, cyber threats, and gold loan stress",
+  "telegram_media_ids": [
+    3887
+  ]
+}

@@ -1,167 +1,5 @@
 [
   {
-    "when": "2026-12-28T21:10:45.871128+05:30",
-    "title": "Indian Oil dividend 2026 record date soon: Check amount, stock returns, deadline to buy share for eligibility",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "amount",
-      "buy",
-      "check",
-      "date",
-      "deadline",
-      "dividend",
-      "eligibility",
-      "oil",
-      "record",
-      "returns",
-      "soon"
-    ],
-    "tokens": [
-      "2026",
-      "amount",
-      "buy",
-      "check",
-      "date",
-      "deadline",
-      "declares",
-      "dividend",
-      "eligibility",
-      "ever",
-      "fixed",
-      "highest",
-      "irctc",
-      "oil",
-      "payment",
-      "payout",
-      "psu",
-      "railway",
-      "record",
-      "returns",
-      "since",
-      "soon",
-      "split"
-    ]
-  },
-  {
-    "when": "2026-12-28T21:10:53.231620+05:30",
-    "title": "Sundaram Clayton confirms receipt of SEBI notice over company secretary’s appointment",
-    "bucket": null,
-    "lead": [
-      "appointment",
-      "clayton",
-      "company",
-      "confirms",
-      "notice",
-      "receipt",
-      "sebi",
-      "secretary",
-      "sundaram"
-    ],
-    "tokens": [
-      "appointment",
-      "clayton",
-      "company",
-      "confirms",
-      "not",
-      "notice",
-      "order",
-      "receipt",
-      "removal",
-      "sebi",
-      "secretary",
-      "secy",
-      "sundaram"
-    ]
-  },
-  {
-    "when": "2026-12-28T21:11:56.415660+05:30",
-    "title": "RVNL emerges as lowest bidder for ₹144 crore North Eastern Railway project",
-    "bucket": null,
-    "lead": [
-      "144",
-      "bidder",
-      "crore",
-      "eastern",
-      "emerges",
-      "lowest",
-      "north",
-      "project",
-      "railway",
-      "rvnl"
-    ],
-    "tokens": [
-      "144",
-      "bidder",
-      "crore",
-      "eastern",
-      "emerges",
-      "lowest",
-      "north",
-      "project",
-      "railway",
-      "rvnl"
-    ]
-  },
-  {
-    "when": "2026-12-28T23:19:26.675357+05:30",
-    "title": "Pre-Market 28 December 2026: Indian Markets Enter Final Week of Year After Sharp Sell-Off; GIFT Nifty Points to a Negative Opening",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "december",
-      "enter",
-      "final",
-      "gift",
-      "negative",
-      "nifty",
-      "off",
-      "opening",
-      "points",
-      "pre",
-      "sell",
-      "sharp"
-    ],
-    "tokens": [
-      "200",
-      "2026",
-      "250",
-      "below",
-      "december",
-      "early",
-      "falls",
-      "fell",
-      "nifty",
-      "points",
-      "pts",
-      "sensex",
-      "slips",
-      "trade",
-      "trading"
-    ]
-  },
-  {
-    "when": "2026-12-28T23:27:41.437791+05:30",
-    "title": "India bonds hemmed in by oil risks, cash crunch",
-    "bucket": null,
-    "lead": [
-      "bonds",
-      "cash",
-      "crunch",
-      "hemmed",
-      "oil",
-      "risks"
-    ],
-    "tokens": [
-      "bonds",
-      "cash",
-      "crunch",
-      "hemmed",
-      "oil",
-      "risks"
-    ]
-  },
-  {
     "when": "2026-12-29T04:00:06.413133+05:30",
     "title": "RBI steps up digital lending oversight, blocks 674 fraudulent loan apps and cancels registration certificat...",
     "bucket": "rbi_rates",
@@ -925,6 +763,70 @@
       "top",
       "ultratech",
       "wednesday"
+    ]
+  },
+  {
+    "when": "2026-12-31T01:04:01.238758+05:30",
+    "title": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm",
+    "bucket": "gold_metals",
+    "lead": [
+      "alarm",
+      "bank",
+      "cyber",
+      "deal",
+      "flags",
+      "gold",
+      "loan",
+      "raise",
+      "rbi",
+      "risks",
+      "smbc",
+      "stories",
+      "stress",
+      "top",
+      "yes"
+    ],
+    "tokens": [
+      "alarm",
+      "bank",
+      "cyber",
+      "deal",
+      "debt",
+      "financial",
+      "flags",
+      "gold",
+      "loan",
+      "raise",
+      "rbi",
+      "risks",
+      "smbc",
+      "stability",
+      "stories",
+      "stress",
+      "threats",
+      "top",
+      "yes"
+    ]
+  },
+  {
+    "when": "2026-12-31T01:16:17.275211+05:30",
+    "title": "2026: SEBI loosens the reins for easier business",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "business",
+      "easier",
+      "loosens",
+      "reins",
+      "sebi"
+    ],
+    "tokens": [
+      "2026",
+      "business",
+      "easier",
+      "loosens",
+      "reins",
+      "sebi"
     ]
   }
 ]
