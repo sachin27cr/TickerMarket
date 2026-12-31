@@ -1,0 +1,82 @@
+{
+  "id": "12311303-c8a75",
+  "kind": "news",
+  "created": "2026-12-31T13:03:54.523789+05:30",
+  "images": [
+    "media/2026-12-31/news-130354-944d_1.jpg"
+  ],
+  "caption": "Stock market news | Hindalco rise 5% as stock opens at ₹891\n\nOn 31 December 2026 Hindalco shares rose about 5%, opening at ₹891 and reaching an intraday high of ₹920.80, up from the previous close of ₹875.05.\n\nThe rise occurred alongside a rally in the Sensex and Nifty, showing Hindalco moving with broader market gains.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Hindalco #IndianStocks #MarketRally #TickerMarketIndia",
+  "threads_text": "Stock market news | Hindalco rise 5% as stock opens at ₹891\n\nOn 31 December 2026 Hindalco shares rose about 5%, opening at ₹891 and reaching an intraday high of ₹920.80, up from the previous close of ₹875.05.\n\nThe rise occurred alongside a rally in the Sensex and Nifty, showing Hindalco moving with broader market gains.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Hindalco #IndianStocks #MarketRally #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: Livemint, Mint, Mint on MSN"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.0 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "HINDALCO ₹910.20 (+4.02%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html | https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ3NpeUl5ZlZOSC1mWHdJS2UxLVVQZjFIeklwemFnd1dsVE5hWmN0N014MmItZnVpY3ZpbVYwRTducWZxUmVRNGxOcnNVbFU4elNDTnF6anF6RjlNekE5ZU9xbVA3a1hGcXpjQW1BWVhoVTRIWmc3bzh2STE0TEh2Z3RIVmw1WFgwOXRzQ2RJNG1pMDVMWkdCY3J0MUE3cHNCVXhfY0JtMEswbHhsNDlOVGxCZHhwMVhsbU9FODFjcFBZbFBxY2NGc1lCSk9wUnVhZzlFSGRidHJ0bHo4TFlGWXpWcUJuNTJPTE5YZHpGalZOMlFRMThZNUx5WER0WEZybzd30gGIAkFVX3lxTE0tc2Y1OXFXNXpZVi1LdzlIZExDTnBqeUZ0MHlRYzZkTm42UUh2QVdPSlFJMEp6Sm1ZVTlTTXYyT2dzN2h3dmZpa3hzWjVSUFpycnJxRWk3UTNacFlYMVBnSXBUanpCbUo0WUIwSHpua0pMTFVGNjNxaGRKalRrQmt6S1pCXzY0S0c4Qkpqc2dERWNRWlRYTW1ScjJfU1dtVFh0UkRpSklnZHRvYjNrSnFqUzVIV2tXRi1sTG5CWUhLWW1wZ3hsWmJTbTdabjN2ZWtmUl9LRnZFclo2bU9jdWtMeUlsdldkRUZTbUxOSkI5cXU2OVBQMTBDS2RHUlNiazVnb3g3RlRZSQ?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35fee10cae497a9e6116ede9d9aed1&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fhindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns%2far-AA2kEAof&c=6548084096455433171&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_up",
+      "seed": "bullish check experts hindalco loss nifty rally remain",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Hindalco Industries Ltd",
+          "symbol": "HINDALCO",
+          "price": 910.2,
+          "chg": 35.15,
+          "pct": 4.02,
+          "time_text": "31 Dec, 1:03 PM IST"
+        }
+      ],
+      "label": "STOCK SURGE",
+      "headline": "Hindalco *rise 5%* as stock opens at *₹891*",
+      "points": [
+        "Hindalco opened at *₹891* on NSE, up from ₹875.05.",
+        "Shares climbed about *5%* during the session.",
+        "Intraday high hit *₹920.80* as Sensex and Nifty rallied."
+      ],
+      "source": "NSE prices, Livemint, Mint, Mint on MSN"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A steel mill with glowing furnaces and piles of raw metal under a clear sky."
+  },
+  "telegram_message_id": 3920,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: Livemint, Mint, Mint on MSN\n✅ fresh: newest source 2.0 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ HINDALCO ₹910.20 (+4.02%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html | https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ3NpeUl5ZlZOSC1mWHdJS2UxLVVQZjFIeklwemFnd1dsVE5hWmN0N014MmItZnVpY3ZpbVYwRTducWZxUmVRNGxOcnNVbFU4elNDTnF6anF6RjlNekE5ZU9xbVA3a1hGcXpjQW1BWVhoVTRIWmc3bzh2STE0TEh2Z3RIVmw1WFgwOXRzQ2RJNG1pMDVMWkdCY3J0MUE3cHNCVXhfY0JtMEswbHhsNDlOVGxCZHhwMVhsbU9FODFjcFBZbFBxY2NGc1lCSk9wUnVhZzlFSGRidHJ0bHo4TFlGWXpWcUJuNTJPTE5YZHpGalZOMlFRMThZNUx5WER0WEZybzd30gGIAkFVX3lxTE0tc2Y1OXFXNXpZVi1LdzlIZExDTnBqeUZ0MHlRYzZkTm42UUh2QVdPSlFJMEp6Sm1ZVTlTTXYyT2dzN2h3dmZpa3hzWjVSUFpycnJxRWk3UTNacFlYMVBnSXBUanpCbUo0WUIwSHpua0pMTFVGNjNxaGRKalRrQmt6S1pCXzY0S0c4Qkpqc2dERWNRWlRYTW1ScjJfU1dtVFh0UkRpSklnZHRvYjNrSnFqUzVIV2tXRi1sTG5CWUhLWW1wZ3hsWmJTbTdabjN2ZWtmUl9LRnZFclo2bU9jdWtMeUlsdldkRUZTbUxOSkI5cXU2OVBQMTBDS2RHUlNiazVnb3g3RlRZSQ?oc=5 | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35fee10cae497a9e6116ede9d9aed1&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fhindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns%2far-AA2kEAof&c=6548084096455433171&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Hindalco rise 5% as stock opens at ₹891",
+  "telegram_media_ids": [
+    3919
+  ]
+}

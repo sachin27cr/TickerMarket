@@ -1,103 +1,5 @@
 [
   {
-    "when": "2026-12-29T10:10:58.226535+05:30",
-    "title": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List",
-    "bucket": null,
-    "lead": [
-      "among",
-      "enter",
-      "f&o",
-      "futures",
-      "jan",
-      "list",
-      "meesho",
-      "motors",
-      "nse",
-      "ola",
-      "options",
-      "segment",
-      "tata"
-    ],
-    "tokens": [
-      "among",
-      "announces",
-      "electric",
-      "enter",
-      "entry",
-      "f&o",
-      "futures",
-      "jan",
-      "january",
-      "jump",
-      "list",
-      "meesho",
-      "mobility",
-      "motors",
-      "nearly",
-      "nse",
-      "ola",
-      "options",
-      "segment",
-      "tata"
-    ]
-  },
-  {
-    "when": "2026-12-29T10:12:27.035582+05:30",
-    "title": "Dividend, buyback record date today: Can Fin Homes, Vedanta Aluminium Metal - Details",
-    "bucket": null,
-    "lead": [
-      "aluminium",
-      "buyback",
-      "date",
-      "details",
-      "dividend",
-      "fin",
-      "homes",
-      "metal",
-      "record",
-      "vedanta"
-    ],
-    "tokens": [
-      "aluminium",
-      "buyback",
-      "date",
-      "details",
-      "dividend",
-      "fin",
-      "homes",
-      "metal",
-      "record",
-      "vedanta"
-    ]
-  },
-  {
-    "when": "2026-12-29T10:12:58.383656+05:30",
-    "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
-    "bucket": null,
-    "lead": [
-      "bank",
-      "bankers",
-      "billion",
-      "bond",
-      "eyes",
-      "infrastructure",
-      "sale",
-      "say",
-      "union"
-    ],
-    "tokens": [
-      "bank",
-      "bankers",
-      "billion",
-      "bond",
-      "eyes",
-      "infrastructure",
-      "sale",
-      "say",
-      "union"
-    ]
-  },
-  {
     "when": "2026-12-29T13:03:14.234155+05:30",
     "title": "Stock Market Today: Sensex, Nifty 50 Trade Flat On F&O Expiry Day; Tata Consumer, Max Healthcare, BEL Top Losers",
     "bucket": null,
@@ -966,6 +868,99 @@
       "record",
       "rvnl",
       "yield"
+    ]
+  },
+  {
+    "when": "2026-12-31T13:03:57.037635+05:30",
+    "title": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
+    "bucket": null,
+    "lead": [
+      "bullish",
+      "check",
+      "experts",
+      "hindalco",
+      "loss",
+      "nifty",
+      "rally",
+      "remain",
+      "returns",
+      "rise",
+      "sensex",
+      "stop",
+      "target"
+    ],
+    "tokens": [
+      "bullish",
+      "check",
+      "experts",
+      "hindalco",
+      "loss",
+      "nifty",
+      "rally",
+      "remain",
+      "returns",
+      "rise",
+      "sensex",
+      "stop",
+      "target"
+    ]
+  },
+  {
+    "when": "2026-12-31T13:04:16.109130+05:30",
+    "title": "Explained - Why Hindustan Copper shares are up 11% on Thursday",
+    "bucket": null,
+    "lead": [
+      "copper",
+      "explained",
+      "hindustan",
+      "thursday",
+      "why"
+    ],
+    "tokens": [
+      "copper",
+      "explained",
+      "hindustan",
+      "industries",
+      "kei",
+      "polycab",
+      "rising",
+      "thursday",
+      "why"
+    ]
+  },
+  {
+    "when": "2026-12-31T13:04:23.539511+05:30",
+    "title": "Yes Bank shares plunge 8% - Why analysts remain cautious despite mega SMBC deal",
+    "bucket": null,
+    "lead": [
+      "analysts",
+      "bank",
+      "cautious",
+      "deal",
+      "despite",
+      "mega",
+      "plunge",
+      "remain",
+      "smbc",
+      "why",
+      "yes"
+    ],
+    "tokens": [
+      "analysts",
+      "bank",
+      "book",
+      "cautious",
+      "deal",
+      "despite",
+      "drop",
+      "investors",
+      "mega",
+      "plunge",
+      "profits",
+      "remain",
+      "smbc",
+      "why",
+      "yes"
     ]
   }
 ]

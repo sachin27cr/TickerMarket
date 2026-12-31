@@ -1,0 +1,82 @@
+{
+  "id": "12311304-db483",
+  "kind": "news",
+  "created": "2026-12-31T13:04:21.120515+05:30",
+  "images": [
+    "media/2026-12-31/news-130421-c51d_1.jpg"
+  ],
+  "caption": "Stock market news | Yes Bank shares drop 8% after SMBC deal\n\nYes Bank's shares slipped over 8% as investors booked profits following the SMBC capital deal, reducing its market valuation by ₹2,385.75 crore to ₹65,765.32 crore in morning trade.\n\nAnalysts remain cautious; Nomura maintained a Neutral rating with a ₹20 target, implying more than 9% downside, and noted the fresh capital may be lower than the maximum indicated.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #YesBank #IndianBanking #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Yes Bank shares drop 8% after SMBC deal\n\nYes Bank's shares slipped over 8% as investors booked profits following the SMBC capital deal, reducing its market valuation by ₹2,385.75 crore to ₹65,765.32 crore in morning trade.\n\nAnalysts remain cautious; Nomura maintained a Neutral rating with a ₹20 target, implying more than 9% downside, and noted the fresh capital may be lower than the maximum indicated.\n\n#StockMarketIndia #YesBank #IndianBanking #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "YESBANK ₹21.05 (-4.41%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece | https://www.cnbctv18.com/market/yes-bank-share-price-mega-smbc-deal-over-53000-crore-but-analysts-still-cautious-explained-20063223.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "bank",
+      "seed": "analysts bank cautious deal despite mega plunge remain",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Yes Bank Ltd",
+          "symbol": "YESBANK",
+          "price": 21.05,
+          "chg": -0.97,
+          "pct": -4.41,
+          "time_text": "31 Dec, 1:03 PM IST"
+        }
+      ],
+      "label": "SHARE DROP",
+      "headline": "Yes Bank shares *drop* *8%* after SMBC deal",
+      "points": [
+        "Yes Bank shares fell more than 8% in morning trade.",
+        "Market value fell ₹2,385.75 crore to ₹65,765.32 crore.",
+        "Nomura kept a Neutral rating, target ₹20, suggesting over 9% downside."
+      ],
+      "source": "NSE prices, BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "banking",
+    "photo_prompt": "A busy stock exchange trading floor with large screens displaying falling bank stock charts, empty desks, and muted lighting."
+  },
+  "telegram_message_id": 3924,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 1.5 h old\n✅ headline/banner/points/body: all 11 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ YESBANK ₹21.05 (-4.41%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece | https://www.cnbctv18.com/market/yes-bank-share-price-mega-smbc-deal-over-53000-crore-but-analysts-still-cautious-explained-20063223.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Yes Bank shares drop 8% after SMBC deal",
+  "telegram_media_ids": [
+    3923
+  ]
+}
