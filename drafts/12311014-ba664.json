@@ -1,0 +1,81 @@
+{
+  "id": "12311014-ba664",
+  "kind": "news",
+  "created": "2026-12-31T10:14:15.883480+05:30",
+  "images": [
+    "media/2026-12-31/news-101415-9880_1.jpg"
+  ],
+  "caption": "Stock market news | IRCON, RVNL: IRCON and RVNL trade ex-dividend today\n\nOn 31 December 2026 IRCON and RVNL entered ex-dividend status, meaning the right to receive the declared dividend is attached to shares held before the record date.\n\nInvestors will get the per-share dividend on the announced payment date, adding income potential and affecting the stocks' price adjustments after the ex-dividend trade.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Dividend #IRCON #RVNL #TickerMarketIndia",
+  "threads_text": "Stock market news | IRCON, RVNL: IRCON and RVNL trade ex-dividend today\n\nOn 31 December 2026 IRCON and RVNL entered ex-dividend status, meaning the right to receive the declared dividend is attached to shares held before the record date.\n\nInvestors will get the per-share dividend on the announced payment date, adding income potential and affecting the stocks' price adjustments after the ex-dividend trade.\n\n#StockMarketIndia #Dividend #IRCON #RVNL #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.2 h old"
+    ],
+    [
+      "ok",
+      "headline did not name IRCON, RVNL - added"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "IRCON: % change does not match prices - no price box"
+    ],
+    [
+      "warn",
+      "RVNL: % change does not match prices - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_up",
+      "seed": "amount check date dividend history ircon payment per",
+      "tone": null,
+      "quotes": [],
+      "label": "DIVIDEND ALERT",
+      "headline": "*IRCON, RVNL*: *IRCON* and *RVNL* trade *ex-dividend* today",
+      "points": [
+        "IRCON and RVNL are trading ex-dividend on 31 Dec 2026.",
+        "Shareholders will receive the announced dividend amount per share soon.",
+        "The dividend payment date and yield are listed for investors."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A stretch of railway tracks with a distant train moving, steel rails glistening under daylight, no people visible."
+  },
+  "telegram_message_id": 3917,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 1.2 h old\n✅ headline did not name IRCON, RVNL - added\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ IRCON: % change does not match prices - no price box\n⚠️ RVNL: % change does not match prices - no price box\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/dividend-stocks-today-ircon-rvnl-record-date-check-amount-per-share-history-yield-payment-date-11798686255880.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - IRCON, RVNL: IRCON and RVNL trade ex-dividend today",
+  "telegram_media_ids": [
+    3916
+  ]
+}

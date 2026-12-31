@@ -1,0 +1,69 @@
+{
+  "id": "12311009-eceed",
+  "kind": "news",
+  "created": "2026-12-31T10:09:07.263637+05:30",
+  "images": [
+    "media/2026-12-31/news-100907-4aa6_1.jpg"
+  ],
+  "caption": "Stock market news | Indian rupee weaker as oil prices surge\n\nOn 31 December 2026 Indian stocks opened higher while the rupee started weaker. The move followed higher oil prices and hawkish Federal Reserve minutes that signaled further rate hikes.\n\nA weaker rupee raises import costs and can pressure corporate earnings. Traders expect RBI support below 94 per dollar to limit the decline.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #Rupee #OilPrices #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian rupee weaker as oil prices surge\n\nOn 31 December 2026 Indian stocks opened higher while the rupee started weaker. The move followed higher oil prices and hawkish Federal Reserve minutes that signaled further rate hikes.\n\nA weaker rupee raises import costs and can pressure corporate earnings. Traders expect RBI support below 94 per dollar to limit the decline.\n\n#StockMarketIndia #IndianMarkets #Rupee #OilPrices #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 5 outlets: Business Recorder, Economic Times, Investify, Investing.com India, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjVJNFhEUkowdWdjbWRrUUZnY011UGlMY3dvZldhcXV4b1pNcWVBRTlta3p1RUlPUXAycVhjbnFzUmtKckYxSWxTQnRaLUt4RzNDZVFyamRVc0lQZkRaUnRaS2Z6bHFfQnJDeHd5MUlNa0g1T2NPVl90UXZVR1h0aHFCU25ERGJqZ3pWRWRST01qcUNkZkt3MWxTTmtCMm4zd0RnTEdONzJhM2t6aEUxMkdyWTYzbmdtRmRR?oc=5 | https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU1xbVVnS252N1dkWHVheTgtRlB2VV80N1NiNlpvU19FUDEwTGlPQkxHLWk3bXBhOWRpdlV1b1lRREhHcmxmLUh1TmtDTDBKUHBZUl9pSXlnd2ZCLXpYQlBpLVBySnhNbW9zZ0JIdy1kSnFfRWhHU0d1VWRTaUJ0ZzUwWWJPNklDREQ0V3lsbnNYVzZXNmowN3gwZmczQm5lSDhQYtIBVkFVX3lxTE42bkVzcUdmaG9sNkdPWWdjLWZZdVdWcGR5NUp5NFktSlFqcnpmNmE0ODlDcmZ2cG9vVGhsQXUzbEo2bEFyTkZCRWtYUjBTbFM2dEFNYnVn?oc=5 | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXltbVZCNk1SM2pNdHF1eGlUV1pKTnJWZkRkQWdteDZjNGxyMHhfcVh4bndLTHNHQXJkT254TGswc3EyZWxpMEpVWVpNcktFNlBCcEZfYTFkWXpZRHZuRi1zNGVCVmwxUnNnalJRT20yNFFpWVh6YzBOMzRLblFKYmo4VEJoT2hEcnBqN3lYanBNb0JmZUlnbWJsSVNUckZMNTJzOWVzbm0?oc=5 | https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_down",
+      "seed": "fed hawkish higher minutes oil prices rupee weigh",
+      "tone": "down",
+      "quotes": [],
+      "label": "RUPEE PRESSURE",
+      "headline": "Indian rupee *weaker* as *oil* prices surge",
+      "points": [
+        "Fed minutes signaled further rate hikes, traders price in January increase.",
+        "Higher Brent oil prices add pressure on the rupee.",
+        "RBI likely to intervene if rupee falls below 94 per dollar."
+      ],
+      "source": "Business Recorder, Economic Times, Investify"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A stack of Indian rupee notes beside an oil barrel on a wooden table"
+  },
+  "telegram_message_id": 3913,
+  "posted": {},
+  "report_text": "✅ confirmed by 5 outlets: Business Recorder, Economic Times, Investify, Investing.com India, The Economic Times\n✅ fresh: newest source 0.6 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdjVJNFhEUkowdWdjbWRrUUZnY011UGlMY3dvZldhcXV4b1pNcWVBRTlta3p1RUlPUXAycVhjbnFzUmtKckYxSWxTQnRaLUt4RzNDZVFyamRVc0lQZkRaUnRaS2Z6bHFfQnJDeHd5MUlNa0g1T2NPVl90UXZVR1h0aHFCU25ERGJqZ3pWRWRST01qcUNkZkt3MWxTTmtCMm4zd0RnTEdONzJhM2t6aEUxMkdyWTYzbmdtRmRR?oc=5 | https://news.google.com/rss/articles/CBMipAFBVV95cUxNYU1xbVVnS252N1dkWHVheTgtRlB2VV80N1NiNlpvU19FUDEwTGlPQkxHLWk3bXBhOWRpdlV1b1lRREhHcmxmLUh1TmtDTDBKUHBZUl9pSXlnd2ZCLXpYQlBpLVBySnhNbW9zZ0JIdy1kSnFfRWhHU0d1VWRTaUJ0ZzUwWWJPNklDREQ0V3lsbnNYVzZXNmowN3gwZmczQm5lSDhQYtIBVkFVX3lxTE42bkVzcUdmaG9sNkdPWWdjLWZZdVdWcGR5NUp5NFktSlFqcnpmNmE0ODlDcmZ2cG9vVGhsQXUzbEo2bEFyTkZCRWtYUjBTbFM2dEFNYnVn?oc=5 | https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXltbVZCNk1SM2pNdHF1eGlUV1pKTnJWZkRkQWdteDZjNGxyMHhfcVh4bndLTHNHQXJkT254TGswc3EyZWxpMEpVWVpNcktFNlBCcEZfYTFkWXpZRHZuRi1zNGVCVmwxUnNnalJRT20yNFFpWVh6YzBOMzRLblFKYmo4VEJoT2hEcnBqN3lYanBNb0JmZUlnbWJsSVNUckZMNTJzOWVzbm0?oc=5 | https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian rupee weaker as oil prices surge",
+  "telegram_media_ids": [
+    3912
+  ]
+}
