@@ -1,0 +1,69 @@
+{
+  "id": "01010158-0d86e",
+  "kind": "news",
+  "created": "2027-01-01T01:58:38.456731+05:30",
+  "images": [
+    "media/2027-01-01/news-015838-172e_1.jpg"
+  ],
+  "caption": "Stock market news | NSE ₹501 lakh crore market cap hits record, 14 crore investors\n\nThe NSE reported a 5.9% rise in market capitalisation to ₹501 lakh crore in 2026, while its investor base grew beyond 14 crore and fund mobilisation reached ₹26.8 lakh crore. The Nifty 50 index also recorded a 3.1% decline, its first annual drop since 2015.\n\nIn the electricity futures segment, NSE's market share collapsed to *3%* in 2026, and monthly turnover shrank dramatically to ₹17 crore by December, down from ₹1,573 crore in September, indicating reduced trading activity in that contract.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #NSE #IndianMarkets #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | NSE ₹501 lakh crore market cap hits record, 14 crore investors\n\nThe NSE reported a 5.9% rise in market capitalisation to ₹501 lakh crore in 2026, while its investor base grew beyond 14 crore and fund mobilisation reached ₹26.8 lakh crore. The Nifty 50 index also recorded a 3.1% decline, its first annual drop since 2015.\n\n#StockMarketIndia #NSE #IndianMarkets #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.9 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 21 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/stocks/nse-annual-highlights-2026-market-capitalisation-tops-5-trillion-investor-base-crosses-14-crore-20063773.htm | https://www.thehindubusinessline.com/markets/nses-electricity-futures-market-share-plunges-from-75-to-3-in-2026/article71877366.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_up",
+      "seed": "2026 annual base capitalisation crore crosses highlights investor",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET SNAPSHOT",
+      "headline": "NSE *₹501 lakh crore* market cap hits record, *14 crore* investors",
+      "points": [
+        "NSE market capitalisation rose 5.9% to ₹501 lakh crore in 2026",
+        "Investor base on NSE crossed 14 crore, with ₹26.8 lakh crore fund mobilisation",
+        "NSE electricity futures share fell to *3%* in 2026, turnover ₹17 crore in December"
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A bustling trading floor with screens showing market indices and graphs, without visible faces or logos."
+  },
+  "telegram_message_id": 3976,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 2.9 h old\n✅ headline/banner/points/body: all 21 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.cnbctv18.com/market/stocks/nse-annual-highlights-2026-market-capitalisation-tops-5-trillion-investor-base-crosses-14-crore-20063773.htm | https://www.thehindubusinessline.com/markets/nses-electricity-futures-market-share-plunges-from-75-to-3-in-2026/article71877366.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NSE ₹501 lakh crore market cap hits record, 14 crore investors",
+  "telegram_media_ids": [
+    3975
+  ]
+}
