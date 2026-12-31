@@ -1,0 +1,94 @@
+{
+  "id": "12312049-ecfc6",
+  "kind": "news",
+  "created": "2026-12-31T20:49:28.760543+05:30",
+  "images": [
+    "media/2026-12-31/news-204928-eea6_1.jpg"
+  ],
+  "caption": "Stock market news | Axis Bank pushes Axis Max Life listing to April 2028\n\nAxis Bank and Max Financial Services have pushed back the planned listing of Axis Max Life Insurance to *April 5, 2028*. The extension gives the companies an additional year to complete their proposed amalgamation and satisfy regulatory requirements.\nThe delay postpones the IPO debut, while key valuation protections and exit-sale options remain unchanged, keeping the deal structure stable for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AxisBank #MaxFinancial #IPO #TickerMarketIndia",
+  "threads_text": "Stock market news | Axis Bank pushes Axis Max Life listing to April 2028\n\nAxis Bank and Max Financial Services have pushed back the planned listing of Axis Max Life Insurance to *April 5, 2028*. The extension gives the companies an additional year to complete their proposed amalgamation and satisfy regulatory requirements.\n\n#StockMarketIndia #AxisBank #MaxFinancial #IPO #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "AXISBANK ₹1,401.70 (+0.44%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "MFSL ₹1,407.40 (-0.69%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/axis-bank-and-max-financial-push-back-axis-max-life-merger-listing-to-april-2028-20063655.htm | https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms | https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "ipo",
+      "seed": "2028 april axis bank deadline extends life listing",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Axis Bank Ltd",
+          "symbol": "AXISBANK",
+          "price": 1401.7,
+          "chg": 6.2,
+          "pct": 0.44,
+          "time_text": "31 Dec, 4:00 PM IST"
+        },
+        {
+          "name": "Max Financial Services Ltd",
+          "symbol": "MFSL",
+          "price": 1407.4,
+          "chg": -9.8,
+          "pct": -0.69,
+          "time_text": "31 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "IPO DELAY",
+      "headline": "Axis Bank pushes *Axis Max Life* listing to *April 2028*",
+      "points": [
+        "Listing deadline moved to *April 5, 2028*.",
+        "Max Financial gets an extra year for amalgamation and filings.",
+        "Share-swap deadline removed; IPO and exit-sale options stay."
+      ],
+      "source": "NSE prices, CNBC-TV18, Economic Times"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A modern office building with a glass façade and a corporate boardroom table, empty chairs, and a city skyline in the background."
+  },
+  "telegram_message_id": 3966,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Economic Times\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ AXISBANK ₹1,401.70 (+0.44%): NSE = Yahoo\n✅ MFSL ₹1,407.40 (-0.69%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/axis-bank-and-max-financial-push-back-axis-max-life-merger-listing-to-april-2028-20063655.htm | https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms | https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Axis Bank pushes Axis Max Life listing to April 2028",
+  "telegram_media_ids": [
+    3965
+  ]
+}

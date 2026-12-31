@@ -1,0 +1,69 @@
+{
+  "id": "12312050-556d1",
+  "kind": "news",
+  "created": "2026-12-31T20:50:48.413219+05:30",
+  "images": [
+    "media/2026-12-31/news-205048-6fa7_1.jpg"
+  ],
+  "caption": "Stock market news | Flipkart Group returns CFO Sriram Venkataraman\n\nSriram Venkataraman, who had announced his exit in March, is back as group CFO of Flipkart Group, as confirmed in an internal memo by interim leader Balaji Thiagarajan.\n\nThe appointment aims to stabilize Flipkart's leadership after multiple senior departures since early 2025, supporting Walmart's strategy ahead of the new CEO transition.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Flipkart #CFO #Walmart #TickerMarketIndia",
+  "threads_text": "Stock market news | Flipkart Group returns CFO Sriram Venkataraman\n\nSriram Venkataraman, who had announced his exit in March, is back as group CFO of Flipkart Group, as confirmed in an internal memo by interim leader Balaji Thiagarajan.\n\nThe appointment aims to stabilize Flipkart's leadership after multiple senior departures since early 2025, supporting Walmart's strategy ahead of the new CEO transition.\n\n#StockMarketIndia #Flipkart #CFO #Walmart #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/months-after-quitting-sriram-venkataraman-returns-as-flipkart-group-cfo/article71876768.ece | https://www.thehindubusinessline.com/companies/flipkart-group-cfo-sriram-venkataraman-to-stay-on-months-after-exit-announcement/article71876157.ece | https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "tech",
+      "seed": "cfo exit flipkart group march plan retains reversing",
+      "tone": null,
+      "quotes": [],
+      "label": "CFO RETURN",
+      "headline": "Flipkart Group *returns* CFO Sriram Venkataraman",
+      "points": [
+        "Sriram Venkataraman returns as Flipkart Group CFO after his March exit plan",
+        "Interim leader Balaji Thiagarajan announced the decision to employees via internal memo",
+        "Walmart retains Venkataraman to stabilize Flipkart after many senior exits since early 2025"
+      ],
+      "source": "BusinessLine, Mint"
+    },
+    "news_sector": "it",
+    "photo_prompt": "A modern office desk with a laptop, financial reports, and a coffee mug, overlooking a city skyline."
+  },
+  "telegram_message_id": 3968,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, Mint\n✅ fresh: newest source 0.7 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/months-after-quitting-sriram-venkataraman-returns-as-flipkart-group-cfo/article71876768.ece | https://www.thehindubusinessline.com/companies/flipkart-group-cfo-sriram-venkataraman-to-stay-on-months-after-exit-announcement/article71876157.ece | https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Flipkart Group returns CFO Sriram Venkataraman",
+  "telegram_media_ids": [
+    3967
+  ]
+}
