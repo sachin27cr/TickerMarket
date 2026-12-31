@@ -1,0 +1,78 @@
+{
+  "id": "01010203-e52bc",
+  "kind": "insight",
+  "created": "2027-01-01T02:03:58.716029+05:30",
+  "images": [
+    "media/2027-01-01/insight-020358-0a51_1.jpg",
+    "media/2027-01-01/insight-020358-0a51_2.jpg",
+    "media/2027-01-01/insight-020358-0a51_3.jpg",
+    "media/2027-01-01/insight-020358-0a51_4.jpg",
+    "media/2027-01-01/insight-020358-0a51_5.jpg"
+  ],
+  "caption": "Stock market India | How major assets performed in December 2026\n\nMonth-on-month change for December 2026, from the last close of the previous month to the last close of the month.\n\nUS Dollar / Rupee: +0.64% (92.99 to 93.58)\nNasdaq: +0.01% (24,479.21 to 24,480.61)\nSilver: -0.59% ($42.92 to $42.67)\nS&P 500: -1.14% (7,344.73 to 7,261.22)\nGold: -2.13% ($3,665.80 to $3,587.80)\nNifty Bank: -3.29% (64,787.15 to 62,653.45)\nSensex: -4.09% (85,021.02 to 81,546.42)\nNifty 50: -4.10% (26,150.55 to 25,078.65)\nBrent Crude: -5.75% ($95.66 to $90.16)\nBitcoin: -17.39% ($59,536 to $49,184)\n\nGold, silver and crude are international prices in US dollars; US Dollar / Rupee is rupees per dollar (a rise means a weaker rupee).\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MonthlyReview #Gold #Nifty50 #TickerMarketIndia",
+  "threads_text": "Stock market India | How major assets performed in December 2026\n\nMonth-on-month change for December 2026, from the last close of the previous month to the last close of the month.\n\n#StockMarketIndia #MonthlyReview #Gold #Nifty50 #TickerMarketIndia",
+  "report": [
+    [
+      "warn",
+      "Nifty 50: NSE history unavailable (NSE /api/historical/indicesHistory: HTTP 200); Yahoo only"
+    ],
+    [
+      "warn",
+      "Sensex: single source (Yahoo) 85021.02 -> 81546.42"
+    ],
+    [
+      "warn",
+      "Nifty Bank: NSE history unavailable (NSE /api/historical/indicesHistory: HTTP 200); Yahoo only"
+    ],
+    [
+      "warn",
+      "Gold: single source (Yahoo) 3665.80 -> 3587.80"
+    ],
+    [
+      "warn",
+      "Silver: single source (Yahoo) 42.92 -> 42.67"
+    ],
+    [
+      "warn",
+      "Brent Crude: single source (Yahoo) 95.66 -> 90.16"
+    ],
+    [
+      "warn",
+      "US Dollar / Rupee: single source (Yahoo) 92.99 -> 93.58"
+    ],
+    [
+      "warn",
+      "Nasdaq: single source (Yahoo) 24479.21 -> 24480.61"
+    ],
+    [
+      "warn",
+      "S&P 500: single source (Yahoo) 7344.73 -> 7261.22"
+    ],
+    [
+      "warn",
+      "Bitcoin: single source (Yahoo) 59535.66 -> 49183.91"
+    ],
+    [
+      "ok",
+      "caption: all 32 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 3983,
+  "posted": {},
+  "report_text": "⚠️ Nifty 50: NSE history unavailable (NSE /api/historical/indicesHistory: HTTP 200); Yahoo only\n⚠️ Sensex: single source (Yahoo) 85021.02 -> 81546.42\n⚠️ Nifty Bank: NSE history unavailable (NSE /api/historical/indicesHistory: HTTP 200); Yahoo only\n⚠️ Gold: single source (Yahoo) 3665.80 -> 3587.80\n⚠️ Silver: single source (Yahoo) 42.92 -> 42.67\n⚠️ Brent Crude: single source (Yahoo) 95.66 -> 90.16\n⚠️ US Dollar / Rupee: single source (Yahoo) 92.99 -> 93.58\n⚠️ Nasdaq: single source (Yahoo) 24479.21 -> 24480.61\n⚠️ S&P 500: single source (Yahoo) 7344.73 -> 7261.22\n⚠️ Bitcoin: single source (Yahoo) 59535.66 -> 49183.91\n✅ caption: all 32 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market India",
+  "alt_text": "Stock market India: Ticker Market India carousel - How major assets performed in December 2026",
+  "telegram_media_ids": [
+    3978,
+    3979,
+    3980,
+    3981,
+    3982
+  ]
+}
