@@ -1,47 +1,5 @@
 [
   {
-    "when": "2026-12-29T13:03:14.234155+05:30",
-    "title": "Stock Market Today: Sensex, Nifty 50 Trade Flat On F&O Expiry Day; Tata Consumer, Max Healthcare, BEL Top Losers",
-    "bucket": null,
-    "lead": [
-      "bel",
-      "consumer",
-      "expiry",
-      "f&o",
-      "flat",
-      "healthcare",
-      "losers",
-      "max",
-      "nifty",
-      "sensex",
-      "tata",
-      "top",
-      "trade"
-    ],
-    "tokens": [
-      "200",
-      "400",
-      "bank",
-      "bel",
-      "consumer",
-      "defend",
-      "expiry",
-      "f&o",
-      "flat",
-      "healthcare",
-      "losers",
-      "max",
-      "nifty",
-      "plan",
-      "reclaim",
-      "sensex",
-      "tata",
-      "top",
-      "trade",
-      "trading"
-    ]
-  },
-  {
     "when": "2026-12-29T17:49:39.492106+05:30",
     "title": "Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi",
     "bucket": null,
@@ -961,6 +919,109 @@
       "smbc",
       "why",
       "yes"
+    ]
+  },
+  {
+    "when": "2026-12-31T17:49:25.345738+05:30",
+    "title": "Outflows, Iran war end Indian shares' 11-year winning streak; earnings brighten 2027 outlook",
+    "bucket": null,
+    "lead": [
+      "2027",
+      "brighten",
+      "earnings",
+      "end",
+      "iran",
+      "outflows",
+      "outlook",
+      "streak",
+      "war",
+      "winning"
+    ],
+    "tokens": [
+      "2027",
+      "bets",
+      "bond",
+      "brighten",
+      "but",
+      "earnings",
+      "end",
+      "hsbc",
+      "income",
+      "iran",
+      "next",
+      "nifty",
+      "outflows",
+      "outlook",
+      "rebound",
+      "sensex",
+      "snap",
+      "streak",
+      "war",
+      "what",
+      "winning"
+    ]
+  },
+  {
+    "when": "2026-12-31T17:50:53.460072+05:30",
+    "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "brokerages",
+      "bullish",
+      "cap",
+      "fall",
+      "falls",
+      "low",
+      "nears",
+      "remain",
+      "small",
+      "target"
+    ],
+    "tokens": [
+      "2026",
+      "bets",
+      "brokerages",
+      "bullish",
+      "cap",
+      "cautious",
+      "fall",
+      "falls",
+      "global",
+      "low",
+      "nears",
+      "progresses",
+      "raise",
+      "remain",
+      "small",
+      "target"
+    ]
+  },
+  {
+    "when": "2026-12-31T17:51:31.448332+05:30",
+    "title": "Stock market open or closed tomorrow on 1st day of New Year 2027? Sensex, Nifty trading on or off?",
+    "bucket": null,
+    "lead": [
+      "1st",
+      "2027",
+      "closed",
+      "nifty",
+      "off",
+      "open",
+      "sensex",
+      "tomorrow",
+      "trading"
+    ],
+    "tokens": [
+      "1st",
+      "2027",
+      "closed",
+      "nifty",
+      "off",
+      "open",
+      "sensex",
+      "tomorrow",
+      "trading"
     ]
   }
 ]

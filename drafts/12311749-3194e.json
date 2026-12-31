@@ -1,0 +1,69 @@
+{
+  "id": "12311749-3194e",
+  "kind": "news",
+  "created": "2026-12-31T17:49:22.427012+05:30",
+  "images": [
+    "media/2026-12-31/news-174922-8132_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex drops $11 billion outflows, rebounds 700 points\n\nIndian benchmarks fell as $11 billion foreign outflows, oil shocks and AI disruption ended an 11-year winning streak in 2026. The dip reflects global pressures on the market.\n\nDespite the decline, Sensex gained more than 700 points and Nifty crossed 25,300 on the last trading day, showing sector rotation and potential momentum into 2027.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex drops $11 billion outflows, rebounds 700 points\n\nIndian benchmarks fell as $11 billion foreign outflows, oil shocks and AI disruption ended an 11-year winning streak in 2026. The dip reflects global pressures on the market.\n\nDespite the decline, Sensex gained more than 700 points and Nifty crossed 25,300 on the last trading day, showing sector rotation and potential momentum into 2027.\n\n#StockMarketIndia #Sensex #Nifty #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, The Financial Express"
+    ],
+    [
+      "ok",
+      "fresh: newest source 1.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 15 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/market/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2027-outlook-20063614.htm | https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3647919e7b401290bfa31f8cb81074&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fsensex-nifty-rebound-on-year-end-but-snap-10-year-winning-streak-whats-next-in-2027-4423065%2f&c=5640517061255972457&mkt=en-in"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_up",
+      "seed": "2027 brighten earnings end iran outflows outlook streak",
+      "tone": null,
+      "quotes": [],
+      "label": "MARKET TURNAROUND",
+      "headline": "Sensex drops *$11* billion outflows, rebounds *700* points",
+      "points": [
+        "$11 billion foreign outflows ended 11-year winning streak",
+        "Sensex rallied over 700 points on final trading day of 2026",
+        "Nifty closed above 25,300 on 31 December 2026"
+      ],
+      "source": "BusinessLine, CNBC-TV18, The Financial Express"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large screens displaying green and red market charts, no people’s faces visible."
+  },
+  "telegram_message_id": 3946,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, The Financial Express\n✅ fresh: newest source 1.1 h old\n✅ headline/banner/points/body: all 15 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.cnbctv18.com/market/outflows-iran-war-end-indian-shares-11-year-winning-streak-earnings-brighten-2027-outlook-20063614.htm | https://www.thehindubusinessline.com/markets/hsbc-mf-bets-on-earnings-bond-income-in-2027/article71875946.ece | http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3647919e7b401290bfa31f8cb81074&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fsensex-nifty-rebound-on-year-end-but-snap-10-year-winning-streak-whats-next-in-2027-4423065%2f&c=5640517061255972457&mkt=en-in\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex drops $11 billion outflows, rebounds 700 points",
+  "telegram_media_ids": [
+    3945
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "12311750-15621",
+  "kind": "news",
+  "created": "2026-12-31T17:50:50.776900+05:30",
+  "images": [
+    "media/2026-12-31/news-175050-8bda_1.jpg"
+  ],
+  "caption": "Stock market news | Small-cap stock slides 7% after 23% year fall\n\nThe small-cap stock opened at ₹40.66 and fell to a low of ₹36.75 on 31 Dec 2026, after a previous close of ₹40.87. It dropped 7% during the session, adding to a 23% decline for the year.\n\nThe move brings the stock close to its 52-week low, highlighting heightened volatility in small-cap shares and drawing attention from traders monitoring price trends.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianStocks #SmallCap #NSE #TickerMarketIndia",
+  "threads_text": "Stock market news | Small-cap stock slides 7% after 23% year fall\n\nThe small-cap stock opened at ₹40.66 and fell to a low of ₹36.75 on 31 Dec 2026, after a previous close of ₹40.87. It dropped 7% during the session, adding to a 23% decline for the year.\n\nThe move brings the stock close to its 52-week low, highlighting heightened volatility in small-cap shares and drawing attention from traders monitoring price trends.\n\n#StockMarketIndia #IndianStocks #SmallCap #NSE #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, Mint, The Tribune"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 17 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html | https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece | https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTDlYUXZpWUs0WHA2MXZIWE8xQWJROS1xNnlpa294bmJ6S28tNE81bkt2UFFRcHA3RHhrZWZiWjFRMGlwZXQxb2ZzR3ZTVDExOTNIU09YSHVGbnFJZk5Fb2gwaW5BbGpNcFlYY3k1ZGZEYnFnenFuSVB3Sk81UXNHSF8xdVZreEJTbTJuU291cEZtTVlVbzhNVDRjbzh4eDBOTllKYVp3OWNsd3ZsdDAzU1hzQTZEWWRWTGRldHRtaElPSDNucHJ4Q0gtLWFIVU1pT1lpX29VREZBMG5Wc2Yw0gHfAUFVX3lxTE9MOVhRdmlZSzRYcDYxdkhYTzFBYlE5LXE2eWlrb3huYnpLby00TzVuS3ZQUVFwcDdEeGtlZmJaMVEwaXBldDFvZnNHdlNUMTE5M0hTT1hIdUZucUlmTkVvaDBpbkFsak1wWVhjeTVkZkRicWd6cW5JUHdKTzVRc0dIXzF1Vmt4QlNtMm5Tb3VwRm1NWVVvOE1UNGNvOHh4ME5OWUphWnc5Y2x3dmx0MDNTWHNBNkRZZFZMZGV0dG1oSU9IM25wcnhDSC0tYUhVTWlPWWlfb1VERkEwblZzZjA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "market_down",
+      "seed": "2026 brokerages bullish cap fall falls low nears",
+      "tone": "down",
+      "quotes": [],
+      "label": "PRICE DROP",
+      "headline": "*Small-cap stock* slides *7%* after *23%* year fall",
+      "points": [
+        "Opened at ₹40.66 on NSE on 31 Dec 2026",
+        "Previous close was ₹40.87 on Wednesday",
+        "Intraday low hit ₹36.75 on 31 Dec 2026"
+      ],
+      "source": "BusinessLine, Mint, The Tribune"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading screen displaying red numbers and a falling line graph on a stock exchange floor."
+  },
+  "telegram_message_id": 3948,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, Mint, The Tribune\n✅ fresh: newest source 4.7 h old\n✅ headline/banner/points/body: all 17 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/smallcap-stock-motherson-sumi-wiring-falls-7-today-after-23-fall-in-2026-brokerages-remain-bullish-11798701022040.html | https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece | https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTDlYUXZpWUs0WHA2MXZIWE8xQWJROS1xNnlpa294bmJ6S28tNE81bkt2UFFRcHA3RHhrZWZiWjFRMGlwZXQxb2ZzR3ZTVDExOTNIU09YSHVGbnFJZk5Fb2gwaW5BbGpNcFlYY3k1ZGZEYnFnenFuSVB3Sk81UXNHSF8xdVZreEJTbTJuU291cEZtTVlVbzhNVDRjbzh4eDBOTllKYVp3OWNsd3ZsdDAzU1hzQTZEWWRWTGRldHRtaElPSDNucHJ4Q0gtLWFIVU1pT1lpX29VREZBMG5Wc2Yw0gHfAUFVX3lxTE9MOVhRdmlZSzRYcDYxdkhYTzFBYlE5LXE2eWlrb3huYnpLby00TzVuS3ZQUVFwcDdEeGtlZmJaMVEwaXBldDFvZnNHdlNUMTE5M0hTT1hIdUZucUlmTkVvaDBpbkFsak1wWVhjeTVkZkRicWd6cW5JUHdKTzVRc0dIXzF1Vmt4QlNtMm5Tb3VwRm1NWVVvOE1UNGNvOHh4ME5OWUphWnc5Y2x3dmx0MDNTWHNBNkRZZFZMZGV0dG1oSU9IM25wcnhDSC0tYUhVTWlPWWlfb1VERkEwblZzZjA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Small-cap stock slides 7% after 23% year fall",
+  "telegram_media_ids": [
+    3947
+  ]
+}
