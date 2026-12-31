@@ -1,0 +1,85 @@
+{
+  "id": "12311617-77e43",
+  "kind": "cap_movers",
+  "created": "2026-12-31T16:17:00.479277+05:30",
+  "images": [
+    "media/2026-12-31/cap_movers-161700-ffc3_1.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_2.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_3.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_4.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_5.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_6.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_7.jpg",
+    "media/2026-12-31/cap_movers-161700-ffc3_8.jpg"
+  ],
+  "caption": "Top gainers and losers by market cap: 31 December 2026\n\nLarge Cap: top gainer Polycab (+8.16%), top loser UltraTech Cement (-3.38%).\nMid Cap: top gainer Patanjali Foods (+11.18%), top loser Yes Bank (-4.54%).\nSmall Cap: top gainer Capri Global Capital (+8.24%), top loser Cupid (-32.15%).\nMicro Cap: top gainer Jeena Sikho Lifecare (+18.22%), top loser Shreeji Shipping Global (-5.00%).\n\nGroups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "threads_text": "Top gainers and losers by market cap: 31 December 2026\n\nLarge Cap: top gainer Polycab (+8.16%), top loser UltraTech Cement (-3.38%).\nMid Cap: top gainer Patanjali Foods (+11.18%), top loser Yes Bank (-4.54%).\nSmall Cap: top gainer Capri Global Capital (+8.24%), top loser Cupid (-32.15%).\nMicro Cap: top gainer Jeena Sikho Lifecare (+18.22%), top loser Shreeji Shipping Global (-5.00%).\n\n#StockMarketIndia #TopGainers #TopLosers #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "warn",
+      "Mid Cap: 1 stock(s) left out - % change did not match price data"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 149 stocks, NSE prices, % re-computed"
+    ],
+    [
+      "warn",
+      "Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "warn",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)"
+    ],
+    [
+      "ok",
+      "caption: all 11 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "awaiting_fii": "2026-12-31",
+    "allowed": [
+      31,
+      2026,
+      5,
+      8.16,
+      3.38,
+      11.18,
+      4.54,
+      8.244594280399902,
+      32.152028762198256,
+      18.22493224932249,
+      4.999653763589767
+    ],
+    "headline": "Top gainers and losers by market cap: 31 December 2026",
+    "paras": [
+      "Large Cap: top gainer Polycab (+8.16%), top loser UltraTech Cement (-3.38%).\nMid Cap: top gainer Patanjali Foods (+11.18%), top loser Yes Bank (-4.54%).\nSmall Cap: top gainer Capri Global Capital (+8.24%), top loser Cupid (-32.15%).\nMicro Cap: top gainer Jeena Sikho Lifecare (+18.22%), top loser Shreeji Shipping Global (-5.00%).",
+      "Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Swipe for the top 5 in each group."
+    ],
+    "n_content": 6
+  },
+  "telegram_message_id": 3935,
+  "posted": {},
+  "report_text": "✅ Large Cap (NIFTY 100): 100 stocks, NSE prices, % re-computed\n⚠️ Mid Cap: 1 stock(s) left out - % change did not match price data\n✅ Mid Cap (NIFTY MIDCAP 150): 149 stocks, NSE prices, % re-computed\n⚠️ Small Cap (NIFTY SMALLCAP 250): 248 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n⚠️ Micro Cap (NIFTY MICROCAP 250): 250 stocks, members from NSE list, prices from Yahoo (NSE stock API unavailable)\n✅ caption: all 11 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Top gainers and losers today",
+  "alt_text": "Top gainers and losers today: Ticker Market India carousel - Top gainers and losers by market cap: 31 December 2026",
+  "telegram_media_ids": [
+    3927,
+    3928,
+    3929,
+    3930,
+    3931,
+    3932,
+    3933,
+    3934
+  ]
+}

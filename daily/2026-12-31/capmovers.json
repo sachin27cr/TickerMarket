@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "POLYCAB",
+        "last": 7300.0,
+        "chg": 550.5,
+        "pct": 8.16,
+        "prev": 6749.5,
+        "year_high": 10126.0,
+        "year_low": 6663.0,
+        "day_high": 7487.0,
+        "day_low": 7140.5,
+        "name": "Polycab"
+      },
+      {
+        "symbol": "VEDL",
+        "last": 229.0,
+        "chg": 11.61,
+        "pct": 5.34,
+        "prev": 217.39,
+        "year_high": 795.0,
+        "year_low": 216.39,
+        "day_high": 231.3,
+        "day_low": 221.5,
+        "name": "Vedanta"
+      },
+      {
+        "symbol": "POWERINDIA",
+        "last": 30400.0,
+        "chg": 1490.0,
+        "pct": 5.15,
+        "prev": 28910.0,
+        "year_high": 38785.0,
+        "year_low": 16111.0,
+        "day_high": 30500.0,
+        "day_low": 29105.0,
+        "name": "Hitachi Energy India"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "ULTRACEMCO",
+        "last": 11590.0,
+        "chg": -405.0,
+        "pct": -3.38,
+        "prev": 11995.0,
+        "year_high": 13110.0,
+        "year_low": 10325.0,
+        "day_high": 11821.0,
+        "day_low": 11411.0,
+        "name": "UltraTech Cement"
+      },
+      {
+        "symbol": "SUNPHARMA",
+        "last": 2136.0,
+        "chg": -70.2,
+        "pct": -3.18,
+        "prev": 2206.2,
+        "year_high": 2206.2,
+        "year_low": 1583.7,
+        "day_high": 2174.7,
+        "day_low": 2109.0,
+        "name": "Sun Pharma"
+      },
+      {
+        "symbol": "GRASIM",
+        "last": 3120.2,
+        "chg": -55.8,
+        "pct": -1.76,
+        "prev": 3176.0,
+        "year_high": 3411.1,
+        "year_low": 2502.5,
+        "day_high": 3145.0,
+        "day_low": 3092.7,
+        "name": "Grasim"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "PATANJALI",
+        "last": 254.0,
+        "chg": 25.55,
+        "pct": 11.18,
+        "prev": 228.45,
+        "year_high": 582.35,
+        "year_low": 219.1,
+        "day_high": 258.0,
+        "day_low": 224.6,
+        "name": "Patanjali Foods"
+      },
+      {
+        "symbol": "KEI",
+        "last": 3718.0,
+        "chg": 263.7,
+        "pct": 7.63,
+        "prev": 3454.3,
+        "year_high": 5899.0,
+        "year_low": 3391.5,
+        "day_high": 3760.2,
+        "day_low": 3576.1,
+        "name": "KEI Industries"
+      },
+      {
+        "symbol": "HINDCOPPER",
+        "last": 372.6,
+        "chg": 24.55,
+        "pct": 7.05,
+        "prev": 348.05,
+        "year_high": 760.05,
+        "year_low": 345.25,
+        "day_high": 387.75,
+        "day_low": 368.15,
+        "name": "Hindustan Copper"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "YESBANK",
+        "last": 21.02,
+        "chg": -1.0,
+        "pct": -4.54,
+        "prev": 22.02,
+        "year_high": 25.78,
+        "year_low": 15.1,
+        "day_high": 22.05,
+        "day_low": 20.21,
+        "name": "Yes Bank"
+      },
+      {
+        "symbol": "BIOCON",
+        "last": 431.1,
+        "chg": -17.3,
+        "pct": -3.86,
+        "prev": 448.4,
+        "year_high": 448.4,
+        "year_low": 318.4,
+        "day_high": 444.1,
+        "day_low": 424.4,
+        "name": "Biocon"
+      },
+      {
+        "symbol": "LENSKART",
+        "last": 721.0,
+        "chg": -24.0,
+        "pct": -3.22,
+        "prev": 745.0,
+        "year_high": 762.75,
+        "year_low": 418.0,
+        "day_high": 744.95,
+        "day_low": 716.25,
+        "name": "Lenskart Solutions"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "CGCL",
+        "last": 232.78,
+        "prev": 215.05,
+        "chg": 17.73,
+        "pct": 8.244594280399902,
+        "day_high": 248.6999969482422,
+        "day_low": 212.30999755859375,
+        "year_high": 287.45001220703125,
+        "year_low": 151.10000610351562,
+        "name": "Capri Global Capital"
+      },
+      {
+        "symbol": "BBOX",
+        "last": 1023.4,
+        "prev": 961.25,
+        "chg": 62.15,
+        "pct": 6.465539661898568,
+        "day_high": 1027.9000244140625,
+        "day_low": 958.2999877929688,
+        "year_high": 1165.0,
+        "year_low": 444.29998779296875,
+        "name": "Black Box"
+      },
+      {
+        "symbol": "BALRAMCHIN",
+        "last": 688.4,
+        "prev": 649.95,
+        "chg": 38.45,
+        "pct": 5.915839679975372,
+        "day_high": 694.7000122070312,
+        "day_low": 642.4000244140625,
+        "year_high": 780.9500122070312,
+        "year_low": 393.54998779296875,
+        "name": "Balrampur Chini Mills"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "CUPID",
+        "last": 198.15,
+        "prev": 292.05,
+        "chg": -93.9,
+        "pct": -32.152028762198256,
+        "day_high": 292.04998779296875,
+        "day_low": 198.14999389648438,
+        "year_high": 475.0,
+        "year_low": 67.41999816894531,
+        "name": "Cupid"
+      },
+      {
+        "symbol": "MSUMI",
+        "last": 38.03,
+        "prev": 40.87,
+        "chg": -2.84,
+        "pct": -6.948862246146309,
+        "day_high": 40.70000076293945,
+        "day_low": 36.75,
+        "year_high": 53.59000015258789,
+        "year_low": 32.70000076293945,
+        "name": "Motherson Sumi Wiring India"
+      },
+      {
+        "symbol": "SUMICHEM",
+        "last": 338.9,
+        "prev": 354.7,
+        "chg": -15.8,
+        "pct": -4.454468564984497,
+        "day_high": 346.1499938964844,
+        "day_low": 336.1000061035156,
+        "year_high": 572.0499877929688,
+        "year_low": 310.8500061035156,
+        "name": "Sumitomo Chemical India"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "JSLL",
+        "last": 261.75,
+        "prev": 221.4,
+        "chg": 40.35,
+        "pct": 18.22493224932249,
+        "day_high": 265.6499938964844,
+        "day_low": 226.60000610351562,
+        "year_high": 809.0,
+        "year_low": 219.60000610351562,
+        "name": "Jeena Sikho Lifecare"
+      },
+      {
+        "symbol": "DBL",
+        "last": 392.5,
+        "prev": 339.7,
+        "chg": 52.8,
+        "pct": 15.543126287901094,
+        "day_high": 407.6000061035156,
+        "day_low": 336.8500061035156,
+        "year_high": 497.0,
+        "year_low": 335.0,
+        "name": "Dilip Buildcon"
+      },
+      {
+        "symbol": "KITEX",
+        "last": 175.16,
+        "prev": 163.8,
+        "chg": 11.36,
+        "pct": 6.935286935286926,
+        "day_high": 177.5,
+        "day_low": 160.2100067138672,
+        "year_high": 230.89999389648438,
+        "year_low": 110.0,
+        "name": "Kitex Garments"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SHREEJISPG",
+        "last": 685.95,
+        "prev": 722.05,
+        "chg": -36.1,
+        "pct": -4.999653763589767,
+        "day_high": 685.9500122070312,
+        "day_low": 685.9500122070312,
+        "year_high": 971.0,
+        "year_low": 303.5,
+        "name": "Shreeji Shipping Global"
+      },
+      {
+        "symbol": "WAAREERTL",
+        "last": 545.05,
+        "prev": 564.75,
+        "chg": -19.7,
+        "pct": -3.4882691456396717,
+        "day_high": 569.8499755859375,
+        "day_low": 540.0499877929688,
+        "year_high": 1202.0,
+        "year_low": 540.0499877929688,
+        "name": "Waaree Renewable Technologies"
+      },
+      {
+        "symbol": "SUPRIYA",
+        "last": 640.45,
+        "prev": 656.1,
+        "chg": -15.65,
+        "pct": -2.3853071178174026,
+        "day_high": 660.2999877929688,
+        "day_low": 639.0,
+        "year_high": 1085.0,
+        "year_low": 545.5,
+        "name": "Supriya Lifescience"
+      }
+    ]
+  }
+}
