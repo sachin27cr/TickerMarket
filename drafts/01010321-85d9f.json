@@ -1,0 +1,69 @@
+{
+  "id": "01010321-85d9f",
+  "kind": "news",
+  "created": "2027-01-01T03:21:05.530029+05:30",
+  "images": [
+    "media/2027-01-01/news-032105-199e_1.jpg"
+  ],
+  "caption": "Stock market news | Mainboard IPOs raise ₹1.98 lakh crore in 2026\n\nIn 2026, mainboard IPOs in India raised a record ₹1.98 lakh crore, with fresh capital representing nearly 49% of the proceeds - the highest share in a decade.\nThe strong fundraising fuels a robust 2027 pipeline of 14 big listings, including Tata Sons, PhonePe and Coca-Cola, suggesting sustained investor interest in large Indian offerings.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IPO #IndianMarkets #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Mainboard IPOs raise ₹1.98 lakh crore in 2026\n\nIn 2026, mainboard IPOs in India raised a record ₹1.98 lakh crore, with fresh capital representing nearly 49% of the proceeds - the highest share in a decade.\nThe strong fundraising fuels a robust 2027 pipeline of 14 big listings, including Tata Sons, PhonePe and Coca-Cola, suggesting sustained investor interest in large Indian offerings.\n\n#StockMarketIndia #IPO #IndianMarkets #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: BusinessLine, CNBC-TV18, Kotak Neo"
+    ],
+    [
+      "ok",
+      "fresh: newest source 8.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 12 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE5qdHU1bTBPT2dfcFh2b0FzV1dsM0pxdk55WlE1dXU3XzVBZ2d4TzhXbjB2VHRUREZEdGFDalI2d2hXNmpMQWNBUF9YTGtJRFZKSWI5aFFKNVdKRHlYY2JjZEEwckUybDhsT2RZTHFPQTgyemN5d2xIR0xtNUpHVk04N3RoX0wxdXFmX0FBZXZRLVAzYkRQR3g4MC1yclc1VmNwQzlBMWRULU9QdlFWN2dyU0VDc0JKdHY5TnFRRHRHV1NHd25xaXdzZi1RSDA3Qmd4T19ENlJNV3Z1SHc?oc=5 | https://www.thehindubusinessline.com/markets/pantomath-sees-primary-market-fundraising-nearing-4-lakh-crore-in-2027/article71876306.ece | https://www.cnbctv18.com/market/indian-ipos-in-2026-nearly-2-lakh-crore-fund-raise-top-performers-laggards-2027-pipeline-alpha-article-20063306.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "IPO Watch",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "ipo",
+      "seed": "2026 2027 crore fund ipos lakh nearly pipeline",
+      "tone": null,
+      "quotes": [],
+      "label": "IPO BOOM",
+      "headline": "*Mainboard IPOs* raise *₹1.98 lakh crore* in 2026",
+      "points": [
+        "Mainboard IPOs raised a record ₹1.98 lakh crore in 2026.",
+        "Fresh capital accounted for nearly 49% of proceeds, highest share in a decade.",
+        "2027 pipeline lists 14 major IPOs including Tata Sons, PhonePe and Coca-Cola."
+      ],
+      "source": "BusinessLine, CNBC-TV18, Kotak Neo"
+    },
+    "news_sector": "ipo",
+    "photo_prompt": "A busy trading floor with large display boards showing IPO data and rows of computers."
+  },
+  "telegram_message_id": 3985,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: BusinessLine, CNBC-TV18, Kotak Neo\n✅ fresh: newest source 8.6 h old\n✅ headline/banner/points/body: all 12 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWE5qdHU1bTBPT2dfcFh2b0FzV1dsM0pxdk55WlE1dXU3XzVBZ2d4TzhXbjB2VHRUREZEdGFDalI2d2hXNmpMQWNBUF9YTGtJRFZKSWI5aFFKNVdKRHlYY2JjZEEwckUybDhsT2RZTHFPQTgyemN5d2xIR0xtNUpHVk04N3RoX0wxdXFmX0FBZXZRLVAzYkRQR3g4MC1yclc1VmNwQzlBMWRULU9QdlFWN2dyU0VDc0JKdHY5TnFRRHRHV1NHd25xaXdzZi1RSDA3Qmd4T19ENlJNV3Z1SHc?oc=5 | https://www.thehindubusinessline.com/markets/pantomath-sees-primary-market-fundraising-nearing-4-lakh-crore-in-2027/article71876306.ece | https://www.cnbctv18.com/market/indian-ipos-in-2026-nearly-2-lakh-crore-fund-raise-top-performers-laggards-2027-pipeline-alpha-article-20063306.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Mainboard IPOs raise ₹1.98 lakh crore in 2026",
+  "telegram_media_ids": [
+    3984
+  ]
+}

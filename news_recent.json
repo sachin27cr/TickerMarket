@@ -1,42 +1,5 @@
 [
   {
-    "when": "2026-12-30T01:37:37.528885+05:30",
-    "title": "Assetz plans ₹1,200 crore IPO in Q2 2027; eyes expansion in Maharashtra, Tamil Nadu",
-    "bucket": null,
-    "lead": [
-      "200",
-      "2027",
-      "assetz",
-      "crore",
-      "expansion",
-      "eyes",
-      "ipo",
-      "maharashtra",
-      "nadu",
-      "plans",
-      "tamil"
-    ],
-    "tokens": [
-      "200",
-      "2027",
-      "assetz",
-      "crore",
-      "expansion",
-      "eyes",
-      "file",
-      "ipo",
-      "jan",
-      "listing",
-      "maharashtra",
-      "nadu",
-      "papers",
-      "plans",
-      "q2fy27",
-      "tamil",
-      "updated"
-    ]
-  },
-  {
     "when": "2026-12-30T04:07:02.430748+05:30",
     "title": "RBI penalizes 4 Karnataka cooperative banks ₹65 lakh: Why were they fined? Should customers be concerned?",
     "bucket": "rbi_rates",
@@ -980,6 +943,109 @@
       "plunges",
       "tops",
       "trillion"
+    ]
+  },
+  {
+    "when": "2027-01-01T03:21:09.282435+05:30",
+    "title": "Indian IPOs register record 2026 with nearly ₹2 lakh crore fund raising; 2027 pipeline robust",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "2027",
+      "crore",
+      "fund",
+      "ipos",
+      "lakh",
+      "nearly",
+      "pipeline",
+      "raising",
+      "record",
+      "register",
+      "robust"
+    ],
+    "tokens": [
+      "2026",
+      "2027",
+      "among",
+      "big",
+      "coca",
+      "cola",
+      "crore",
+      "fund",
+      "fundraising",
+      "ipos",
+      "lakh",
+      "listings",
+      "nearing",
+      "nearly",
+      "pantomath",
+      "phonepe",
+      "pipeline",
+      "primary",
+      "raising",
+      "record",
+      "register",
+      "robust",
+      "sees",
+      "sons",
+      "tata",
+      "upcoming"
+    ]
+  },
+  {
+    "when": "2027-01-01T03:29:01.944926+05:30",
+    "title": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
+    "bucket": null,
+    "lead": [
+      "anand",
+      "coal",
+      "coalfields",
+      "director",
+      "executive",
+      "former",
+      "mahanadi",
+      "meet",
+      "technical",
+      "who"
+    ],
+    "tokens": [
+      "anand",
+      "coal",
+      "coalfields",
+      "director",
+      "executive",
+      "former",
+      "mahanadi",
+      "meet",
+      "technical",
+      "who"
+    ]
+  },
+  {
+    "when": "2027-01-01T03:29:07.308984+05:30",
+    "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+    "bucket": null,
+    "lead": [
+      "crisis",
+      "delays",
+      "funding",
+      "indias",
+      "june",
+      "overdue",
+      "quarter",
+      "results",
+      "spicejet"
+    ],
+    "tokens": [
+      "crisis",
+      "delays",
+      "funding",
+      "indias",
+      "june",
+      "overdue",
+      "quarter",
+      "results",
+      "spicejet"
     ]
   }
 ]

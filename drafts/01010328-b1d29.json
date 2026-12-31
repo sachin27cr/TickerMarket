@@ -1,0 +1,86 @@
+{
+  "id": "01010328-b1d29",
+  "kind": "news",
+  "created": "2027-01-01T03:28:58.714057+05:30",
+  "images": [
+    "media/2027-01-01/news-032858-2425_1.jpg"
+  ],
+  "caption": "Stock market news | Mahanadi Coalfields appoints Anand as new Director\n\nMahanadi Coalfields announced that Anand has joined the company as its new Director (Technical).\n\nAnand brings more than 33 years of coal mining expertise, including a stint as Executive Director of Coal India Limited, which could strengthen the company's technical leadership.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #MahanadiCoalfields #CoalIndustry #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Mahanadi Coalfields appoints Anand as new Director\n\nMahanadi Coalfields announced that Anand has joined the company as its new Director (Technical).\n\nAnand brings more than 33 years of coal mining expertise, including a stint as Executive Director of Coal India Limited, which could strengthen the company's technical leadership.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #MahanadiCoalfields #CoalIndustry #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "MAHACOAL ₹128.60 (+1.87%): NSE"
+    ],
+    [
+      "warn",
+      "COALINDIA: NSE ₹387.00 vs Yahoo ₹385.00 - no price box"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Thu, 31 Dec 2026",
+      "theme": "solar",
+      "seed": "anand coal coalfields director executive former mahanadi meet",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Mahanadi Coalfields Ltd",
+          "symbol": "MAHACOAL",
+          "price": 128.6,
+          "chg": 2.36,
+          "pct": 1.87,
+          "time_text": "31 Dec, 4:00 PM IST"
+        }
+      ],
+      "label": "NEW DIRECTOR",
+      "headline": "Mahanadi Coalfields appoints *Anand* as *new* *Director*",
+      "points": [
+        "Anand joins Mahanadi Coalfields as new Director (Technical).",
+        "He brings over 33 years experience in coal mining.",
+        "Previously served as Executive Director of Coal India Limited, Kolkata."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "A panoramic view of an open-pit coal mine with heavy machinery operating under a cloudy sky."
+  },
+  "telegram_message_id": 3987,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 3.6 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ MAHACOAL ₹128.60 (+1.87%): NSE\n⚠️ COALINDIA: NSE ₹387.00 vs Yahoo ₹385.00 - no price box\n✅ written by groq; sources: https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Mahanadi Coalfields appoints Anand as new Director",
+  "telegram_media_ids": [
+    3986
+  ]
+}
