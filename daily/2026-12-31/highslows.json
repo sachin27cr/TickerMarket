@@ -1,0 +1,164 @@
+{
+  "ath": 8,
+  "hi52": 11,
+  "lo52": 53,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 0.85
+        }
+      ],
+      "hi52": [],
+      "lo52": [],
+      "ath_count": 1,
+      "hi52_count": 1,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Meesho",
+          "pct": 2.7
+        },
+        {
+          "name": "Endurance Technologies",
+          "pct": 1.47
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "Waaree Energies",
+          "pct": -1.98
+        },
+        {
+          "name": "Astral",
+          "pct": -1.78
+        },
+        {
+          "name": "HDB Financial Services",
+          "pct": -0.84
+        },
+        {
+          "name": "Tube Investments",
+          "pct": 0.02
+        },
+        {
+          "name": "SBI Card",
+          "pct": 0.25
+        },
+        {
+          "name": "Indian Overseas Bank",
+          "pct": 0.37
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 2,
+      "lo52_count": 12
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Aegis Logistics",
+          "pct": 2.5948350426294327
+        },
+        {
+          "name": "Force Motors",
+          "pct": 2.3710952201731272
+        },
+        {
+          "name": "Honasa Consumer",
+          "pct": 1.5795444628676067
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Jyoti CNC Automation",
+          "pct": 2.1004566210045628
+        },
+        {
+          "name": "Sona BLW Precision Forgings",
+          "pct": 0.0
+        }
+      ],
+      "lo52": [
+        {
+          "name": "PCBL Chemical",
+          "pct": -3.4296807592752443
+        },
+        {
+          "name": "Kaynes Technology India",
+          "pct": -0.7302405498281787
+        },
+        {
+          "name": "NCC",
+          "pct": -0.4962082202041018
+        },
+        {
+          "name": "Atul",
+          "pct": 0.11605824013504959
+        },
+        {
+          "name": "Inox Wind",
+          "pct": 0.1506672406371078
+        },
+        {
+          "name": "Zee Entertainment Enterprises",
+          "pct": 0.24150102173509672
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 5,
+      "lo52_count": 19
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": 4.716020653043426
+        },
+        {
+          "name": "Leela Palaces Hotels & Resorts",
+          "pct": 2.431011826544021
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Chalet Hotels",
+          "pct": 0.9733904671216258
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Waaree Renewable Technologies",
+          "pct": -3.4882691456396717
+        },
+        {
+          "name": "KPI Green Energy",
+          "pct": -1.2959381044487406
+        },
+        {
+          "name": "H.G. Infra Engineering",
+          "pct": -1.2308137851143932
+        },
+        {
+          "name": "Route Mobile",
+          "pct": -0.7023705004389702
+        },
+        {
+          "name": "Borosil Renewables",
+          "pct": -0.5520740077588847
+        },
+        {
+          "name": "Shakti Pumps",
+          "pct": -0.5389221556886261
+        }
+      ],
+      "ath_count": 2,
+      "hi52_count": 3,
+      "lo52_count": 22
+    }
+  }
+}
