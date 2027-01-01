@@ -1,0 +1,69 @@
+{
+  "id": "01020347-105ff",
+  "kind": "news",
+  "created": "2027-01-02T03:47:55.798824+05:30",
+  "images": [
+    "media/2027-01-02/news-034755-0240_1.jpg"
+  ],
+  "caption": "Stock market news | SEBI scraps additional disclosure rules, lifts purchase restrictions\n\nOn 1 January 2027 SEBI announced it is scrapping additional disclosure rules for foreign investors and lifting purchase restrictions.\n\nThe move provides compliance relief for foreign investors, simplifying their investment process in Indian markets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SEBI #Regulation #ForeignInvestors #TickerMarketIndia",
+  "threads_text": "Stock market news | SEBI scraps additional disclosure rules, lifts purchase restrictions\n\nOn 1 January 2027 SEBI announced it is scrapping additional disclosure rules for foreign investors and lifting purchase restrictions.\n\nThe move provides compliance relief for foreign investors, simplifying their investment process in Indian markets.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #SEBI #Regulation #ForeignInvestors #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Firstpost, The Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 8.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVUtucVFELWUzMkFEY1lWbDNkTTBUcHNMWXBoaEFfNFRtazhpeng3bS1KRUI5bFliM1VPTFg1MzFYUldMc1lZLUZiVGxsNVplUlZGWkhOR2VQS2JPNjczM1VBT3c1LWxnRndIZVRfS2toMXQ0bG12eHNxaVVFaHpzSjg1WW0wMzV1RjJIaG5XOXBmSDdXcTEzRXhvMnR1T2cyNm5LYnZmcTdySGVHTW9lUjl4cWhHQ1pTVUNwVlJCcnNxRHFzQ09PZUNjT2wySnRRRHo1Q2RZcmdSMUFPUXpMRGtmbWxYcUFpeHFENnRGRVdDV2lRMVHSAfsBQVVfeXFMUGJ3RWRUaDhqaXJPSGg0SE94T3cyMVRVdVQ5Ukk0UEtfQUVKNFVvX3IzR2hWX01zckUtSGV3LTlmYzZyNEQwQmEzYjNVWnNiWkVBaGVVWnc1aXpfeE41UU9pRXNqbTJQeGRlUFdLenEyZW1EVUtQU0hLOTZmbFlsbWxHZ1FKVW5ackRzdGk5ZlJ2enRWTEVIY09pbmhBd0E1NXZhTkFlMzAwbUo3M21zT1hJeGFZam5aYWVPeDVlOERqclRuT0o4bG13MDh3UmdVNWUyempYNElFTDhzX1M4WWl6ejdWcVVMeHRoWmI3TWNHVlVsWVl3RGNUVEU?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX0xESVFpcVNHN21JbnE5MmpIQ3dzUk5PbFJEUmk4M0N6OXg4N2JtZ3lhcjRvMUpCazl6UXJZRlJHN1hWcE51SGQwMG10NXd1T2tGcXA0SEUwYjZ5dnlsZjZrdzR5Qmc1R05CdGkxUm10b1ZuTW5rSnQzSlhLZ1FaLWhXMUpESVdfX3ltZ0ZLSVpObmUzb1BJZFZwQlk3V25LbEx6RUd6eVpaTXlJR3oxekJYMDBaVXNIdmRNNWsxN1dIbUFYTlV0Vzd1WGR4cm0zcmdna0dlUl9ybGPSAeABQVVfeXFMTkVOYjQ3Rmt5OW1iM19NRl83VkRoSUR0Q2VtZEdTUlNCc2g1OW11c1Q3NGNNUEk1aEJCUmRlUVRyVmdWM3lUejU3bWg1bk5vQUhLSGVRQzE2eERJb203MFNXZlppMHFCZ2JtZ09KZkZ1WEFSZy0zeE43SDFPOUxob1kyekQxdzkweFE2MWdlZVRwX3o1Qm11bDg4QUNfQnpYbkxnWlN1R2tsWG9vV2E5Q3o4ZEhXNE1VR3JwWklUYlFkUW1XUVJ5c3BXdTlvT0pkR2l1aGtvb3ZiTUE3eXRzWkw?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Regulation",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_up",
+      "seed": "additional disclosure foreign investors lifts purchase restrictions rules",
+      "tone": null,
+      "quotes": [],
+      "label": "REGULATION UPDATE",
+      "headline": "SEBI *scraps* *additional disclosure* rules, *lifts* purchase restrictions",
+      "points": [
+        "SEBI removed extra disclosure requirements for foreign portfolio investors.",
+        "The regulator also lifted limits on foreign investors' share purchases.",
+        "Change announced on 1 January 2027 by SEBI."
+      ],
+      "source": "Firstpost, The Economic Times"
+    },
+    "news_sector": "economy",
+    "photo_prompt": "A modern office building with the Indian flag flying beside a conference table."
+  },
+  "telegram_message_id": 4076,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Firstpost, The Economic Times\n✅ fresh: newest source 8.8 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVUtucVFELWUzMkFEY1lWbDNkTTBUcHNMWXBoaEFfNFRtazhpeng3bS1KRUI5bFliM1VPTFg1MzFYUldMc1lZLUZiVGxsNVplUlZGWkhOR2VQS2JPNjczM1VBT3c1LWxnRndIZVRfS2toMXQ0bG12eHNxaVVFaHpzSjg1WW0wMzV1RjJIaG5XOXBmSDdXcTEzRXhvMnR1T2cyNm5LYnZmcTdySGVHTW9lUjl4cWhHQ1pTVUNwVlJCcnNxRHFzQ09PZUNjT2wySnRRRHo1Q2RZcmdSMUFPUXpMRGtmbWxYcUFpeHFENnRGRVdDV2lRMVHSAfsBQVVfeXFMUGJ3RWRUaDhqaXJPSGg0SE94T3cyMVRVdVQ5Ukk0UEtfQUVKNFVvX3IzR2hWX01zckUtSGV3LTlmYzZyNEQwQmEzYjNVWnNiWkVBaGVVWnc1aXpfeE41UU9pRXNqbTJQeGRlUFdLenEyZW1EVUtQU0hLOTZmbFlsbWxHZ1FKVW5ackRzdGk5ZlJ2enRWTEVIY09pbmhBd0E1NXZhTkFlMzAwbUo3M21zT1hJeGFZam5aYWVPeDVlOERqclRuT0o4bG13MDh3UmdVNWUyempYNElFTDhzX1M4WWl6ejdWcVVMeHRoWmI3TWNHVlVsWVl3RGNUVEU?oc=5 | https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX0xESVFpcVNHN21JbnE5MmpIQ3dzUk5PbFJEUmk4M0N6OXg4N2JtZ3lhcjRvMUpCazl6UXJZRlJHN1hWcE51SGQwMG10NXd1T2tGcXA0SEUwYjZ5dnlsZjZrdzR5Qmc1R05CdGkxUm10b1ZuTW5rSnQzSlhLZ1FaLWhXMUpESVdfX3ltZ0ZLSVpObmUzb1BJZFZwQlk3V25LbEx6RUd6eVpaTXlJR3oxekJYMDBaVXNIdmRNNWsxN1dIbUFYTlV0Vzd1WGR4cm0zcmdna0dlUl9ybGPSAeABQVVfeXFMTkVOYjQ3Rmt5OW1iM19NRl83VkRoSUR0Q2VtZEdTUlNCc2g1OW11c1Q3NGNNUEk1aEJCUmRlUVRyVmdWM3lUejU3bWg1bk5vQUhLSGVRQzE2eERJb203MFNXZlppMHFCZ2JtZ09KZkZ1WEFSZy0zeE43SDFPOUxob1kyekQxdzkweFE2MWdlZVRwX3o1Qm11bDg4QUNfQnpYbkxnWlN1R2tsWG9vV2E5Q3o4ZEhXNE1VR3JwWklUYlFkUW1XUVJ5c3BXdTlvT0pkR2l1aGtvb3ZiTUE3eXRzWkw?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SEBI scraps additional disclosure rules, lifts purchase restrictions",
+  "telegram_media_ids": [
+    4075
+  ]
+}
