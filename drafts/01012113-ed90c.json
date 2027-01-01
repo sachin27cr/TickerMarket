@@ -1,0 +1,69 @@
+{
+  "id": "01012113-ed90c",
+  "kind": "news",
+  "created": "2027-01-01T21:13:45.676362+05:30",
+  "images": [
+    "media/2027-01-01/news-211345-c6e7_1.jpg"
+  ],
+  "caption": "Stock market news | Nifty 2026 decline as global indices mixed\n\nIn 2026 the Nifty and Sensex fell, joining declines in Indian, Chinese and Hong Kong markets while Taiwan, South Korea and Japan recorded gains. The performance reflects mixed global returns across major indices.\nThe drop matters for Indian investors as it mirrors broader regional weakness, influencing market sentiment and future investment decisions.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty #Sensex #StockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Nifty 2026 decline as global indices mixed\n\nIn 2026 the Nifty and Sensex fell, joining declines in Indian, Chinese and Hong Kong markets while Taiwan, South Korea and Japan recorded gains. The performance reflects mixed global returns across major indices.\nThe drop matters for Indian investors as it mirrors broader regional weakness, influencing market sentiment and future investment decisions.\n\n#StockMarketIndia #Nifty #Sensex #StockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Economic Times"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms | https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "2026 global how indices major nifty other performed",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKET MOVEMENT",
+      "headline": "Nifty *2026* decline as *global* indices mixed",
+      "points": [
+        "Global markets gave mixed returns in 2026.",
+        "Taiwan, South Korea and Japan posted gains.",
+        "Indian, Chinese and Hong Kong indices fell."
+      ],
+      "source": "Economic Times"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A trading floor with large screens displaying stock charts and ticker symbols."
+  },
+  "telegram_message_id": 4065,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Economic Times\n✅ fresh: newest source 2.2 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms | https://economictimes.indiatimes.com/markets/stocks/news/how-nifty-sensex-and-12-other-indices-performed-in-2026/slideshow/137226273.cms\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Nifty 2026 decline as global indices mixed",
+  "telegram_media_ids": [
+    4064
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "kind": "news",
+  "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+  "report": "✅ confirmed by 6 outlets: Economic Times, Livemint, Mint, NDTV Profit, Press Trust of India, The Economic Times\n✅ fresh: newest source 0.4 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n❌ second opinion (groq (backup)): The headline states 'Royal Chain gets SEBI nod for ₹1,500 crore IPO', which is factually incorrect and misleading. The sources state that the *combined* total for both Royal Chain and Shreejikrupa Project is ₹1,500 crore, while Royal Chain alone is raising ₹1,000 crore (₹850 crore fresh + ₹150 crore OFS).; The draft claims Shreejikrupa Project is an 'infrastructure firm'. While the source mentions it funds 'infrastructure needs', it does not explicitly define the company's primary business sector as 'infrastructure' in the same way it defines Royal Chain as a 'jewellery maker'. However, the primary error is the headline attribution of the total amount to a single company.\n✅ no advice, prediction or rumour language"
+}

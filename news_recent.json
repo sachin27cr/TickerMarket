@@ -1,40 +1,5 @@
 [
   {
-    "when": "2026-12-30T20:45:58.578164+05:30",
-    "title": "Power Grid, UltraTech Cem, BSE, Shriram Finance top gainers and losers on Nifty and Sensex on Wednesday",
-    "bucket": null,
-    "lead": [
-      "bse",
-      "cem",
-      "finance",
-      "gainers",
-      "grid",
-      "losers",
-      "nifty",
-      "power",
-      "sensex",
-      "shriram",
-      "top",
-      "ultratech",
-      "wednesday"
-    ],
-    "tokens": [
-      "bse",
-      "cem",
-      "finance",
-      "gainers",
-      "grid",
-      "losers",
-      "nifty",
-      "power",
-      "sensex",
-      "shriram",
-      "top",
-      "ultratech",
-      "wednesday"
-    ]
-  },
-  {
     "when": "2026-12-31T01:04:01.238758+05:30",
     "title": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm",
     "bucket": "gold_metals",
@@ -1199,6 +1164,33 @@
       "order",
       "sales",
       "tata"
+    ]
+  },
+  {
+    "when": "2027-01-01T21:13:48.633325+05:30",
+    "title": "How Nifty, Sensex and 12 other major global indices performed in 2026",
+    "bucket": null,
+    "lead": [
+      "2026",
+      "global",
+      "how",
+      "indices",
+      "major",
+      "nifty",
+      "other",
+      "performed",
+      "sensex"
+    ],
+    "tokens": [
+      "2026",
+      "global",
+      "how",
+      "indices",
+      "major",
+      "nifty",
+      "other",
+      "performed",
+      "sensex"
     ]
   }
 ]
