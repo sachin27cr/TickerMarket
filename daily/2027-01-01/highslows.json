@@ -1,0 +1,168 @@
+{
+  "ath": 11,
+  "hi52": 17,
+  "lo52": 13,
+  "groups": {
+    "Large Cap": {
+      "ath": [
+        {
+          "name": "Eicher Motors",
+          "pct": 4.25
+        },
+        {
+          "name": "Eternal (Zomato)",
+          "pct": 0.23
+        }
+      ],
+      "hi52": [],
+      "lo52": [],
+      "ath_count": 2,
+      "hi52_count": 2,
+      "lo52_count": 0
+    },
+    "Mid Cap": {
+      "ath": [
+        {
+          "name": "Meesho",
+          "pct": 3.76
+        }
+      ],
+      "hi52": [
+        {
+          "name": "MOTILALOFS",
+          "pct": 2.81
+        },
+        {
+          "name": "Nykaa",
+          "pct": 0.69
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Jubilant FoodWorks",
+          "pct": -2.46
+        },
+        {
+          "name": "Astral",
+          "pct": -1.57
+        },
+        {
+          "name": "Container Corporation of India",
+          "pct": -1.28
+        },
+        {
+          "name": "SBI Card",
+          "pct": -0.57
+        },
+        {
+          "name": "HDB Financial Services",
+          "pct": 0.35
+        }
+      ],
+      "ath_count": 1,
+      "hi52_count": 3,
+      "lo52_count": 5
+    },
+    "Small Cap": {
+      "ath": [
+        {
+          "name": "Urban Company",
+          "pct": 4.041886866314343
+        },
+        {
+          "name": "Honasa Consumer",
+          "pct": 3.9175257731958686
+        },
+        {
+          "name": "Force Motors",
+          "pct": 3.308823529411765
+        },
+        {
+          "name": "Aegis Logistics",
+          "pct": 0.5841262194387599
+        },
+        {
+          "name": "Sona BLW Precision Forgings",
+          "pct": -0.8413926499032927
+        }
+      ],
+      "hi52": [
+        {
+          "name": "Poly Medicure",
+          "pct": 3.363471971066903
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "pct": 2.6225208982134074
+        },
+        {
+          "name": "Piramal Pharma",
+          "pct": 2.4517417350787647
+        },
+        {
+          "name": "Star Health",
+          "pct": 1.6566382745956116
+        }
+      ],
+      "lo52": [
+        {
+          "name": "Bata India",
+          "pct": -2.1293444786625644
+        },
+        {
+          "name": "Kaynes Technology India",
+          "pct": 2.250108178277802
+        }
+      ],
+      "ath_count": 5,
+      "hi52_count": 9,
+      "lo52_count": 2
+    },
+    "Micro Cap": {
+      "ath": [
+        {
+          "name": "Indo Count Industries",
+          "pct": 5.64909978861433
+        },
+        {
+          "name": "Madhya Bharat Agro Products",
+          "pct": 2.1104054714216036
+        },
+        {
+          "name": "Lumax Auto Technologies",
+          "pct": -0.04514045626584888
+        }
+      ],
+      "hi52": [],
+      "lo52": [
+        {
+          "name": "GSFC",
+          "pct": -1.2181107791312369
+        },
+        {
+          "name": "Pfizer",
+          "pct": -0.2765672142138812
+        },
+        {
+          "name": "Hindustan Construction Company",
+          "pct": 1.019664967225046
+        },
+        {
+          "name": "Borosil Renewables",
+          "pct": 1.455363840960247
+        },
+        {
+          "name": "Vaibhav Global",
+          "pct": 4.929773327770827
+        },
+        {
+          "name": "Waaree Renewable Technologies",
+          "pct": 11.65030731125585
+        }
+      ],
+      "ath_count": 3,
+      "hi52_count": 3,
+      "lo52_count": 6
+    }
+  }
+}
