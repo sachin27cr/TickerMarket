@@ -1107,5 +1107,98 @@
       "sales",
       "yoy"
     ]
+  },
+  {
+    "when": "2027-01-01T18:40:45.823661+05:30",
+    "title": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+    "bucket": null,
+    "lead": [
+      "concerns",
+      "force",
+      "gas",
+      "imports",
+      "invokes",
+      "lng",
+      "majeure",
+      "petronet",
+      "qatar",
+      "raises",
+      "supply",
+      "uncertainty"
+    ],
+    "tokens": [
+      "concerns",
+      "continues",
+      "falls",
+      "force",
+      "gas",
+      "imports",
+      "invokes",
+      "lng",
+      "majeure",
+      "persists",
+      "petronet",
+      "qatar",
+      "raises",
+      "supplies",
+      "supply",
+      "uncertainty"
+    ]
+  },
+  {
+    "when": "2027-01-01T18:41:30.826848+05:30",
+    "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+    "bucket": null,
+    "lead": [
+      "adroit",
+      "far",
+      "how",
+      "industries",
+      "ipo",
+      "losing",
+      "price",
+      "snap",
+      "streak",
+      "surge"
+    ],
+    "tokens": [
+      "adroit",
+      "far",
+      "how",
+      "industries",
+      "ipo",
+      "losing",
+      "price",
+      "snap",
+      "streak",
+      "surge"
+    ]
+  },
+  {
+    "when": "2027-01-01T18:43:48.859240+05:30",
+    "title": "Indonesia order cushions Tata Motors as domestic CV sales growth moderates",
+    "bucket": null,
+    "lead": [
+      "cushions",
+      "domestic",
+      "growth",
+      "indonesia",
+      "moderates",
+      "motors",
+      "order",
+      "sales",
+      "tata"
+    ],
+    "tokens": [
+      "cushions",
+      "domestic",
+      "growth",
+      "indonesia",
+      "moderates",
+      "motors",
+      "order",
+      "sales",
+      "tata"
+    ]
   }
 ]

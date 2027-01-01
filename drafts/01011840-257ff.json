@@ -1,0 +1,98 @@
+{
+  "id": "01011840-257ff",
+  "kind": "news",
+  "created": "2027-01-01T18:40:43.101948+05:30",
+  "images": [
+    "media/2027-01-01/news-184043-6b27_1.jpg"
+  ],
+  "caption": "Stock market news | Petronet LNG force majeure hits supply, shares down 3%\n\nPetronet LNG invoked force majeure on its gas sales agreements with GAIL, Indian Oil Corporation and Bharat Petroleum, citing shipping disruptions in Strait of Hormuz and damage to Qatar LNG infrastructure. The action raises fresh concerns about India's natural gas supply outlook and has pushed Petronet LNG shares down 3%, reflecting market anxiety over Qatar gas availability.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #PetronetLNG #NaturalGas #IndiaMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Petronet LNG force majeure hits supply, shares down 3%\n\nPetronet LNG invoked force majeure on its gas sales agreements with GAIL, Indian Oil Corporation and Bharat Petroleum, citing shipping disruptions in Strait of Hormuz and damage to Qatar LNG infrastructure.\n\n#StockMarketIndia #PetronetLNG #NaturalGas #IndiaMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: CNBC-TV18, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.8 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "PETRONET ₹327.70 (-2.75%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "GAIL ₹179.00 (-1.79%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Indian Oil Corporation (IOCL)\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html | https://www.cnbctv18.com/market/petronet-lng-share-price-falls-force-majeure-qatarenergy-gas-supply-uncertainty-impact-20063946.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "solar",
+      "seed": "concerns force gas imports invokes lng majeure petronet",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Petronet LNG Ltd",
+          "symbol": "PETRONET",
+          "price": 327.7,
+          "chg": -9.25,
+          "pct": -2.75,
+          "time_text": "1 Jan, 4:00 PM IST"
+        },
+        {
+          "name": "GAIL (India) Ltd",
+          "symbol": "GAIL",
+          "price": 179.0,
+          "chg": -3.26,
+          "pct": -1.79,
+          "time_text": "1 Jan, 4:00 PM IST"
+        }
+      ],
+      "label": "GAS SUPPLY ALERT",
+      "headline": "Petronet LNG *force majeure* hits supply, shares down *3%*",
+      "points": [
+        "Petronet LNG declared force majeure on Dec 31 for GAIL, IOCL, BPCL.",
+        "The move follows shipping disruptions through Strait of Hormuz and Qatar LNG damage.",
+        "Shares fell 3% as uncertainty over Qatar gas supplies continues."
+      ],
+      "source": "NSE prices, CNBC-TV18, Mint"
+    },
+    "news_sector": "energy",
+    "photo_prompt": "A cargo ship navigating the Strait of Hormuz with containers, under a cloudy sky, illustrating disrupted gas shipments."
+  },
+  "telegram_message_id": 4047,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: CNBC-TV18, Mint\n✅ fresh: newest source 0.8 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ PETRONET ₹327.70 (-2.75%): NSE = Yahoo\n✅ GAIL ₹179.00 (-1.79%): NSE = Yahoo\n⚠️ no NSE listing matched \"Indian Oil Corporation (IOCL)\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html | https://www.cnbctv18.com/market/petronet-lng-share-price-falls-force-majeure-qatarenergy-gas-supply-uncertainty-impact-20063946.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Petronet LNG force majeure hits supply, shares down 3%",
+  "telegram_media_ids": [
+    4046
+  ]
+}

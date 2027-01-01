@@ -1,0 +1,82 @@
+{
+  "id": "01011843-b6197",
+  "kind": "news",
+  "created": "2027-01-01T18:43:46.147212+05:30",
+  "images": [
+    "media/2027-01-01/news-184346-8ade_1.jpg"
+  ],
+  "caption": "Stock market news | Tata Motors 70,000-vehicle Indonesia order cushions growth to 11%\n\nTata Motors secured a 70,000-vehicle order from Indonesia, while domestic commercial vehicle sales growth slowed to 11% in the December quarter, down from 31% in the September quarter. The Indonesian order is now a key growth driver for Tata Motors, offsetting the moderation in home market demand and supporting its overall performance.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #TataMotors #AutoNews #IndiaStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Tata Motors 70,000-vehicle Indonesia order cushions growth to 11%\n\nTata Motors secured a 70,000-vehicle order from Indonesia, while domestic commercial vehicle sales growth slowed to 11% in the December quarter, down from 31% in the September quarter. The Indonesian order is now a key growth driver for Tata Motors, offsetting the moderation in home market demand and supporting its overall performance.\n\n#StockMarketIndia #TataMotors #AutoNews #IndiaStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: BusinessLine"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "TMCV ₹401.50 (+3.35%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_up",
+      "seed": "cushions domestic growth indonesia moderates motors order sales",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Tata Motors Ltd",
+          "symbol": "TMCV",
+          "price": 401.5,
+          "chg": 13.0,
+          "pct": 3.35,
+          "time_text": "1 Jan, 4:00 PM IST"
+        }
+      ],
+      "label": "BIG ORDER WIN",
+      "headline": "Tata Motors *70,000-vehicle* *Indonesia* order cushions growth to *11%*",
+      "points": [
+        "Tata Motors received an order for 70,000 vehicles from Indonesia.",
+        "Domestic commercial vehicle sales growth fell from 31% to 11% quarter-on-quarter.",
+        "The Indonesia order is becoming a key growth driver for Tata Motors."
+      ],
+      "source": "NSE prices, BusinessLine"
+    },
+    "news_sector": "auto",
+    "photo_prompt": "A busy automobile factory floor with rows of commercial trucks awaiting shipment."
+  },
+  "telegram_message_id": 4051,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: BusinessLine\n✅ fresh: newest source 2.4 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ TMCV ₹401.50 (+3.35%): NSE = Yahoo\n✅ written by groq; sources: https://www.thehindubusinessline.com/companies/indonesia-order-cushions-tata-motors-as-domestic-cv-sales-growth-moderates/article71879541.ece\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Tata Motors 70,000-vehicle Indonesia order cushions growth to 11%",
+  "telegram_media_ids": [
+    4050
+  ]
+}
