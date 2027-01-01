@@ -1,0 +1,69 @@
+{
+  "id": "01011752-cd78e",
+  "kind": "news",
+  "created": "2027-01-01T17:52:44.455169+05:30",
+  "images": [
+    "media/2027-01-01/news-175244-5981_1.jpg"
+  ],
+  "caption": "Stock market news | Swiggy shares fall 8% after Zepto raises ₹444.36 crore\n\nOn Friday, Swiggy's stock slipped almost 8% during the session after rival Zepto announced it raised ₹444.36 crore in the first tranche of its pre-IPO placement.\n\nThe drop shows investors reacting to Zepto's funding move, and Swiggy later trimmed losses, closing about 5% below the previous close.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Swiggy #Zepto #IndianStocks #TickerMarketIndia",
+  "threads_text": "Stock market news | Swiggy shares fall 8% after Zepto raises ₹444.36 crore\n\nOn Friday, Swiggy's stock slipped almost 8% during the session after rival Zepto announced it raised ₹444.36 crore in the first tranche of its pre-IPO placement.\n\nThe drop shows investors reacting to Zepto's funding move, and Swiggy later trimmed losses, closing about 5% below the previous close.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #Swiggy #Zepto #IndianStocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 3.1 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 8 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "details falling falls ipo key know makes move",
+      "tone": "down",
+      "quotes": [],
+      "label": "STOCK DROP",
+      "headline": "*Swiggy* shares fall *8%* after Zepto raises *₹444.36 crore*",
+      "points": [
+        "Swiggy shares dropped nearly 8% intraday on Friday.",
+        "Rival Zepto raised ₹444.36 crore in its pre-IPO placement first tranche.",
+        "Swiggy later reduced the decline, ending about 5% lower."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A busy kitchen with delivery bags stacked beside a smartphone displaying a food‑ordering app."
+  },
+  "telegram_message_id": 4042,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 3.1 h old\n✅ headline/banner/points/body: all 8 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Swiggy shares fall 8% after Zepto raises ₹444.36 crore",
+  "telegram_media_ids": [
+    4041
+  ]
+}

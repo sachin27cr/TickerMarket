@@ -1,132 +1,5 @@
 [
   {
-    "when": "2026-12-30T12:42:32.343826+05:30",
-    "title": "Supreet Chemicals shares gain as much as 14% on listing after IPO gets healthy subscription",
-    "bucket": null,
-    "lead": [
-      "chemicals",
-      "gain",
-      "gets",
-      "healthy",
-      "ipo",
-      "listing",
-      "much",
-      "subscription",
-      "supreet"
-    ],
-    "tokens": [
-      "chemicals",
-      "cnbc",
-      "gain",
-      "gets",
-      "healthy",
-      "ipo",
-      "listing",
-      "much",
-      "subscription",
-      "supreet",
-      "tv18"
-    ]
-  },
-  {
-    "when": "2026-12-30T17:41:49.881965+05:30",
-    "title": "MoveInSync Technology Solutions files DRHP with SEBI for IPO; plans ₹320 crore fresh issue",
-    "bucket": null,
-    "lead": [
-      "320",
-      "crore",
-      "drhp",
-      "files",
-      "fresh",
-      "ipo",
-      "issue",
-      "moveinsync",
-      "plans",
-      "sebi",
-      "solutions",
-      "technology"
-    ],
-    "tokens": [
-      "320",
-      "crore",
-      "drhp",
-      "files",
-      "fresh",
-      "ipo",
-      "issue",
-      "moveinsync",
-      "ofs",
-      "plans",
-      "sebi",
-      "solutions",
-      "technology"
-    ]
-  },
-  {
-    "when": "2026-12-30T17:43:50.275417+05:30",
-    "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-    "bucket": "rupee_forex",
-    "lead": [
-      "against",
-      "dips",
-      "dollar",
-      "early",
-      "paise",
-      "rupee",
-      "trade"
-    ],
-    "tokens": [
-      "against",
-      "close",
-      "dips",
-      "dollar",
-      "early",
-      "falls",
-      "paise",
-      "rupee",
-      "trade"
-    ]
-  },
-  {
-    "when": "2026-12-30T17:43:56.552456+05:30",
-    "title": "IPO listing highlights: Supreet Chemicals, Sagar Defence, Krishna Buildspace shares end listing day at mixed levels",
-    "bucket": null,
-    "lead": [
-      "buildspace",
-      "chemicals",
-      "defence",
-      "end",
-      "highlights",
-      "ipo",
-      "krishna",
-      "levels",
-      "listing",
-      "mixed",
-      "sagar",
-      "supreet"
-    ],
-    "tokens": [
-      "band",
-      "buildspace",
-      "check",
-      "chemicals",
-      "defence",
-      "discount",
-      "end",
-      "gains",
-      "highlights",
-      "ipo",
-      "krishna",
-      "levels",
-      "listing",
-      "listings",
-      "mixed",
-      "price",
-      "sagar",
-      "supreet"
-    ]
-  },
-  {
     "when": "2026-12-30T20:45:58.578164+05:30",
     "title": "Power Grid, UltraTech Cem, BSE, Shriram Finance top gainers and losers on Nifty and Sensex on Wednesday",
     "bucket": null,
@@ -1138,6 +1011,101 @@
       "supply",
       "surge",
       "talks"
+    ]
+  },
+  {
+    "when": "2027-01-01T17:48:20.980735+05:30",
+    "title": "RBI to issue Rs 10, Rs 20 notes with enhanced security features; Rs 100 notes to get protective coating",
+    "bucket": "rbi_rates",
+    "lead": [
+      "100",
+      "coating",
+      "enhanced",
+      "features",
+      "get",
+      "issue",
+      "notes",
+      "protective",
+      "rbi",
+      "security"
+    ],
+    "tokens": [
+      "100",
+      "581",
+      "banknotes",
+      "crore",
+      "discarded",
+      "durable",
+      "enhanced",
+      "explained",
+      "features",
+      "introduces",
+      "issue",
+      "more",
+      "notes",
+      "rbi",
+      "security",
+      "why"
+    ]
+  },
+  {
+    "when": "2027-01-01T17:52:47.435781+05:30",
+    "title": "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
+    "bucket": null,
+    "lead": [
+      "details",
+      "falling",
+      "falls",
+      "ipo",
+      "key",
+      "know",
+      "makes",
+      "move",
+      "price",
+      "rival",
+      "swiggy",
+      "why",
+      "zepto"
+    ],
+    "tokens": [
+      "details",
+      "falling",
+      "falls",
+      "ipo",
+      "key",
+      "know",
+      "makes",
+      "move",
+      "price",
+      "rival",
+      "swiggy",
+      "why",
+      "zepto"
+    ]
+  },
+  {
+    "when": "2027-01-01T17:53:14.871622+05:30",
+    "title": "NMDC December Update: Iron ore output up 6.3% YoY to 5.74 MT, sales rise 1.5%",
+    "bucket": null,
+    "lead": [
+      "december",
+      "iron",
+      "nmdc",
+      "ore",
+      "output",
+      "rise",
+      "sales",
+      "yoy"
+    ],
+    "tokens": [
+      "december",
+      "iron",
+      "nmdc",
+      "ore",
+      "output",
+      "rise",
+      "sales",
+      "yoy"
     ]
   }
 ]

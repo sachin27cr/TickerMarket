@@ -1,0 +1,82 @@
+{
+  "id": "01011753-5e320",
+  "kind": "news",
+  "created": "2027-01-01T17:53:12.008995+05:30",
+  "images": [
+    "media/2027-01-01/news-175312-5fe4_1.jpg"
+  ],
+  "caption": "Stock market news | NMDC Iron Ore Output 6.3% Rise, Sales 1.5% Up\n\nNMDC reported December iron ore output up 6.3% YoY to 5.74 MT, and cumulative nine-month production nearly 20% higher than a year earlier.\nSales rose 1.5% but dispatches stayed flat, causing the stock to slip on Friday, showing investor sensitivity to sales momentum despite production gains.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #NMDC #IronOre #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | NMDC Iron Ore Output 6.3% Rise, Sales 1.5% Up\n\nNMDC reported December iron ore output up 6.3% YoY to 5.74 MT, and cumulative nine-month production nearly 20% higher than a year earlier.\nSales rose 1.5% but dispatches stayed flat, causing the stock to slip on Friday, showing investor sensitivity to sales momentum despite production gains.\n\nSave this for later and send it to a friend who trades.\n\n#StockMarketIndia #NMDC #IronOre #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 10 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "NMDC ₹63.23 (-0.88%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.cnbctv18.com/business/companies/nmdc-december-update-iron-ore-output-up-6-3-pc-yoy-to-5-74-mt-sales-rise-1-5-pc-20064234.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "december iron nmdc ore output rise sales yoy",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "NMDC Ltd",
+          "symbol": "NMDC",
+          "price": 63.23,
+          "chg": -0.56,
+          "pct": -0.88,
+          "time_text": "1 Jan, 4:00 PM IST"
+        }
+      ],
+      "label": "PRODUCTION BOOST",
+      "headline": "NMDC *Iron Ore* Output *6.3%* Rise, Sales *1.5%* Up",
+      "points": [
+        "NMDC's iron ore production increased 6.3% YoY to 5.74 million tonnes in December.",
+        "Cumulative nine-month output is nearly 20% higher than a year earlier.",
+        "Overall sales rose 1.5% while dispatches stayed flat, shares fell on Friday."
+      ],
+      "source": "NSE prices, CNBC-TV18"
+    },
+    "news_sector": "metals",
+    "photo_prompt": "A vast open-pit iron ore mine with rows of excavators and haul trucks under a clear sky."
+  },
+  "telegram_message_id": 4044,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: CNBC-TV18\n✅ fresh: newest source 0.3 h old\n✅ headline/banner/points/body: all 10 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ NMDC ₹63.23 (-0.88%): NSE = Yahoo\n✅ written by groq; sources: https://www.cnbctv18.com/business/companies/nmdc-december-update-iron-ore-output-up-6-3-pc-yoy-to-5-74-mt-sales-rise-1-5-pc-20064234.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - NMDC Iron Ore Output 6.3% Rise, Sales 1.5% Up",
+  "telegram_media_ids": [
+    4043
+  ]
+}
