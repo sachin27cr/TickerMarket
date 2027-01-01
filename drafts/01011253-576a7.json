@@ -1,0 +1,69 @@
+{
+  "id": "01011253-576a7",
+  "kind": "news",
+  "created": "2027-01-01T12:53:41.477884+05:30",
+  "images": [
+    "media/2027-01-01/news-125341-a0ee_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Markets Open Lower As Crude Oil Prices Surge\n\nIndian markets opened lower on 1 January 2027 as crude oil prices surged. Meanwhile, crude oil prices have also retreated from their highs.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #CrudeOil #MarketNews #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Markets Open Lower As Crude Oil Prices Surge\n\nIndian markets opened lower on 1 January 2027 as crude oil prices surged. Meanwhile, crude oil prices have also retreated from their highs.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianMarkets #CrudeOil #MarketNews #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 3 outlets: ChiniMandi, News Mobile, The Financial Express"
+    ],
+    [
+      "ok",
+      "fresh: newest source 0.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 4 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTZ4NUIxdk5rOXNWZS1iTmRLcFpPVW1MelFFdmxwOE9fN3JOV09ieUw3NEVvMG1IaHhsbTJub19kM2Y2eWk3azJqb3JIYW83b0ttN0xTR1BnNk9IZkJwdHRTYTFSYUZGUWpYUWpGMllGWWctQzhWODNZQ084Xy1RR0U1b1NPc2p2NUlaR20ybkRodzN0WGxZQXF5N1A?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVU8yVHNNcFo5QzlHb01pZnRHWllQOUpTUnU5amZMOFhtSXBkUkViQkFWVUN1NmVWQmxGN2EzTzRfVEhVblJ0M0VyYmVJMGh2Q1hPTEJfNE9YSXBHVHV0MzRmVU9CZEswcTVaR0JlYUg4R0ZNMEkxZXZvNzlHcVVKWGIwT1VwNGxNblRUVGZPOHUzanNfWWF0V0tsd0h1akdIUXFkY0tCbEV6NnhidXRCbU5SLU5fSVZmVE43d0plMURPTUpEVVRrY0N1TDRSVFBibElXV1V6dGXSAd8BQVVfeXFMUHl6cEdITHcxNU8wYUNKWXM2a29PclMzTnlCWWdvZ0JCazZmUTR5T2hWbUV5cUE1MFEzT0ppeDljY2FDUlRYaWVWeDZXOTlIRURQcUNqbDRIT081RlgwZmdKSS10S2tHX2ZDMl9xYmxhQ3dCM2VZcF9RelIyVUNFXzZZa2JybFI3cXQwWGpZb2NzY0g3U3c5NmlYaHJWcHlEUlZCTS13RmxmMWpRcEFSaVh1MmlfaU9JNGZkQWN6MGw2ck9YTGdTcl9XV0g2Ry1aWWFwWDFyZWtnMjVUQ3dHcw?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1FCQ18wS1B2cng2ZWVGalRENEk4U3lkc2NoOU1mT1djRGU0bHhZeVZOWFZCWmU2TmVHSThXUlg0c0MzcEM4WFNfZWs1WVYzcVR3QWphOGdOV3YyV1MwMklrcTJpR3JnbDY0QWllMElNalluUG5rZDEzajgzWWZnNnA2c3V6WXQ5M0xYN2k0Mnk3NmViUUpJdzliN2JQc3hrdm0wOFBLTHVkajFRUnI2Qg?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "2027 big fall gamechangers oil peace routes supply",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKETS OPEN LOWER",
+      "headline": "*Indian Markets* Open Lower As Crude Oil Prices Surge",
+      "points": [
+        "Indian markets opened lower on 1 January 2027.",
+        "Crude oil prices experienced a surge.",
+        "Crude oil prices also retreated from recent highs."
+      ],
+      "source": "ChiniMandi, News Mobile, The Financial Express"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "An oil refinery with tall industrial towers and pipelines under a clear blue sky."
+  },
+  "telegram_message_id": 4019,
+  "posted": {},
+  "report_text": "✅ confirmed by 3 outlets: ChiniMandi, News Mobile, The Financial Express\n✅ fresh: newest source 0.2 h old\n✅ headline/banner/points/body: all 4 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMinAFBVV95cUxNbTZ4NUIxdk5rOXNWZS1iTmRLcFpPVW1MelFFdmxwOE9fN3JOV09ieUw3NEVvMG1IaHhsbTJub19kM2Y2eWk3azJqb3JIYW83b0ttN0xTR1BnNk9IZkJwdHRTYTFSYUZGUWpYUWpGMllGWWctQzhWODNZQ084Xy1RR0U1b1NPc2p2NUlaR20ybkRodzN0WGxZQXF5N1A?oc=5 | https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVU8yVHNNcFo5QzlHb01pZnRHWllQOUpTUnU5amZMOFhtSXBkUkViQkFWVUN1NmVWQmxGN2EzTzRfVEhVblJ0M0VyYmVJMGh2Q1hPTEJfNE9YSXBHVHV0MzRmVU9CZEswcTVaR0JlYUg4R0ZNMEkxZXZvNzlHcVVKWGIwT1VwNGxNblRUVGZPOHUzanNfWWF0V0tsd0h1akdIUXFkY0tCbEV6NnhidXRCbU5SLU5fSVZmVE43d0plMURPTUpEVVRrY0N1TDRSVFBibElXV1V6dGXSAd8BQVVfeXFMUHl6cEdITHcxNU8wYUNKWXM2a29PclMzTnlCWWdvZ0JCazZmUTR5T2hWbUV5cUE1MFEzT0ppeDljY2FDUlRYaWVWeDZXOTlIRURQcUNqbDRIT081RlgwZmdKSS10S2tHX2ZDMl9xYmxhQ3dCM2VZcF9RelIyVUNFXzZZa2JybFI3cXQwWGpZb2NzY0g3U3c5NmlYaHJWcHlEUlZCTS13RmxmMWpRcEFSaVh1MmlfaU9JNGZkQWN6MGw2ck9YTGdTcl9XV0g2Ry1aWWFwWDFyZWtnMjVUQ3dHcw?oc=5 | https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1FCQ18wS1B2cng2ZWVGalRENEk4U3lkc2NoOU1mT1djRGU0bHhZeVZOWFZCWmU2TmVHSThXUlg0c0MzcEM4WFNfZWs1WVYzcVR3QWphOGdOV3YyV1MwMklrcTJpR3JnbDY0QWllMElNalluUG5rZDEzajgzWWZnNnA2c3V6WXQ5M0xYN2k0Mnk3NmViUUpJdzliN2JQc3hrdm0wOFBLTHVkajFRUnI2Qg?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Markets Open Lower As Crude Oil Prices Surge",
+  "telegram_media_ids": [
+    4018
+  ]
+}

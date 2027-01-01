@@ -1,0 +1,69 @@
+{
+  "id": "01011241-de61b",
+  "kind": "news",
+  "created": "2027-01-01T12:41:20.221856+05:30",
+  "images": [
+    "media/2027-01-01/news-124120-4f83_1.jpg"
+  ],
+  "caption": "Stock market news | Sensex drops 281 points as markets open 2027 lower\n\nIndian stock markets began 2027 on a weak note on 1 January 2027. Sensex declined 281 points to 81,967 while Nifty dropped 108 points to 25,201. Banking and oil marketing stocks registered declines during the market open.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #CrudeOil #TickerMarketIndia",
+  "threads_text": "Stock market news | Sensex drops 281 points as markets open 2027 lower\n\nIndian stock markets began 2027 on a weak note on 1 January 2027. Sensex declined 281 points to 81,967 while Nifty dropped 108 points to 25,201. Banking and oil marketing stocks registered declines during the market open.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Sensex #Nifty #CrudeOil #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 10 outlets: BusinessLine, CNBC TV18, ChiniMandi, HDFC Sky, Hindustan Times, Livemint, Mint, PSU Watch, Reuters on MSN, Telegraph India"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.4 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 18 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkU2aGhNTXU4Q1J5ZlBTUHRIUTVQNFV6cVFWZ0ktS1BaZHpPcEg5OXlyS2dSTmx6bWlvcEVWLVJUa1hWVnlYYzJSVEY5VllpQ0xBZGhadW10Ry1fdjVOVGJjMnp5OWhNNEQ4dWt2ZnIzU0VwTE42b1EzQ3J3bDM3RnpFeUhHdlBsaG9saXdyYXc4N0dLNGN3bEcwOXF2SFZQQUhIa09LaUROdXRxb2dBSjVuUHUwWUdLVm1wNzcwSWtpZjTSAcgBQVVfeXFMTnVXYkNxZEt6bDJGV3ViQ0VKU3UxTmdCZVFaWVpmMHM4bS0tcE02cUNqa19UcmkwNXF0UmxvSTFkeGtQSHlIQ0FTcGNFd2JrdGZtRHJvZW84MXpLVXplMUstSTVpMDEyaENNaHFfZlFxeFBuVnZtY3htQXVkUTQ2SGdVd2pqZkcyaThNSDMweGVfTTIxQXV1c3V1b21MYURheGNNbDJYSjZ6ODE5TXNOYjJJUGRiYUt4UlJaQ3RzT1VPZks3UW1lQno?oc=5 | https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5 | https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmtvVzB4QWZ6NmNTTmxLeGlFMy1RZkdCbnl4Y04xc0NuX3Nicm1QaEMtTlNiNzFveGNkOHF1LWkzRHdtTTN1eW5DcENnRGhXQXBVR1dvd2pXR3F5SHNNUjBIcXYzMmd5UnFYSmRFNlVyWkpwalFJcXJCVGxKam91R25qQ1NtUGlZRGhJTlB0dWQ1ZXZnYnNaWHRPZDNwUXRlZXl5aGRuSUJqbGZMdVVJX2dXT2s4VUdaTkNDNnFXUkpzcmRLMFUxbzJn?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "above east middle oil push slip worries",
+      "tone": "down",
+      "quotes": [],
+      "label": "MARKETS OPEN LOWER",
+      "headline": "*Sensex* drops 281 points as markets open 2027 lower",
+      "points": [
+        "Sensex fell 281 points to 81,967 on 1 January 2027.",
+        "Nifty dropped 108 points to 25,201 on 1 January 2027.",
+        "Crude oil prices surged above $90 due to US-Iran tensions."
+      ],
+      "source": "BusinessLine, CNBC TV18, ChiniMandi"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "An off-shore oil rig standing in calm ocean waters during an early morning overcast sky."
+  },
+  "telegram_message_id": 4015,
+  "posted": {},
+  "report_text": "✅ confirmed by 10 outlets: BusinessLine, CNBC TV18, ChiniMandi, HDFC Sky, Hindustan Times, Livemint, Mint, PSU Watch, Reuters on MSN, Telegraph India\n✅ fresh: newest source 2.4 h old\n✅ headline/banner/points/body: all 18 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n✅ written by gemini; sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkU2aGhNTXU4Q1J5ZlBTUHRIUTVQNFV6cVFWZ0ktS1BaZHpPcEg5OXlyS2dSTmx6bWlvcEVWLVJUa1hWVnlYYzJSVEY5VllpQ0xBZGhadW10Ry1fdjVOVGJjMnp5OWhNNEQ4dWt2ZnIzU0VwTE42b1EzQ3J3bDM3RnpFeUhHdlBsaG9saXdyYXc4N0dLNGN3bEcwOXF2SFZQQUhIa09LaUROdXRxb2dBSjVuUHUwWUdLVm1wNzcwSWtpZjTSAcgBQVVfeXFMTnVXYkNxZEt6bDJGV3ViQ0VKU3UxTmdCZVFaWVpmMHM4bS0tcE02cUNqa19UcmkwNXF0UmxvSTFkeGtQSHlIQ0FTcGNFd2JrdGZtRHJvZW84MXpLVXplMUstSTVpMDEyaENNaHFfZlFxeFBuVnZtY3htQXVkUTQ2SGdVd2pqZkcyaThNSDMweGVfTTIxQXV1c3V1b21MYURheGNNbDJYSjZ6ODE5TXNOYjJJUGRiYUt4UlJaQ3RzT1VPZks3UW1lQno?oc=5 | https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5 | https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR3h1eFdKSVRDaG93d2YxaTB1Um0zN0RiLXNxbEFwcmIwQkVqdjdOcFFqR0ZUUlBBbGtTeVZWUzlIQm9YTHRJOE1EVWIyU1lVY3I0Q0FpN2JBWEoycUo4b1ltWjJRb3I4T0NRX19fc0xxTFpDNndobUdiVmlzaVQyOFVOWXVnTi0zWmxBYlFadjl3MjNNRnJBbzdLY2xTbnZJd1ZtZ1d3UVJHVVFRcmdXT2ZVamtoTjU2Z2ZadXlFSzBHdzZlUGJJWUtuM1pkYkkxS0dIUVQyc0Rvd9IB5wFBVV95cUxQQTN1SmQyT2hiUUFyek1tVzQtcVZ1WkZmY0hFSmp2UlJlZFNRaEJiQ3VRbVBnU3lROXUtSThTN1FoWE1jRzFUU2tUZ3BQbEx2Z0w1VF9wN3lLN1hYNHpXWFlaanQ1MUhmajlrbmswd3M2QnRILWVaTDR6MmZ5UjNYa2tSUGM0R3FYRWExaDZXaFJOS3dfMnpVMVZCWmlfczY5RDl0Y1gzcVUwZ1ZCaDV2WGxiWmZjS1VmNV9TMHFJakJVcHdjYVJTb1pfZTFFT29SSHlFZkc1Q3FKZWJoLXJBcG9PRE5ZazA?oc=5 | https://news.google.com/rss/articles/CBMiygFBVV95cUxOUmtvVzB4QWZ6NmNTTmxLeGlFMy1RZkdCbnl4Y04xc0NuX3Nicm1QaEMtTlNiNzFveGNkOHF1LWkzRHdtTTN1eW5DcENnRGhXQXBVR1dvd2pXR3F5SHNNUjBIcXYzMmd5UnFYSmRFNlVyWkpwalFJcXJCVGxKam91R25qQ1NtUGlZRGhJTlB0dWQ1ZXZnYnNaWHRPZDNwUXRlZXl5aGRuSUJqbGZMdVVJX2dXT2s4VUdaTkNDNnFXUkpzcmRLMFUxbzJn?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Sensex drops 281 points as markets open 2027 lower",
+  "telegram_media_ids": [
+    4014
+  ]
+}
