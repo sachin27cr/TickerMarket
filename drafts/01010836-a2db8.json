@@ -1,0 +1,50 @@
+{
+  "id": "01010836-a2db8",
+  "kind": "day_ahead",
+  "created": "2027-01-01T08:36:01.769371+05:30",
+  "images": [
+    "media/2027-01-01/day_ahead-083601-b1db_1.jpg",
+    "media/2027-01-01/day_ahead-083601-b1db_2.jpg",
+    "media/2027-01-01/day_ahead-083601-b1db_3.jpg",
+    "media/2027-01-01/day_ahead-083601-b1db_4.jpg",
+    "media/2027-01-01/day_ahead-083601-b1db_5.jpg"
+  ],
+  "caption": "Stock market today | What is on for the market on 1 Jan\n\nEx-date today: Kama Holdings - Buy Back, IRCTC - Interim Dividend - Rs 6/- Per Share.\n\nResults coming up: Sat, 2 Jan: Gujarat Victory Forgings, Wed, 6 Jan: Tips Films, Thu, 7 Jan: Anand Rathi Wealth, Oravel Stays.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "threads_text": "Stock market today | What is on for the market on 1 Jan\n\nEx-date today: Kama Holdings - Buy Back, IRCTC - Interim Dividend - Rs 6/- Per Share.\n\nResults coming up: Sat, 2 Jan: Gujarat Victory Forgings, Wed, 6 Jan: Tips Films, Thu, 7 Jan: Anand Rathi Wealth, Oravel Stays.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #Nifty50 #Results #IPO #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "NSE holiday list checked: market open today"
+    ],
+    [
+      "ok",
+      "0 result announcements on NSE event calendar"
+    ],
+    [
+      "ok",
+      "2 corporate actions with ex-date today"
+    ],
+    [
+      "ok",
+      "results calendar: 4 companies in the next 6 days"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "auto",
+  "meta": {},
+  "telegram_message_id": 4005,
+  "posted": {},
+  "report_text": "✅ NSE holiday list checked: market open today\n✅ 0 result announcements on NSE event calendar\n✅ 2 corporate actions with ex-date today\n✅ results calendar: 4 companies in the next 6 days\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market today",
+  "alt_text": "Stock market today: Ticker Market India carousel - What is on for the market on 1 Jan",
+  "telegram_media_ids": [
+    4000,
+    4001,
+    4002,
+    4003,
+    4004
+  ]
+}
