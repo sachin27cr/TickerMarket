@@ -1,0 +1,98 @@
+{
+  "id": "01011031-404e0",
+  "kind": "news",
+  "created": "2027-01-01T10:31:03.510774+05:30",
+  "images": [
+    "media/2027-01-01/news-103103-16ad_1.jpg"
+  ],
+  "caption": "Stock market news | GIFT Nifty down 137 pts; L&T, Wipro in focus\n\nThe GIFT Nifty index dropped by 137 points, indicating a broad market pullback. This movement reflects investor sentiment across the Indian market.\nKey companies such as L&T, Wipro, and Lupin drew attention, signaling potential sector trends for traders and investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #GIFTNifty #IndianMarkets #Stocks #TickerMarketIndia",
+  "threads_text": "Stock market news | GIFT Nifty down 137 pts; L&T, Wipro in focus\n\nThe GIFT Nifty index dropped by 137 points, indicating a broad market pullback. This movement reflects investor sentiment across the Indian market.\nKey companies such as L&T, Wipro, and Lupin drew attention, signaling potential sector trends for traders and investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #GIFTNifty #IndianMarkets #Stocks #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Business Today"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.6 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (gemini): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"L&T\" - no price box for it"
+    ],
+    [
+      "ok",
+      "WIPRO ₹184.76 (-0.27%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "LUPIN ₹2,100.90 (-0.63%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRjFwLWJpT1NBcWprUF80Mk5BcFhFdF9PcXE1Z1RnSlY0aUtCbXAzMVhvczBXTG53TV9NNG4xUDk0U3Uzb3ZRREQ4Z3VXNWxWaG85Y3RYSmVEdXFyQUY4TFZMZjNkcHJ3MXpFa0dRNEgxa3dHLXZncUp5dmpWeTlRZm82U21WRGNQcW9mWFFZcVR3VVJ2bk9Ma2pEdzNDVGVWbGlIVDI5UWozR1RxOHA0dnNYdVg2VWFKblNDSHJaX1RLREw3Ylp6SmNkVjAxX2g4VjlxYmo5clZoenhCRHZZZkNHaWJRbm5IN2M5U3gwc2JwNjBN0gH0AUFVX3lxTFBGMXAtYmlPU0FxamtQXzQyTkFwWEV0X09xcTVnVGdKVjRpS0JtcDMxWG9zMFdMbndNX000bjFQOTRTdTNvdlFERDhndVc1bFZobzljdFhKZUR1cXJBRjhMVkxmM2RwcncxekVrR1E0SDFrd0ctdmdxSnl2alZ5OVFmbzZTbVZEY1Bxb2ZYUVlxVHdVUnZuT0xrakR3M0NUZVZsaUhUMjlRajNHVHE4cDR2c1h1WDZVYUpuU0NIclpfVEtETDdiWnpKY2RWMDFfaDhWOXFiajlyVmh6eEJEdllmQ0dpYlFubkg3YzlTeDBzYnA2ME0?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Market News",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_down",
+      "seed": "137 among autos cupid down focus gift l&t",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Wipro Ltd",
+          "symbol": "WIPRO",
+          "price": 184.76,
+          "chg": -0.5,
+          "pct": -0.27,
+          "time_text": "1 Jan, 10:30 AM IST"
+        },
+        {
+          "name": "Lupin Ltd",
+          "symbol": "LUPIN",
+          "price": 2100.9,
+          "chg": -13.3,
+          "pct": -0.63,
+          "time_text": "1 Jan, 10:30 AM IST"
+        }
+      ],
+      "label": "MARKET SLUMP",
+      "headline": "GIFT Nifty *down* *137* pts; L&T, Wipro in focus",
+      "points": [
+        "GIFT Nifty fell 137 points.",
+        "L&T, Wipro, Cupid, RVNL, Lupin were highlighted stocks.",
+        "Auto sector also among top stocks in focus."
+      ],
+      "source": "NSE prices, Business Today"
+    },
+    "news_sector": "markets",
+    "photo_prompt": "A view of a bustling stock exchange floor with large digital boards displaying market data."
+  },
+  "telegram_message_id": 4012,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Business Today\n✅ fresh: newest source 2.6 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (gemini): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"L&T\" - no price box for it\n✅ WIPRO ₹184.76 (-0.27%): NSE = Yahoo\n✅ LUPIN ₹2,100.90 (-0.63%): NSE = Yahoo\n✅ written by groq; sources: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRjFwLWJpT1NBcWprUF80Mk5BcFhFdF9PcXE1Z1RnSlY0aUtCbXAzMVhvczBXTG53TV9NNG4xUDk0U3Uzb3ZRREQ4Z3VXNWxWaG85Y3RYSmVEdXFyQUY4TFZMZjNkcHJ3MXpFa0dRNEgxa3dHLXZncUp5dmpWeTlRZm82U21WRGNQcW9mWFFZcVR3VVJ2bk9Ma2pEdzNDVGVWbGlIVDI5UWozR1RxOHA0dnNYdVg2VWFKblNDSHJaX1RLREw3Ylp6SmNkVjAxX2g4VjlxYmo5clZoenhCRHZZZkNHaWJRbm5IN2M5U3gwc2JwNjBN0gH0AUFVX3lxTFBGMXAtYmlPU0FxamtQXzQyTkFwWEV0X09xcTVnVGdKVjRpS0JtcDMxWG9zMFdMbndNX000bjFQOTRTdTNvdlFERDhndVc1bFZobzljdFhKZUR1cXJBRjhMVkxmM2RwcncxekVrR1E0SDFrd0ctdmdxSnl2alZ5OVFmbzZTbVZEY1Bxb2ZYUVlxVHdVUnZuT0xrakR3M0NUZVZsaUhUMjlRajNHVHE4cDR2c1h1WDZVYUpuU0NIclpfVEtETDdiWnpKY2RWMDFfaDhWOXFiajlyVmh6eEJEdllmQ0dpYlFubkg3YzlTeDBzYnA2ME0?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - GIFT Nifty down 137 pts; L&T, Wipro in focus",
+  "telegram_media_ids": [
+    4011
+  ]
+}
