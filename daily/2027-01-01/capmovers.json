@@ -1,0 +1,314 @@
+{
+  "Large Cap": {
+    "gainers": [
+      {
+        "symbol": "EICHERMOT",
+        "last": 8846.0,
+        "chg": 360.5,
+        "pct": 4.25,
+        "prev": 8485.5,
+        "year_high": 8914.0,
+        "year_low": 6442.0,
+        "day_high": 8914.0,
+        "day_low": 8450.0,
+        "name": "Eicher Motors"
+      },
+      {
+        "symbol": "TMCV",
+        "last": 401.5,
+        "chg": 13.0,
+        "pct": 3.35,
+        "prev": 388.5,
+        "year_high": 509.0,
+        "year_low": 357.05,
+        "day_high": 404.5,
+        "day_low": 381.2,
+        "name": "Tata Motors"
+      },
+      {
+        "symbol": "MUTHOOTFIN",
+        "last": 2499.0,
+        "chg": 54.1,
+        "pct": 2.21,
+        "prev": 2444.9,
+        "year_high": 4149.5,
+        "year_low": 2305.0,
+        "day_high": 2510.0,
+        "day_low": 2418.4,
+        "name": "Muthoot Finance"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SBILIFE",
+        "last": 1677.7,
+        "chg": -47.3,
+        "pct": -2.74,
+        "prev": 1725.0,
+        "year_high": 2132.0,
+        "year_low": 1607.7,
+        "day_high": 1725.0,
+        "day_low": 1669.2,
+        "name": "SBI Life"
+      },
+      {
+        "symbol": "VBL",
+        "last": 404.0,
+        "chg": -11.0,
+        "pct": -2.65,
+        "prev": 415.0,
+        "year_high": 555.8,
+        "year_low": 381.0,
+        "day_high": 414.05,
+        "day_low": 403.5,
+        "name": "Varun Beverages"
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "last": 1817.9,
+        "chg": -40.1,
+        "pct": -2.16,
+        "prev": 1858.0,
+        "year_high": 1979.0,
+        "year_low": 1292.0,
+        "day_high": 1845.7,
+        "day_low": 1817.9,
+        "name": "Adani Ports"
+      }
+    ]
+  },
+  "Mid Cap": {
+    "gainers": [
+      {
+        "symbol": "PATANJALI",
+        "last": 271.0,
+        "chg": 17.0,
+        "pct": 6.69,
+        "prev": 254.0,
+        "year_high": 582.35,
+        "year_low": 219.1,
+        "day_high": 276.6,
+        "day_low": 233.5,
+        "name": "Patanjali Foods"
+      },
+      {
+        "symbol": "MEESHO",
+        "last": 288.4,
+        "chg": 10.45,
+        "pct": 3.76,
+        "prev": 277.95,
+        "year_high": 296.5,
+        "year_low": 125.56,
+        "day_high": 296.5,
+        "day_low": 275.3,
+        "name": "Meesho"
+      },
+      {
+        "symbol": "WAAREEENER",
+        "last": 1881.0,
+        "chg": 55.0,
+        "pct": 3.01,
+        "prev": 1826.0,
+        "year_high": 3557.0,
+        "year_low": 1808.0,
+        "day_high": 1928.5,
+        "day_low": 1817.5,
+        "name": "Waaree Energies"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "SWIGGY",
+        "last": 188.13,
+        "chg": -13.87,
+        "pct": -6.87,
+        "prev": 202.0,
+        "year_high": 396.0,
+        "year_low": 169.0,
+        "day_high": 202.95,
+        "day_low": 185.2,
+        "name": "Swiggy"
+      },
+      {
+        "symbol": "BHEL",
+        "last": 430.0,
+        "chg": -13.25,
+        "pct": -2.99,
+        "prev": 443.25,
+        "year_high": 464.0,
+        "year_low": 239.17,
+        "day_high": 441.35,
+        "day_low": 429.1,
+        "name": "BHEL"
+      },
+      {
+        "symbol": "PETRONET",
+        "last": 327.7,
+        "chg": -9.25,
+        "pct": -2.75,
+        "prev": 336.95,
+        "year_high": 353.4,
+        "year_low": 235.35,
+        "day_high": 335.0,
+        "day_low": 323.65,
+        "name": "Petronet LNG"
+      }
+    ]
+  },
+  "Small Cap": {
+    "gainers": [
+      {
+        "symbol": "AFFLE",
+        "last": 1681.1,
+        "prev": 1536.8,
+        "chg": 144.3,
+        "pct": 9.38964081207704,
+        "day_high": 1700.0,
+        "day_low": 1531.699951171875,
+        "year_high": 1829.0999755859375,
+        "year_low": 1251.300048828125,
+        "name": "Affle 3i"
+      },
+      {
+        "symbol": "VOGL",
+        "last": 25.55,
+        "prev": 23.55,
+        "chg": 2.0,
+        "pct": 8.492569002123142,
+        "day_high": 26.149999618530273,
+        "day_low": 23.31999969482422,
+        "year_high": 47.599998474121094,
+        "year_low": 22.850000381469727,
+        "name": "Vedanta Oil and Gas"
+      },
+      {
+        "symbol": "BHARATCOAL",
+        "last": 29.33,
+        "prev": 27.19,
+        "chg": 2.14,
+        "pct": 7.870540639941144,
+        "day_high": 30.149999618530273,
+        "day_low": 26.920000076293945,
+        "year_high": 45.09000015258789,
+        "year_low": 26.420000076293945,
+        "name": "Bharat Coking Coal"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "DELHIVERY",
+        "last": 430.15,
+        "prev": 464.0,
+        "chg": -33.85,
+        "pct": -7.29525862068966,
+        "day_high": 461.70001220703125,
+        "day_low": 427.5,
+        "year_high": 524.0,
+        "year_low": 364.6499938964844,
+        "name": "Delhivery"
+      },
+      {
+        "symbol": "SHYAMMETL",
+        "last": 1185.9,
+        "prev": 1243.6,
+        "chg": -57.7,
+        "pct": -4.639755548407834,
+        "day_high": 1236.4000244140625,
+        "day_low": 1152.9000244140625,
+        "year_high": 1427.0,
+        "year_low": 746.0,
+        "name": "Shyam Metalics and Energy"
+      },
+      {
+        "symbol": "INOXINDIA",
+        "last": 2569.7,
+        "prev": 2658.8,
+        "chg": -89.1,
+        "pct": -3.3511358507597544,
+        "day_high": 2647.89990234375,
+        "day_low": 2558.39990234375,
+        "year_high": 2783.89990234375,
+        "year_low": 1068.199951171875,
+        "name": "INOX India"
+      }
+    ]
+  },
+  "Micro Cap": {
+    "gainers": [
+      {
+        "symbol": "WAAREERTL",
+        "last": 608.55,
+        "prev": 545.05,
+        "chg": 63.5,
+        "pct": 11.65030731125585,
+        "day_high": 635.0,
+        "day_low": 540.1500244140625,
+        "year_high": 1202.0,
+        "year_low": 540.0499877929688,
+        "name": "Waaree Renewable Technologies"
+      },
+      {
+        "symbol": "JSLL",
+        "last": 286.25,
+        "prev": 261.75,
+        "chg": 24.5,
+        "pct": 9.36007640878701,
+        "day_high": 306.0,
+        "day_low": 251.3000030517578,
+        "year_high": 809.0,
+        "year_low": 219.60000610351562,
+        "name": "Jeena Sikho Lifecare"
+      },
+      {
+        "symbol": "SENORES",
+        "last": 1254.8,
+        "prev": 1170.6,
+        "chg": 84.2,
+        "pct": 7.192892533743383,
+        "day_high": 1273.800048828125,
+        "day_low": 1158.9000244140625,
+        "year_high": 1599.0,
+        "year_low": 706.0,
+        "name": "Senores Pharmaceuticals"
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "KMEW",
+        "last": 674.35,
+        "prev": 720.35,
+        "chg": -46.0,
+        "pct": -6.38578468799889,
+        "day_high": 713.5999755859375,
+        "day_low": 666.0499877929688,
+        "year_high": 773.4000244140625,
+        "year_low": 281.79998779296875,
+        "name": "KMEW"
+      },
+      {
+        "symbol": "SHADOWFAX",
+        "last": 313.85,
+        "prev": 333.95,
+        "chg": -20.1,
+        "pct": -6.018865099565794,
+        "day_high": 332.8999938964844,
+        "day_low": 304.0,
+        "year_high": 341.0,
+        "year_low": 98.55000305175781,
+        "name": "Shadowfax Technologies"
+      },
+      {
+        "symbol": "RATNAMANI",
+        "last": 2026.7,
+        "prev": 2134.9,
+        "chg": -108.2,
+        "pct": -5.068153075085486,
+        "day_high": 2119.89990234375,
+        "day_low": 2012.4000244140625,
+        "year_high": 3345.0,
+        "year_low": 1936.5,
+        "name": "Ratnamani Metals & Tubes"
+      }
+    ]
+  }
+}
