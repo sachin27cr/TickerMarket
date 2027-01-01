@@ -1,0 +1,86 @@
+{
+  "id": "01020152-7268e",
+  "kind": "news",
+  "created": "2027-01-02T01:52:11.307823+05:30",
+  "images": [
+    "media/2027-01-02/news-015211-2e7a_1.jpg"
+  ],
+  "caption": "Stock market news | Avenue Supermarts Q3 results set for January 9\n\nAvenue Supermarts said it will release its Q3FY27 earnings on *January 9*, 2027. In the previous quarter, profit grew 8.5% and revenue rose 17.8%.\n\nThe update comes as regulators examine DMart Premia rice flour and the stock fell about *8%* in 2026, keeping investors cautious.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AvenueSupermarts #DMart #Earnings #TickerMarketIndia",
+  "threads_text": "Stock market news | Avenue Supermarts Q3 results set for January 9\n\nAvenue Supermarts said it will release its Q3FY27 earnings on *January 9*, 2027. In the previous quarter, profit grew 8.5% and revenue rose 17.8%.\n\nThe update comes as regulators examine DMart Premia rice flour and the stock fell about *8%* in 2026, keeping investors cautious.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #AvenueSupermarts #DMart #Earnings #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.5 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 13 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "fiscal years match the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "DMART ₹3,486.50 (+0.19%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_up",
+      "seed": "avenue december declare dmart down earnings january peak",
+      "tone": "up",
+      "quotes": [
+        {
+          "name": "Avenue Supermarts Ltd",
+          "symbol": "DMART",
+          "price": 3486.5,
+          "chg": 6.5,
+          "pct": 0.19,
+          "time_text": "1 Jan, 4:00 PM IST"
+        }
+      ],
+      "label": "EARNINGS UPDATE",
+      "headline": "Avenue Supermarts *Q3* results set for *January 9*",
+      "points": [
+        "Q3FY27 earnings to be announced on *January 9*, 2027.",
+        "Q2 profit rose *8.5%* and revenue increased *17.8%*.",
+        "Shares dropped about *8%* during 2026."
+      ],
+      "source": "NSE prices, Mint"
+    },
+    "news_sector": "results",
+    "photo_prompt": "A wide view of a supermarket aisle filled with packaged products and price tags, empty checkout counters."
+  },
+  "telegram_message_id": 4073,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 4.5 h old\n✅ headline/banner/points/body: all 13 numbers match source data\n✅ all names appear in the sources\n✅ fiscal years match the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ DMART ₹3,486.50 (+0.19%): NSE = Yahoo\n✅ written by groq; sources: https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Avenue Supermarts Q3 results set for January 9",
+  "telegram_media_ids": [
+    4072
+  ]
+}

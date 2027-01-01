@@ -1,69 +1,5 @@
 [
   {
-    "when": "2026-12-31T01:04:01.238758+05:30",
-    "title": "Top Stories | YES Bank-SMBC deal, RBI flags gold loan stress; AI cyber risks raise alarm",
-    "bucket": "gold_metals",
-    "lead": [
-      "alarm",
-      "bank",
-      "cyber",
-      "deal",
-      "flags",
-      "gold",
-      "loan",
-      "raise",
-      "rbi",
-      "risks",
-      "smbc",
-      "stories",
-      "stress",
-      "top",
-      "yes"
-    ],
-    "tokens": [
-      "alarm",
-      "bank",
-      "cyber",
-      "deal",
-      "debt",
-      "financial",
-      "flags",
-      "gold",
-      "loan",
-      "raise",
-      "rbi",
-      "risks",
-      "smbc",
-      "stability",
-      "stories",
-      "stress",
-      "threats",
-      "top",
-      "yes"
-    ]
-  },
-  {
-    "when": "2026-12-31T01:16:17.275211+05:30",
-    "title": "2026: SEBI loosens the reins for easier business",
-    "bucket": null,
-    "lead": [
-      "2026",
-      "business",
-      "easier",
-      "loosens",
-      "reins",
-      "sebi"
-    ],
-    "tokens": [
-      "2026",
-      "business",
-      "easier",
-      "loosens",
-      "reins",
-      "sebi"
-    ]
-  },
-  {
     "when": "2026-12-31T03:10:31.744079+05:30",
     "title": "RBI sees signs of revival in private capex, envisaged spending rises to Rs 3.2 lakh crore in FY27",
     "bucket": "rbi_rates",
@@ -1191,6 +1127,96 @@
       "other",
       "performed",
       "sensex"
+    ]
+  },
+  {
+    "when": "2027-01-02T01:38:05.269595+05:30",
+    "title": "RBI to hire AI, cybersecurity and technology chiefs amid rising cyber threats to banks",
+    "bucket": "rbi_rates",
+    "lead": [
+      "banks",
+      "chiefs",
+      "cyber",
+      "cybersecurity",
+      "hire",
+      "rbi",
+      "rising",
+      "technology",
+      "threats"
+    ],
+    "tokens": [
+      "banks",
+      "chiefs",
+      "cyber",
+      "cybersecurity",
+      "experts",
+      "hire",
+      "mount",
+      "rbi",
+      "rising",
+      "seeks",
+      "technology",
+      "threats"
+    ]
+  },
+  {
+    "when": "2027-01-02T01:44:28.567206+05:30",
+    "title": "Jubilant FoodWorks shuts all Dunkin’ outlets in India as 15-year franchise pact expires",
+    "bucket": null,
+    "lead": [
+      "all",
+      "dunkin",
+      "expires",
+      "foodworks",
+      "franchise",
+      "jubilant",
+      "outlets",
+      "pact",
+      "shuts"
+    ],
+    "tokens": [
+      "agreement",
+      "all",
+      "dunkin",
+      "expires",
+      "foodworks",
+      "franchise",
+      "jubilant",
+      "outlets",
+      "pact",
+      "shuts",
+      "stores"
+    ]
+  },
+  {
+    "when": "2027-01-02T01:52:13.563063+05:30",
+    "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+    "bucket": null,
+    "lead": [
+      "avenue",
+      "december",
+      "declare",
+      "dmart",
+      "down",
+      "earnings",
+      "january",
+      "peak",
+      "quarter",
+      "results",
+      "supermarts"
+    ],
+    "tokens": [
+      "avenue",
+      "december",
+      "declare",
+      "dmart",
+      "down",
+      "earnings",
+      "january",
+      "peak",
+      "quarter",
+      "results",
+      "supermarts"
     ]
   }
 ]

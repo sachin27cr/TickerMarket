@@ -1,0 +1,73 @@
+{
+  "id": "01020144-0848a",
+  "kind": "news",
+  "created": "2027-01-02T01:44:26.348956+05:30",
+  "images": [
+    "media/2027-01-02/news-014426-05b7_1.jpg"
+  ],
+  "caption": "Stock market news | Jubilant FoodWorks Shuts All Dunkin' Stores in India\n\nJubilant FoodWorks has closed all Dunkin' outlets in India. This follows the expiry of its 15-year Multiple Unit Development Franchise Agreement with the American doughnut and coffee chain on 31 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #JubilantFoodWorks #DunkinIndia #IndianStockMarket #TickerMarketIndia",
+  "threads_text": "Stock market news | Jubilant FoodWorks Shuts All Dunkin' Stores in India\n\nJubilant FoodWorks has closed all Dunkin' outlets in India. This follows the expiry of its 15-year Multiple Unit Development Franchise Agreement with the American doughnut and coffee chain on 31 December 2026.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #JubilantFoodWorks #DunkinIndia #IndianStockMarket #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: BusinessLine, CNBC-TV18"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.2 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 7 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "JUBLFOOD: NSE ₹394.60 vs Yahoo ₹404.55 - no price box"
+    ],
+    [
+      "ok",
+      "written by gemini; sources: https://www.thehindubusinessline.com/companies/jubilant-foodworks-shuts-all-dunkin-stores-as-agreement-expires/article71880392.ece | https://www.cnbctv18.com/business/companies/jubilant-foodworks-shuts-all-dunkin-outlets-in-india-as-15-year-franchise-pact-expires-20064180.htm"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Fri, 1 Jan 2027",
+      "theme": "market_up",
+      "seed": "all dunkin expires foodworks franchise jubilant outlets pact",
+      "tone": null,
+      "quotes": [],
+      "label": "FRANCHISE EXIT",
+      "headline": "Jubilant FoodWorks Shuts All *Dunkin' Stores* in India",
+      "points": [
+        "Jubilant FoodWorks has shut all Dunkin' stores across India.",
+        "The 15-year franchise agreement with Dunkin' expired on 31 December 2026.",
+        "The company decided in March 2026 not to renew the franchise agreement."
+      ],
+      "source": "BusinessLine, CNBC-TV18"
+    },
+    "news_sector": "fmcg",
+    "photo_prompt": "A closed coffee shop counter with stacked chairs, empty display cabinets, and an unlit storefront inside a commercial area."
+  },
+  "telegram_message_id": 4071,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: BusinessLine, CNBC-TV18\n✅ fresh: newest source 4.2 h old\n✅ headline/banner/points/body: all 7 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq): every fact supported, not misleading, no advice\n⚠️ JUBLFOOD: NSE ₹394.60 vs Yahoo ₹404.55 - no price box\n✅ written by gemini; sources: https://www.thehindubusinessline.com/companies/jubilant-foodworks-shuts-all-dunkin-stores-as-agreement-expires/article71880392.ece | https://www.cnbctv18.com/business/companies/jubilant-foodworks-shuts-all-dunkin-outlets-in-india-as-15-year-franchise-pact-expires-20064180.htm\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Jubilant FoodWorks Shuts All Dunkin' Stores in India",
+  "telegram_media_ids": [
+    4070
+  ]
+}
