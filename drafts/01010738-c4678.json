@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2027-01-01/reel_morning-073842-6d9f.mp4"
   },
   "telegram_message_id": 3997,
-  "posted": {},
+  "posted": {
+    "instagram": "18431962915158840",
+    "facebook": "1700972728074702"
+  },
   "video": "media/2027-01-01/reel_morning-073842-6d9f.mp4",
   "script": [
     "1. Stock market today. Wall Street slipped. crude jumped 3.71 percent. Your 60-second brief before the bell.",
@@ -73,5 +76,6 @@
   "topic_keyword": "Stock market today",
   "telegram_media_ids": [
     3996
-  ]
+  ],
+  "posted_at": "2027-01-01T07:51:47.785544+05:30"
 }
