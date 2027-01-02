@@ -53,12 +53,15 @@
       "no advice, prediction or rumour language"
     ]
   ],
-  "status": "auto",
+  "status": "posted",
   "meta": {
     "video": "media/2027-01-02/reel_weekly-124125-5ba8.mp4"
   },
   "telegram_message_id": 4096,
-  "posted": {},
+  "posted": {
+    "instagram": "18433264909154036",
+    "facebook": "1163144776532046"
+  },
   "video": "media/2027-01-02/reel_weekly-124125-5ba8.mp4",
   "script": [
     "1. Stock market this week. The Nifty lost 0.02 percent this week. Here is the full week, by index, sector and market cap.",
@@ -76,5 +79,6 @@
   "topic_keyword": "Stock market this week",
   "telegram_media_ids": [
     4095
-  ]
+  ],
+  "posted_at": "2027-01-02T19:17:46.916162+05:30"
 }
