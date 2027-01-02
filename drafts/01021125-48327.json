@@ -1,0 +1,96 @@
+{
+  "id": "01021125-48327",
+  "kind": "reel_ath",
+  "created": "2027-01-02T11:25:15.845112+05:30",
+  "images": [
+    "media/2027-01-02/reel_ath-112515-a798_cover.jpg"
+  ],
+  "caption": "Stocks at all-time high | 24 all-time highs, 105 52-week lows this week\n\nAll-time highs this week (24):\n\nLarge Cap (4): Eicher Motors (+6.13%), Eternal (Zomato) (+2.65%), Divi's Labs (+1.30%), Sun Pharma (+0.40%)\n\nMid Cap (5): Endurance Technologies (+10.31%), Meesho (+8.50%), Billionbrains Garage Ventures (+3.81%), Glenmark Pharmaceuticals (+2.49%), Global Health (+1.33%)\n\nSmall Cap (12): Sona BLW Precision Forgings (+5.27%), Craftsman Automation (+4.00%), Aether Industries (+3.15%), Rubicon Research (+2.52%), Aditya Infotech (+2.31%), Engineers India (+2.28%) and 6 more in the reel\n\nMicro Cap (3): Leela Palaces Hotels & Resorts (+5.61%), Pearl Global Industries (-1.30%), Shaily Engineering Plastics (-2.11%)\n\n52-week lows this week (105):\n\nLarge Cap (6): Tata Steel (-2.03%), Jio Financial (-0.87%), ONGC (+0.05%), Vedanta (+1.38%), Coal India (+1.83%), Tata Power (+2.48%)\n\nMid Cap (31): Patanjali Foods (-8.86%), Adani Total Gas (-7.88%), SAIL (-6.10%), RVNL (-5.45%), NLC India (-4.45%), Jubilant FoodWorks (-4.33%) and 25 more in the reel\n\nSmall Cap (28): Inox Wind (-10.88%), Afcons Infrastructure (-9.21%), Railtel Corporation Of India (-9.21%), Zee Entertainment Enterprises (-8.13%), PCBL Chemical (-7.94%), NCC (-6.75%) and 22 more in the reel\n\nMicro Cap (40): Network18 Media & Investments (-7.42%), Sonata Software (-6.95%), Refex Industries (-6.59%), KPI Green Energy (-5.98%), Latent View Analytics (-5.61%), H.G. Infra Engineering (-5.43%) and 34 more in the reel\n\nWeekly % change in brackets.\n\nShare this with a friend who trades, and follow for the daily market update.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time high | 24 all-time highs, 105 52-week lows this week\n\nAll-time highs this week (24):\n\nLarge Cap (4): Eicher Motors (+6.13%), Eternal (Zomato) (+2.65%), Divi's Labs (+1.30%), Sun Pharma (+0.40%)\n\nMid Cap (5): Endurance Technologies (+10.31%), Meesho (+8.50%), Billionbrains Garage Ventures (+3.81%), Glenmark Pharmaceuticals (+2.49%), Global Health (+1.33%)\n\n#StockMarketIndia #AllTimeHigh #52WeekLow #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week"
+    ],
+    [
+      "ok",
+      "voice-over: en-IN-PrabhatNeural"
+    ],
+    [
+      "ok",
+      "reel: 26 scenes, 118 s, 11.6 MB"
+    ],
+    [
+      "ok",
+      "caption: all 60 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "video": "media/2027-01-02/reel_ath-112515-a798.mp4"
+  },
+  "telegram_message_id": 4094,
+  "posted": {},
+  "video": "media/2027-01-02/reel_ath-112515-a798.mp4",
+  "script": [
+    "1. Stocks at all-time high. This week, 24 stocks hit an all-time high, and 105 sank to a 52-week low. Here are all the names.",
+    "2. First, all-time highs. In large caps, 4 stocks hit an all-time high.",
+    "3. In mid caps, 5 stocks hit an all-time high.",
+    "4. In small caps, 12 stocks hit an all-time high.",
+    "5. (on-screen list, no voice)",
+    "6. In micro caps, 3 stocks hit an all-time high.",
+    "7. Now the 52-week lows. In large caps, 6 stocks fell to a 52-week low.",
+    "8. In mid caps, 31 stocks fell to a 52-week low.",
+    "9. (on-screen list, no voice)",
+    "10. (on-screen list, no voice)",
+    "11. (on-screen list, no voice)",
+    "12. (on-screen list, no voice)",
+    "13. (on-screen list, no voice)",
+    "14. In small caps, 28 stocks fell to a 52-week low.",
+    "15. (on-screen list, no voice)",
+    "16. (on-screen list, no voice)",
+    "17. (on-screen list, no voice)",
+    "18. (on-screen list, no voice)",
+    "19. In micro caps, 40 stocks fell to a 52-week low.",
+    "20. (on-screen list, no voice)",
+    "21. (on-screen list, no voice)",
+    "22. (on-screen list, no voice)",
+    "23. (on-screen list, no voice)",
+    "24. (on-screen list, no voice)",
+    "25. (on-screen list, no voice)",
+    "26. For more market data, visit our page and follow Ticker Market India."
+  ],
+  "report_text": "✅ weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week\n✅ voice-over: en-IN-PrabhatNeural\n✅ reel: 26 scenes, 118 s, 11.6 MB\n✅ caption: all 60 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high",
+  "telegram_media_ids": [
+    4093
+  ]
+}
