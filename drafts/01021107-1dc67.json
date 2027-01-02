@@ -1,0 +1,70 @@
+{
+  "id": "01021107-1dc67",
+  "kind": "weekly_ath",
+  "created": "2027-01-02T11:07:08.746330+05:30",
+  "images": [
+    "media/2027-01-02/weekly_ath-110708-cef0_1.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_2.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_3.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_4.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_5.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_6.jpg",
+    "media/2027-01-02/weekly_ath-110708-cef0_7.jpg"
+  ],
+  "caption": "Stocks at all-time highs this week (28 Dec - 1 Jan 2027)\n\n24 stocks across the four market-cap groups made a new all-time high in the week of 28 Dec - 1 Jan 2027.\n\nLarge Cap: 4 stocks - Eicher Motors (+6.13%), Eternal (Zomato) (+2.65%), Divi's Labs (+1.30%)\nMid Cap: 5 stocks - Endurance Technologies (+10.31%), Meesho (+8.50%), Billionbrains Garage Ventures (+3.81%)\nSmall Cap: 12 stocks - Sona BLW Precision Forgings (+5.27%), Craftsman Automation (+4.00%), Aether Industries (+3.15%)\nMicro Cap: 3 stocks - Leela Palaces Hotels & Resorts (+5.61%), Pearl Global Industries (-1.30%), Shaily Engineering Plastics (-2.11%)\n\nWeekly % change shown in brackets. Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Stocks listed for less than 52 weeks are not included. Swipe for up to 10 stocks in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at all-time highs this week (28 Dec - 1 Jan 2027)\n\n24 stocks across the four market-cap groups made a new all-time high in the week of 28 Dec - 1 Jan 2027.\n\n#StockMarketIndia #AllTimeHigh #Nifty50 #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week"
+    ],
+    [
+      "ok",
+      "caption: all 25 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 4092,
+  "posted": {},
+  "report_text": "✅ weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week\n✅ caption: all 25 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stocks at all-time high this week",
+  "alt_text": "Stocks at all-time high this week: Ticker Market India carousel - Stocks at all-time highs this week (28 Dec - 1 Jan 2027)",
+  "telegram_media_ids": [
+    4085,
+    4086,
+    4087,
+    4088,
+    4089,
+    4090,
+    4091
+  ]
+}
