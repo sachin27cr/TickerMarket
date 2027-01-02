@@ -1,0 +1,98 @@
+{
+  "id": "01021721-d2644",
+  "kind": "news",
+  "created": "2027-01-02T17:21:28.320402+05:30",
+  "images": [
+    "media/2027-01-02/news-172128-2525_1.jpg"
+  ],
+  "caption": "Stock market news | Indian Oil faces US-Iran war pressure, $90 crude\n\nOn Monday, escalating tensions between the United States and Iran and a strike in Dubai pushed crude oil prices to *$90* a barrel. The rise puts Indian Oil, BPCL and HPCL under pressure.\nHigher crude costs threaten fuel-marketing margins and raise operating expenses, while investors monitor Strait of Hormuz risks and key technical support levels for the stocks.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #IndianOil #CrudePrices #EnergySector #TickerMarketIndia",
+  "threads_text": "Stock market news | Indian Oil faces US-Iran war pressure, $90 crude\n\nOn Monday, escalating tensions between the United States and Iran and a strike in Dubai pushed crude oil prices to *$90* a barrel. The rise puts Indian Oil, BPCL and HPCL under pressure.\n\n#StockMarketIndia #IndianOil #CrudePrices #EnergySector #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "confirmed by 2 outlets: Livemint, Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 3 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "ok",
+      "IOC ₹144.71 (-1.76%): NSE = Yahoo"
+    ],
+    [
+      "ok",
+      "BPCL ₹288.80 (-2.10%): NSE = Yahoo"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"HPCL\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html | https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaVd6UklpOGcxanZEMWhUb25fZ19kMG9LNGlrLWFLel9SbHpSTkNva3VydnJtcDF6TF9fY2lmbHZmSEo3VDFNNDdYTkZFRXdZTWFURWlXUmw4MC1DS3I5Zm9ER1l2SnRFcENQM2FlQjQyOExZY25rVXppM0NWd2NLcExwa0RTWTlFSjdDSGp5WVBBc0dwQnh3c01DZ0tsUG9kSHBpWDNWX0s3TFl5eXBPTlNiT19PcG1BVkd6cGhPTzFUaGNmVVR4b0tEaFJScXV1ZUNLLS1randPNG5DZkRxelVsZjJFNHJsdlFWd0tSU3g5N3pnWmfSAfsBQVVfeXFMTlRvUldOT2s4d1VIWUxIczc0SGgtRUJOQzlkWWR6QzFuZDdrU3V3LV9FeHdGTFV1S0ZmZXh6R1NzRlpUTTFHWGNhU2djN1JqLUNLR2I1b0kxc3k5V0JnM0lOT1lwdzFHZU4tUWhBZTExcldlZUFDNFFQcjYtSjc2alpRY1hTajlyVHd3QlNiWlo4MWJHNnFyVlBLQzVoc3FEV3NxYXNhQmJEeVFpVGVpcks0b2dWNG1Nd3FqV1VNNXRQVnN5ZmFWUDRTZDlUTEc1TmFvaDg5MktEMTh5b1dfMGVhdHhnOXd1aFR2elhzcG1qYWZrbFdJWWJKSjA?oc=5"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Global Markets",
+      "date_text": "Sat, 2 Jan 2027",
+      "theme": "oil",
+      "seed": "barrel bpcl crude dubai focus hits hpcl impact",
+      "tone": "down",
+      "quotes": [
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "symbol": "IOC",
+          "price": 144.71,
+          "chg": -2.59,
+          "pct": -1.76,
+          "time_text": "1 Jan, 4:00 PM IST"
+        },
+        {
+          "name": "Bharat Petroleum Corporation Ltd",
+          "symbol": "BPCL",
+          "price": 288.8,
+          "chg": -6.2,
+          "pct": -2.1,
+          "time_text": "1 Jan, 4:00 PM IST"
+        }
+      ],
+      "label": "OIL PRICE IMPACT",
+      "headline": "Indian Oil faces *US-Iran* war pressure, *$90* crude",
+      "points": [
+        "Crude price rose to *$90* per barrel amid US-Iran tensions.",
+        "IOC, BPCL and HPCL may see margin pressure and higher costs.",
+        "Investors watch Strait of Hormuz risk and technical support levels."
+      ],
+      "source": "NSE prices, Livemint, Mint"
+    },
+    "news_sector": "oil",
+    "photo_prompt": "A refinery complex with towering storage tanks and a network of pipelines against a hazy sky."
+  },
+  "telegram_message_id": 4110,
+  "posted": {},
+  "report_text": "✅ confirmed by 2 outlets: Livemint, Mint\n✅ fresh: newest source 2.3 h old\n✅ headline/banner/points/body: all 3 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n✅ IOC ₹144.71 (-1.76%): NSE = Yahoo\n✅ BPCL ₹288.80 (-2.10%): NSE = Yahoo\n⚠️ no NSE listing matched \"HPCL\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/market/usiran-war-dubai-strike-impact-on-indian-omc-stocks-indian-oil-bpcl-hpcl-in-focus-on-monday-crude-hits-90barrel-11798877243282.html | https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaVd6UklpOGcxanZEMWhUb25fZ19kMG9LNGlrLWFLel9SbHpSTkNva3VydnJtcDF6TF9fY2lmbHZmSEo3VDFNNDdYTkZFRXdZTWFURWlXUmw4MC1DS3I5Zm9ER1l2SnRFcENQM2FlQjQyOExZY25rVXppM0NWd2NLcExwa0RTWTlFSjdDSGp5WVBBc0dwQnh3c01DZ0tsUG9kSHBpWDNWX0s3TFl5eXBPTlNiT19PcG1BVkd6cGhPTzFUaGNmVVR4b0tEaFJScXV1ZUNLLS1randPNG5DZkRxelVsZjJFNHJsdlFWd0tSU3g5N3pnWmfSAfsBQVVfeXFMTlRvUldOT2s4d1VIWUxIczc0SGgtRUJOQzlkWWR6QzFuZDdrU3V3LV9FeHdGTFV1S0ZmZXh6R1NzRlpUTTFHWGNhU2djN1JqLUNLR2I1b0kxc3k5V0JnM0lOT1lwdzFHZU4tUWhBZTExcldlZUFDNFFQcjYtSjc2alpRY1hTajlyVHd3QlNiWlo4MWJHNnFyVlBLQzVoc3FEV3NxYXNhQmJEeVFpVGVpcks0b2dWNG1Nd3FqV1VNNXRQVnN5ZmFWUDRTZDlUTEc1TmFvaDg5MktEMTh5b1dfMGVhdHhnOXd1aFR2elhzcG1qYWZrbFdJWWJKSjA?oc=5\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Indian Oil faces US-Iran war pressure, $90 crude",
+  "telegram_media_ids": [
+    4109
+  ]
+}
