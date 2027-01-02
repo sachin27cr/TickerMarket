@@ -1,0 +1,81 @@
+{
+  "id": "01021020-29f67",
+  "kind": "news",
+  "created": "2027-01-02T10:20:39.346378+05:30",
+  "images": [
+    "media/2027-01-02/news-102039-c017_1.jpg"
+  ],
+  "caption": "Stock market news | Adani Group law tweak drives cement mega merger\n\nAdani Group merged Ambuja and ACC after using a 2021 amendment to India's mining laws.\nThe cement consolidation is expected to generate significant cost savings and strengthen Adani's position against UltraTech.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AdaniCement #MergerNews #IndianMarkets #TickerMarketIndia",
+  "threads_text": "Stock market news | Adani Group law tweak drives cement mega merger\n\nAdani Group merged Ambuja and ACC after using a 2021 amendment to India's mining laws.\nThe cement consolidation is expected to generate significant cost savings and strengthen Adani's position against UltraTech.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #AdaniCement #MergerNews #IndianMarkets #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 4.7 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 2 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"Ambuja\" - no price box for it"
+    ],
+    [
+      "warn",
+      "ACC: NSE ₹1,049.20 vs Yahoo ₹1,035.20 - no price box"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"UltraTech\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Corporate Action",
+      "date_text": "Sat, 2 Jan 2027",
+      "theme": "market_up",
+      "seed": "adani cement law mega merger tweak",
+      "tone": null,
+      "quotes": [],
+      "label": "CEMENT MERGER",
+      "headline": "Adani Group *law tweak* drives *cement mega merger*",
+      "points": [
+        "Adani used 2021 mining law change to merge Ambuja and ACC.",
+        "The merger replicates what Holcim failed to achieve for years.",
+        "Consolidation may bring large cost savings and boost competition versus UltraTech."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "other",
+    "photo_prompt": "A towering cement plant with smokestacks and piles of raw material under a clear sky."
+  },
+  "telegram_message_id": 4083,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 4.7 h old\n✅ headline/banner/points/body: all 2 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"Ambuja\" - no price box for it\n⚠️ ACC: NSE ₹1,049.20 vs Yahoo ₹1,035.20 - no price box\n⚠️ no NSE listing matched \"UltraTech\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - Adani Group law tweak drives cement mega merger",
+  "telegram_media_ids": [
+    4082
+  ]
+}

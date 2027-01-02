@@ -1,0 +1,73 @@
+{
+  "id": "01021020-99d7c",
+  "kind": "news",
+  "created": "2027-01-02T10:20:30.223826+05:30",
+  "images": [
+    "media/2027-01-02/news-102030-ab8c_1.jpg"
+  ],
+  "caption": "Stock market news | SpiceJet delays June results to January 30\n\nSpiceJet has pushed the release of its June quarter earnings to 30 January 2027, citing a change in its statutory auditors.\nThe delay highlights the airline's cash strain, ongoing flight cancellations and employee protests over unpaid salaries, raising concerns for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #SpiceJet #IndianAviation #EarningsDelay #TickerMarketIndia",
+  "threads_text": "Stock market news | SpiceJet delays June results to January 30\n\nSpiceJet has pushed the release of its June quarter earnings to 30 January 2027, citing a change in its statutory auditors.\nThe delay highlights the airline's cash strain, ongoing flight cancellations and employee protests over unpaid salaries, raising concerns for investors.\n\nSave this for later and send it to a friend who trades.\n\nFor information only.\n\n#StockMarketIndia #SpiceJet #IndianAviation #EarningsDelay #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "reported by a trusted outlet: Mint"
+    ],
+    [
+      "ok",
+      "fresh: newest source 2.3 h old"
+    ],
+    [
+      "ok",
+      "headline/banner/points/body: all 5 numbers match source data"
+    ],
+    [
+      "ok",
+      "all names appear in the sources"
+    ],
+    [
+      "ok",
+      "second opinion (groq (backup)): every fact supported, not misleading, no advice"
+    ],
+    [
+      "warn",
+      "no NSE listing matched \"SpiceJet\" - no price box for it"
+    ],
+    [
+      "ok",
+      "written by groq; sources: https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {
+    "card": {
+      "category": "Earnings",
+      "date_text": "Sat, 2 Jan 2027",
+      "theme": "market_down",
+      "seed": "cash challenges delays january june mounting quarterly results",
+      "tone": "down",
+      "quotes": [],
+      "label": "RESULTS DELAY",
+      "headline": "SpiceJet *delays* June results to *January 30*",
+      "points": [
+        "SpiceJet postponed its June quarter results to 30 January 2027.",
+        "Delay is due to a change in statutory auditors.",
+        "SpiceJet faces mounting financial woes, flight cancellations and unpaid salary protests."
+      ],
+      "source": "Mint"
+    },
+    "news_sector": "results",
+    "photo_prompt": "A grounded airplane on a deserted tarmac under a cloudy sky."
+  },
+  "telegram_message_id": 4081,
+  "posted": {},
+  "report_text": "✅ reported by a trusted outlet: Mint\n✅ fresh: newest source 2.3 h old\n✅ headline/banner/points/body: all 5 numbers match source data\n✅ all names appear in the sources\n✅ second opinion (groq (backup)): every fact supported, not misleading, no advice\n⚠️ no NSE listing matched \"SpiceJet\" - no price box for it\n✅ written by groq; sources: https://www.livemint.com/companies/news/cashstrapped-spicejet-delays-june-quarterly-results-to-january-30-amid-mounting-challenges-11798856723186.html\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "Stock market news",
+  "alt_text": "Stock market news: Ticker Market India image - SpiceJet delays June results to January 30",
+  "telegram_media_ids": [
+    4080
+  ]
+}

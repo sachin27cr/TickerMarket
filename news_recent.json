@@ -1198,5 +1198,55 @@
       "special",
       "two"
     ]
+  },
+  {
+    "when": "2027-01-02T10:20:32.822822+05:30",
+    "title": "Cash-strapped SpiceJet delays June quarterly results to January 30 amid mounting challenges",
+    "bucket": null,
+    "lead": [
+      "cash",
+      "challenges",
+      "delays",
+      "january",
+      "june",
+      "mounting",
+      "quarterly",
+      "results",
+      "spicejet",
+      "strapped"
+    ],
+    "tokens": [
+      "cash",
+      "challenges",
+      "delays",
+      "january",
+      "june",
+      "mounting",
+      "quarterly",
+      "results",
+      "spicejet",
+      "strapped"
+    ]
+  },
+  {
+    "when": "2027-01-02T10:20:41.679195+05:30",
+    "title": "Of a law tweak and Adani’s cement mega merger",
+    "bucket": null,
+    "lead": [
+      "adani",
+      "cement",
+      "law",
+      "mega",
+      "merger",
+      "tweak"
+    ],
+    "tokens": [
+      "adani",
+      "cement",
+      "law",
+      "mega",
+      "merger",
+      "tweak"
+    ]
   }
 ]
