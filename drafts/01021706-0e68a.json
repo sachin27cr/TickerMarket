@@ -1,0 +1,70 @@
+{
+  "id": "01021706-0e68a",
+  "kind": "weekly_lows",
+  "created": "2027-01-02T17:06:04.492562+05:30",
+  "images": [
+    "media/2027-01-02/weekly_lows-170604-00f1_1.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_2.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_3.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_4.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_5.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_6.jpg",
+    "media/2027-01-02/weekly_lows-170604-00f1_7.jpg"
+  ],
+  "caption": "Stocks at 52-week lows this week (28 Dec - 1 Jan 2027)\n\n105 stocks across the four market-cap groups made a new 52-week low in the week of 28 Dec - 1 Jan 2027.\n\nLarge Cap: 6 stocks - Tata Steel (-2.03%), Jio Financial (-0.87%), ONGC (+0.05%)\nMid Cap: 31 stocks - Patanjali Foods (-8.86%), Adani Total Gas (-7.88%), SAIL (-6.10%)\nSmall Cap: 28 stocks - Inox Wind (-10.88%), Afcons Infrastructure (-9.21%), Railtel Corporation Of India (-9.21%)\nMicro Cap: 40 stocks - Network18 Media & Investments (-7.42%), Sonata Software (-6.95%), Refex Industries (-6.59%)\n\nWeekly % change shown in brackets. Groups as defined by NSE: Large Cap = Nifty 100, Mid Cap = Nifty Midcap 150, Small Cap = Nifty Smallcap 250, Micro Cap = Nifty Microcap 250. Stocks listed for less than 52 weeks are not included. Swipe for up to 10 stocks in each group.\n\nSave this for later and send it to a friend who trades.\n\nFor information only. Not investment advice.\n\n#StockMarketIndia #52WeekLow #Nifty50 #SmallCap #TickerMarketIndia",
+  "threads_text": "Stocks at 52-week lows this week (28 Dec - 1 Jan 2027)\n\n105 stocks across the four market-cap groups made a new 52-week low in the week of 28 Dec - 1 Jan 2027.\n\n#StockMarketIndia #52WeekLow #Nifty50 #SmallCap #TickerMarketIndia",
+  "report": [
+    [
+      "ok",
+      "weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them"
+    ],
+    [
+      "ok",
+      "Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week"
+    ],
+    [
+      "ok",
+      "Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows"
+    ],
+    [
+      "warn",
+      "Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week"
+    ],
+    [
+      "warn",
+      "Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked"
+    ],
+    [
+      "ok",
+      "Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week"
+    ],
+    [
+      "ok",
+      "caption: all 27 numbers match source data"
+    ],
+    [
+      "ok",
+      "no advice, prediction or rumour language"
+    ]
+  ],
+  "status": "pending",
+  "meta": {},
+  "telegram_message_id": 4104,
+  "posted": {},
+  "report_text": "✅ weekly % from NSE bhavcopy closes (24 Dec -> 01 Jan); Yahoo history must agree with them\n✅ Large Cap (NIFTY 100): 99 stocks checked; 4 all-time highs, 6 52-week lows; 1 listed < 1 year skipped, 1 without data for this week\n✅ Mid Cap (NIFTY MIDCAP 150): 150 stocks checked; 5 all-time highs, 31 52-week lows\n⚠️ Small Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Small Cap (NIFTY SMALLCAP 250): 249 stocks checked; 12 all-time highs, 28 52-week lows; 8 listed < 1 year skipped, 5 dropped (Yahoo and NSE levels differ), 2 without data for this week\n⚠️ Micro Cap: NSE stock API unavailable - 52-week levels from Yahoo, not cross-checked\n✅ Micro Cap (NIFTY MICROCAP 250): 250 stocks checked; 3 all-time highs, 40 52-week lows; 10 listed < 1 year skipped, 4 dropped (Yahoo and NSE levels differ), 1 without data for this week\n✅ caption: all 27 numbers match source data\n✅ no advice, prediction or rumour language",
+  "topic_keyword": "52-week low stocks this week",
+  "alt_text": "52-week low stocks this week: Ticker Market India carousel - Stocks at 52-week lows this week (28 Dec - 1 Jan 2027)",
+  "telegram_media_ids": [
+    4097,
+    4098,
+    4099,
+    4100,
+    4101,
+    4102,
+    4103
+  ]
+}
